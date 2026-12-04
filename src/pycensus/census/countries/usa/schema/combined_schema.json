@@ -161,7 +161,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "population",
@@ -178,7 +180,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "householdsOwner",
@@ -193,7 +197,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "households",
-      "unit": ""
+      "unit": "",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "householdsRenter",
@@ -208,7 +214,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "households",
-      "unit": ""
+      "unit": "",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "householdSizeMean",
@@ -224,7 +232,9 @@
       "resampling_down": "weighted_mean",
       "unit": "",
       "resampling_weight": "households",
-      "relative_to": "households"
+      "relative_to": "households",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "population16plus",
@@ -239,7 +249,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population",
-      "unit": ""
+      "unit": "",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "incomeMedianHousehold",
@@ -254,7 +266,9 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "unit": "",
-      "resampling_weight": "households"
+      "resampling_weight": "households",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "incomeMeanCapita",
@@ -269,7 +283,9 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "unit": "",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "income",
@@ -286,7 +302,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "povertyBelow100",
@@ -302,7 +320,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "povertyPopulation",
-      "unit": ""
+      "unit": "",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "laborForce",
@@ -318,7 +338,9 @@
       "resampling_down": "relative",
       "relative_to": "population16plus",
       "unit": "",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "unemployed",
@@ -333,7 +355,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "laborForce",
-      "unit": ""
+      "unit": "",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "employedResidents",
@@ -349,7 +373,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
-      "relative_to": "laborForce"
+      "relative_to": "laborForce",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "workers",
@@ -365,7 +391,9 @@
       "resampling_down": "weighted_divide",
       "unit": "",
       "resampling_weight": "population",
-      "relative_to": "employedResidents"
+      "relative_to": "employedResidents",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "workersCar",
@@ -380,7 +408,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "workers",
-      "unit": ""
+      "unit": "",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "workersTransit",
@@ -395,7 +425,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "workers",
-      "unit": ""
+      "unit": "",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "workersWalk",
@@ -410,7 +442,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "workers",
-      "unit": ""
+      "unit": "",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "workersBike",
@@ -425,22 +459,25 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "workers",
-      "unit": ""
+      "unit": "",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
-      "feature_name": "commuteTimeMean",
+      "feature_name": "commutersNotWorkingFromHome",
       "original_name": "B08303_001",
-      "definition": "Mean travel time to work, in minutes, for workers who do not work from home.",
+      "definition": "Workers 16+ who do not work from home (the total of the ACS travel-time-to-work table B08303; the table has no mean).",
       "country": "usa",
       "source": "acs1",
       "codes": [
         "B08303_001"
       ],
-      "type": "mean",
-      "resampling_up": "weighted_mean",
-      "resampling_down": "weighted_mean",
-      "unit": "",
-      "resampling_weight": "population"
+      "type": "count",
+      "resampling_up": "sum",
+      "resampling_down": "weighted_divide",
+      "unit": "persons",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "vehiclesHouseholds0",
@@ -456,7 +493,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "households",
-      "unit": ""
+      "unit": "",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "carHouseholds",
@@ -479,7 +518,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "households",
-      "relative_to": "households"
+      "relative_to": "households",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "twoCarHouseholds",
@@ -501,7 +542,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "households",
-      "relative_to": "households"
+      "relative_to": "households",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "rentBurdenPopulation",
@@ -517,7 +560,9 @@
       "resampling_down": "weighted_divide",
       "unit": "",
       "resampling_weight": "population",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "rentBurdened",
@@ -535,7 +580,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "rentBurdenPopulation",
-      "unit": ""
+      "unit": "",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "rentMedianGross",
@@ -550,7 +597,9 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "unit": "",
-      "resampling_weight": "households"
+      "resampling_weight": "households",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "population25plus",
@@ -565,7 +614,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population",
-      "unit": ""
+      "unit": "",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "educationLessThanHs",
@@ -594,7 +645,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population25plus",
-      "unit": ""
+      "unit": "",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "educationHighSchool",
@@ -610,7 +663,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population25plus",
-      "unit": ""
+      "unit": "",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "educationSomeCollege",
@@ -627,7 +682,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population25plus",
-      "unit": ""
+      "unit": "",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "educationBachelorsPlus",
@@ -645,7 +702,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population25plus",
-      "unit": ""
+      "unit": "",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "population",
@@ -661,7 +720,9 @@
       "unit": "years",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "migration",
@@ -678,7 +739,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "transport",
@@ -695,7 +758,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "households",
-      "relative_to": "households"
+      "relative_to": "households",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "transport",
@@ -712,7 +777,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "households",
-      "relative_to": "households"
+      "relative_to": "households",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "transport",
@@ -729,7 +796,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "households",
-      "relative_to": "households"
+      "relative_to": "households",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "population",
@@ -745,7 +814,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -762,7 +833,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -779,7 +852,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -796,7 +871,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -813,7 +890,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -842,7 +921,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -869,7 +950,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -886,7 +969,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -903,7 +988,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -920,7 +1007,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -937,7 +1026,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -956,7 +1047,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -973,7 +1066,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -992,7 +1087,9 @@
       "computed_from": [
         "population",
         "whitePopulation"
-      ]
+      ],
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "householdsOwner",
@@ -1007,7 +1104,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "households",
-      "unit": ""
+      "unit": "",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "householdsRenter",
@@ -1022,7 +1121,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "households",
-      "unit": ""
+      "unit": "",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "householdSizeMean",
@@ -1038,7 +1139,9 @@
       "resampling_down": "weighted_mean",
       "unit": "",
       "resampling_weight": "households",
-      "relative_to": "households"
+      "relative_to": "households",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "population16plus",
@@ -1053,7 +1156,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population",
-      "unit": ""
+      "unit": "",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "incomeMedianHousehold",
@@ -1068,7 +1173,9 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "unit": "",
-      "resampling_weight": "households"
+      "resampling_weight": "households",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "incomeMeanCapita",
@@ -1083,7 +1190,9 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "unit": "",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "category": "income",
@@ -1100,7 +1209,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "povertyBelow100",
@@ -1116,7 +1227,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "povertyPopulation",
-      "unit": ""
+      "unit": "",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "laborForce",
@@ -1132,7 +1245,9 @@
       "resampling_down": "relative",
       "relative_to": "population16plus",
       "unit": "",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "unemployed",
@@ -1147,7 +1262,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "laborForce",
-      "unit": ""
+      "unit": "",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "employedResidents",
@@ -1163,7 +1280,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
-      "relative_to": "laborForce"
+      "relative_to": "laborForce",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "workers",
@@ -1179,7 +1298,9 @@
       "resampling_down": "weighted_divide",
       "unit": "",
       "resampling_weight": "population",
-      "relative_to": "employedResidents"
+      "relative_to": "employedResidents",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "workersCar",
@@ -1194,7 +1315,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "workers",
-      "unit": ""
+      "unit": "",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "workersTransit",
@@ -1209,7 +1332,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "workers",
-      "unit": ""
+      "unit": "",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "workersWalk",
@@ -1224,7 +1349,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "workers",
-      "unit": ""
+      "unit": "",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "workersBike",
@@ -1239,22 +1366,25 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "workers",
-      "unit": ""
+      "unit": "",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
-      "feature_name": "commuteTimeMean",
+      "feature_name": "commutersNotWorkingFromHome",
       "original_name": "B08303_001",
-      "definition": "Mean travel time to work, in minutes, for workers who do not work from home.",
+      "definition": "Workers 16+ who do not work from home (the total of the ACS travel-time-to-work table B08303; the table has no mean).",
       "country": "usa",
       "source": "acs5",
       "codes": [
         "B08303_001"
       ],
-      "type": "mean",
-      "resampling_up": "weighted_mean",
-      "resampling_down": "weighted_mean",
-      "unit": "",
-      "resampling_weight": "population"
+      "type": "count",
+      "resampling_up": "sum",
+      "resampling_down": "weighted_divide",
+      "unit": "persons",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "vehiclesHouseholds0",
@@ -1270,7 +1400,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "households",
-      "unit": ""
+      "unit": "",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "carHouseholds",
@@ -1293,7 +1425,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "households",
-      "relative_to": "households"
+      "relative_to": "households",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "twoCarHouseholds",
@@ -1315,7 +1449,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "households",
-      "relative_to": "households"
+      "relative_to": "households",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "rentBurdenPopulation",
@@ -1331,7 +1467,9 @@
       "resampling_down": "weighted_divide",
       "unit": "",
       "resampling_weight": "population",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "rentBurdened",
@@ -1349,7 +1487,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "rentBurdenPopulation",
-      "unit": ""
+      "unit": "",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "rentMedianGross",
@@ -1364,7 +1504,9 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "unit": "",
-      "resampling_weight": "households"
+      "resampling_weight": "households",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "population25plus",
@@ -1379,7 +1521,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population",
-      "unit": ""
+      "unit": "",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "educationLessThanHs",
@@ -1408,7 +1552,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population25plus",
-      "unit": ""
+      "unit": "",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "educationHighSchool",
@@ -1424,7 +1570,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population25plus",
-      "unit": ""
+      "unit": "",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "educationSomeCollege",
@@ -1441,7 +1589,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population25plus",
-      "unit": ""
+      "unit": "",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "feature_name": "educationBachelorsPlus",
@@ -1459,7 +1609,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population25plus",
-      "unit": ""
+      "unit": "",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -1475,7 +1627,9 @@
       "unit": "years",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "category": "migration",
@@ -1492,7 +1646,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "transport",
@@ -1509,7 +1665,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "households",
-      "relative_to": "households"
+      "relative_to": "households",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "category": "transport",
@@ -1526,7 +1684,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "households",
-      "relative_to": "households"
+      "relative_to": "households",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "category": "transport",
@@ -1543,7 +1703,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "resampling_weight": "households",
-      "relative_to": "households"
+      "relative_to": "households",
+      "native_level": "blockgroup",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -1560,7 +1722,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "absolute_field": "",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -1578,7 +1742,9 @@
       "resampling_down": "relative",
       "relative_to": "population",
       "absolute_field": "",
-      "resampling_weight": "households"
+      "resampling_weight": "households",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -1596,7 +1762,9 @@
       "resampling_down": "relative",
       "relative_to": "population",
       "absolute_field": "",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -1614,7 +1782,9 @@
       "resampling_down": "relative",
       "relative_to": "population",
       "absolute_field": "",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -1639,7 +1809,9 @@
       "resampling_down": "relative",
       "relative_to": "population",
       "absolute_field": "",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -1681,7 +1853,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population",
-      "absolute_field": ""
+      "absolute_field": "",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -1710,7 +1884,9 @@
       "resampling_down": "relative",
       "relative_to": "population",
       "absolute_field": "",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -1727,7 +1903,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population",
-      "absolute_field": ""
+      "absolute_field": "",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -1744,7 +1922,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population",
-      "absolute_field": ""
+      "absolute_field": "",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -1761,7 +1941,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population",
-      "absolute_field": ""
+      "absolute_field": "",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -1778,7 +1960,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population",
-      "absolute_field": ""
+      "absolute_field": "",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -1797,7 +1981,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population",
-      "absolute_field": ""
+      "absolute_field": "",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -1814,7 +2000,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population",
-      "absolute_field": ""
+      "absolute_field": "",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -1831,7 +2019,9 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "absolute_field": ""
+      "absolute_field": "",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "migration",
@@ -1849,7 +2039,9 @@
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
       "relative_to": "population",
-      "absolute_field": ""
+      "absolute_field": "",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -1869,7 +2061,9 @@
       "computed_from": [
         "population",
         "whitePopulation"
-      ]
+      ],
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "feature_name": "jobsTotal",
@@ -1883,7 +2077,9 @@
       "type": "count",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "resampling_weight": "area"
+      "resampling_weight": "area",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "feature_name": "jobsIncomeLow",
@@ -1897,7 +2093,9 @@
       "type": "count",
       "resampling_up": "relative",
       "resampling_down": "relative",
-      "relative_to": "jobsTotal"
+      "relative_to": "jobsTotal",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "feature_name": "jobsIncomeMid",
@@ -1911,7 +2109,9 @@
       "type": "count",
       "resampling_up": "relative",
       "resampling_down": "relative",
-      "relative_to": "jobsTotal"
+      "relative_to": "jobsTotal",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "feature_name": "jobsIncomeHigh",
@@ -1925,7 +2125,9 @@
       "type": "count",
       "resampling_up": "relative",
       "resampling_down": "relative",
-      "relative_to": "jobsTotal"
+      "relative_to": "jobsTotal",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "feature_name": "jobsAgeYoung",
@@ -1939,7 +2141,9 @@
       "type": "count",
       "resampling_up": "relative",
       "resampling_down": "relative",
-      "relative_to": "jobsTotal"
+      "relative_to": "jobsTotal",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "feature_name": "jobsAgePrime",
@@ -1953,7 +2157,9 @@
       "type": "count",
       "resampling_up": "relative",
       "resampling_down": "relative",
-      "relative_to": "jobsTotal"
+      "relative_to": "jobsTotal",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "feature_name": "jobsAgeOlder",
@@ -1967,7 +2173,9 @@
       "type": "count",
       "resampling_up": "relative",
       "resampling_down": "relative",
-      "relative_to": "jobsTotal"
+      "relative_to": "jobsTotal",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "feature_name": "populationAndJobs",
@@ -1984,7 +2192,9 @@
       "computed_from": [
         "population",
         "workplaceJobs"
-      ]
+      ],
+      "native_level": "block",
+      "resolution_class": "very_high"
     }
   ],
   "global_mapping": {

@@ -63,6 +63,10 @@ def fetch_variables(
     hierarchy = constants.GEO_HIERARCHIES.get(level, ["state", "county", "tract"])
     fips = utils.state_fips(state)
 
+    ct_new = fips == "09" and dataset.startswith("acs") and year >= 2022 and level in ("tract", "blockgroup")   # Connecticut: ACS planning-region codes (see below)
+    want_counties = counties if ct_new else None
+    if ct_new:
+        counties = None   # the legacy county codes (001..015) do not exist in the API: ask for all, convert to legacy GEOIDs, keep the wanted counties afterwards
     geo_filter = {h: f"{h}:{fips}" if h == "state" else f"{h}:{','.join(counties)}" if (h == "county" and counties) else f"{h}:*" for h in hierarchy[:-1]}
 
     rows = []
@@ -82,6 +86,13 @@ def fetch_variables(
         new_cols = [c for c in extra.columns if c not in df.columns]
         df = df.join(extra.select(["GEOID", *new_cols]), on="GEOID", how="left")
 
+    if ct_new:
+        # Connecticut: the ACS has used the planning-region codes (09110..) since 2022 while census, blocks and elections keep the legacy counties: rename to the legacy GEOIDs
+        from pycensus.census.countries.usa import ct_crosswalk
+
+        df = ct_crosswalk.to_legacy(df.with_columns(pl.col("GEOID").cast(pl.Utf8)), "GEOID", level)
+        if want_counties:
+            df = df.filter(pl.col("GEOID").str.slice(2, 3).is_in([str(c).zfill(3) for c in want_counties]))
     value_cols = [c for c in df.columns if c != "GEOID"]
     return df.with_columns(
         pl.col("GEOID").cast(pl.Utf8),

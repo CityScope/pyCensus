@@ -2,7 +2,7 @@
 
 Names match the simplified template of `transitlos.map.col_select`. Shares are 0-1 (clipped). Source columns are found by name, bare global name
 first, then any `<source>_<name>` twin (non-WorldPop sources before WorldPop):
-  * under18_share, over65_share, foreign_born_share, male_share, female_share = count / population;
+  * under18_share, over65_share, foreign_born_share (over the nativity universe where the census has it), male_share, female_share = count / population;
   * university_share, education_basic_or_less_share            = count / sum of the education-level counts present (fallback population);
   * population_density                                          = population / km2 (geometry area, else H3 cell area);
   * jobs, pop_jobs_total, jobs_density, pop_jobs_density        = first jobs source (LODES WAC, BA, StatCan, SII ...) [+ population] (/ km2);
@@ -90,6 +90,8 @@ def add_derived_columns(df):
         c = _find(df, base)
         if c:
             den = _num(df, "worldpop_population") if c.startswith("worldpop_") and "worldpop_population" in cols else pop
+            if name == "foreign_born_share" and _find(df, "nativityUniverse"):   # the nativity table's own universe: a sample count over another source's population can exceed 1
+                den = _num(df, _find(df, "nativityUniverse"))
             put(name, _share(_num(df, c), den))
     edu_cols = [c for c in (_find(df, e) for e in EDU) if c and not c.startswith("worldpop_")]
     if edu_cols:

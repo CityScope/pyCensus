@@ -2,8 +2,16 @@
   "country": "spain",
   "source": "censo2021",
   "full_name": "INE Censo de Poblacion y Viviendas 2021 (Sistema de Difusion de los Censos - SDC21)",
-  "years": [2021],
-  "levels": ["section", "municipality", "province", "autonomous_community", "nation"],
+  "years": [
+    2021
+  ],
+  "levels": [
+    "section",
+    "municipality",
+    "province",
+    "autonomous_community",
+    "nation"
+  ],
   "features": [
     {
       "category": "population",
@@ -20,7 +28,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "section",
+      "resolution_class": "high"
     },
     {
       "category": "education",
@@ -37,7 +47,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "adultPopulation"
+      "relative_to": "adultPopulation",
+      "native_level": "section",
+      "resolution_class": "high"
     },
     {
       "category": "education",
@@ -48,13 +60,18 @@
       "table": "per.ppal",
       "metric": "SPERSONAS",
       "variable": "ID_ESREAL_GR5",
-      "category_value": ["Primera etapa de Educación Secundaria y similar", "Segunda etapa de Educación Secundaria y Educación Postsecundaria no Superior"],
+      "category_value": [
+        "Primera etapa de Educación Secundaria y similar",
+        "Segunda etapa de Educación Secundaria y Educación Postsecundaria no Superior"
+      ],
       "definition": "Persons whose highest completed education is lower or upper secondary / post-secondary non-tertiary education (SDC21 per.ppal table, ID_ESREAL_GR5, both secondary categories summed).",
       "type": "count",
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "adultPopulation"
+      "relative_to": "adultPopulation",
+      "native_level": "section",
+      "resolution_class": "high"
     },
     {
       "category": "education",
@@ -71,7 +88,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "adultPopulation"
+      "relative_to": "adultPopulation",
+      "native_level": "section",
+      "resolution_class": "high"
     },
     {
       "category": "employment",
@@ -83,46 +102,14 @@
       "metric": "SPERSONAS",
       "variable": "ID_RELA2",
       "category_value": "Activo",
-      "definition": "Economically active population (SDC21 per.ppal table, ID_RELA2 category 'Activo'). Live-verified: equals employedResidents + unemployedResidents (ID_RELA breakdown) to within INE's disclosure-control rounding.",
+      "definition": "Economically active population (SDC21 per.ppal table, ID_RELA2 category 'Activo'). The SDC21 API has no employed / unemployed split (variable ID_RELA answers 404), so employedResidents and unemployedResidents come from regional sources (Eustat for the Basque Country).",
       "type": "count",
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "adultPopulation"
-    },
-    {
-      "category": "employment",
-      "feature_name": "employedResidents",
-      "original_name": "table per.ppal; metric SPERSONAS; ID_RELA = Ocupado/a",
-      "country": "spain",
-      "source": "censo2021",
-      "table": "per.ppal",
-      "metric": "SPERSONAS",
-      "variable": "ID_RELA",
-      "category_value": "Ocupado/a",
-      "definition": "Employed residents (SDC21 per.ppal table, ID_RELA category 'Ocupado/a').",
-      "type": "count",
-      "unit": "",
-      "resampling_up": "sum",
-      "resampling_down": "weighted_divide",
-      "relative_to": "laborForce"
-    },
-    {
-      "category": "employment",
-      "feature_name": "unemployedResidents",
-      "original_name": "table per.ppal; metric SPERSONAS; ID_RELA = Parado/a",
-      "country": "spain",
-      "source": "censo2021",
-      "table": "per.ppal",
-      "metric": "SPERSONAS",
-      "variable": "ID_RELA",
-      "category_value": "Parado/a",
-      "definition": "Unemployed residents actively seeking work (SDC21 per.ppal table, ID_RELA category 'Parado/a').",
-      "type": "count",
-      "unit": "",
-      "resampling_up": "sum",
-      "resampling_down": "weighted_divide",
-      "relative_to": "laborForce"
+      "relative_to": "adultPopulation",
+      "native_level": "section",
+      "resolution_class": "high"
     },
     {
       "category": "migration",
@@ -139,7 +126,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "section",
+      "resolution_class": "high"
     }
   ]
 }

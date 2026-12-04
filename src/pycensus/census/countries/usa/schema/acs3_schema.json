@@ -31,7 +31,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "resampling_weight": "area"
+      "resampling_weight": "area",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "population",
@@ -47,7 +49,9 @@
       "unit": "",
       "resampling_up": "relative",
       "resampling_down": "relative",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "population",
@@ -63,7 +67,9 @@
       "unit": "people/household",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "households"
+      "resampling_weight": "households",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "population16plus",
@@ -78,7 +84,9 @@
       "resampling_down": "relative",
       "relative_to": "population",
       "unit": "",
-      "definition": "Number of residents aged 16 years or older."
+      "definition": "Number of residents aged 16 years or older.",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "medianHouseholdIncome",
@@ -93,7 +101,9 @@
       "resampling_down": "weighted_mean",
       "unit": "",
       "resampling_weight": "households",
-      "definition": "Median annual household income. Matches global_schema.json's medianHouseholdIncome exactly."
+      "definition": "Median annual household income. Matches global_schema.json's medianHouseholdIncome exactly.",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "incomeMeanCapita",
@@ -108,7 +118,9 @@
       "resampling_down": "weighted_mean",
       "unit": "",
       "resampling_weight": "population",
-      "definition": "Mean annual per-capita income."
+      "definition": "Mean annual per-capita income.",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "income",
@@ -124,7 +136,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "resampling_weight": "area"
+      "resampling_weight": "area",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "laborForce",
@@ -139,7 +153,9 @@
       "resampling_down": "relative",
       "relative_to": "population16plus",
       "unit": "",
-      "definition": "Number of residents aged 16+ who are in the civilian labor force (employed or unemployed and seeking work)."
+      "definition": "Number of residents aged 16+ who are in the civilian labor force (employed or unemployed and seeking work).",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "unemployedResidents",
@@ -154,7 +170,9 @@
       "resampling_down": "relative",
       "relative_to": "laborForce",
       "unit": "",
-      "definition": "Number of residents in the labor force who are unemployed. Matches global_schema.json's unemployedResidents exactly."
+      "definition": "Number of residents in the labor force who are unemployed. Matches global_schema.json's unemployedResidents exactly.",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "workers",
@@ -169,22 +187,25 @@
       "resampling_down": "weighted_divide",
       "unit": "",
       "resampling_weight": "area",
-      "definition": "Number of employed residents aged 16+ who commute to work (workers who did not work from home)."
+      "definition": "Number of employed residents aged 16+ who commute to work (workers who did not work from home).",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
-      "feature_name": "commuteTimeMean",
+      "feature_name": "commutersNotWorkingFromHome",
       "original_name": "B08303_001",
       "country": "usa",
       "source": "acs3",
       "codes": [
         "B08303_001"
       ],
-      "type": "mean",
-      "resampling_up": "weighted_mean",
-      "resampling_down": "weighted_mean",
-      "unit": "",
-      "resampling_weight": "population",
-      "definition": "Mean travel time to work, in minutes, for workers who do not work from home."
+      "type": "count",
+      "resampling_up": "sum",
+      "resampling_down": "weighted_divide",
+      "unit": "persons",
+      "definition": "Workers 16+ who do not work from home (the total of the ACS travel-time-to-work table B08303; the table has no mean).",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "migration",
@@ -200,7 +221,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "resampling_weight": "area"
+      "resampling_weight": "area",
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "feature_name": "population25plus",
@@ -215,7 +238,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population",
-      "unit": ""
+      "unit": "",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "educationHighSchool",
@@ -231,7 +256,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population25plus",
-      "unit": ""
+      "unit": "",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "educationSomeCollege",
@@ -248,7 +275,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population25plus",
-      "unit": ""
+      "unit": "",
+      "native_level": "county",
+      "resolution_class": "low"
     }
   ]
 }

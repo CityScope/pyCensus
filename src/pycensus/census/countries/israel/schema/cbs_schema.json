@@ -18,7 +18,9 @@
       "type": "count",
       "unit": "",
       "resampling_up": "sum",
-      "resampling_down": "divide_area_weighted"
+      "resampling_down": "divide_area_weighted",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "category": "population",
@@ -33,7 +35,9 @@
       "type": "count",
       "unit": "",
       "resampling_up": "sum",
-      "resampling_down": "divide_area_weighted"
+      "resampling_down": "divide_area_weighted",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "category": "population",
@@ -48,7 +52,9 @@
       "type": "density",
       "unit": "people/km²",
       "resampling_up": "multiply_by_area_sum_divide_by_new_area",
-      "resampling_down": "multiply_by_area_sum_divide_by_new_area"
+      "resampling_down": "multiply_by_area_sum_divide_by_new_area",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "populationChangeSince2008",
@@ -64,7 +70,9 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "relative_to": "population",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "sexRatio",
@@ -79,7 +87,9 @@
       "unit": "",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "ageMedian",
@@ -94,7 +104,9 @@
       "unit": "years",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "populationShare019",
@@ -110,7 +122,9 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "relative_to": "population",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "populationShare2064",
@@ -126,7 +140,9 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "relative_to": "population",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "populationShare65plus",
@@ -142,7 +158,9 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "relative_to": "population",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "dependencyRatio",
@@ -157,7 +175,9 @@
       "unit": "per 1000",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "householdSizeMean",
@@ -172,7 +192,9 @@
       "unit": "persons",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "households"
+      "resampling_weight": "households",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "employmentRate",
@@ -187,7 +209,9 @@
       "unit": "%",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "selfEmployedRate",
@@ -202,7 +226,9 @@
       "unit": "%",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "employeesMedianAnnualWage",
@@ -217,7 +243,9 @@
       "unit": "NIS/year",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "workOutsideLocalityRate",
@@ -232,7 +260,9 @@
       "unit": "%",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "academicDegreeRate",
@@ -247,7 +277,9 @@
       "unit": "%",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "householdsOwnerRate",
@@ -262,7 +294,9 @@
       "unit": "%",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "households"
+      "resampling_weight": "households",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "householdsRenterRate",
@@ -277,7 +311,9 @@
       "unit": "%",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "households"
+      "resampling_weight": "households",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "householdsNoVehicleRate",
@@ -292,7 +328,9 @@
       "unit": "%",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "households"
+      "resampling_weight": "households",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "households2plusVehicleRate",
@@ -307,7 +345,9 @@
       "unit": "%",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "households"
+      "resampling_weight": "households",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "foreignResidentRate",
@@ -323,7 +363,9 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "relative_to": "population",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "institutionalizedResidentRate",
@@ -339,7 +381,9 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "relative_to": "population",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "ageMedianMale",
@@ -354,7 +398,9 @@
       "unit": "years",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "ageMedianFemale",
@@ -369,7 +415,9 @@
       "unit": "years",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "laborForceParticipationRate",
@@ -384,7 +432,9 @@
       "unit": "%",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "workHoursMeanWeekly",
@@ -399,7 +449,9 @@
       "unit": "hours/week",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "selfEmployedMedianAnnualWage",
@@ -414,7 +466,9 @@
       "unit": "NIS/year",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "topWageDecileEmployeesRate",
@@ -429,7 +483,9 @@
       "unit": "%",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "householdsWithYoungChildrenRate",
@@ -444,7 +500,9 @@
       "unit": "%",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "households"
+      "resampling_weight": "households",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "householdsWithYoungAdultsRate",
@@ -459,7 +517,9 @@
       "unit": "%",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "households"
+      "resampling_weight": "households",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "childrenBornMean",
@@ -474,7 +534,9 @@
       "unit": "children",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "foreignBornPopulation",
@@ -488,7 +550,9 @@
       "resampling_up": "sum",
       "resampling_down": "divide_area_weighted",
       "relative_to": "population",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "householdsWithParkingRate",
@@ -503,7 +567,9 @@
       "unit": "%",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "households"
+      "resampling_weight": "households",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "religionCode",
@@ -518,7 +584,9 @@
       "type": "count",
       "unit": "",
       "resampling_up": "sum",
-      "resampling_down": "divide_area_weighted"
+      "resampling_down": "divide_area_weighted",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "jewishPopulation",
@@ -532,7 +600,9 @@
       "resampling_up": "sum",
       "resampling_down": "divide_area_weighted",
       "relative_to": "population",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "muslimPopulation",
@@ -546,7 +616,9 @@
       "resampling_up": "sum",
       "resampling_down": "divide_area_weighted",
       "relative_to": "population",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "christianPopulation",
@@ -560,7 +632,9 @@
       "resampling_up": "sum",
       "resampling_down": "divide_area_weighted",
       "relative_to": "population",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "druzePopulation",
@@ -574,7 +648,9 @@
       "resampling_up": "sum",
       "resampling_down": "divide_area_weighted",
       "relative_to": "population",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "otherReligionPopulation",
@@ -588,7 +664,9 @@
       "resampling_up": "sum",
       "resampling_down": "divide_area_weighted",
       "relative_to": "population",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "religiosityCode",
@@ -602,7 +680,9 @@
       "type": "count",
       "unit": "",
       "resampling_up": "sum",
-      "resampling_down": "divide_area_weighted"
+      "resampling_down": "divide_area_weighted",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "secularPopulation",
@@ -616,7 +696,9 @@
       "resampling_up": "sum",
       "resampling_down": "divide_area_weighted",
       "relative_to": "population",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "traditionalReligiosityPopulation",
@@ -630,7 +712,9 @@
       "resampling_up": "sum",
       "resampling_down": "divide_area_weighted",
       "relative_to": "population",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "religiousObservantPopulation",
@@ -644,7 +728,9 @@
       "resampling_up": "sum",
       "resampling_down": "divide_area_weighted",
       "relative_to": "population",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "haredimPopulation",
@@ -658,7 +744,9 @@
       "resampling_up": "sum",
       "resampling_down": "divide_area_weighted",
       "relative_to": "population",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "feature_name": "otherReligiosityPopulation",
@@ -672,7 +760,9 @@
       "resampling_up": "sum",
       "resampling_down": "divide_area_weighted",
       "relative_to": "population",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "category": "population",
@@ -687,7 +777,9 @@
       "resampling_up": "sum",
       "resampling_down": "divide_area_weighted",
       "relative_to": "population",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "category": "population",
@@ -702,7 +794,9 @@
       "resampling_up": "sum",
       "resampling_down": "divide_area_weighted",
       "relative_to": "population",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     },
     {
       "category": "population",
@@ -717,7 +811,9 @@
       "resampling_up": "sum",
       "resampling_down": "divide_area_weighted",
       "relative_to": "population",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "locality",
+      "resolution_class": "low"
     }
   ],
   "years": [

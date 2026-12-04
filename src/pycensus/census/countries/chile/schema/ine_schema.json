@@ -2,8 +2,15 @@
   "country": "chile",
   "source": "ine",
   "full_name": "INE Chile Censo 2017 - Division Politico Administrativa y Censal",
-  "years": [2017],
-  "levels": ["region", "provincia", "comuna", "distrito"],
+  "years": [
+    2017
+  ],
+  "levels": [
+    "region",
+    "provincia",
+    "comuna",
+    "distrito"
+  ],
   "features": [
     {
       "category": "population",
@@ -11,7 +18,9 @@
       "original_name": "T_POB",
       "country": "chile",
       "source": "ine",
-      "codes": ["T_POB"],
+      "codes": [
+        "T_POB"
+      ],
       "definition": "Total population (Censo 2017), Total Personas across urban+rural.",
       "type": "count",
       "unit": "",
@@ -19,7 +28,9 @@
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
       "constant_total": true,
-      "constant_density": false
+      "constant_density": false,
+      "native_level": "comuna",
+      "resolution_class": "low"
     },
     {
       "category": "population",
@@ -27,7 +38,9 @@
       "original_name": "T_HOM",
       "country": "chile",
       "source": "ine",
-      "codes": ["T_HOM"],
+      "codes": [
+        "T_HOM"
+      ],
       "definition": "Total male population (Censo 2017), Total Hombres across urban+rural.",
       "type": "count",
       "unit": "",
@@ -36,7 +49,9 @@
       "resampling_weight": "population",
       "relative_to": "population",
       "constant_total": true,
-      "constant_density": false
+      "constant_density": false,
+      "native_level": "comuna",
+      "resolution_class": "low"
     },
     {
       "category": "population",
@@ -44,7 +59,9 @@
       "original_name": "T_MUJ",
       "country": "chile",
       "source": "ine",
-      "codes": ["T_MUJ"],
+      "codes": [
+        "T_MUJ"
+      ],
       "definition": "Total female population (Censo 2017), Total Mujeres across urban+rural.",
       "type": "count",
       "unit": "",
@@ -53,7 +70,9 @@
       "resampling_weight": "population",
       "relative_to": "population",
       "constant_total": true,
-      "constant_density": false
+      "constant_density": false,
+      "native_level": "comuna",
+      "resolution_class": "low"
     },
     {
       "category": "population",
@@ -61,7 +80,9 @@
       "original_name": "T_POB_U",
       "country": "chile",
       "source": "ine",
-      "codes": ["T_POB_U"],
+      "codes": [
+        "T_POB_U"
+      ],
       "definition": "Population residing in urban zones (Censo 2017), Total Personas Urbano.",
       "type": "count",
       "unit": "",
@@ -70,7 +91,9 @@
       "resampling_weight": "population",
       "relative_to": "population",
       "constant_total": true,
-      "constant_density": false
+      "constant_density": false,
+      "native_level": "comuna",
+      "resolution_class": "low"
     },
     {
       "category": "population",
@@ -78,7 +101,9 @@
       "original_name": "T_POB_R",
       "country": "chile",
       "source": "ine",
-      "codes": ["T_POB_R"],
+      "codes": [
+        "T_POB_R"
+      ],
       "definition": "Population residing in rural zones (Censo 2017), Total Personas Rural.",
       "type": "count",
       "unit": "",
@@ -87,7 +112,9 @@
       "resampling_weight": "population",
       "relative_to": "population",
       "constant_total": true,
-      "constant_density": false
+      "constant_density": false,
+      "native_level": "comuna",
+      "resolution_class": "low"
     },
     {
       "category": "housing",
@@ -95,7 +122,9 @@
       "original_name": "T_VIV",
       "country": "chile",
       "source": "ine",
-      "codes": ["T_VIV"],
+      "codes": [
+        "T_VIV"
+      ],
       "definition": "Total dwellings (Censo 2017), Total Viviendas across urban+rural.",
       "type": "count",
       "unit": "",
@@ -104,7 +133,9 @@
       "resampling_weight": "population",
       "relative_to": "population",
       "constant_total": true,
-      "constant_density": false
+      "constant_density": false,
+      "native_level": "comuna",
+      "resolution_class": "low"
     }
   ]
 }

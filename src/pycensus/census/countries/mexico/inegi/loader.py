@@ -101,7 +101,19 @@ def _fetch_missing(
         result[SCHEMA.column_label(col.name)] = result[left] - result[right]
 
     keep = ["GEOID", *[SCHEMA.column_label(c.name) for c in direct_defs], *[SCHEMA.column_label(c.name) for c in computed_defs]]
-    return result[keep]
+    out = result[keep]
+    if level == "block":
+        # Census-2020 blocks that the boundary file (MGN, an older vintage) lacks would drop out of the join (0.8% of Guadalajara's people): their counts go to the matched blocks of their AGEB
+        from pycensus import vintage
+        try:
+            matched = geography.load_boundaries("block", state, 2020, data_dir=data_dir)["GEOID"]
+        except Exception:
+            return out
+        out = out.assign(_w=pd.to_numeric(raw["POBTOT"], errors="coerce").to_numpy() if "POBTOT" in raw.columns else 0.0)
+        counts, _ = vintage.split_columns([c for c in out.columns if c not in ("GEOID", "_w")])
+        out, _rep = vintage.fold_unmatched(out, matched, 13, counts, "_w")
+        out = out.drop(columns="_w")
+    return out
 
 
 def load(

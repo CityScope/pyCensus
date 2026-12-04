@@ -24,7 +24,9 @@
       "type": "count",
       "unit": "",
       "resampling_up": "sum",
-      "resampling_down": "weighted_divide"
+      "resampling_down": "weighted_divide",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -40,7 +42,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -56,7 +60,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -72,7 +78,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -88,7 +96,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "raceEthinicity",
@@ -104,7 +114,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "religion",
@@ -120,7 +132,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "religion",
@@ -136,7 +150,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "religion",
@@ -152,7 +168,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "religion",
@@ -168,7 +186,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "religion",
@@ -186,7 +206,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "employment",
@@ -202,7 +224,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "employment",
@@ -218,7 +242,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "laborForce"
+      "relative_to": "laborForce",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "employment",
@@ -234,7 +260,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "laborForce"
+      "relative_to": "laborForce",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "health",
@@ -250,7 +278,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "health",
@@ -266,7 +296,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "disability",
@@ -282,7 +314,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "education",
@@ -298,7 +332,9 @@
       "unit": "grade",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population15plus"
+      "resampling_weight": "population15plus",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "housing",
@@ -313,7 +349,9 @@
       "type": "count",
       "unit": "",
       "resampling_up": "sum",
-      "resampling_down": "weighted_divide"
+      "resampling_down": "weighted_divide",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "housing",
@@ -328,7 +366,9 @@
       "type": "count",
       "unit": "",
       "resampling_up": "sum",
-      "resampling_down": "weighted_divide"
+      "resampling_down": "weighted_divide",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "housing",
@@ -344,7 +384,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "dwellings"
+      "relative_to": "dwellings",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "housing",
@@ -360,7 +402,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "occupiedDwellings"
+      "relative_to": "occupiedDwellings",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "housing",
@@ -376,7 +420,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "occupiedDwellings"
+      "relative_to": "occupiedDwellings",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "housing",
@@ -392,7 +438,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "occupiedDwellings"
+      "relative_to": "occupiedDwellings",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "transport",
@@ -408,7 +456,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "occupiedDwellings"
+      "relative_to": "occupiedDwellings",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -428,7 +478,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -444,7 +496,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -460,7 +514,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -476,7 +532,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -492,7 +550,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -508,7 +568,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "population",
@@ -524,7 +586,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "migration",
@@ -540,7 +604,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "migration",
@@ -556,7 +622,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "migration",
@@ -572,7 +640,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "raceEthinicity",
@@ -588,7 +658,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "raceEthinicity",
@@ -604,7 +676,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "disability",
@@ -620,7 +694,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "education",
@@ -636,7 +712,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "education",
@@ -652,7 +730,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "education",
@@ -670,7 +750,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "education",
@@ -687,7 +769,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "education",
@@ -703,7 +787,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "employment",
@@ -719,7 +805,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "health",
@@ -735,7 +823,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "health",
@@ -751,7 +841,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "housing",
@@ -767,7 +859,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "households"
+      "relative_to": "households",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "housing",
@@ -782,7 +876,9 @@
       "type": "count",
       "unit": "",
       "resampling_up": "sum",
-      "resampling_down": "weighted_divide"
+      "resampling_down": "weighted_divide",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "housing",
@@ -798,7 +894,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "particularDwellings"
+      "relative_to": "particularDwellings",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "housing",
@@ -814,7 +912,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "particularDwellings"
+      "relative_to": "particularDwellings",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "housing",
@@ -830,7 +930,9 @@
       "unit": "people",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "occupiedDwellings"
+      "resampling_weight": "occupiedDwellings",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "transport",
@@ -846,7 +948,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "occupiedDwellings"
+      "relative_to": "occupiedDwellings",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "transport",
@@ -862,7 +966,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "occupiedDwellings"
+      "relative_to": "occupiedDwellings",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "housing",
@@ -878,7 +984,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "occupiedDwellings"
+      "relative_to": "occupiedDwellings",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "housing",
@@ -894,7 +1002,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "occupiedDwellings"
+      "relative_to": "occupiedDwellings",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "housing",
@@ -910,7 +1020,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "occupiedDwellings"
+      "relative_to": "occupiedDwellings",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "housing",
@@ -926,7 +1038,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "occupiedDwellings"
+      "relative_to": "occupiedDwellings",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "housing",
@@ -942,7 +1056,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "occupiedDwellings"
+      "relative_to": "occupiedDwellings",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "housing",
@@ -958,7 +1074,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "occupiedDwellings"
+      "relative_to": "occupiedDwellings",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "housing",
@@ -974,7 +1092,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "occupiedDwellings"
+      "relative_to": "occupiedDwellings",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "housing",
@@ -990,7 +1110,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "occupiedDwellings"
+      "relative_to": "occupiedDwellings",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "housing",
@@ -1006,7 +1128,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "occupiedDwellings"
+      "relative_to": "occupiedDwellings",
+      "native_level": "ageb",
+      "resolution_class": "high"
     },
     {
       "category": "housing",
@@ -1022,7 +1146,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "occupiedDwellings"
+      "relative_to": "occupiedDwellings",
+      "native_level": "ageb",
+      "resolution_class": "high"
     }
   ]
 }

@@ -28,7 +28,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "constant_total": true
+      "constant_total": true,
+      "native_level": "dissemination-block",
+      "resolution_class": "very_high"
     },
     {
       "category": "housing",
@@ -46,7 +48,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "constant_total": true
+      "constant_total": true,
+      "native_level": "dissemination-block",
+      "resolution_class": "very_high"
     },
     {
       "category": "housing",
@@ -64,7 +68,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "constant_total": true
+      "constant_total": true,
+      "native_level": "dissemination-block",
+      "resolution_class": "very_high"
     },
     {
       "category": "housing",
@@ -81,7 +87,9 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "households",
-      "constant_total": false
+      "constant_total": false,
+      "native_level": "dissemination-block",
+      "resolution_class": "very_high"
     },
     {
       "category": "income",
@@ -98,7 +106,9 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "households",
-      "constant_total": false
+      "constant_total": false,
+      "native_level": "dissemination-block",
+      "resolution_class": "very_high"
     },
     {
       "category": "income",
@@ -115,7 +125,9 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "households",
-      "constant_total": false
+      "constant_total": false,
+      "native_level": "dissemination-block",
+      "resolution_class": "very_high"
     },
     {
       "category": "housing",
@@ -132,7 +144,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "relative_to": "households",
-      "constant_total": true
+      "constant_total": true,
+      "native_level": "dissemination-block",
+      "resolution_class": "very_high"
     },
     {
       "category": "housing",
@@ -149,7 +163,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "relative_to": "households",
-      "constant_total": true
+      "constant_total": true,
+      "native_level": "dissemination-block",
+      "resolution_class": "very_high"
     },
     {
       "category": "education",
@@ -165,7 +181,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "constant_total": true
+      "constant_total": true,
+      "native_level": "dissemination-block",
+      "resolution_class": "very_high"
     },
     {
       "category": "education",
@@ -183,7 +201,9 @@
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
       "relative_to": "educationTotalPopulation",
-      "constant_total": true
+      "constant_total": true,
+      "native_level": "dissemination-block",
+      "resolution_class": "very_high"
     },
     {
       "category": "education",
@@ -201,7 +221,9 @@
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
       "relative_to": "educationTotalPopulation",
-      "constant_total": true
+      "constant_total": true,
+      "native_level": "dissemination-block",
+      "resolution_class": "very_high"
     },
     {
       "category": "education",
@@ -219,7 +241,9 @@
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
       "relative_to": "educationTotalPopulation",
-      "constant_total": true
+      "constant_total": true,
+      "native_level": "dissemination-block",
+      "resolution_class": "very_high"
     },
     {
       "category": "education",
@@ -237,7 +261,9 @@
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
       "relative_to": "educationTotalPopulation",
-      "constant_total": true
+      "constant_total": true,
+      "native_level": "dissemination-block",
+      "resolution_class": "very_high"
     },
     {
       "category": "transport",
@@ -253,7 +279,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "constant_total": true
+      "constant_total": true,
+      "native_level": "dissemination-block",
+      "resolution_class": "very_high"
     },
     {
       "category": "transport",
@@ -271,7 +299,9 @@
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
       "relative_to": "commuteTotalPopulation",
-      "constant_total": true
+      "constant_total": true,
+      "native_level": "dissemination-block",
+      "resolution_class": "very_high"
     },
     {
       "category": "transport",
@@ -289,7 +319,9 @@
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
       "relative_to": "commuteTotalPopulation",
-      "constant_total": true
+      "constant_total": true,
+      "native_level": "dissemination-block",
+      "resolution_class": "very_high"
     },
     {
       "category": "transport",
@@ -307,7 +339,9 @@
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
       "relative_to": "commuteTotalPopulation",
-      "constant_total": true
+      "constant_total": true,
+      "native_level": "dissemination-block",
+      "resolution_class": "very_high"
     },
     {
       "category": "transport",
@@ -325,7 +359,9 @@
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
       "relative_to": "commuteTotalPopulation",
-      "constant_total": true
+      "constant_total": true,
+      "native_level": "dissemination-block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -343,7 +379,9 @@
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
       "relative_to": "population",
-      "constant_total": true
+      "constant_total": true,
+      "native_level": "dissemination-block",
+      "resolution_class": "very_high"
     },
     {
       "category": "employment",
@@ -359,7 +397,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "divide_area_weighted",
-      "constant_total": true
+      "constant_total": true,
+      "native_level": "dissemination-block",
+      "resolution_class": "very_high"
     }
   ]
 }

@@ -103,6 +103,10 @@ def load_attributes(provinces: Optional[Iterable[str]] = None, level: str = "sec
         ps = {str(p).zfill(2) for p in provinces}
         df = df[df["GEOID"].str[:2].isin(ps)] if level != "province" else df[df["GEOID"].isin(ps)]
     df = df.copy()
+    if level == "section":                       # SERPAVI sections follow the INE 2021 sectioning: bring them to the latest one (before the newest-year pick: a year is not averaged)
+        from pycensus.census.countries.spain import geography
+        num = [c for c in df.columns if c.startswith("serpavi_")]
+        df = geography.align_sections(df[["GEOID", *num]], 2021, data_dir)
     ys = sorted({int(c[-4:]) for c in df.columns if c.startswith("serpavi_rent_m2_median_vc_")})
     if years is not None:
         ys_keep = set(years)

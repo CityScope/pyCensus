@@ -17,7 +17,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "resampling_weight": "area"
+      "resampling_weight": "area",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "population",
@@ -33,7 +35,9 @@
       "unit": "",
       "resampling_up": "relative",
       "resampling_down": "relative",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "householdsOwner",
@@ -48,7 +52,9 @@
       "resampling_down": "relative",
       "relative_to": "households",
       "unit": "",
-      "definition": "Number of households occupied by their owner."
+      "definition": "Number of households occupied by their owner.",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "householdsRenter",
@@ -63,7 +69,9 @@
       "resampling_down": "relative",
       "relative_to": "households",
       "unit": "",
-      "definition": "Number of households occupied by a renter."
+      "definition": "Number of households occupied by a renter.",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "householdSizeMean",
@@ -78,7 +86,9 @@
       "resampling_down": "weighted_mean",
       "unit": "",
       "resampling_weight": "households",
-      "definition": "Average number of people per household."
+      "definition": "Average number of people per household.",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "population16plus",
@@ -93,7 +103,9 @@
       "resampling_down": "relative",
       "relative_to": "population",
       "unit": "",
-      "definition": "Number of residents aged 16 years or older."
+      "definition": "Number of residents aged 16 years or older.",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "migration",
@@ -109,7 +121,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "resampling_weight": "area"
+      "resampling_weight": "area",
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "feature_name": "medianHouseholdIncome",
@@ -124,7 +138,9 @@
       "resampling_down": "weighted_mean",
       "unit": "",
       "resampling_weight": "households",
-      "definition": "Median annual household income. Matches global_schema.json's medianHouseholdIncome exactly."
+      "definition": "Median annual household income. Matches global_schema.json's medianHouseholdIncome exactly.",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "incomeMeanCapita",
@@ -139,7 +155,9 @@
       "resampling_down": "weighted_mean",
       "unit": "",
       "resampling_weight": "population",
-      "definition": "Mean annual per-capita income."
+      "definition": "Mean annual per-capita income.",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "income",
@@ -155,7 +173,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "resampling_weight": "area"
+      "resampling_weight": "area",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "povertyBelow100",
@@ -171,7 +191,9 @@
       "resampling_down": "relative",
       "relative_to": "povertyPopulation",
       "unit": "",
-      "definition": "Number of people with income below 100% of the poverty threshold."
+      "definition": "Number of people with income below 100% of the poverty threshold.",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "laborForce",
@@ -186,7 +208,9 @@
       "resampling_down": "relative",
       "relative_to": "population16plus",
       "unit": "",
-      "definition": "Number of residents aged 16+ who are in the civilian labor force (employed or unemployed and seeking work)."
+      "definition": "Number of residents aged 16+ who are in the civilian labor force (employed or unemployed and seeking work).",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "unemployedResidents",
@@ -201,7 +225,9 @@
       "resampling_down": "relative",
       "relative_to": "laborForce",
       "unit": "",
-      "definition": "Number of residents in the labor force who are unemployed. Matches global_schema.json's unemployedResidents exactly."
+      "definition": "Number of residents in the labor force who are unemployed. Matches global_schema.json's unemployedResidents exactly.",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "workers",
@@ -216,7 +242,9 @@
       "resampling_down": "weighted_divide",
       "unit": "",
       "resampling_weight": "area",
-      "definition": "Number of employed residents aged 16+ who commute to work (workers who did not work from home)."
+      "definition": "Number of employed residents aged 16+ who commute to work (workers who did not work from home).",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "carCommuters",
@@ -231,7 +259,9 @@
       "resampling_down": "relative",
       "relative_to": "workers",
       "unit": "",
-      "definition": "Number of workers whose primary commute mode is car, truck, or van. Matches global_schema.json's carCommuters exactly."
+      "definition": "Number of workers whose primary commute mode is car, truck, or van. Matches global_schema.json's carCommuters exactly.",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "publicTransportCommuters",
@@ -246,7 +276,9 @@
       "resampling_down": "relative",
       "relative_to": "workers",
       "unit": "",
-      "definition": "Number of workers whose primary commute mode is public transportation. Matches global_schema.json's publicTransportCommuters exactly."
+      "definition": "Number of workers whose primary commute mode is public transportation. Matches global_schema.json's publicTransportCommuters exactly.",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "walkCommuters",
@@ -261,7 +293,9 @@
       "resampling_down": "relative",
       "relative_to": "workers",
       "unit": "",
-      "definition": "Number of workers who walk to work. Matches global_schema.json's walkCommuters exactly."
+      "definition": "Number of workers who walk to work. Matches global_schema.json's walkCommuters exactly.",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "bikeCommuters",
@@ -276,22 +310,25 @@
       "resampling_down": "relative",
       "relative_to": "workers",
       "unit": "",
-      "definition": "Number of workers who commute by bicycle. Matches global_schema.json's bikeCommuters exactly."
+      "definition": "Number of workers who commute by bicycle. Matches global_schema.json's bikeCommuters exactly.",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
-      "feature_name": "commuteTimeMean",
+      "feature_name": "commutersNotWorkingFromHome",
       "original_name": "B08303_001",
       "country": "usa",
       "source": "acs1",
       "codes": [
         "B08303_001"
       ],
-      "type": "mean",
-      "resampling_up": "weighted_mean",
-      "resampling_down": "weighted_mean",
-      "unit": "",
-      "resampling_weight": "population",
-      "definition": "Mean travel time to work, in minutes, for workers who do not work from home."
+      "type": "count",
+      "resampling_up": "sum",
+      "resampling_down": "weighted_divide",
+      "unit": "persons",
+      "definition": "Workers 16+ who do not work from home (the total of the ACS travel-time-to-work table B08303; the table has no mean).",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "vehiclesHouseholds0",
@@ -307,7 +344,9 @@
       "resampling_down": "relative",
       "relative_to": "households",
       "unit": "",
-      "definition": "Number of households with no vehicles available."
+      "definition": "Number of households with no vehicles available.",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "rentBurdenPopulation",
@@ -322,7 +361,9 @@
       "resampling_down": "weighted_divide",
       "unit": "",
       "resampling_weight": "area",
-      "definition": "Number of renter-occupied housing units for which gross rent as a percentage of household income is computed."
+      "definition": "Number of renter-occupied housing units for which gross rent as a percentage of household income is computed.",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "rentBurdened",
@@ -340,7 +381,9 @@
       "resampling_down": "relative",
       "relative_to": "rentBurdenPopulation",
       "unit": "",
-      "definition": "Number of renter households paying 35% or more of household income toward gross rent."
+      "definition": "Number of renter households paying 35% or more of household income toward gross rent.",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "rentMedianGross",
@@ -355,7 +398,9 @@
       "resampling_down": "weighted_mean",
       "unit": "",
       "resampling_weight": "households",
-      "definition": "Median gross rent (contract rent plus utilities) of renter-occupied housing units."
+      "definition": "Median gross rent (contract rent plus utilities) of renter-occupied housing units.",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "population25plus",
@@ -370,7 +415,9 @@
       "resampling_down": "relative",
       "relative_to": "population",
       "unit": "",
-      "definition": "Population aged 25 years or older (denominator for educational attainment breakdowns)."
+      "definition": "Population aged 25 years or older (denominator for educational attainment breakdowns).",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "medianAge",
@@ -385,7 +432,9 @@
       "unit": "years",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "educationLessThanHs",
@@ -414,7 +463,9 @@
       "resampling_down": "relative",
       "relative_to": "population25plus",
       "unit": "",
-      "definition": "Number of adults 25+ whose highest completed education is below a high school diploma."
+      "definition": "Number of adults 25+ whose highest completed education is below a high school diploma.",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "educationBachelorsPlus",
@@ -432,7 +483,9 @@
       "resampling_down": "relative",
       "relative_to": "population25plus",
       "unit": "",
-      "definition": "Number of adults 25+ whose highest completed education is a bachelor's degree or higher."
+      "definition": "Number of adults 25+ whose highest completed education is a bachelor's degree or higher.",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "educationHighSchool",
@@ -448,7 +501,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population25plus",
-      "unit": ""
+      "unit": "",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "feature_name": "educationSomeCollege",
@@ -465,7 +520,9 @@
       "resampling_up": "relative",
       "resampling_down": "relative",
       "relative_to": "population25plus",
-      "unit": ""
+      "unit": "",
+      "native_level": "county",
+      "resolution_class": "low"
     }
   ],
   "years": [

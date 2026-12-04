@@ -82,7 +82,8 @@ LAU_MEMBER_NAME = "LAU_RG_01M_2021_4326.geojson"
 # Madrid section code (2021: 22 missing). Override with PYCENSUS_ES_SECTIONS_YEAR.
 import os as _os
 
-SECTIONS_YEAR = int(_os.environ.get("PYCENSUS_ES_SECTIONS_YEAR", "2022"))
+LATEST_SECTIONS_YEAR = 2025   # the most recent INE sectioning: every dataset lives on it (older ones are resampled by align_sections)
+SECTIONS_YEAR = int(_os.environ.get("PYCENSUS_ES_SECTIONS_YEAR", str(LATEST_SECTIONS_YEAR)))
 INE_SECCIONES_COLLECTION_URL = (
     "https://www.ine.es/geoserver/ogc/features/v1/collections/"
     f"WMS_INE_SECCIONES_G01:Secciones_{SECTIONS_YEAR}/items"
@@ -146,6 +147,30 @@ def _load_spain_municipalities(data_dir: Optional[str] = None) -> gpd.GeoDataFra
     need the zip again.
     """
     raw_dir = _raw_dir(data_dir)
+    latest_path = raw_dir / f"es_municipalities_{LATEST_SECTIONS_YEAR}.parquet"
+    if latest_path.exists():
+        return gpd.read_parquet(latest_path)
+    try:                                  # the latest municipalities = the dissolved latest sections (GISCO LAU 2021 lacks the municipalities created since)
+        import time
+        parts = []
+        for prov in sorted({f"{i:02d}" for i in range(1, 53)}):
+            parts.append(_load_spain_sections_for_province(prov, data_dir, year=LATEST_SECTIONS_YEAR)); time.sleep(0.5)
+        sec = pd.concat(parts, ignore_index=True)
+        sec["GEOID"] = sec["CPRO"].astype(str).str.zfill(2) + sec["CMUN"].astype(str).str.zfill(3)
+        lau = _load_spain_municipalities_lau(data_dir)
+        mun = gpd.GeoDataFrame(sec[["GEOID", "NMUN", "geometry"]], geometry="geometry", crs=4326).dissolve(by="GEOID", as_index=False)
+        mun = mun.rename(columns={"NMUN": "LAU_NAME"}).merge(lau[["GEOID", "POP_2021"]], on="GEOID", how="left")
+        mun.to_parquet(latest_path)
+        return mun
+    except Exception as exc:
+        import warnings
+        warnings.warn(f"latest municipalities from the sections failed ({exc}); using GISCO LAU 2021")
+        return _load_spain_municipalities_lau(data_dir)
+
+
+def _load_spain_municipalities_lau(data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
+    """GISCO LAU 2021 municipalities of Spain (cached)."""
+    raw_dir = _raw_dir(data_dir)
     cached_path = raw_dir / "es_municipalities.parquet"
     if cached_path.exists():
         return gpd.read_parquet(cached_path)
@@ -188,7 +213,7 @@ def municipalities_in(aoi: gpd.GeoDataFrame, data_dir: Optional[str] = None) -> 
     return hit.sort_values("_share", ascending=False).drop(columns="_share").reset_index(drop=True)[["GEOID", "LAU_NAME", "province"]]
 
 
-def _load_spain_sections_for_province(province_code: str, data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
+def _load_spain_sections_for_province(province_code: str, data_dir: Optional[str] = None, year: Optional[int] = None) -> gpd.GeoDataFrame:
     """Return every real census-section boundary for one province, cached as GeoParquet.
 
     On first call, fetches INE's OGC API Features "Secciones_2025"
@@ -199,7 +224,8 @@ def _load_spain_sections_for_province(province_code: str, data_dir: Optional[str
     verification (544 real sections for Gipuzkoa, province "20").
     """
     raw_dir = _sections_raw_dir(data_dir)
-    cached_path = raw_dir / f"sections_{SECTIONS_YEAR}_{province_code}.parquet"
+    year = int(year or SECTIONS_YEAR)
+    cached_path = raw_dir / f"sections_{year}_{province_code}.parquet"
     if cached_path.exists():
         return gpd.read_parquet(cached_path)
 
@@ -209,7 +235,7 @@ def _load_spain_sections_for_province(province_code: str, data_dir: Optional[str
         "f": "json",
         "limit": 5000,
     }
-    response = requests.get(INE_SECCIONES_COLLECTION_URL, params=params, timeout=180)
+    response = requests.get(INE_SECCIONES_COLLECTION_URL.replace(f"Secciones_{SECTIONS_YEAR}", f"Secciones_{year}"), params=params, timeout=180)
     response.raise_for_status()
     payload = response.json()
     features = payload.get("features", [])
@@ -501,3 +527,30 @@ __all__ = [
     "load_boundaries_multi",
     "states_in_aoi",
 ]
+
+
+def align_sections(values: pd.DataFrame, data_year: int, data_dir: Optional[str] = None, mean_weight: Optional[str] = None, all_counts: bool = False) -> pd.DataFrame:
+    """Section-keyed values of a dataset published on the sectioning of ``data_year`` -> the latest sectioning (2025).
+
+    Sections that were split, merged, redrawn or renumbered between ``data_year`` and 2025 are resampled (built-floor-area weights where GBA buildings are cached, else area);
+    unchanged sections keep their values. Counts are summed, every other numeric column is averaged weighted by ``mean_weight`` (a count column of ``values``, normally the population)
+    or by area. Never raises on a failed geometry download: the values are then returned as they are (keyed by their own codes)."""
+    from pycensus import vintage
+
+    if int(data_year) == LATEST_SECTIONS_YEAR or "GEOID" not in values.columns or values.empty:
+        return values
+    try:
+        provinces = sorted(values["GEOID"].astype(str).str[:2].unique())
+        old = pd.concat([_load_spain_sections_for_province(p, data_dir, year=data_year) for p in provinces], ignore_index=True)
+        new = pd.concat([_load_spain_sections_for_province(p, data_dir, year=LATEST_SECTIONS_YEAR) for p in provinces], ignore_index=True)
+        old = gpd.GeoDataFrame(old[["GEOID", "geometry"]], geometry="geometry", crs=4326)
+        new = gpd.GeoDataFrame(new[["GEOID", "geometry"]], geometry="geometry", crs=4326)
+        num = [c for c in values.columns if c != "GEOID" and pd.api.types.is_numeric_dtype(values[c])]
+        counts, means = (num, []) if all_counts else vintage.split_columns(num)
+        out, rep = vintage.to_latest(values, old, new, counts, means, mean_weight if mean_weight in values.columns else None)
+        other = [c for c in values.columns if c not in out.columns]
+        return out.merge(values[["GEOID", *other]].drop_duplicates("GEOID"), on="GEOID", how="left") if other else out
+    except Exception as exc:                                  # offline / year not published: keep the values on their own codes
+        import warnings
+        warnings.warn(f"align_sections({data_year}) skipped: {exc}")
+        return values

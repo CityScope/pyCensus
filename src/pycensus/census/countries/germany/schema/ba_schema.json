@@ -10,14 +10,27 @@
       "original_name": "Sozialversicherungspflichtig Beschaeftigte am Arbeitsort - Insgesamt",
       "country": "germany",
       "source": "ba",
-      "codes": ["Sozialversicherungspflichtig Beschaeftigte am Arbeitsort - Insgesamt"],
+      "codes": [
+        "Sozialversicherungspflichtig Beschaeftigte am Arbeitsort - Insgesamt"
+      ],
       "definition": "Total number of employees subject to social-insurance contributions (sozialversicherungspflichtig Beschaeftigte) whose workplace (Arbeitsort) is in this district, Stichtag 30.06, from the BA's 'Arbeitsmarkt kommunal' (AMK) annual municipal report -- Germany's real, independent (not Destatis/GENESIS) analogue to US LEHD LODES WAC 'C000'.",
       "type": "count",
       "unit": "",
       "resampling_up": "sum",
-      "resampling_down": "weighted_divide"
+      "resampling_down": "weighted_divide",
+      "native_level": "municipality",
+      "resolution_class": "low"
     }
   ],
-  "years": [2021, 2022, 2023, 2024, 2025],
-  "levels": ["municipality", "district"]
+  "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "levels": [
+    "municipality",
+    "district"
+  ]
 }

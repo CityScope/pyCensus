@@ -23,7 +23,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "religion",
@@ -39,23 +41,28 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "religion",
-      "feature_name": "congregations_per_100k_rate",
-      "original_name": "congregations_per_100k_rate",
+      "feature_name": "congregations_share",
+      "original_name": "congregations_share",
       "country": "usa",
       "source": "religion",
       "codes": [
-        "congregations_per_100k_rate"
+        "congregations_share"
       ],
-      "definition": "Congregations per 100,000 residents",
-      "type": "mean",
+      "definition": "Congregations per resident (usrc_congregations / county population; multiply by 100,000 for the per-100k rate)",
+      "type": "share",
       "unit": "",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "county",
+      "resolution_class": "low",
+      "relative_to": "population"
     },
     {
       "category": "religion",
@@ -71,7 +78,9 @@
       "unit": "",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "religion",
@@ -87,7 +96,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "religion",
@@ -103,7 +114,9 @@
       "unit": "",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "religion",
@@ -119,7 +132,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "religion",
@@ -135,7 +150,9 @@
       "unit": "",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "religion",
@@ -151,7 +168,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "religion",
@@ -167,7 +186,9 @@
       "unit": "",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "religion",
@@ -183,7 +204,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "religion",
@@ -199,7 +222,9 @@
       "unit": "",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "religion",
@@ -215,7 +240,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "religion",
@@ -231,7 +258,9 @@
       "unit": "",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "religion",
@@ -247,7 +276,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "religion",
@@ -263,7 +294,9 @@
       "unit": "",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "religion",
@@ -279,7 +312,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "religion",
@@ -295,7 +330,9 @@
       "unit": "",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "religion",
@@ -311,7 +348,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "religion",
@@ -327,7 +366,9 @@
       "unit": "",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "religion",
@@ -343,7 +384,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "religion",
@@ -359,7 +402,9 @@
       "unit": "",
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
-      "resampling_weight": "population"
+      "resampling_weight": "population",
+      "native_level": "county",
+      "resolution_class": "low"
     }
   ]
 }

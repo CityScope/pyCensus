@@ -259,7 +259,8 @@ def _fetch_missing(missing_prefixed, level, region, year, cache_dir, data_dir=No
     if level == "municipality":
         geoids = [ags8 for ags8, _, _ in rows]
         jobs = [j for _, _, j in rows]
-        return pd.DataFrame({"GEOID": geoids, label: jobs})
+        from pycensus.census.countries.germany import geography as _geo   # AMK 2025 codes -> latest polygons
+        return _geo.fold_to_latest_municipalities(pd.DataFrame({"GEOID": geoids, label: jobs}), data_dir)
 
     # level == "district": real spatial aggregation, not a second fetch --
     # assign each real Gemeinde's representative point to its containing

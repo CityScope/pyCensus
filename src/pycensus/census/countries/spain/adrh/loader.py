@@ -122,6 +122,9 @@ def _indicator_column(df: pd.DataFrame, wanted: str) -> str:
     return others[0]
 
 
+ADRH_SECTIONS_YEAR = 2024   # latest period of the atlas (checked 2026-11-29: periods 2022-2024)
+
+
 def _latest_wide(df: pd.DataFrame, indicator_col: str, mapping: dict, level: str, extra_filter: Optional[dict] = None) -> pd.DataFrame:
     indicator_col = _indicator_column(df, indicator_col)
     if extra_filter:
@@ -188,4 +191,8 @@ def load_attributes(provinces: Iterable[str], level: str = "section", data_dir: 
     if not frames:
         return pd.DataFrame({"GEOID": []})
     # one row per unit: a unit twice (two provinces' files) doubled every count of the census join (Gipuzkoa 2026-11-20: 1.45 M residents for 0.72 M)
-    return pd.concat(frames, ignore_index=True).drop_duplicates("GEOID")
+    out = pd.concat(frames, ignore_index=True).drop_duplicates("GEOID")
+    if level == "section":                       # the atlas of year ADRH_SECTIONS_YEAR is on that year's sectioning: bring it to the latest one
+        from pycensus.census.countries.spain import geography
+        out = geography.align_sections(out, ADRH_SECTIONS_YEAR, data_dir, mean_weight="population" if "population" in out.columns else None)
+    return out

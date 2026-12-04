@@ -184,7 +184,8 @@ def _fetch_missing(missing_prefixed, level, region, year, cache_dir, data_dir=No
         data = {"GEOID": [r["ags8"] for r in rows]}
         for name, label in labels.items():
             data[label] = [r[name] for r in rows]
-        return pd.DataFrame(data)
+        from pycensus.census.countries.germany import geography as _geo   # period codes -> latest polygons
+        return _geo.fold_to_latest_municipalities(pd.DataFrame(data), data_dir)
 
     # level == "district": real spatial aggregation, not a second fetch --
     # same representative-point-in-NUTS3-polygon approach as ../ba's

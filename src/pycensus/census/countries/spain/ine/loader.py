@@ -141,6 +141,8 @@ def _fetch_missing(missing_prefixed: List[str], level: str, region: str, data_di
             result[prefixed_name] = pd.Series(dtype="float64", index=aggregated.index)
         else:
             result[prefixed_name] = pd.to_numeric(aggregated[raw_col], errors="coerce")
+    if level == "section":                       # the Padron by section is published on the 2022 sectioning: bring it to the latest one
+        result = geography.align_sections(result, api.PADRON_SECCIONES_LATEST_YEAR, data_dir)
     return result
 
 

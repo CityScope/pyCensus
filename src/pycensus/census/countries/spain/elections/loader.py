@@ -158,6 +158,12 @@ def load_election(scope: str, year: int, level: str = "section", provinces: Opti
     else:
         tipo, conv = ELECTIONS[(scope, year)]
         votes, totals = _sections_interior(tipo, conv, data_dir, provs)
+    # polling-table results are on the sectioning of the election year: bring votes and totals to the latest sectioning (counts are summed; the shares are computed afterwards)
+    from pycensus.census.countries.spain import geography as _geo
+    wide = votes.pivot_table(index="GEOID", columns="party", values="votes", aggfunc="sum").reset_index()
+    wide = _geo.align_sections(wide, year, data_dir, all_counts=True)
+    votes = wide.melt(id_vars="GEOID", var_name="party", value_name="votes").dropna(subset=["votes"])
+    totals = _geo.align_sections(totals, year, data_dir, all_counts=True)
     blocs = load_blocs(BLOCS_PATH)[f"{scope}_{year}"]
     # the bloc key set also keeps parties above min_share even if the area slice is small
     df = build_frame(votes, totals, blocs, scope, year, min_share)

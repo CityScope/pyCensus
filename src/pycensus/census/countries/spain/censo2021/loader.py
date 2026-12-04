@@ -14,7 +14,7 @@ Technical aspects:
 
     Only ``households``, ``educationPrimaryOrLessPopulation``,
     ``educationSecondaryPopulation``, ``educationUniversityPopulation``,
-    ``laborForce``, ``employedResidents``, ``unemployedResidents``, and
+    ``laborForce`` and
     ``foreignBornPopulation`` are implemented -- see
     ``spain/schema/censo2021_schema.json`` and this module's docstring
     for exactly which real SDC21 table/metric/variable/category each maps
@@ -158,6 +158,8 @@ def _fetch_missing(missing_prefixed: List[str], level: str, region: str, data_di
             result = result.merge(aggregated[["GEOID", prefixed_name]], on="GEOID", how="outer")
     if result is None:
         return pd.DataFrame({"GEOID": []})
+    if level == "section":                       # Census 2021 sections -> the latest sectioning
+        result = geography.align_sections(result, 2021, data_dir)
     return result
 
 

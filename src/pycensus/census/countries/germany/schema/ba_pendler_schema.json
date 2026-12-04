@@ -10,12 +10,16 @@
       "original_name": "Sozialversicherungspflichtig Beschaeftigte - Arbeitsort",
       "country": "germany",
       "source": "ba_pendler",
-      "codes": ["Sozialversicherungspflichtig Beschaeftigte - Arbeitsort"],
+      "codes": [
+        "Sozialversicherungspflichtig Beschaeftigte - Arbeitsort"
+      ],
       "definition": "Total number of employees subject to social-insurance contributions (sozialversicherungspflichtig Beschaeftigte) whose workplace (Arbeitsort) is in this Gemeinde, Stichtag 30.06, from BA's 'Gemeindedaten aus der Beschaeftigungsstatistik' report -- a real, independent BA product from ../ba's AMK 'jobsTotal', though verified to match it numerically for the same Stichtag (see schema note).",
       "type": "count",
       "unit": "",
       "resampling_up": "sum",
-      "resampling_down": "weighted_divide"
+      "resampling_down": "weighted_divide",
+      "native_level": "municipality",
+      "resolution_class": "low"
     },
     {
       "category": "jobs",
@@ -23,12 +27,16 @@
       "original_name": "Sozialversicherungspflichtig Beschaeftigte - Wohnort",
       "country": "germany",
       "source": "ba_pendler",
-      "codes": ["Sozialversicherungspflichtig Beschaeftigte - Wohnort"],
+      "codes": [
+        "Sozialversicherungspflichtig Beschaeftigte - Wohnort"
+      ],
       "definition": "Total number of sozialversicherungspflichtig Beschaeftigte who live (Wohnort) in this Gemeinde, regardless of workplace, Stichtag 30.06 -- Germany's real LODES-RAC equivalent at Gemeinde level.",
       "type": "count",
       "unit": "",
       "resampling_up": "sum",
-      "resampling_down": "weighted_divide"
+      "resampling_down": "weighted_divide",
+      "native_level": "municipality",
+      "resolution_class": "low"
     },
     {
       "category": "jobs",
@@ -36,12 +44,16 @@
       "original_name": "Wohnort gleich Arbeitsort",
       "country": "germany",
       "source": "ba_pendler",
-      "codes": ["Wohnort gleich Arbeitsort"],
+      "codes": [
+        "Wohnort gleich Arbeitsort"
+      ],
       "definition": "Sozialversicherungspflichtig Beschaeftigte whose residence (Wohnort) and workplace (Arbeitsort) are both in this same Gemeinde, Stichtag 30.06.",
       "type": "count",
       "unit": "",
       "resampling_up": "sum",
-      "resampling_down": "weighted_divide"
+      "resampling_down": "weighted_divide",
+      "native_level": "municipality",
+      "resolution_class": "low"
     },
     {
       "category": "jobs",
@@ -49,12 +61,16 @@
       "original_name": "Einpendler",
       "country": "germany",
       "source": "ba_pendler",
-      "codes": ["Einpendler"],
+      "codes": [
+        "Einpendler"
+      ],
       "definition": "In-commuters: sozialversicherungspflichtig Beschaeftigte who work in this Gemeinde but live elsewhere, Stichtag 30.06.",
       "type": "count",
       "unit": "",
       "resampling_up": "sum",
-      "resampling_down": "weighted_divide"
+      "resampling_down": "weighted_divide",
+      "native_level": "municipality",
+      "resolution_class": "low"
     },
     {
       "category": "jobs",
@@ -62,14 +78,23 @@
       "original_name": "Auspendler",
       "country": "germany",
       "source": "ba_pendler",
-      "codes": ["Auspendler"],
+      "codes": [
+        "Auspendler"
+      ],
       "definition": "Out-commuters: sozialversicherungspflichtig Beschaeftigte who live in this Gemeinde but work elsewhere, Stichtag 30.06.",
       "type": "count",
       "unit": "",
       "resampling_up": "sum",
-      "resampling_down": "weighted_divide"
+      "resampling_down": "weighted_divide",
+      "native_level": "municipality",
+      "resolution_class": "low"
     }
   ],
-  "years": [2025],
-  "levels": ["municipality", "district"]
+  "years": [
+    2025
+  ],
+  "levels": [
+    "municipality",
+    "district"
+  ]
 }

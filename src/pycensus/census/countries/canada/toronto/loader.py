@@ -51,7 +51,8 @@ def _resource_url(package: str, pattern: str) -> str:
 
 
 def _norm(text: str) -> str:
-    return text.replace("’", "'").strip()
+    # the neighbourhood profile labels every section "- 25% sample data", the Census Profile of the dissemination areas "- 100% data" (age, sex) or "- 25% sample data": one key for both
+    return re.sub(r" - (?:100% data|25% sample data)$", "", text.replace("’", "'").strip())
 
 
 def _profile_rows(xlsx: Path) -> tuple[list, dict]:

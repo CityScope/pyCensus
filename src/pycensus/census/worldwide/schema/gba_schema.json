@@ -26,7 +26,9 @@
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
       "constant_total": true,
-      "constant_density": false
+      "constant_density": false,
+      "native_level": "building",
+      "resolution_class": "very_high"
     },
     {
       "category": "buildings",
@@ -45,7 +47,9 @@
       "resampling_down": "weighted_divide",
       "resampling_weight": "area",
       "constant_total": true,
-      "constant_density": false
+      "constant_density": false,
+      "native_level": "building",
+      "resolution_class": "very_high"
     },
     {
       "category": "buildings",
@@ -64,7 +68,9 @@
       "resampling_down": "weighted_divide",
       "resampling_weight": "area",
       "constant_total": true,
-      "constant_density": false
+      "constant_density": false,
+      "native_level": "building",
+      "resolution_class": "very_high"
     },
     {
       "category": "buildings",
@@ -83,7 +89,9 @@
       "resampling_down": "weighted_mean",
       "resampling_weight": "builtFloorArea",
       "constant_total": false,
-      "constant_density": false
+      "constant_density": false,
+      "native_level": "building",
+      "resolution_class": "very_high"
     },
     {
       "category": "populationEstimates",
@@ -102,7 +110,9 @@
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
       "constant_total": true,
-      "constant_density": false
+      "constant_density": false,
+      "native_level": "building",
+      "resolution_class": "very_high"
     },
     {
       "category": "populationEstimates",
@@ -121,7 +131,9 @@
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
       "constant_total": true,
-      "constant_density": false
+      "constant_density": false,
+      "native_level": "building",
+      "resolution_class": "very_high"
     },
     {
       "category": "populationEstimates",
@@ -140,7 +152,9 @@
       "resampling_down": "weighted_divide",
       "resampling_weight": "population",
       "constant_total": true,
-      "constant_density": false
+      "constant_density": false,
+      "native_level": "building",
+      "resolution_class": "very_high"
     },
     {
       "category": "populationEstimates",
@@ -159,7 +173,9 @@
       "resampling_down": "recompute",
       "resampling_weight": "population",
       "constant_total": false,
-      "constant_density": false
+      "constant_density": false,
+      "native_level": "building",
+      "resolution_class": "very_high"
     },
     {
       "category": "populationEstimates",
@@ -178,7 +194,9 @@
       "resampling_down": "recompute",
       "resampling_weight": "population",
       "constant_total": false,
-      "constant_density": false
+      "constant_density": false,
+      "native_level": "building",
+      "resolution_class": "very_high"
     }
   ]
 }

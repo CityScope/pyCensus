@@ -14,7 +14,9 @@
       "type": "count",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "definition": "Total number of jobs."
+      "definition": "Total number of jobs.",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "feature_name": "jobsIncomeLow",
@@ -28,7 +30,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "relative_to": "jobsTotal",
-      "definition": "Number of jobs with earnings $1,250/month or less."
+      "definition": "Number of jobs with earnings $1,250/month or less.",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "feature_name": "jobsIncomeMid",
@@ -42,7 +46,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "relative_to": "jobsTotal",
-      "definition": "Number of jobs with earnings $1,251/month to $3,333/month."
+      "definition": "Number of jobs with earnings $1,251/month to $3,333/month.",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "feature_name": "jobsIncomeHigh",
@@ -56,7 +62,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "relative_to": "jobsTotal",
-      "definition": "Number of jobs with earnings greater than $3,333/month."
+      "definition": "Number of jobs with earnings greater than $3,333/month.",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "feature_name": "jobsAgeYoung",
@@ -70,7 +78,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "relative_to": "jobsTotal",
-      "definition": "Number of jobs held by workers aged 29 or younger."
+      "definition": "Number of jobs held by workers aged 29 or younger.",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "feature_name": "jobsAgePrime",
@@ -84,7 +94,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "relative_to": "jobsTotal",
-      "definition": "Number of jobs held by workers aged 30 to 54."
+      "definition": "Number of jobs held by workers aged 30 to 54.",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "feature_name": "jobsAgeOlder",
@@ -98,7 +110,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "relative_to": "jobsTotal",
-      "definition": "Number of jobs held by workers aged 55 or older."
+      "definition": "Number of jobs held by workers aged 55 or older.",
+      "native_level": "block",
+      "resolution_class": "very_high"
     }
   ],
   "years": [

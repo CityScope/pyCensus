@@ -13,7 +13,7 @@ from pycensus.year_resolution import YearResolution
 
 
 def _fake_fetch(fetch_log, year_to_value):
-    def _fetch(missing_prefixed, level, state, year, api_key):
+    def _fetch(missing_prefixed, level, state, year, api_key, county=None):
         fetch_log.append(year)
         return pd.DataFrame(
             {"GEOID": ["06001", "06003"], missing_prefixed[0]: year_to_value[year]}

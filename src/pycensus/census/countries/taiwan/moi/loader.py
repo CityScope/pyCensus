@@ -287,6 +287,19 @@ def _fetch_missing(
             result[prefixed_name] = pd.Series(dtype="float64", index=aggregated.index)
         else:
             result[prefixed_name] = pd.to_numeric(aggregated[raw_col], errors="coerce")
+    if level == "village":
+        # MOI's villages of the reporting month vs the current village polygons: villages renamed, merged or split since have no polygon. Their counts go to the polygons of the same township
+        # (first 8 digits of the code), pro rata to the residents; the township totals stay equal to MOI's.
+        from pycensus import vintage
+        try:
+            matched = geography.load_boundaries("village", region, data_dir=data_dir)["GEOID"]
+        except Exception:
+            return result
+        w = pd.to_numeric(aggregated["people_total"], errors="coerce").to_numpy() if "people_total" in aggregated.columns else 0.0
+        tmp = result.assign(_w=w)
+        counts, _ = vintage.split_columns([c for c in result.columns if c != "GEOID"])
+        tmp, _rep = vintage.fold_unmatched(tmp, matched, 8, counts, "_w")
+        result = tmp.drop(columns="_w")
     return result
 
 

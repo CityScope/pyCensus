@@ -140,11 +140,25 @@ def _xw_2000_2010(state: str, abbr: str, data_dir) -> pd.DataFrame:
 
 
 def _xw_2010_2020(state: str, data_dir) -> pd.DataFrame:
-    """2010 tract -> 2020 tract rows (src, dst, w): w = land area of the overlap."""
-    p = _download(f"{REL}rel2020/tract/tab20_tract20_tract10_natl.txt", data_dir)
-    d = pd.read_csv(p, sep="|", dtype=str, usecols=["GEOID_TRACT_20", "GEOID_TRACT_10", "AREALAND_PART"], encoding="utf-8-sig")
-    d = d[d["GEOID_TRACT_20"].str.startswith(state)]
-    return pd.DataFrame({"src": d["GEOID_TRACT_10"], "dst": d["GEOID_TRACT_20"], "w": pd.to_numeric(d["AREALAND_PART"])}).query("w > 0")
+    """2010 tract -> 2020 tract rows (src, dst, w): w = 2020 housing units that lie in the overlap.
+
+    Built from the block-group relationship file (finer than tracts): a 2020 block group's housing units (2020 census, DHC H1_001N) are split over its 2010 block groups by the share of its
+    land each overlap covers, then summed to the tract pair. A 2020 tract whose block groups hold no housing units falls back to land area. (Land area alone gives a park, a farm or empty
+    land the same weight as a neighbourhood.)"""
+    p = _download(f"{REL}rel2020/blkgrp/tab20_blkgrp20_blkgrp10_natl.txt", data_dir)
+    d = pd.read_csv(p, sep="|", dtype=str, usecols=["GEOID_BLKGRP_20", "GEOID_BLKGRP_10", "AREALAND_BLKGRP_20", "AREALAND_PART"], encoding="utf-8-sig")
+    d = d[d["GEOID_BLKGRP_20"].str.startswith(state)].copy()
+    hu = _census_json("https://api.census.gov/data/2020/dec/dhc", {"get": "H1_001N", "for": "block group:*", "in": f"state:{state} county:*"}, data_dir, f"dhc2020_hu_bg_{state}.json")
+    hu["GEOID"] = hu["state"] + hu["county"] + hu["tract"] + hu["block group"]
+    units = pd.to_numeric(hu.set_index("GEOID")["H1_001N"], errors="coerce").fillna(0.0)
+    land20 = pd.to_numeric(d["AREALAND_BLKGRP_20"])
+    part = pd.to_numeric(d["AREALAND_PART"])
+    d["hu"] = d["GEOID_BLKGRP_20"].map(units).fillna(0.0) * (part / land20.where(land20 > 0))
+    d["land"] = part
+    out = pd.DataFrame({"src": d["GEOID_BLKGRP_10"].str[:11], "dst": d["GEOID_BLKGRP_20"].str[:11], "hu": d["hu"].fillna(0.0), "land": d["land"]}).groupby(["src", "dst"], as_index=False).sum()
+    none = out.groupby("dst")["hu"].transform("sum") <= 0
+    out["w"] = out["hu"].where(~none, out["land"])
+    return out.query("w > 0")[["src", "dst", "w"]]
 
 
 def _apply_xw(values: pd.DataFrame, xw: pd.DataFrame) -> pd.DataFrame:

@@ -125,9 +125,12 @@ def fetch_section_breakdown(
     """
     has_category = variable is not None and variable != VAR_SECTION
 
+    payload = None
     if raw_cache_path is not None and raw_cache_path.exists():
         payload = json.loads(raw_cache_path.read_text())
-    else:
+        if not payload.get("data"):   # an empty answer cached by an earlier failed request (all-zero employed / unemployed in Gipuzkoa): ask again
+            payload = None
+    if payload is None:
         variables = [VAR_SECTION, variable] if has_category else [VAR_SECTION]
         params = {
             "tabla": table,
@@ -153,6 +156,8 @@ def fetch_section_breakdown(
         if last_exc is not None or response is None:
             raise last_exc  # type: ignore[misc]
         payload = response.json()
+        if not payload.get("data"):
+            raise ValueError(f"SDC21 returned no rows for {table}/{metric}/{variable}; not caching an empty answer")
         if raw_cache_path is not None:
             raw_cache_path.parent.mkdir(parents=True, exist_ok=True)
             raw_cache_path.write_text(json.dumps(payload))

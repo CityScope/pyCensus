@@ -74,7 +74,7 @@ def load_county_religion(data_dir: Optional[str] = None) -> pd.DataFrame:
     out["usrc_congregations"] = summ["congregations"].to_numpy()
     out["usrc_adherents"] = summ["adherents"].to_numpy()
     pop = summ["pop"].where(summ["pop"] > 0).to_numpy()
-    out["usrc_congregations_per_100k_rate"] = summ["congregations"].to_numpy() / pop * 1e5
+    out["usrc_congregations_share"] = summ["congregations"].to_numpy() / pop   # congregations per resident
     out["usrc_adherents_share"] = summ["adherents"].to_numpy() / pop
     for key, test in TRADITIONS.items():
         mask = np.array([bool(test(str(c), str(n))) for c, n in zip(g["code"], g["name"])])

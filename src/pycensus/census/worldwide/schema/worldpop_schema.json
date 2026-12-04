@@ -16,7 +16,9 @@
       "type": "count",
       "unit": "",
       "resampling_up": "sum",
-      "resampling_down": "weighted_divide"
+      "resampling_down": "weighted_divide",
+      "native_level": "grid_100m",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -32,7 +34,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "grid_100m",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -48,7 +52,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "grid_100m",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -68,7 +74,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "grid_100m",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -89,7 +97,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "grid_100m",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -105,7 +115,9 @@
       "unit": "",
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
-      "relative_to": "population"
+      "relative_to": "population",
+      "native_level": "grid_100m",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -120,7 +132,9 @@
       "type": "count",
       "unit": "",
       "resampling_up": "sum",
-      "resampling_down": "weighted_divide"
+      "resampling_down": "weighted_divide",
+      "native_level": "grid_100m",
+      "resolution_class": "very_high"
     }
   ],
   "years": [

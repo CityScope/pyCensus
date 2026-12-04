@@ -84,10 +84,11 @@ ERASE_WATER: dict = {
 # name-matching is needed here: LAU_ID *is* GEOID, and its first two digits
 # are already the state AGS code in :data:`pycensus.census.countries.germany.constants.STATE_AGS`.
 GISCO_LAU_GEOJSON_URL = (
-    "https://gisco-services.ec.europa.eu/distribution/v2/lau/geojson/LAU_RG_01M_2021_4326.geojson"
+    "https://gisco-services.ec.europa.eu/distribution/v2/lau/geojson/LAU_RG_01M_2024_4326.geojson"
 )
 # Population vintage embedded in the LAU_RG_01M_2021 file (field ``POP_2021``).
-LAU_POPULATION_YEAR = 2021
+LAU_POPULATION_YEAR = 2024   # the latest GISCO vintage with population for every German municipality (2021 had 11,001 municipalities, 2024 has 10,978: mergers)
+LAU_POP_COLUMN = f"POP_{LAU_POPULATION_YEAR}"
 
 
 def _raw_dir(data_dir: Optional[str] = None) -> Path:
@@ -136,7 +137,7 @@ def _load_germany_lau(data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     population source for this level (no GENESIS Gemeinde table exists).
     """
     raw_dir = _raw_dir(data_dir)
-    cached_path = raw_dir / "de_lau2021.parquet"
+    cached_path = raw_dir / f"de_lau{LAU_POPULATION_YEAR}.parquet"
     if cached_path.exists():
         return gpd.read_parquet(cached_path)
 
@@ -144,12 +145,30 @@ def _load_germany_lau(data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     response.raise_for_status()
     gdf = gpd.GeoDataFrame.from_features(response.json()["features"], crs=4326)
     gdf = gdf[gdf["CNTR_CODE"] == "DE"]
-    gdf = gdf.rename(columns={"LAU_ID": "GEOID"})[["GEOID", "LAU_NAME", "POP_2021", "geometry"]]
+    if "LAU_ID" not in gdf.columns:             # GISCO files from 2022 on carry only GISCO_ID = "DE_<AGS>"
+        gdf["LAU_ID"] = gdf["GISCO_ID"].astype(str).str.split("_").str[-1]
+    gdf = gdf.rename(columns={"LAU_ID": "GEOID", LAU_POP_COLUMN: "POP_LATEST"})[["GEOID", "LAU_NAME", "POP_LATEST", "geometry"]]
     gdf["GEOID"] = gdf["GEOID"].astype(str)
     gdf = gdf.set_crs(4326) if gdf.crs is None else gdf.to_crs(4326)
 
     gdf.to_parquet(cached_path)
     return gdf
+
+
+def fold_to_latest_municipalities(values, data_dir: Optional[str] = None):
+    """Municipality rows (``GEOID`` = 8-digit AGS of the data's own reporting period) -> the municipalities of the latest geometry (LAU 2024).
+
+    Municipalities merged or renumbered after the geometry's year have no polygon: their counts go to the polygons of the same Kreis (first 5 digits), pro rata to the LAU population, so
+    every Kreis keeps its total. Returns ``values`` unchanged if the geometry cannot be read."""
+    from pycensus import vintage
+    try:
+        lau = _load_germany_lau(data_dir)
+    except Exception:
+        return values
+    df = values.merge(lau[["GEOID", "POP_LATEST"]].rename(columns={"POP_LATEST": "_w"}), on="GEOID", how="left")
+    counts, _ = vintage.split_columns([c for c in values.columns if c != "GEOID"])
+    out, _rep = vintage.fold_unmatched(df.assign(_w=df["_w"].fillna(0.0)), set(lau["GEOID"]), 5, counts, "_w")
+    return out.drop(columns="_w")
 
 
 def municipality_population(data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
@@ -165,7 +184,7 @@ def municipality_population(data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
         data_dir: Folder of the raw downloads; ``None`` = the pycensus cache.
     """
     gdf = _load_germany_lau(data_dir)
-    return gdf[["GEOID", "LAU_NAME", "POP_2021"]].copy()
+    return gdf[["GEOID", "LAU_NAME", "POP_LATEST"]].rename(columns={"POP_LATEST": "POP_2021"}).copy()   # column name kept for the callers: it holds the latest vintage
 
 
 def load_boundaries(

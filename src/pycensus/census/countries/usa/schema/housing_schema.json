@@ -31,7 +31,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -48,7 +49,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -65,7 +67,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -82,7 +85,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -99,7 +103,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -116,7 +121,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -133,7 +139,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -150,7 +157,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -167,7 +175,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -184,7 +193,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -201,7 +211,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -218,7 +229,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -235,7 +247,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -252,7 +265,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -269,7 +283,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -286,7 +301,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -303,7 +319,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -320,7 +337,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -337,7 +355,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -354,7 +373,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -371,7 +391,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -388,7 +409,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -405,7 +427,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -422,7 +445,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -439,7 +463,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "zip5"
+      "native_level": "zip5",
+      "resolution_class": "low"
     },
     {
       "category": "housing",
@@ -456,7 +481,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -473,7 +499,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "zip5"
+      "native_level": "zip5",
+      "resolution_class": "low"
     },
     {
       "category": "housing",
@@ -490,7 +517,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -507,7 +535,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "zip5"
+      "native_level": "zip5",
+      "resolution_class": "low"
     },
     {
       "category": "housing",
@@ -524,7 +553,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -541,7 +571,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "zip5"
+      "native_level": "zip5",
+      "resolution_class": "low"
     },
     {
       "category": "housing",
@@ -558,7 +589,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "county"
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "housing",
@@ -575,7 +607,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "zip5"
+      "native_level": "zip5",
+      "resolution_class": "low"
     },
     {
       "category": "housing",
@@ -592,7 +625,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "county"
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "housing",
@@ -609,7 +643,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "zip5"
+      "native_level": "zip5",
+      "resolution_class": "low"
     },
     {
       "category": "housing",
@@ -626,7 +661,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "county"
+      "native_level": "county",
+      "resolution_class": "low"
     },
     {
       "category": "housing",
@@ -643,7 +679,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     },
     {
       "category": "housing",
@@ -660,7 +697,8 @@
       "resampling_up": "weighted_mean",
       "resampling_down": "weighted_mean",
       "resampling_weight": "population",
-      "native_level": "tract"
+      "native_level": "tract",
+      "resolution_class": "medium"
     }
   ]
 }

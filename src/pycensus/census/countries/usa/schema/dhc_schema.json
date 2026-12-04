@@ -18,7 +18,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "relative_to": "",
-      "absolute_field": ""
+      "absolute_field": "",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -35,7 +37,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "relative_to": "population",
-      "absolute_field": ""
+      "absolute_field": "",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -52,7 +56,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "relative_to": "population",
-      "absolute_field": ""
+      "absolute_field": "",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -69,7 +75,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "relative_to": "population",
-      "absolute_field": ""
+      "absolute_field": "",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -93,7 +101,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "relative_to": "population",
-      "absolute_field": ""
+      "absolute_field": "",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -135,7 +145,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "relative_to": "population",
-      "absolute_field": ""
+      "absolute_field": "",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -163,7 +175,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "relative_to": "population",
-      "absolute_field": ""
+      "absolute_field": "",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "feature_name": "urbanPopulation",
@@ -180,7 +194,9 @@
       "resampling_down": "weighted_divide",
       "relative_to": "population",
       "absolute_field": "",
-      "category": "population"
+      "category": "population",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -197,7 +213,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "relative_to": "population",
-      "absolute_field": ""
+      "absolute_field": "",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -214,7 +232,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "relative_to": "population",
-      "absolute_field": ""
+      "absolute_field": "",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -231,7 +251,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "relative_to": "population",
-      "absolute_field": ""
+      "absolute_field": "",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -248,7 +270,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "relative_to": "population",
-      "absolute_field": ""
+      "absolute_field": "",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -267,7 +291,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "relative_to": "population",
-      "absolute_field": ""
+      "absolute_field": "",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "population",
@@ -284,7 +310,9 @@
       "resampling_up": "sum",
       "resampling_down": "weighted_divide",
       "relative_to": "population",
-      "absolute_field": ""
+      "absolute_field": "",
+      "native_level": "block",
+      "resolution_class": "very_high"
     },
     {
       "category": "raceEthnicity",
@@ -303,7 +331,9 @@
       "computed_from": [
         "population",
         "whitePopulation"
-      ]
+      ],
+      "native_level": "block",
+      "resolution_class": "very_high"
     }
   ],
   "years": [
