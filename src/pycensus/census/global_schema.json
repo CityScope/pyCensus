@@ -155,6 +155,19 @@
   },
   {
     "category": "education",
+    "feature_name": "educationUniversePopulation",
+    "definition": "Residents covered by the census education question: the universe of the education-level counts (25+ in the US, 15+ in Mexico and Taiwan, 10+ in the Basque Country, every resident in Chile's zone table). Not the same as adultPopulation (18+).",
+    "type": "count",
+    "unit": "",
+    "resampling_up": "sum",
+    "resampling_down": "weighted_divide",
+    "resampling_weight": "population",
+    "relative_to": "population",
+    "constant_total": true,
+    "constant_density": false
+  },
+  {
+    "category": "education",
     "feature_name": "educationPrimaryOrLessPopulation",
     "definition": "Number of adults whose highest completed education is primary education or less.",
     "type": "count",
@@ -162,7 +175,7 @@
     "resampling_up": "sum",
     "resampling_down": "weighted_divide",
     "resampling_weight": "population",
-    "relative_to": "adultPopulation",
+    "relative_to": "educationUniversePopulation",
     "constant_total": true,
     "constant_density": false
   },
@@ -175,7 +188,7 @@
     "resampling_up": "sum",
     "resampling_down": "weighted_divide",
     "resampling_weight": "population",
-    "relative_to": "adultPopulation",
+    "relative_to": "educationUniversePopulation",
     "constant_total": true,
     "constant_density": false
   },
@@ -188,7 +201,7 @@
     "resampling_up": "sum",
     "resampling_down": "weighted_divide",
     "resampling_weight": "population",
-    "relative_to": "adultPopulation",
+    "relative_to": "educationUniversePopulation",
     "constant_total": true,
     "constant_density": false
   },
@@ -201,7 +214,20 @@
     "resampling_up": "sum",
     "resampling_down": "weighted_divide",
     "resampling_weight": "population",
-    "relative_to": "adultPopulation",
+    "relative_to": "educationUniversePopulation",
+    "constant_total": true,
+    "constant_density": false
+  },
+  {
+    "category": "employment",
+    "feature_name": "workingAgePopulation",
+    "definition": "Residents at or above the minimum age of the census labour-force question (16 in the US and Spain, 15 in Mexico, Canada and Taiwan): the universe of the labor-force, employed and unemployed counts. Not the same as adultPopulation (18+).",
+    "type": "count",
+    "unit": "",
+    "resampling_up": "sum",
+    "resampling_down": "weighted_divide",
+    "resampling_weight": "population",
+    "relative_to": "population",
     "constant_total": true,
     "constant_density": false
   },
@@ -214,7 +240,7 @@
     "resampling_up": "sum",
     "resampling_down": "weighted_divide",
     "resampling_weight": "population",
-    "relative_to": "adultPopulation",
+    "relative_to": "workingAgePopulation",
     "constant_total": true,
     "constant_density": false
   },
@@ -1478,5 +1504,45 @@
     "resampling_weight": "population",
     "constant_total": false,
     "constant_density": false
+  },
+  {
+    "category": "transport",
+    "feature_name": "commuteTimeResidentsMedian",
+    "definition": "Median one-way commute time of the workers who live in the area (by home), minutes, read from the travel-time bands of the census (grouped data: interpolated inside the band holding the 50th percentile); workers at home excluded.",
+    "type": "median",
+    "unit": "min",
+    "resampling_up": "weighted_mean",
+    "resampling_down": "weighted_mean",
+    "resampling_weight": "population"
+  },
+  {
+    "category": "transport",
+    "feature_name": "commuteDistanceResidentsMedian",
+    "definition": "Median straight-line home-to-work distance of the workers who live in the area (by home), km: median over the home-to-work flows weighted by workers.",
+    "type": "median",
+    "unit": "km",
+    "resampling_up": "weighted_mean",
+    "resampling_down": "weighted_mean",
+    "resampling_weight": "population"
+  },
+  {
+    "category": "transport",
+    "feature_name": "commuteDistanceWorkersMedian",
+    "definition": "Median straight-line home-to-work distance of the people who work in the area (by workplace), km: median over the home-to-work flows weighted by workers.",
+    "type": "median",
+    "unit": "km",
+    "resampling_up": "weighted_mean",
+    "resampling_down": "weighted_mean",
+    "resampling_weight": "jobs"
+  },
+  {
+    "category": "transport",
+    "feature_name": "commuteSpeedResidents",
+    "definition": "Commute speed of the workers who live in the area, km/h: the MEDIAN commute distance divided by the MEDIAN commute time. It is not the median of individual speeds (no source has both the time and the distance of the same commute), so the two can differ.",
+    "type": "ratio",
+    "unit": "km/h",
+    "resampling_up": "weighted_mean",
+    "resampling_down": "weighted_mean",
+    "resampling_weight": "population"
   }
 ]

@@ -187,7 +187,7 @@ class TestGeography:
                 {
                     "GEOID": ["09162000", "09188139", "02000000"],
                     "LAU_NAME": ["München, Landeshauptstadt", "Starnberg, St", "Hamburg, Freie und Hansestadt"],
-                    "POP_2021": [1488202.0, 23511.0, 1852478.0],
+                    "POP_LATEST": [1488202.0, 23511.0, 1852478.0],   # the latest vintage; municipality_population() still reports it as POP_2021
                 },
                 geometry=[box(11.5, 48.1, 11.6, 48.2), box(11.3, 48.0, 11.4, 48.1), box(9.9, 53.5, 10.0, 53.6)],
                 crs=4326,

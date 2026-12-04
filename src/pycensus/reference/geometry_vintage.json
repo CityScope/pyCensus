@@ -1,0 +1,257 @@
+{
+ "_doc": "Geometry vintage of every census source: the geometry its numbers were published on, the latest geometry of the place, and how the numbers reach the latest one. Rule (project owner, 2026-11-29): every dataset lives on the most recent census geometry; data published on older geometries are resampled to it with built-area weights (pycensus.vintage.resample_to_latest) or, without a built-area layer, population-density weights. 'status': verified = checked against the loader code or the source's documentation; unchecked = not yet audited (tools/audit_geometry_vintage.py lists them).",
+ "USA": {
+  "dhc": {
+   "native": "2020 blocks",
+   "latest": "2020",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "acs5": {
+   "native": "2020 block groups / tracts (ACS 2019-23)",
+   "latest": "2020",
+   "method": "none needed; Connecticut 2022 planning regions through usa.ct_crosswalk",
+   "status": "verified"
+  },
+  "lodes": {
+   "native": "2020 blocks (LODES 8)",
+   "latest": "2020",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "religion": {
+   "native": "2020 counties (Connecticut legacy counties)",
+   "latest": "2020 census hierarchy",
+   "method": "the study keeps Connecticut on its legacy county / tract / block-group coding (tracts and block groups were only renumbered in 2022, identical geometry, usa.ct_crosswalk); county-level data of a legacy county sits on that county",
+   "status": "verified"
+  },
+  "housing_history": {
+   "native": "2010 and 2000 tracts",
+   "latest": "2020",
+   "method": "relationship files, weights 2020 housing units (block-group file + DHC H1_001N) for 2010->2020 and 2010 housing units for 2000->2010; land area only where a tract has no homes",
+   "status": "verified"
+  },
+  "elections_precinct": {
+   "native": "precincts and voting districts of each election year",
+   "latest": "2020 voting districts / blocks",
+   "method": "block population share of the district holding the block point",
+   "status": "verified"
+  },
+  "elections_county": {
+   "native": "2020 counties (Connecticut towns)",
+   "latest": "2020 census hierarchy",
+   "method": "same as religion; elections are resampled from voting districts to blocks anyway",
+   "status": "verified"
+  }
+ },
+ "ESP": {
+  "es_padron": {
+   "native": "2022 sections",
+   "latest": "Secciones_2025 (INE)",
+   "method": "geography.align_sections: unchanged sections kept, split/merged/renumbered ones resampled (built-area weights, else area); Gipuzkoa 545 -> 544 sections, population conserved",
+   "status": "verified"
+  },
+  "censo2021": {
+   "native": "2021 sections",
+   "latest": "Secciones_2025 (INE)",
+   "method": "geography.align_sections",
+   "status": "verified"
+  },
+  "adrh": {
+   "native": "sections of the atlas year (2024)",
+   "latest": "Secciones_2025 (INE)",
+   "method": "geography.align_sections (counts summed, means weighted by population)",
+   "status": "verified"
+  },
+  "housing_rent": {
+   "native": "2021 sections",
+   "latest": "Secciones_2025 (INE)",
+   "method": "geography.align_sections before the newest-year pick",
+   "status": "verified"
+  },
+  "housing_value": {
+   "native": "municipalities (names matched to codes)",
+   "latest": "municipalities dissolved from Secciones_2025 (8,132; GISCO LAU 2021 lacked 1)",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "ine_tables": {
+   "native": "municipalities",
+   "latest": "municipalities dissolved from Secciones_2025",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "eustat_housing": {
+   "native": "sections of 1 Jan 2025 (population) / INE sections of the table year",
+   "latest": "Secciones_2025",
+   "method": "population tables are already on the 2025 sectioning; other tables go through geography.align_sections with their year when it is not 2025",
+   "status": "verified"
+  },
+  "eustat_municipal": {
+   "native": "municipalities",
+   "latest": "municipalities from Secciones_2025",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "elections": {
+   "native": "sections of the election year (2023/2024)",
+   "latest": "Secciones_2025 (INE)",
+   "method": "votes and totals aligned to the latest sections before shares are computed",
+   "status": "verified"
+  },
+  "donostia_pmus": {
+   "native": "survey zones (auzoa) of the plan",
+   "latest": "not a census geometry: resampled to H3 cells with built-area weights, never joined to census units by code",
+   "method": "dasymetric.polygons_to_cells",
+   "status": "verified"
+  },
+  "em_capv": {
+   "native": "survey zones of the Basque mobility survey",
+   "latest": "not a census geometry: resampled to H3 cells with built-area weights, never joined to census units by code",
+   "method": "dasymetric.polygons_to_cells",
+   "status": "verified"
+  }
+ },
+ "MEX": {
+  "inegi": {
+   "native": "census 2020 blocks on the 2018 MGN boundary",
+   "latest": "2020 AGEB / blocks",
+   "method": "vintage.fold_unmatched: counts of blocks the boundary lacks go to the matched blocks of their AGEB (Guadalajara: 0.8% of people were lost)",
+   "status": "verified"
+  },
+  "mx_elections": {
+   "native": "electoral sections of the 2024 election",
+   "latest": "not a census geometry: resampled to H3 cells with built-area weights, never joined to census units by code",
+   "method": "dasymetric.polygons_to_cells",
+   "status": "verified"
+  },
+  "imeplan_eod": {
+   "native": "survey zones related to 2020 AGEB by IMEPLAN's own table",
+   "latest": "not a census geometry: resampled to H3 cells with built-area weights, never joined to census units by code",
+   "method": "dasymetric.polygons_to_cells",
+   "status": "verified"
+  }
+ },
+ "ISR": {
+  "cbs_census": {
+   "native": "2022 statistical areas",
+   "latest": "2022 (only vintage published)",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "cbs_commute": {
+   "native": "2022 sub-quarters / quarters (2022 census collection)",
+   "latest": "2022",
+   "method": "none needed",
+   "status": "verified"
+  }
+ },
+ "CAN": {
+  "statcan_census": {
+   "native": "2021 dissemination areas",
+   "latest": "2021",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "toronto_profiles": {
+   "native": "158 neighbourhoods (2021 census on 2021 boundaries)",
+   "latest": "2021",
+   "method": "none needed",
+   "status": "verified"
+  }
+ },
+ "AND": {
+  "estadisticaad": {
+   "native": "7 parishes",
+   "latest": "7 parishes",
+   "method": "none needed",
+   "status": "verified"
+  }
+ },
+ "TWN": {
+  "moi": {
+   "native": "MOI villages of the reporting month (11407)",
+   "latest": "current OSM village polygons",
+   "method": "vintage.fold_unmatched: villages without a polygon (renamed / merged / split) hand their counts to their township's polygons (New Taipei 7, Taoyuan 13+2 villages affected)",
+   "status": "verified"
+  },
+  "taipei_mode": {
+   "native": "survey districts",
+   "latest": "administrative districts (stable)",
+   "method": "none needed",
+   "status": "verified"
+  }
+ },
+ "CHL": {
+  "ine_cl": {
+   "native": "Census 2017 zones / manzanas (Esri service)",
+   "latest": "Censo 2017 zones / manzanas (latest obtainable; INE Censo 2024 cartography exists since Dec 2025 but its download link was not found)",
+   "method": "data and geometry are the same 2017 vintage, so nothing to resample; replace by the 2024 files when a link is found (parquet, EPSG 4674) and resample older data to them with vintage.to_latest",
+   "status": "verified"
+  },
+  "ine_manzana": {
+   "native": "Census 2017 zones / manzanas (Esri service)",
+   "latest": "Censo 2017 zones / manzanas (latest obtainable; INE Censo 2024 cartography exists since Dec 2025 but its download link was not found)",
+   "method": "data and geometry are the same 2017 vintage, so nothing to resample; replace by the 2024 files when a link is found (parquet, EPSG 4674) and resample older data to them with vintage.to_latest",
+   "status": "verified"
+  },
+  "casen": {
+   "native": "communes",
+   "latest": "communes",
+   "method": "none needed (communes 2017 = 346 current)",
+   "status": "verified"
+  },
+  "sii": {
+   "native": "communes",
+   "latest": "communes",
+   "method": "none needed",
+   "status": "verified"
+  }
+ },
+ "DEU": {
+  "zensus_grid": {
+   "native": "Zensus 2022 100 m grid",
+   "latest": "2022 grid",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "destatis": {
+   "native": "GISCO LAU municipalities",
+   "latest": "LAU 2024 (10,978 municipalities)",
+   "method": "geometry moved from LAU 2021 (11,001) to 2024; population field of the same vintage",
+   "status": "verified"
+  },
+  "ba_jobs": {
+   "native": "AGS of the 2025 reporting period",
+   "latest": "LAU 2024",
+   "method": "germany.geography.fold_to_latest_municipalities: municipalities merged after the polygons' year hand their counts to their Kreis's polygons pro rata to population (Kreis totals kept)",
+   "status": "verified"
+  },
+  "ba_pendler": {
+   "native": "AGS of the 2025 reporting period",
+   "latest": "LAU 2024",
+   "method": "same as ba_jobs",
+   "status": "verified"
+  },
+  "hamburg_elections": {
+   "native": "Wahlbezirke of the election year",
+   "latest": "not a census geometry: resampled to H3 cells with built-area weights, never joined to census units by code",
+   "method": "dasymetric.polygons_to_cells",
+   "status": "verified"
+  },
+  "mid_hamburg": {
+   "native": "district of the survey",
+   "latest": "not a census geometry: resampled to H3 cells with built-area weights, never joined to census units by code",
+   "method": "dasymetric.polygons_to_cells",
+   "status": "verified"
+  }
+ },
+ "EUSKADI": {
+  "eustat": {
+   "native": "sections of 1 Jan 2025",
+   "latest": "Secciones_2025",
+   "method": "none needed",
+   "status": "verified"
+  }
+ }
+}

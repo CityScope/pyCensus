@@ -38,9 +38,7 @@ class TestSchema:
             "educationSecondaryPopulation",
             "educationUniversityPopulation",
             "laborForce",
-            "employedResidents",
-            "unemployedResidents",
-            "foreignBornPopulation",
+            "foreignBornPopulation",   # no employed / unemployed split: the SDC21 API has none (regional sources provide it)
         }
         assert expected.issubset(set(SCHEMA.columns))
 
@@ -123,7 +121,8 @@ class TestApiParsing:
             return _FakeResponse()
 
         monkeypatch.setattr(api.requests, "post", fake_post)
-        api.fetch_section_breakdown("hog", "SHOGARES", None, raw_cache_path=tmp_path / "nope.json")
+        with pytest.raises(ValueError, match="no rows"):   # an empty answer is never cached
+            api.fetch_section_breakdown("hog", "SHOGARES", None, raw_cache_path=tmp_path / "nope.json")
         assert captured["variables"] == [api.VAR_SECTION]
 
 
@@ -181,8 +180,6 @@ class TestLoader:
         assert gdf["educationSecondaryPopulation"].sum() == 20.0  # (5+5)+(5+5)
         assert gdf["educationUniversityPopulation"].sum() == 70.0
         assert gdf["laborForce"].sum() == 120.0
-        assert gdf["employedResidents"].sum() == 105.0
-        assert gdf["unemployedResidents"].sum() == 15.0
         assert gdf["foreignBornPopulation"].sum() == 17.0
 
     def test_load_raises_without_regions_or_aoi(self, tmp_path):

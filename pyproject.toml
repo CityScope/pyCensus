@@ -8,7 +8,7 @@ authors = [
     { name = "Miguel Ureña Pliego" }
 ]
 dependencies = [
-    "geohierarchy @ git+https://github.com/CityScope/geohierarchy.git",
+    "geohierarchy @ git+https://github.com/CityScope/geohierarchy.git@v1.0.0",
     "polars>=1.0.0",
     "geopandas>=0.14.0",
     "pandas>=2.3.3",
