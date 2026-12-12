@@ -1,0 +1,368 @@
+{
+ "country": "usa",
+ "source": "acs3",
+ "full_name": "US Census ACS 3-year (historical, through 2013)",
+ "description": "ACS 3-year provides historical 3-year averaged estimates for geographies with 20,000+ population. Data available for 2011-2013 only. Does NOT provide small-area geography (tracts, block groups, blocks).",
+ "years": [
+  2013
+ ],
+ "period_length": 3,
+ "levels": [
+  "nation",
+  "state",
+  "county",
+  "metropolitan_statistical_area",
+  "congressional_district",
+  "public_use_microdata_area",
+  "place"
+ ],
+ "features": [
+  {
+   "category": "population",
+   "feature_name": "population",
+   "original_name": "B01003_001",
+   "country": "usa",
+   "source": "acs3",
+   "codes": [
+    "B01003_001"
+   ],
+   "info": "Number of people residing in the geographic area",
+   "definition": "Number of people residing in the geographic area.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "built_area",
+   "count": true,
+   "native_levels": [
+    "county",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "households",
+   "original_name": "B25044_001",
+   "country": "usa",
+   "source": "acs3",
+   "codes": [
+    "B25044_001"
+   ],
+   "info": "Number of residential or private households in the",
+   "definition": "Number of residential or private households in the geographic area.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "population",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "householdSizeMean",
+   "original_name": "B25010_001",
+   "country": "usa",
+   "source": "acs3",
+   "codes": [
+    "B25010_001"
+   ],
+   "info": "Average number of people per household",
+   "definition": "Average number of people per household.",
+   "type": "mean",
+   "unit": "people/household",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "households",
+   "count": false,
+   "native_levels": [
+    "county",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "population16plus",
+   "original_name": "B23025_001",
+   "country": "usa",
+   "source": "acs3",
+   "codes": [
+    "B23025_001"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "population",
+   "unit": "",
+   "info": "Number of residents aged 16 years or older",
+   "definition": "Number of residents aged 16 years or older.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "medianHouseholdIncome",
+   "original_name": "B19013_001",
+   "country": "usa",
+   "source": "acs3",
+   "codes": [
+    "B19013_001"
+   ],
+   "type": "median",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "unit": "",
+   "resampling_weight": "households",
+   "info": "Median annual household income",
+   "definition": "Median annual household income. Matches global_schema.json's medianHouseholdIncome exactly.",
+   "count": false,
+   "native_levels": [
+    "county",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "incomeMeanCapita",
+   "original_name": "B19301_001",
+   "country": "usa",
+   "source": "acs3",
+   "codes": [
+    "B19301_001"
+   ],
+   "type": "mean",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "unit": "",
+   "resampling_weight": "population",
+   "info": "Mean annual per-capita income",
+   "definition": "Mean annual per-capita income.",
+   "count": false,
+   "native_levels": [
+    "county",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "income",
+   "feature_name": "povertyPopulation",
+   "original_name": "C17002_001",
+   "country": "usa",
+   "source": "acs3",
+   "codes": [
+    "C17002_001"
+   ],
+   "info": "Number of people whose income or economic resources are",
+   "definition": "Number of people whose income or economic resources are below the applicable official poverty threshold.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "built_area",
+   "count": true,
+   "native_levels": [
+    "county",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "laborForce",
+   "original_name": "B23025_003",
+   "country": "usa",
+   "source": "acs3",
+   "codes": [
+    "B23025_003"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "population16plus",
+   "unit": "",
+   "info": "Number of residents aged 16+ who are in the civilian labor",
+   "definition": "Number of residents aged 16+ who are in the civilian labor force (employed or unemployed and seeking work).",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "unemployedResidents",
+   "original_name": "B23025_005",
+   "country": "usa",
+   "source": "acs3",
+   "codes": [
+    "B23025_005"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "laborForce",
+   "unit": "",
+   "info": "Number of residents in the labor force who are unemployed",
+   "definition": "Number of residents in the labor force who are unemployed. Matches global_schema.json's unemployedResidents exactly.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "workers",
+   "original_name": "B08301_001",
+   "country": "usa",
+   "source": "acs3",
+   "codes": [
+    "B08301_001"
+   ],
+   "type": "count",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "unit": "",
+   "resampling_weight": "built_area",
+   "info": "Number of employed residents aged 16+ who commute to work",
+   "definition": "Number of employed residents aged 16+ who commute to work (workers who did not work from home).",
+   "count": true,
+   "native_levels": [
+    "county",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "commutersNotWorkingFromHome",
+   "original_name": "B08303_001",
+   "country": "usa",
+   "source": "acs3",
+   "codes": [
+    "B08303_001"
+   ],
+   "type": "count",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "unit": "persons",
+   "info": "Workers 16+ who do not work from home",
+   "definition": "Workers 16+ who do not work from home (the total of the ACS travel-time-to-work table B08303; the table has no mean).",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "migration",
+   "feature_name": "foreignBornPopulation",
+   "original_name": "B05002_013",
+   "country": "usa",
+   "source": "acs3",
+   "codes": [
+    "B05002_013"
+   ],
+   "info": "Number of people born outside the United States",
+   "definition": "Number of people born outside the United States.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "built_area",
+   "count": true,
+   "native_levels": [
+    "tract",
+    "place",
+    "county",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "population25plus",
+   "original_name": "B15003_001",
+   "country": "usa",
+   "source": "acs3",
+   "codes": [
+    "B15003_001"
+   ],
+   "info": "Population aged 25 years or older",
+   "definition": "Population aged 25 years or older (denominator for educational attainment breakdowns).",
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "population",
+   "unit": "",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "educationHighSchool",
+   "original_name": "B15003_017, B15003_018",
+   "country": "usa",
+   "source": "acs3",
+   "codes": [
+    "B15003_017",
+    "B15003_018"
+   ],
+   "info": "Population 25+ with high school diploma or equivalent",
+   "definition": "Population 25+ with high school diploma or equivalent (no college).",
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "population25plus",
+   "unit": "",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "educationSomeCollege",
+   "original_name": "B15003_019, B15003_020, B15003_021",
+   "country": "usa",
+   "source": "acs3",
+   "codes": [
+    "B15003_019",
+    "B15003_020",
+    "B15003_021"
+   ],
+   "info": "Population 25+ with some college or associate degree",
+   "definition": "Population 25+ with some college or associate degree.",
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "population25plus",
+   "unit": "",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county",
+    "state",
+    "nation"
+   ]
+  }
+ ]
+}

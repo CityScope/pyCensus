@@ -1,0 +1,800 @@
+{
+ "level": "group",
+ "columns": {
+  "aboveMedianShare140": {
+   "info": "Población con ingresos por unidad de consumo por encima",
+   "definition": "Población con ingresos por unidad de consumo por encima 140% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "spain": "aboveMedianShare140"
+   }
+  },
+  "aboveMedianShare160": {
+   "info": "Población con ingresos por unidad de consumo por encima",
+   "definition": "Población con ingresos por unidad de consumo por encima 160% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "spain": "aboveMedianShare160"
+   }
+  },
+  "aboveMedianShare200": {
+   "info": "Población con ingresos por unidad de consumo por encima",
+   "definition": "Población con ingresos por unidad de consumo por encima 200% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "spain": "aboveMedianShare200"
+   }
+  },
+  "ageMean": {
+   "info": "Mean age of the population",
+   "definition": "Mean age of the population. (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "years",
+   "children": {
+    "spain": "ageMean"
+   }
+  },
+  "belowHalfMedianShare40": {
+   "info": "Población con ingresos por unidad de consumo por debajo 40%",
+   "definition": "Población con ingresos por unidad de consumo por debajo 40% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "spain": "belowHalfMedianShare40"
+   }
+  },
+  "belowMedianShare50": {
+   "info": "Población con ingresos por unidad de consumo por debajo 50%",
+   "definition": "Población con ingresos por unidad de consumo por debajo 50% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "spain": "belowMedianShare50"
+   }
+  },
+  "belowMedianShare60": {
+   "info": "Población con ingresos por unidad de consumo por debajo 60%",
+   "definition": "Población con ingresos por unidad de consumo por debajo 60% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "spain": "belowMedianShare60"
+   }
+  },
+  "earningsMedianWorkers": {
+   "info": "Median earnings in the past 12 months of workers 16+",
+   "definition": "Median earnings in the past 12 months of workers 16+ (USD).",
+   "type": "median",
+   "unit": "",
+   "children": {
+    "usa": "earningsMedianWorkers"
+   }
+  },
+  "employeesMedianAnnualWage": {
+   "info": "Median annual wage for salaried employees, NIS",
+   "definition": "Median annual wage for salaried employees, NIS.",
+   "type": "rate",
+   "unit": "NIS/year",
+   "children": {
+    "israel": "employeesMedianAnnualWage"
+   }
+  },
+  "familyIncomeMedian": {
+   "info": "Median family income",
+   "definition": "Median family income (USD).",
+   "type": "median",
+   "unit": "",
+   "children": {
+    "usa": "familyIncomeMedian"
+   }
+  },
+  "femalePopulation": {
+   "info": "Women",
+   "definition": "Women.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "spain": "femalePopulation"
+   }
+  },
+  "foreignEU27Population": {
+   "info": "Residents with another EU27 nationality",
+   "definition": "Residents with another EU27 nationality.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "spain": "foreignEU27Population"
+   }
+  },
+  "foreignNationalPopulation": {
+   "info": "Residents without Spanish nationality",
+   "definition": "Residents without Spanish nationality. (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "spain": "foreignNationalPopulation"
+   }
+  },
+  "foreignOtherPopulation": {
+   "info": "Residents with a non-EU27 foreign nationality",
+   "definition": "Residents with a non-EU27 foreign nationality.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "spain": "foreignOtherPopulation"
+   }
+  },
+  "gdpPerCapitaPps": {
+   "info": "Gross domestic product at current market prices per",
+   "definition": "Gross domestic product at current market prices per inhabitant in purchasing power standards (EU27 from 2020), by place of production (Eurostat nama_10r_3gdp, NUTS 3).",
+   "type": "mean",
+   "unit": "PPS (EU27 2020)/person/year",
+   "children": {
+    "europe": "gdpPerCapitaPps"
+   }
+  },
+  "hhIncome100000AndOver": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $100,000 and over.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "hhIncome100000AndOver"
+   }
+  },
+  "hhIncome100000To124999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $100,000 to $124,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "hhIncome100000To124999"
+   }
+  },
+  "hhIncome10000To14999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $10,000 to $14,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "hhIncome10000To14999"
+   }
+  },
+  "hhIncome125000To149999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $125,000 to $149,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "hhIncome125000To149999"
+   }
+  },
+  "hhIncome150000To199999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $150,000 to $199,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "hhIncome150000To199999"
+   }
+  },
+  "hhIncome15000To19999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $15,000 to $19,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "hhIncome15000To19999"
+   }
+  },
+  "hhIncome200000AndOver": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $200,000 and over.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "hhIncome200000AndOver"
+   }
+  },
+  "hhIncome20000To24999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $20,000 to $24,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "hhIncome20000To24999"
+   }
+  },
+  "hhIncome25000To29999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $25,000 to $29,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "hhIncome25000To29999"
+   }
+  },
+  "hhIncome30000To34999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $30,000 to $34,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "hhIncome30000To34999"
+   }
+  },
+  "hhIncome35000To39999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $35,000 to $39,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "hhIncome35000To39999"
+   }
+  },
+  "hhIncome40000To44999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $40,000 to $44,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "hhIncome40000To44999"
+   }
+  },
+  "hhIncome45000To49999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $45,000 to $49,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "hhIncome45000To49999"
+   }
+  },
+  "hhIncome50000To59999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $50,000 to $59,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "hhIncome50000To59999"
+   }
+  },
+  "hhIncome5000To9999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $5,000 to $9,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "hhIncome5000To9999"
+   }
+  },
+  "hhIncome60000To69999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $60,000 to $69,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "hhIncome60000To69999"
+   }
+  },
+  "hhIncome70000To79999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $70,000 to $79,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "hhIncome70000To79999"
+   }
+  },
+  "hhIncome80000To89999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $80,000 to $89,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "hhIncome80000To89999"
+   }
+  },
+  "hhIncome90000To99999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $90,000 to $99,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "hhIncome90000To99999"
+   }
+  },
+  "hhIncomeTotal": {
+   "info": "Total",
+   "definition": "Total - Household total income groups in 2020 for private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "hhIncomeTotal"
+   }
+  },
+  "hhIncomeUnder5000": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: Under $5,000.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "hhIncomeUnder5000"
+   }
+  },
+  "householdDisposableIncomePerCapitaPps": {
+   "info": "Net disposable income of private households per inhabitant",
+   "definition": "Net disposable income of private households per inhabitant, purchasing power standards based on final consumption (Eurostat nama_10r_2hhinc, B6N, NUTS 2).",
+   "type": "mean",
+   "unit": "PPS (EU27 2020)/person/year",
+   "children": {
+    "europe": "householdDisposableIncomePerCapitaPps"
+   }
+  },
+  "householdSizeMean": {
+   "info": "Mean household size",
+   "definition": "Mean household size. (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "spain": "householdSizeMean"
+   }
+  },
+  "households": {
+   "info": "Households",
+   "definition": "Households (population / mean household size). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "spain": "households"
+   }
+  },
+  "housingIndicatorTotalHouseholdsSpending30OrMoreOfIncomeOnShelterCostsOrNotSuitab": {
+   "info": "Occupied private dwellings by housing indicators",
+   "definition": "Occupied private dwellings by housing indicators: Total - Households 'spending 30% or more of income on shelter costs' or 'not suitable' or 'major repairs needed'.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "housingIndicatorTotalHouseholdsSpending30OrMoreOfIncomeOnShelterCostsOrNotSuitab"
+   }
+  },
+  "incomeAftertaxAverageRecipients": {
+   "info": "Average after-tax income in 2020 among recipients",
+   "definition": "Average after-tax income in 2020 among recipients ($) (2021 Census).",
+   "type": "mean",
+   "unit": "CAD",
+   "children": {
+    "canada": "incomeAftertaxAverageRecipients"
+   }
+  },
+  "incomeAftertaxMedianRecipients": {
+   "info": "Median after-tax income in 2020 among recipients",
+   "definition": "Median after-tax income in 2020 among recipients ($) (2021 Census).",
+   "type": "median",
+   "unit": "CAD",
+   "children": {
+    "canada": "incomeAftertaxMedianRecipients"
+   }
+  },
+  "incomeEmploymentAverageRecipients": {
+   "info": "Average employment income in 2020 among recipients",
+   "definition": "Average employment income in 2020 among recipients ($) (2021 Census).",
+   "type": "mean",
+   "unit": "CAD",
+   "children": {
+    "canada": "incomeEmploymentAverageRecipients"
+   }
+  },
+  "incomeEmploymentMedianRecipients": {
+   "info": "Median employment income in 2020 among recipients",
+   "definition": "Median employment income in 2020 among recipients ($) (2021 Census).",
+   "type": "median",
+   "unit": "CAD",
+   "children": {
+    "canada": "incomeEmploymentMedianRecipients"
+   }
+  },
+  "incomeFamilyMean": {
+   "info": "Eustat municipal statistic 'incomeFamilyMean'",
+   "definition": "Eustat municipal statistic 'incomeFamilyMean' (BDE table PX_173402_crpf_rpf_rf18s.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "mean",
+   "unit": "EUR",
+   "children": {
+    "spain": "incomeFamilyMean"
+   }
+  },
+  "incomeFirstQuartile": {
+   "info": "First quartile of total income per taxpayer unit",
+   "definition": "First quartile of total income per taxpayer unit. (Ministry of Finance income tax statistics by village.)",
+   "type": "median",
+   "unit": "TWD",
+   "children": {
+    "taiwan": "incomeFirstQuartile"
+   }
+  },
+  "incomeGini": {
+   "info": "Gini index of income inequality",
+   "definition": "Gini index of income inequality (0 = perfect equality, 1 = perfect inequality).",
+   "type": "median",
+   "unit": "",
+   "children": {
+    "usa": "incomeGini"
+   }
+  },
+  "incomeGrossHouseholdMean": {
+   "info": "Renta bruta media por hogar",
+   "definition": "Renta bruta media por hogar (EUR/year). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "EUR",
+   "children": {
+    "spain": "incomeGrossHouseholdMean"
+   }
+  },
+  "incomeGrossPersonMean": {
+   "info": "Renta bruta media por persona",
+   "definition": "Renta bruta media por persona (EUR/year). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "EUR",
+   "children": {
+    "spain": "incomeGrossPersonMean"
+   }
+  },
+  "incomeHouseholds100kTo200k": {
+   "info": "Households with annual income $100,000 to $199,999",
+   "definition": "Households with annual income $100,000 to $199,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "incomeHouseholds100kTo200k"
+   }
+  },
+  "incomeHouseholds10kTo25k": {
+   "info": "Households with annual income $10,000 to $24,999",
+   "definition": "Households with annual income $10,000 to $24,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "incomeHouseholds10kTo25k"
+   }
+  },
+  "incomeHouseholds200kPlus": {
+   "info": "Households with annual income $200,000 or more",
+   "definition": "Households with annual income $200,000 or more.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "incomeHouseholds200kPlus"
+   }
+  },
+  "incomeHouseholds25kTo50k": {
+   "info": "Households with annual income $25,000 to $49,999",
+   "definition": "Households with annual income $25,000 to $49,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "incomeHouseholds25kTo50k"
+   }
+  },
+  "incomeHouseholds50kTo100k": {
+   "info": "Households with annual income $50,000 to $99,999",
+   "definition": "Households with annual income $50,000 to $99,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "incomeHouseholds50kTo100k"
+   }
+  },
+  "incomeHouseholdsUnder10k": {
+   "info": "Households with annual income under $10,000",
+   "definition": "Households with annual income under $10,000.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "incomeHouseholdsUnder10k"
+   }
+  },
+  "incomeMarketAverageRecipients": {
+   "info": "Average market income in 2020 among recipients",
+   "definition": "Average market income in 2020 among recipients ($) (2021 Census).",
+   "type": "mean",
+   "unit": "CAD",
+   "children": {
+    "canada": "incomeMarketAverageRecipients"
+   }
+  },
+  "incomeMarketMedianRecipients": {
+   "info": "Median market income in 2020 among recipients",
+   "definition": "Median market income in 2020  among recipients ($) (2021 Census).",
+   "type": "median",
+   "unit": "CAD",
+   "children": {
+    "canada": "incomeMarketMedianRecipients"
+   }
+  },
+  "incomeMeanCapita": {
+   "info": "Mean annual per-capita income",
+   "definition": "Mean annual per-capita income.",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "usa": "incomeMeanCapita"
+   }
+  },
+  "incomePerConsumptionUnitMean": {
+   "info": "Media de la renta por unidad de consumo",
+   "definition": "Media de la renta por unidad de consumo (EUR/year). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "EUR",
+   "children": {
+    "spain": "incomePerConsumptionUnitMean"
+   }
+  },
+  "incomePerConsumptionUnitMedian": {
+   "info": "Mediana de la renta por unidad de consumo",
+   "definition": "Mediana de la renta por unidad de consumo (EUR/year). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "EUR",
+   "children": {
+    "spain": "incomePerConsumptionUnitMedian"
+   }
+  },
+  "incomePersonalDisposableMean": {
+   "info": "Eustat municipal statistic 'incomePersonalDisposableMean'",
+   "definition": "Eustat municipal statistic 'incomePersonalDisposableMean' (BDE table PX_173402_crpf_rpf_rp11s.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "mean",
+   "unit": "EUR",
+   "children": {
+    "spain": "incomePersonalDisposableMean"
+   }
+  },
+  "incomePersonalMean": {
+   "info": "Eustat municipal statistic 'incomePersonalMean'",
+   "definition": "Eustat municipal statistic 'incomePersonalMean' (BDE table PX_173402_crpf_rpf_rp11s.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "mean",
+   "unit": "EUR",
+   "children": {
+    "spain": "incomePersonalMean"
+   }
+  },
+  "incomePersonalWorkMean": {
+   "info": "Eustat municipal statistic 'incomePersonalWorkMean'",
+   "definition": "Eustat municipal statistic 'incomePersonalWorkMean' (BDE table PX_173402_crpf_rpf_rp11s.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "mean",
+   "unit": "EUR",
+   "children": {
+    "spain": "incomePersonalWorkMean"
+   }
+  },
+  "incomeSourceOtherBenefitsShare": {
+   "info": "Fuente de ingreso",
+   "definition": "Fuente de ingreso: otras prestaciones (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "spain": "incomeSourceOtherBenefitsShare"
+   }
+  },
+  "incomeSourceOtherShare": {
+   "info": "Fuente de ingreso",
+   "definition": "Fuente de ingreso: otros ingresos (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "spain": "incomeSourceOtherShare"
+   }
+  },
+  "incomeSourcePensionsShare": {
+   "info": "Fuente de ingreso",
+   "definition": "Fuente de ingreso: pensiones (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "spain": "incomeSourcePensionsShare"
+   }
+  },
+  "incomeSourceSalaryShare": {
+   "info": "Fuente de ingreso",
+   "definition": "Fuente de ingreso: salario (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "spain": "incomeSourceSalaryShare"
+   }
+  },
+  "incomeSourceUnemploymentBenefitsShare": {
+   "info": "Fuente de ingreso",
+   "definition": "Fuente de ingreso: prestaciones por desempleo (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "spain": "incomeSourceUnemploymentBenefitsShare"
+   }
+  },
+  "incomeThirdQuartile": {
+   "info": "Third quartile of total income per taxpayer unit",
+   "definition": "Third quartile of total income per taxpayer unit. (Ministry of Finance income tax statistics by village.)",
+   "type": "median",
+   "unit": "TWD",
+   "children": {
+    "taiwan": "incomeThirdQuartile"
+   }
+  },
+  "incomeTotalAverageRecipients": {
+   "info": "Average total income in 2020 among recipients",
+   "definition": "Average total income in 2020 among recipients ($) (2021 Census).",
+   "type": "mean",
+   "unit": "CAD",
+   "children": {
+    "canada": "incomeTotalAverageRecipients"
+   }
+  },
+  "incomeTotalMedianRecipients": {
+   "info": "Median total income in 2020 among recipients",
+   "definition": "Median total income in 2020  among recipients ($) (2021 Census).",
+   "type": "median",
+   "unit": "CAD",
+   "children": {
+    "canada": "incomeTotalMedianRecipients"
+   }
+  },
+  "income_gini": {
+   "info": "Gini index of income",
+   "definition": "Gini index of income.",
+   "type": "index",
+   "unit": "0-100",
+   "children": {
+    "spain": "income_gini"
+   }
+  },
+  "income_p80_p20_ratio": {
+   "info": "Ratio of the 80th to the 20th income percentile",
+   "definition": "Ratio of the 80th to the 20th income percentile.",
+   "type": "index",
+   "unit": "ratio",
+   "children": {
+    "spain": "income_p80_p20_ratio"
+   }
+  },
+  "income_per_household_mean": {
+   "info": "Mean net income per household",
+   "definition": "Mean net income per household.",
+   "type": "mean",
+   "unit": "currency/year",
+   "children": {
+    "spain": "income_per_household_mean"
+   }
+  },
+  "income_per_capita_mean": {
+   "info": "Mean net income per capita",
+   "definition": "Mean net income per capita.",
+   "type": "mean",
+   "unit": "currency/year",
+   "children": {
+    "spain": "income_per_capita_mean"
+   }
+  },
+  "low_income_population": {
+   "info": "Residents below 60% of the median income per consumption",
+   "definition": "Residents below 60% of the median income per consumption unit.",
+   "type": "count",
+   "unit": "people",
+   "children": {
+    "spain": "low_income_population"
+   }
+  },
+  "malePopulation": {
+   "info": "Men",
+   "definition": "Men (Eustat, census section, 2025-01-01).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "spain": "malePopulation"
+   }
+  },
+  "meanHouseholdIncome": {
+   "info": "Average total household income in 2020, 2021 Census",
+   "definition": "Average (mean) total household income in 2020, 2021 Census (25% sample data), Canadian dollars. Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = $48,800, DA 35203712 = $108,000, DA 35204196 = $89,000, DA 35201868 = $106,000.",
+   "type": "mean",
+   "unit": "$/year",
+   "children": {
+    "canada": "meanHouseholdIncome",
+    "taiwan": "meanHouseholdIncome"
+   }
+  },
+  "medianHouseholdIncome": {
+   "info": "Median total household income in 2020, 2021 Census",
+   "definition": "Median total household income in 2020, 2021 Census (25% sample data), Canadian dollars. Dissemination-area only, Ontario only (98-401-X2021006). Live-verified against 4 real Toronto DAs: DA 35204609 = $44,800, DA 35203712 = $98,000, DA 35204196 = $65,000, DA 35201868 = $89,000 -- DA 35204609's value exactly matches this same field spot-checked in a prior session.",
+   "type": "median",
+   "unit": "$/year",
+   "children": {
+    "canada": "medianHouseholdIncome",
+    "taiwan": "medianHouseholdIncome",
+    "usa": "medianHouseholdIncome"
+   }
+  },
+  "over65Population": {
+   "info": "Residents aged 65 and over",
+   "definition": "Residents aged 65 and over. (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "spain": "over65Population"
+   }
+  },
+  "ownerOfOwnerHouseholdsSpending30OrMoreOfItsIncomeOnShelterCosts": {
+   "info": "Owner households in non-farm, non-reserve private dwellings",
+   "definition": "Owner households in non-farm, non-reserve private dwellings: % of owner households spending 30% or more of its income on shelter costs.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "ownerOfOwnerHouseholdsSpending30OrMoreOfItsIncomeOnShelterCosts"
+   }
+  },
+  "population0to19": {
+   "info": "Residents aged 0-19",
+   "definition": "Residents aged 0-19.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "spain": "population0to19"
+   }
+  },
+  "population20to64": {
+   "info": "Residents aged 20-64",
+   "definition": "Residents aged 20-64.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "spain": "population20to64"
+   }
+  },
+  "selfEmployedMedianAnnualWage": {
+   "info": "Median annual wage for self-employed residents, NIS.",
+   "definition": "Median annual wage for self-employed residents, NIS. Verified live 2026-08-22: Beersheba (SETL_CODE=9000) SelfEmployedAnnual_medWage=69800.",
+   "type": "rate",
+   "unit": "NIS/year",
+   "children": {
+    "israel": "selfEmployedMedianAnnualWage"
+   }
+  },
+  "singlePersonHouseholdsShare": {
+   "info": "Share of single-person households",
+   "definition": "Share of single-person households (%). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "spain": "singlePersonHouseholdsShare"
+   }
+  },
+  "tenantOfTenantHouseholdsSpending30OrMoreOfItsIncomeOnShelterCosts": {
+   "info": "Tenant households in non-farm, non-reserve private dwellings",
+   "definition": "Tenant households in non-farm, non-reserve private dwellings: % of tenant households spending 30% or more of its income on shelter costs.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "tenantOfTenantHouseholdsSpending30OrMoreOfItsIncomeOnShelterCosts"
+   }
+  },
+  "topWageDecileEmployeesRate": {
+   "info": "Share of salaried employees in the top two national wage",
+   "definition": "Share of salaried employees in the top two national wage deciles (9-10). Verified live 2026-08-22: Beersheba (SETL_CODE=9000) EmployeesWage_decile9Up=15.6.",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "israel": "topWageDecileEmployeesRate"
+   }
+  },
+  "under18Population": {
+   "info": "Residents under 18",
+   "definition": "Residents under 18 (share of the section's registered population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "spain": "under18Population"
+   }
+  }
+ }
+}

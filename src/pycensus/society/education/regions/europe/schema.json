@@ -1,0 +1,14 @@
+{
+ "level": "group",
+ "columns": {
+  "tertiaryEducationShare25to64": {
+   "info": "Share of the population aged 25-64 with tertiary education",
+   "definition": "Share of the population aged 25-64 with tertiary education, ISCED 5-8 (Eurostat edat_lfse_04, Labour Force Survey, NUTS 2; stored as a 0-1 share).",
+   "type": "mean",
+   "unit": "share (0-1, shown as %)",
+   "children": {
+    "eurostat": "tertiaryEducationShare25to64"
+   }
+  }
+ }
+}

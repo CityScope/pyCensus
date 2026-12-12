@@ -1,0 +1,43 @@
+{
+ "country": "germany",
+ "source": "sozialmonitoring",
+ "full_name": "Hamburg Sozialmonitoring Integrierte Stadtteilentwicklung",
+ "features": [
+  {
+   "category": "poverty",
+   "feature_name": "socialStatusIndex",
+   "original_name": "socialStatusIndex",
+   "country": "germany",
+   "source": "sozialmonitoring",
+   "info": "Social status class 1 to 4 of the statistical area",
+   "definition": "Social status class 1 (very low) to 4 (high) of the statistical area.",
+   "type": "index",
+   "subtopic": "deprivation",
+   "measurement": "derived",
+   "data_type": "model",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "statistical_area"
+   ]
+  },
+  {
+   "category": "poverty",
+   "feature_name": "socialDynamicsIndex",
+   "original_name": "socialDynamicsIndex",
+   "country": "germany",
+   "source": "sozialmonitoring",
+   "info": "Social dynamics class -1, 0, +1",
+   "definition": "Social dynamics class -1 (negative), 0 (stable), +1 (positive).",
+   "type": "index",
+   "subtopic": "deprivation",
+   "measurement": "derived",
+   "data_type": "model",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "statistical_area"
+   ]
+  }
+ ]
+}

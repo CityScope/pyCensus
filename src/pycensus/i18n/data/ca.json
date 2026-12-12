@@ -1,0 +1,30 @@
+{
+ "columns": {
+  "level_of_service": "Nivell de servei",
+  "stop_score": "Puntuació de la parada",
+  "trips": "Viatges",
+  "median_kmh": "Velocitat mediana (km/h)"
+ },
+ "modes": {
+  "walk": "A peu",
+  "bicycle": "Bicicleta",
+  "car": "Cotxe",
+  "bus": "Autobús",
+  "metro": "Metro",
+  "tram": "Tramvia",
+  "rail": "Ferrocarril",
+  "transit": "Transport públic"
+ },
+ "bins": {
+  ">50": "més de 50 km"
+ },
+ "ui": {
+  "level_of_service": "Nivell de servei",
+  "legend": "Llegenda",
+  "layers": "Capes",
+  "search": "Cerca",
+  "working_day": "Dia feiner",
+  "saturday": "Dissabte",
+  "sunday": "Diumenge"
+ }
+}

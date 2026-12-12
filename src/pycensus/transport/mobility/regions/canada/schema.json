@@ -1,0 +1,197 @@
+{
+ "level": "group",
+ "columns": {
+  "bikeCommuters": {
+   "info": "Employed labour force whose main mode of commuting is",
+   "definition": "Employed labour force whose main mode of commuting is bicycle, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: all 4 spot-checked Toronto DAs report 0 -- consistent with real, low-count DA-level bicycle-commute cells rather than a data-loading bug (each DA's total employed labour force is only in the tens to low hundreds).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "statcan": "bikeCommuters",
+    "toronto": "bikeCommuters"
+   }
+  },
+  "commuteDestCommuteToADifferentCensusSubdivisionCSDAndCensusDivisionCDWithinProvi": {
+   "info": "Commuting destination for the employed labour force aged 15",
+   "definition": "Commuting destination for the employed labour force aged 15 years and over with a usual place of work: Commute to a different census subdivision (CSD) and census division (CD) within province or territory of residence.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "commuteDestCommuteToADifferentCensusSubdivisionCSDAndCensusDivisionCDWithinProvi"
+   }
+  },
+  "commuteDestCommuteToADifferentCensusSubdivisionCSDWithinCensusDivisionCDOfReside": {
+   "info": "Commuting destination for the employed labour force aged 15",
+   "definition": "Commuting destination for the employed labour force aged 15 years and over with a usual place of work: Commute to a different census subdivision (CSD) within census division (CD) of residence.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "commuteDestCommuteToADifferentCensusSubdivisionCSDWithinCensusDivisionCDOfReside"
+   }
+  },
+  "commuteDestCommuteToADifferentProvinceOrTerritory": {
+   "info": "Commuting destination for the employed labour force aged 15",
+   "definition": "Commuting destination for the employed labour force aged 15 years and over with a usual place of work: Commute to a different province or territory.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "commuteDestCommuteToADifferentProvinceOrTerritory"
+   }
+  },
+  "commuteDestCommuteWithinCensusSubdivisionCSDOfResidence": {
+   "info": "Commuting destination for the employed labour force aged 15",
+   "definition": "Commuting destination for the employed labour force aged 15 years and over with a usual place of work: Commute within census subdivision (CSD) of residence.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "commuteDestCommuteWithinCensusSubdivisionCSDOfResidence"
+   }
+  },
+  "commuteDestTotal": {
+   "info": "Total",
+   "definition": "Total - Commuting destination for the employed labour force aged 15 years and over with a usual place of work: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "commuteDestTotal"
+   }
+  },
+  "commuteModeBicycle": {
+   "info": "Main mode of commuting for the employed labour force aged",
+   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Bicycle.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "commuteModeBicycle"
+   }
+  },
+  "commuteModeOtherMethod": {
+   "info": "Main mode of commuting for the employed labour force aged",
+   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Other method.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "commuteModeOtherMethod"
+   }
+  },
+  "commuteModePublicTransit": {
+   "info": "Main mode of commuting for the employed labour force aged",
+   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Public transit.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "commuteModePublicTransit"
+   }
+  },
+  "commuteModeTotal": {
+   "info": "Total",
+   "definition": "Total - Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "commuteModeTotal"
+   }
+  },
+  "commuteModeWalked": {
+   "info": "Main mode of commuting for the employed labour force aged",
+   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Walked.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "commuteModeWalked"
+   }
+  },
+  "commuteTime15To29Minutes": {
+   "info": "Commuting duration for the employed labour force aged 15",
+   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: 15 to 29 minutes.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "commuteTime15To29Minutes"
+   }
+  },
+  "commuteTime30To44Minutes": {
+   "info": "Commuting duration for the employed labour force aged 15",
+   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: 30 to 44 minutes.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "commuteTime30To44Minutes"
+   }
+  },
+  "commuteTime45To59Minutes": {
+   "info": "Commuting duration for the employed labour force aged 15",
+   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: 45 to 59 minutes.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "commuteTime45To59Minutes"
+   }
+  },
+  "commuteTime60MinutesAndOver": {
+   "info": "Commuting duration for the employed labour force aged 15",
+   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: 60 minutes and over.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "commuteTime60MinutesAndOver"
+   }
+  },
+  "commuteTimeLessThan15Minutes": {
+   "info": "Commuting duration for the employed labour force aged 15",
+   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Less than 15 minutes.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "commuteTimeLessThan15Minutes"
+   }
+  },
+  "commuteTimeTotal": {
+   "info": "Total",
+   "definition": "Total - Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "commuteTimeTotal"
+   }
+  },
+  "commuteTotalPopulation": {
+   "info": "Denominator for the X Commuters fields",
+   "definition": "Denominator for the X Commuters fields: employed labour force aged 15+ with a usual place of work or no fixed workplace address, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "statcan": "commuteTotalPopulation"
+   }
+  },
+  "placeOfWorkWorkedAtHome": {
+   "info": "Place of work status for the employed labour force aged 15",
+   "definition": "Place of work status for the employed labour force aged 15 years and over: Worked at home.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "placeOfWorkWorkedAtHome"
+   }
+  },
+  "publicTransportCommuters": {
+   "info": "Employed labour force whose main mode of commuting is",
+   "definition": "Employed labour force whose main mode of commuting is public transit, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = 40, DA 35203712 = 0, DA 35204196 = 30, DA 35201868 = 65.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "statcan": "publicTransportCommuters",
+    "toronto": "publicTransportCommuters"
+   }
+  },
+  "walkCommuters": {
+   "info": "Employed labour force whose main mode of commuting is",
+   "definition": "Employed labour force whose main mode of commuting is walking, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = 10, DA 35203712 = 0, DA 35204196 = 10, DA 35201868 = 10.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "statcan": "walkCommuters",
+    "toronto": "walkCommuters"
+   }
+  }
+ }
+}

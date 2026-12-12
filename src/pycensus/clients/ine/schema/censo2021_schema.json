@@ -1,0 +1,182 @@
+{
+ "country": "spain",
+ "source": "censo2021",
+ "full_name": "INE Censo de Poblacion y Viviendas 2021 (Sistema de Difusion de los Censos - SDC21)",
+ "years": [
+  2021
+ ],
+ "levels": [
+  "section",
+  "municipality",
+  "province",
+  "autonomous_community",
+  "nation"
+ ],
+ "features": [
+  {
+   "category": "population",
+   "feature_name": "households",
+   "original_name": "table hog; metric SHOGARES",
+   "country": "spain",
+   "source": "censo2021",
+   "table": "hog",
+   "metric": "SHOGARES",
+   "variable": null,
+   "category_value": null,
+   "info": "Number of households",
+   "definition": "Number of households (SDC21 table 'hog', metric SHOGARES). Live-verified nationwide total 18,539,214 matches INE's published 18,539,223 Censo 2021 household count.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "province",
+    "autonomous_community",
+    "nation"
+   ]
+  },
+  {
+   "category": "education",
+   "feature_name": "educationPrimaryOrLessPopulation",
+   "original_name": "table per.ppal; metric SPERSONAS; ID_ESREAL_GR5 = Educación primaria e inferior",
+   "country": "spain",
+   "source": "censo2021",
+   "table": "per.ppal",
+   "metric": "SPERSONAS",
+   "variable": "ID_ESREAL_GR5",
+   "category_value": "Educación primaria e inferior",
+   "info": "Persons whose highest completed education is primary",
+   "definition": "Persons whose highest completed education is primary education or less (SDC21 per.ppal table, ID_ESREAL_GR5 category 'Educacion primaria e inferior').",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "adultPopulation",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "province",
+    "autonomous_community",
+    "nation"
+   ]
+  },
+  {
+   "category": "education",
+   "feature_name": "educationSecondaryPopulation",
+   "original_name": "table per.ppal; metric SPERSONAS; ID_ESREAL_GR5 = ['Primera etapa de Educación Secundaria y similar', 'Segunda etapa de Educación Secundaria y Educación Postsecundaria no Superior']",
+   "country": "spain",
+   "source": "censo2021",
+   "table": "per.ppal",
+   "metric": "SPERSONAS",
+   "variable": "ID_ESREAL_GR5",
+   "category_value": [
+    "Primera etapa de Educación Secundaria y similar",
+    "Segunda etapa de Educación Secundaria y Educación Postsecundaria no Superior"
+   ],
+   "info": "Persons whose highest completed education is lower or upper",
+   "definition": "Persons whose highest completed education is lower or upper secondary / post-secondary non-tertiary education (SDC21 per.ppal table, ID_ESREAL_GR5, both secondary categories summed).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "adultPopulation",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "province",
+    "autonomous_community",
+    "nation"
+   ]
+  },
+  {
+   "category": "education",
+   "feature_name": "educationUniversityPopulation",
+   "original_name": "table per.ppal; metric SPERSONAS; ID_ESREAL_GR5 = Educación Superior",
+   "country": "spain",
+   "source": "censo2021",
+   "table": "per.ppal",
+   "metric": "SPERSONAS",
+   "variable": "ID_ESREAL_GR5",
+   "category_value": "Educación Superior",
+   "info": "Persons whose highest completed education is",
+   "definition": "Persons whose highest completed education is tertiary/higher education (SDC21 per.ppal table, ID_ESREAL_GR5 category 'Educacion Superior'). INE's 5-level ID_ESREAL_GR5 does not separate university from other tertiary, so educationOtherTertiaryPopulation is intentionally not implemented here -- see module docstring.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "adultPopulation",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "province",
+    "autonomous_community",
+    "nation"
+   ]
+  },
+  {
+   "category": "employment",
+   "feature_name": "laborForce",
+   "original_name": "table per.ppal; metric SPERSONAS; ID_RELA2 = Activo",
+   "country": "spain",
+   "source": "censo2021",
+   "table": "per.ppal",
+   "metric": "SPERSONAS",
+   "variable": "ID_RELA2",
+   "category_value": "Activo",
+   "info": "Economically active population",
+   "definition": "Economically active population (SDC21 per.ppal table, ID_RELA2 category 'Activo'). The SDC21 API has no employed / unemployed split (variable ID_RELA answers 404), so employedResidents and unemployedResidents come from regional sources (Eustat for the Basque Country).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "adultPopulation",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "province",
+    "autonomous_community",
+    "nation"
+   ]
+  },
+  {
+   "category": "migration",
+   "feature_name": "foreignBornPopulation",
+   "original_name": "table per.ppal; metric SPERSONAS; ID_LUGAR_NAC_EXT_N1 = Extranjero",
+   "country": "spain",
+   "source": "censo2021",
+   "table": "per.ppal",
+   "metric": "SPERSONAS",
+   "variable": "ID_LUGAR_NAC_EXT_N1",
+   "category_value": "Extranjero",
+   "info": "Residents born abroad",
+   "definition": "Residents born abroad (SDC21 per.ppal table, ID_LUGAR_NAC_EXT_N1 category 'Extranjero'). Live-verified nationwide total 7,254,795 abroad + 40,146,003 in Spain = 47,400,798, consistent with the other per.ppal breakdowns.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "province",
+    "autonomous_community",
+    "nation"
+   ]
+  }
+ ]
+}

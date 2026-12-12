@@ -1,0 +1,340 @@
+{
+ "level": "group",
+ "columns": {
+  "aboveMedianShare140": {
+   "info": "Población con ingresos por unidad de consumo por encima",
+   "definition": "Población con ingresos por unidad de consumo por encima 140% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "adrh": "aboveMedianShare140"
+   }
+  },
+  "aboveMedianShare160": {
+   "info": "Población con ingresos por unidad de consumo por encima",
+   "definition": "Población con ingresos por unidad de consumo por encima 160% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "adrh": "aboveMedianShare160"
+   }
+  },
+  "aboveMedianShare200": {
+   "info": "Población con ingresos por unidad de consumo por encima",
+   "definition": "Población con ingresos por unidad de consumo por encima 200% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "adrh": "aboveMedianShare200"
+   }
+  },
+  "ageMean": {
+   "info": "Mean age of the population",
+   "definition": "Mean age of the population. (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "years",
+   "children": {
+    "adrh": "ageMean"
+   }
+  },
+  "belowHalfMedianShare40": {
+   "info": "Población con ingresos por unidad de consumo por debajo 40%",
+   "definition": "Población con ingresos por unidad de consumo por debajo 40% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "adrh": "belowHalfMedianShare40"
+   }
+  },
+  "belowMedianShare50": {
+   "info": "Población con ingresos por unidad de consumo por debajo 50%",
+   "definition": "Población con ingresos por unidad de consumo por debajo 50% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "adrh": "belowMedianShare50"
+   }
+  },
+  "belowMedianShare60": {
+   "info": "Población con ingresos por unidad de consumo por debajo 60%",
+   "definition": "Población con ingresos por unidad de consumo por debajo 60% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "adrh": "belowMedianShare60"
+   }
+  },
+  "femalePopulation": {
+   "info": "Women",
+   "definition": "Women.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "adrh": "femalePopulation"
+   }
+  },
+  "foreignEU27Population": {
+   "info": "Residents with another EU27 nationality",
+   "definition": "Residents with another EU27 nationality.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "adrh": "foreignEU27Population"
+   }
+  },
+  "foreignNationalPopulation": {
+   "info": "Residents without Spanish nationality",
+   "definition": "Residents without Spanish nationality. (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "adrh": "foreignNationalPopulation"
+   }
+  },
+  "foreignOtherPopulation": {
+   "info": "Residents with a non-EU27 foreign nationality",
+   "definition": "Residents with a non-EU27 foreign nationality.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "adrh": "foreignOtherPopulation"
+   }
+  },
+  "householdSizeMean": {
+   "info": "Mean household size",
+   "definition": "Mean household size. (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "adrh": "householdSizeMean"
+   }
+  },
+  "households": {
+   "info": "Households",
+   "definition": "Households (population / mean household size). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "adrh": "households"
+   }
+  },
+  "incomeFamilyMean": {
+   "info": "Eustat municipal statistic 'incomeFamilyMean'",
+   "definition": "Eustat municipal statistic 'incomeFamilyMean' (BDE table PX_173402_crpf_rpf_rf18s.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "mean",
+   "unit": "EUR",
+   "children": {
+    "euskadi": "incomeFamilyMean"
+   }
+  },
+  "incomeGrossHouseholdMean": {
+   "info": "Renta bruta media por hogar",
+   "definition": "Renta bruta media por hogar (EUR/year). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "EUR",
+   "children": {
+    "adrh": "incomeGrossHouseholdMean"
+   }
+  },
+  "incomeGrossPersonMean": {
+   "info": "Renta bruta media por persona",
+   "definition": "Renta bruta media por persona (EUR/year). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "EUR",
+   "children": {
+    "adrh": "incomeGrossPersonMean"
+   }
+  },
+  "incomePerConsumptionUnitMean": {
+   "info": "Media de la renta por unidad de consumo",
+   "definition": "Media de la renta por unidad de consumo (EUR/year). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "EUR",
+   "children": {
+    "adrh": "incomePerConsumptionUnitMean"
+   }
+  },
+  "incomePerConsumptionUnitMedian": {
+   "info": "Mediana de la renta por unidad de consumo",
+   "definition": "Mediana de la renta por unidad de consumo (EUR/year). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "EUR",
+   "children": {
+    "adrh": "incomePerConsumptionUnitMedian"
+   }
+  },
+  "incomePersonalDisposableMean": {
+   "info": "Eustat municipal statistic 'incomePersonalDisposableMean'",
+   "definition": "Eustat municipal statistic 'incomePersonalDisposableMean' (BDE table PX_173402_crpf_rpf_rp11s.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "mean",
+   "unit": "EUR",
+   "children": {
+    "euskadi": "incomePersonalDisposableMean"
+   }
+  },
+  "incomePersonalMean": {
+   "info": "Eustat municipal statistic 'incomePersonalMean'",
+   "definition": "Eustat municipal statistic 'incomePersonalMean' (BDE table PX_173402_crpf_rpf_rp11s.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "mean",
+   "unit": "EUR",
+   "children": {
+    "euskadi": "incomePersonalMean"
+   }
+  },
+  "incomePersonalWorkMean": {
+   "info": "Eustat municipal statistic 'incomePersonalWorkMean'",
+   "definition": "Eustat municipal statistic 'incomePersonalWorkMean' (BDE table PX_173402_crpf_rpf_rp11s.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "mean",
+   "unit": "EUR",
+   "children": {
+    "euskadi": "incomePersonalWorkMean"
+   }
+  },
+  "incomeSourceOtherBenefitsShare": {
+   "info": "Fuente de ingreso",
+   "definition": "Fuente de ingreso: otras prestaciones (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "adrh": "incomeSourceOtherBenefitsShare"
+   }
+  },
+  "incomeSourceOtherShare": {
+   "info": "Fuente de ingreso",
+   "definition": "Fuente de ingreso: otros ingresos (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "adrh": "incomeSourceOtherShare"
+   }
+  },
+  "incomeSourcePensionsShare": {
+   "info": "Fuente de ingreso",
+   "definition": "Fuente de ingreso: pensiones (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "adrh": "incomeSourcePensionsShare"
+   }
+  },
+  "incomeSourceSalaryShare": {
+   "info": "Fuente de ingreso",
+   "definition": "Fuente de ingreso: salario (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "adrh": "incomeSourceSalaryShare"
+   }
+  },
+  "incomeSourceUnemploymentBenefitsShare": {
+   "info": "Fuente de ingreso",
+   "definition": "Fuente de ingreso: prestaciones por desempleo (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "adrh": "incomeSourceUnemploymentBenefitsShare"
+   }
+  },
+  "income_gini": {
+   "info": "Gini index of income",
+   "definition": "Gini index of income.",
+   "type": "index",
+   "unit": "0-100",
+   "children": {
+    "adrh": "giniIndex"
+   }
+  },
+  "income_p80_p20_ratio": {
+   "info": "Ratio of the 80th to the 20th income percentile",
+   "definition": "Ratio of the 80th to the 20th income percentile.",
+   "type": "index",
+   "unit": "ratio",
+   "children": {
+    "adrh": "incomeP80P20Ratio"
+   }
+  },
+  "income_per_household_mean": {
+   "info": "Mean net income per household",
+   "definition": "Mean net income per household.",
+   "type": "mean",
+   "unit": "currency/year",
+   "children": {
+    "adrh": "meanHouseholdIncome"
+   }
+  },
+  "income_per_capita_mean": {
+   "info": "Mean net income per capita",
+   "definition": "Mean net income per capita.",
+   "type": "mean",
+   "unit": "currency/year",
+   "children": {
+    "adrh": "incomeNetPersonMean"
+   }
+  },
+  "low_income_population": {
+   "info": "Residents below 60% of the median income per consumption",
+   "definition": "Residents below 60% of the median income per consumption unit.",
+   "type": "count",
+   "unit": "people",
+   "children": {
+    "adrh": "povertyPopulation"
+   }
+  },
+  "malePopulation": {
+   "info": "Men",
+   "definition": "Men (Eustat, census section, 2025-01-01).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "adrh": "malePopulation"
+   }
+  },
+  "over65Population": {
+   "info": "Residents aged 65 and over",
+   "definition": "Residents aged 65 and over. (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "adrh": "over65Population"
+   }
+  },
+  "population0to19": {
+   "info": "Residents aged 0-19",
+   "definition": "Residents aged 0-19.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "adrh": "population0to19",
+    "euskadi": "population0to19"
+   }
+  },
+  "population20to64": {
+   "info": "Residents aged 20-64",
+   "definition": "Residents aged 20-64.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "adrh": "population20to64",
+    "euskadi": "population20to64"
+   }
+  },
+  "singlePersonHouseholdsShare": {
+   "info": "Share of single-person households",
+   "definition": "Share of single-person households (%). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "adrh": "singlePersonHouseholdsShare"
+   }
+  },
+  "under18Population": {
+   "info": "Residents under 18",
+   "definition": "Residents under 18 (share of the section's registered population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "adrh": "under18Population"
+   }
+  }
+ }
+}

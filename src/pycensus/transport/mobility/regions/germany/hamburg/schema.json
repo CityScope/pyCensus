@@ -1,0 +1,59 @@
+{
+ "level": "group",
+ "columns": {
+  "bike_trip_share": {
+   "info": "Cycling share",
+   "definition": "Cycling share.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "mid": "bike_trip_share"
+   }
+  },
+  "car_driver_trip_share": {
+   "info": "Car driver share",
+   "definition": "Car driver share.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "mid": "car_driver_trip_share"
+   }
+  },
+  "car_passenger_trip_share": {
+   "info": "Car passenger share",
+   "definition": "Car passenger share.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "mid": "car_passenger_trip_share"
+   }
+  },
+  "car_trip_share": {
+   "info": "Car share of residents' trips",
+   "definition": "Car share of residents' trips.",
+   "type": "percentage",
+   "unit": "%",
+   "children": {
+    "mid": "car_trip_share"
+   }
+  },
+  "transit_trip_share": {
+   "info": "Public transport share of residents' trips",
+   "definition": "Public transport share of residents' trips.",
+   "type": "percentage",
+   "unit": "%",
+   "children": {
+    "mid": "transit_trip_share"
+   }
+  },
+  "walk_trip_share": {
+   "info": "Walking share of residents' trips",
+   "definition": "Walking share of residents' trips.",
+   "type": "percentage",
+   "unit": "%",
+   "children": {
+    "mid": "walk_trip_share"
+   }
+  }
+ }
+}

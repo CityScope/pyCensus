@@ -1,0 +1,14 @@
+{
+ "level": "group",
+ "columns": {
+  "workplace_jobs_total": {
+   "info": "Jobs located in the area",
+   "definition": "Jobs located in the area (by workplace).",
+   "type": "count",
+   "unit": "jobs",
+   "children": {
+    "ba": "jobsTotal"
+   }
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "level": "group",
+ "columns": {
+  "licoAtTotal": {
+   "info": "Total",
+   "definition": "Total - LICO low-income status in 2020 for the population in private households to whom the low-income concept is applicable: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "licoAtTotal"
+   }
+  },
+  "limAtTotal": {
+   "info": "Total",
+   "definition": "Total - LIM low-income status in 2020 for the population in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "limAtTotal"
+   }
+  },
+  "povertyPopulation": {
+   "info": "People in low income",
+   "definition": "People in low income (LIM-AT). (2021 Census, City of Toronto neighbourhood profile.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "povertyPopulation"
+   }
+  }
+ }
+}

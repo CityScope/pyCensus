@@ -1,0 +1,1322 @@
+{
+ "level": "group",
+ "columns": {
+  "adherents_share": {
+   "info": "Adherents as a share of the population",
+   "definition": "Adherents as a share of the population",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "usa": "adherents_share"
+   }
+  },
+  "afroMexicanPopulation": {
+   "info": "Population that self-identifies as Afro-Mexican /",
+   "definition": "Population that self-identifies as Afro-Mexican / Afro-descendant.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "mexico": "afroMexicanPopulation"
+   }
+  },
+  "asianPopulation": {
+   "info": "Number of residents identifying as Asian alone",
+   "definition": "Number of residents identifying as Asian alone.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "asianPopulation"
+   }
+  },
+  "blackPopulation": {
+   "info": "Number of residents identifying as Black or African",
+   "definition": "Number of residents identifying as Black or African American alone.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "blackPopulation"
+   }
+  },
+  "bornAbroadPopulation": {
+   "info": "Population born abroad",
+   "definition": "Population born abroad. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "germany": "bornAbroadPopulation"
+   }
+  },
+  "bornEU27Population": {
+   "info": "Population born in another EU27 country",
+   "definition": "Population born in another EU27 country. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "germany": "bornEU27Population"
+   }
+  },
+  "bornElsewhereInSpainPopulation": {
+   "info": "Eustat municipal statistic 'bornElsewhereInSpainPopulation'",
+   "definition": "Eustat municipal statistic 'bornElsewhereInSpainPopulation' (BDE table PX_010154_cepv1_ep16c.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "spain": "bornElsewhereInSpainPopulation"
+   }
+  },
+  "bornInEntityPopulation": {
+   "info": "Population born in the state where they live",
+   "definition": "Population born in the state (entity) where they live.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "mexico": "bornInEntityPopulation"
+   }
+  },
+  "bornInEuskadiPopulation": {
+   "info": "Eustat municipal statistic 'bornInEuskadiPopulation'",
+   "definition": "Eustat municipal statistic 'bornInEuskadiPopulation' (BDE table PX_010154_cepv1_ep16c.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "spain": "bornInEuskadiPopulation"
+   }
+  },
+  "bornInOtherEntityPopulation": {
+   "info": "Population born in another state of Mexico",
+   "definition": "Population born in another state (entity) of Mexico.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "mexico": "bornInOtherEntityPopulation"
+   }
+  },
+  "bornOtherEUPopulation": {
+   "info": "Usual residents born in another EU Member State",
+   "definition": "Usual residents born in another EU Member State. Eurostat Census 2021 population grid (1 km, EU regulation 1799/2018), value EU_OTH; -8888 (confidential) and -9999 (not available) are read as missing.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "europe": "bornOtherEUPopulation"
+   }
+  },
+  "bornOtherEuropePopulation": {
+   "info": "Population born in a non-EU European country",
+   "definition": "Population born in a non-EU European country. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "germany": "bornOtherEuropePopulation"
+   }
+  },
+  "bornOtherWorldPopulation": {
+   "info": "Population born outside Europe",
+   "definition": "Population born outside Europe. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "germany": "bornOtherWorldPopulation"
+   }
+  },
+  "bornOutsideEUPopulation": {
+   "info": "Usual residents born outside the EU. Eurostat Census 2021",
+   "definition": "Usual residents born outside the EU (elsewhere). Eurostat Census 2021 population grid (1 km, EU regulation 1799/2018), value OTH; -8888 (confidential) and -9999 (not available) are read as missing.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "europe": "bornOutsideEUPopulation"
+   }
+  },
+  "buddhistTemplesRate": {
+   "info": "Registered Buddhist temples per 10,000 residents of the",
+   "definition": "Registered Buddhist temples per 10,000 residents of the county (MOI temple registration statistics; published by county only).",
+   "type": "mean",
+   "unit": "per 10k",
+   "children": {
+    "taiwan": "buddhistTemplesRate"
+   }
+  },
+  "buddhist_adherents": {
+   "info": "Buddhist adherents",
+   "definition": "Buddhist adherents",
+   "type": "count",
+   "unit": "persons",
+   "subtopic": "religion",
+   "children": {
+    "usa": "buddhist_adherents"
+   }
+  },
+  "buddhist_share": {
+   "info": "Buddhist adherents as a share of the population",
+   "definition": "Buddhist adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "usa": "buddhist_share"
+   }
+  },
+  "catholic_adherents": {
+   "info": "Catholic adherents",
+   "definition": "Catholic adherents",
+   "type": "count",
+   "unit": "persons",
+   "subtopic": "religion",
+   "children": {
+    "usa": "catholic_adherents"
+   }
+  },
+  "catholic_share": {
+   "info": "Catholic adherents as a share of the population",
+   "definition": "Catholic adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "usa": "catholic_share"
+   }
+  },
+  "childrenBornMean": {
+   "info": "Average number of children born per woman",
+   "definition": "Average number of children born per woman. Verified live 2026-08-22: Beersheba (SETL_CODE=9000) ChldBorn_avg=1.9.",
+   "type": "mean",
+   "unit": "children",
+   "children": {
+    "israel": "childrenBornMean"
+   }
+  },
+  "christianPopulation": {
+   "info": "Derived",
+   "definition": "Derived (not a native CBS ArcGIS field): population of areas whose religionCode == 3 (Christian), i.e. pop_approx where the area's dominant-religion classification is Christian lowercase, else 0. CBS reports religion as a single per-area categorical classification (see the religionCode feature above), not a population breakdown -- this reconstructs a real, verified per-religion population count from that classification, analogous to foreignBornPopulation's derivation below. Computed by pycensus.clients.cbs.cbs.loader.load() after fetching (never fetched from ArcGIS directly, hence empty 'codes').",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "israel": "christianPopulation"
+   }
+  },
+  "citizenshipCanadianCitizens": {
+   "info": "Citizenship for the population in private households",
+   "definition": "Citizenship for the population in private households: Canadian citizens.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "citizenshipCanadianCitizens"
+   }
+  },
+  "citizenshipCanadianCitizensAged18AndOver": {
+   "info": "Citizenship for the population in private households",
+   "definition": "Citizenship for the population in private households: Canadian citizens aged 18 and over.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "citizenshipCanadianCitizensAged18AndOver"
+   }
+  },
+  "citizenshipCanadianCitizensAgedUnder18": {
+   "info": "Citizenship for the population in private households",
+   "definition": "Citizenship for the population in private households: Canadian citizens aged under 18.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "citizenshipCanadianCitizensAgedUnder18"
+   }
+  },
+  "citizenshipNotCanadianCitizens": {
+   "info": "Citizenship for the population in private households",
+   "definition": "Citizenship for the population in private households: Not Canadian citizens.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "citizenshipNotCanadianCitizens"
+   }
+  },
+  "citizenshipTotal": {
+   "info": "Total",
+   "definition": "Total - Citizenship for the population in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "citizenshipTotal"
+   }
+  },
+  "congregations_share": {
+   "info": "Congregations per resident",
+   "definition": "Congregations per resident (usrc_congregations / county population; multiply by 100,000 for the per-100k rate)",
+   "type": "share",
+   "unit": "",
+   "children": {
+    "usa": "congregations_share"
+   }
+  },
+  "druzePopulation": {
+   "info": "Derived",
+   "definition": "Derived (not a native CBS ArcGIS field): population of areas whose religionCode == 5 (Druze), i.e. pop_approx where the area's dominant-religion classification is Druze lowercase, else 0. CBS reports religion as a single per-area categorical classification (see the religionCode feature above), not a population breakdown -- this reconstructs a real, verified per-religion population count from that classification, analogous to foreignBornPopulation's derivation below. Computed by pycensus.clients.cbs.cbs.loader.load() after fetching (never fetched from ArcGIS directly, hence empty 'codes').",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "israel": "druzePopulation"
+   }
+  },
+  "dwellingsIndigenous": {
+   "info": "DwellingsIndigenous",
+   "definition": "dwellingsIndigenous (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "chile": "dwellingsIndigenous"
+   }
+  },
+  "firstOfficialLangEnglish": {
+   "info": "First official language spoken for the population in",
+   "definition": "First official language spoken for the population in private households: English.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "firstOfficialLangEnglish"
+   }
+  },
+  "firstOfficialLangEnglishAndFrench": {
+   "info": "First official language spoken for the population in",
+   "definition": "First official language spoken for the population in private households: English and French.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "firstOfficialLangEnglishAndFrench"
+   }
+  },
+  "firstOfficialLangFrench": {
+   "info": "First official language spoken for the population in",
+   "definition": "First official language spoken for the population in private households: French.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "firstOfficialLangFrench"
+   }
+  },
+  "firstOfficialLangNeitherEnglishNorFrench": {
+   "info": "First official language spoken for the population in",
+   "definition": "First official language spoken for the population in private households: Neither English nor French.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "firstOfficialLangNeitherEnglishNorFrench"
+   }
+  },
+  "firstOfficialLangTotal": {
+   "info": "Total",
+   "definition": "Total - First official language spoken for the population in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "firstOfficialLangTotal"
+   }
+  },
+  "foreignBornPopulation": {
+   "info": "Number of residents with a non-Andorran nationality, per",
+   "definition": "Number of residents with a non-Andorran nationality ('Estrangera'), per parish, from the Departament d'Estadistica's real 'Nota de premsa' bulletin (A001/A003, section 2.2 'Poblacio per nacionalitat', PDF bulk publication -- no queryable FeatureServer/table carries this breakdown, verified 2026-08-23). This is a nationality-based proxy for foreign-born, not literal place-of-birth (Andorra's published statistics are nationality-based, like most small-country sources) -- matched to pyCensus's canonical 'foreignBornPopulation' name for cross-country comparability. Single dated snapshot (28-Feb-2025 estimate, bulletin published 13-Mar-2025); the loader fetches this regardless of the requested year, like buildingCount/activeBusinessCount. Verified live 2026-08-23: nationwide sum is 48,008 out of 87,486 total (54.9%), consistent with Andorra's well-documented ~45-55% foreign-resident share; parish breakdown (Andorra la Vella 13,376, Escaldes-Engordany 8,518, Encamp 7,378, La Massana 6,976, Sant Julia de Loria 4,436, Canillo 4,381, Ordino 2,943) cross-validated internally against the same bulletin's Andorrana+Estrangera=Total identity for every column.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "andorra": "foreignBornPopulation",
+    "canada": "foreignBornPopulation",
+    "chile": "foreignBornPopulation",
+    "europe": "foreignBornPopulation",
+    "germany": "foreignBornPopulation",
+    "israel": "foreignBornPopulation",
+    "spain": "foreignBornPopulation",
+    "usa": "foreignBornPopulation"
+   }
+  },
+  "foreignEU27Population": {
+   "info": "Residents with the nationality of another EU27 country",
+   "definition": "Residents with the nationality of another EU27 country. (Eustat, by census section, 2025-01-01.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "spain": "foreignEU27Population"
+   }
+  },
+  "foreignOtherPopulation": {
+   "info": "Residents with a non-EU27 foreign nationality",
+   "definition": "Residents with a non-EU27 foreign nationality. (Eustat, by census section, 2025-01-01.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "spain": "foreignOtherPopulation"
+   }
+  },
+  "foreignResidentRate": {
+   "info": "Share of residents who are foreign residents",
+   "definition": "Share of residents who are foreign (non-citizen) residents.",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "israel": "foreignResidentRate"
+   }
+  },
+  "haredimPopulation": {
+   "info": "Derived",
+   "definition": "Derived (not a native CBS ArcGIS field): population of areas whose religiosityCode == 4, i.e. pop_approx where the area's dominant religious-observance classification matches that code, else 0. Named distinctly from the global-schema canonical 'religiousPopulation' feature (a different concept -- 'has any religion affiliation' vs. this field's 'degree of observance among the Jewish population') to avoid a semantic collision on canonical-name matching. Computed by pycensus.clients.cbs.cbs.loader.load() after fetching (never fetched from ArcGIS directly, hence empty 'codes').",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "israel": "haredimPopulation"
+   }
+  },
+  "hindu_adherents": {
+   "info": "Hindu adherents",
+   "definition": "Hindu adherents",
+   "type": "count",
+   "unit": "persons",
+   "subtopic": "religion",
+   "children": {
+    "usa": "hindu_adherents"
+   }
+  },
+  "hindu_share": {
+   "info": "Hindu adherents as a share of the population",
+   "definition": "Hindu adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "usa": "hindu_share"
+   }
+  },
+  "hispanicPopulation": {
+   "info": "Number of residents of Hispanic or Latino origin",
+   "definition": "Number of residents of Hispanic or Latino origin (of any race).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "hispanicPopulation"
+   }
+  },
+  "indigenousHouseholdPopulation": {
+   "info": "Population living in households whose head or spouse speaks",
+   "definition": "Population living in households whose head or spouse speaks an indigenous language.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "mexico": "indigenousHouseholdPopulation"
+   }
+  },
+  "indigenousIndigenousIdentity": {
+   "info": "Indigenous identity for the population in private households",
+   "definition": "Indigenous identity for the population in private households: Indigenous identity.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "indigenousIndigenousIdentity"
+   }
+  },
+  "indigenousNonIndigenousIdentity": {
+   "info": "Indigenous identity for the population in private households",
+   "definition": "Indigenous identity for the population in private households: Non-Indigenous identity.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "indigenousNonIndigenousIdentity"
+   }
+  },
+  "indigenousTotal": {
+   "info": "Total",
+   "definition": "Total - Indigenous identity for the population in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "indigenousTotal"
+   }
+  },
+  "jewishPopulation": {
+   "info": "Derived",
+   "definition": "Derived (not a native CBS ArcGIS field): population of areas whose religionCode == 1 (Jewish), i.e. pop_approx where the area's dominant-religion classification is Jewish lowercase, else 0. CBS reports religion as a single per-area categorical classification (see the religionCode feature above), not a population breakdown -- this reconstructs a real, verified per-religion population count from that classification, analogous to foreignBornPopulation's derivation below. Computed by pycensus.clients.cbs.cbs.loader.load() after fetching (never fetched from ArcGIS directly, hence empty 'codes').",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "israel": "jewishPopulation"
+   }
+  },
+  "jewish_adherents": {
+   "info": "Jewish adherents",
+   "definition": "Jewish adherents",
+   "type": "count",
+   "unit": "persons",
+   "subtopic": "religion",
+   "children": {
+    "usa": "jewish_adherents"
+   }
+  },
+  "jewish_share": {
+   "info": "Jewish adherents as a share of the population",
+   "definition": "Jewish adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "usa": "jewish_share"
+   }
+  },
+  "ldsAdherents": {
+   "info": "Latter-day Saints adherents",
+   "definition": "Latter-day Saints adherents (2020 U.S. Religion Census).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "ldsAdherents"
+   }
+  },
+  "lds_share": {
+   "info": "Latter-day Saints adherents as a share of the population",
+   "definition": "Latter-day Saints adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "usa": "lds_share"
+   }
+  },
+  "limitedEnglishHouseholds": {
+   "info": "Households where all members 14+ speak a non-English",
+   "definition": "Households where all members 14+ speak a non-English language and speak English less than very well (limited English).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "limitedEnglishHouseholds"
+   }
+  },
+  "ethnoculturalMinority": {
+   "info": "Visible minority population",
+   "definition": "Visible minority population. (2021 Census, City of Toronto neighbourhood profile.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "ethnoculturalMinority",
+    "chile": "ethnoculturalMinority",
+    "mexico": "ethnoculturalMinority",
+    "taiwan": "ethnoculturalMinority"
+   }
+  },
+  "minorityReligionPopulation": {
+   "info": "Population with a non-Christian religion",
+   "definition": "Population with a non-Christian religion. (2021 Census, City of Toronto neighbourhood profile.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "minorityReligionPopulation"
+   }
+  },
+  "muslimPopulation": {
+   "info": "Derived",
+   "definition": "Derived (not a native CBS ArcGIS field): population of areas whose religionCode == 2 (Muslim), i.e. pop_approx where the area's dominant-religion classification is Muslim lowercase, else 0. CBS reports religion as a single per-area categorical classification (see the religionCode feature above), not a population breakdown -- this reconstructs a real, verified per-religion population count from that classification, analogous to foreignBornPopulation's derivation below. Computed by pycensus.clients.cbs.cbs.loader.load() after fetching (never fetched from ArcGIS directly, hence empty 'codes').",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "israel": "muslimPopulation"
+   }
+  },
+  "muslim_adherents": {
+   "info": "Muslim adherents",
+   "definition": "Muslim adherents",
+   "type": "count",
+   "unit": "persons",
+   "subtopic": "religion",
+   "children": {
+    "usa": "muslim_adherents"
+   },
+   "global_schema_name": "muslimPopulation"
+  },
+  "muslim_share": {
+   "info": "Muslim adherents as a share of the population",
+   "definition": "Muslim adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "usa": "muslim_share"
+   }
+  },
+  "nationalityAsiaOceaniaPopulation": {
+   "info": "Eustat municipal statistic",
+   "definition": "Eustat municipal statistic 'nationalityAsiaOceaniaPopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "spain": "nationalityAsiaOceaniaPopulation"
+   }
+  },
+  "nationalityEasternEuropePopulation": {
+   "info": "Eustat municipal statistic",
+   "definition": "Eustat municipal statistic 'nationalityEasternEuropePopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "spain": "nationalityEasternEuropePopulation"
+   }
+  },
+  "nationalityMaghrebPopulation": {
+   "info": "Eustat municipal statistic 'nationalityMaghrebPopulation'",
+   "definition": "Eustat municipal statistic 'nationalityMaghrebPopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "spain": "nationalityMaghrebPopulation"
+   }
+  },
+  "nationalityOtherAfricaPopulation": {
+   "info": "Eustat municipal statistic",
+   "definition": "Eustat municipal statistic 'nationalityOtherAfricaPopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "spain": "nationalityOtherAfricaPopulation"
+   }
+  },
+  "nationalityOtherAmericaPopulation": {
+   "info": "Eustat municipal statistic",
+   "definition": "Eustat municipal statistic 'nationalityOtherAmericaPopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "spain": "nationalityOtherAmericaPopulation"
+   }
+  },
+  "nationalityOtherEuropePopulation": {
+   "info": "Eustat municipal statistic",
+   "definition": "Eustat municipal statistic 'nationalityOtherEuropePopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "spain": "nationalityOtherEuropePopulation"
+   }
+  },
+  "nationalitySouthAmericaPopulation": {
+   "info": "Eustat municipal statistic",
+   "definition": "Eustat municipal statistic 'nationalitySouthAmericaPopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "spain": "nationalitySouthAmericaPopulation"
+   }
+  },
+  "nationalitySpainPopulation": {
+   "info": "Eustat municipal statistic 'nationalitySpainPopulation'",
+   "definition": "Eustat municipal statistic 'nationalitySpainPopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "spain": "nationalitySpainPopulation"
+   }
+  },
+  "nativeBornPopulation": {
+   "info": "Usual residents born in the reporting country",
+   "definition": "Usual residents born in the reporting country. Eurostat Census 2021 population grid (1 km, EU regulation 1799/2018), value NAT; -8888 (confidential) and -9999 (not available) are read as missing.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "europe": "nativeBornPopulation"
+   }
+  },
+  "nativePopulation": {
+   "info": "Number of residents identifying as American Indian or",
+   "definition": "Number of residents identifying as American Indian or Alaska Native alone.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "nativePopulation"
+   }
+  },
+  "nativityUniverse": {
+   "info": "Total population",
+   "definition": "Total population (universe of the citizenship table).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "nativityUniverse"
+   }
+  },
+  "naturalizedCitizenPopulation": {
+   "info": "Naturalized US citizens",
+   "definition": "Naturalized US citizens.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "naturalizedCitizenPopulation"
+   }
+  },
+  "nonCitizenPopulation": {
+   "info": "Residents who are not US citizens",
+   "definition": "Residents who are not US citizens.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "nonCitizenPopulation"
+   }
+  },
+  "nondenominationalAdherents": {
+   "info": "Non-denominational Christian adherents",
+   "definition": "Non-denominational Christian adherents (2020 U.S. Religion Census).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "nondenominationalAdherents"
+   }
+  },
+  "nondenominational_share": {
+   "info": "Non-denominational Christian adherents as a share of the",
+   "definition": "Non-denominational Christian adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "usa": "nondenominational_share"
+   }
+  },
+  "nonwhitePopulation": {
+   "info": "Total population minus white population",
+   "definition": "Total population minus white population (non-white population).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "nonwhitePopulation"
+   }
+  },
+  "officialLangEnglishAndFrench": {
+   "info": "Knowledge of official languages for the population in",
+   "definition": "Knowledge of official languages for the population in private households: English and French.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "officialLangEnglishAndFrench"
+   }
+  },
+  "officialLangEnglishOnly": {
+   "info": "Knowledge of official languages for the population in",
+   "definition": "Knowledge of official languages for the population in private households: English only.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "officialLangEnglishOnly"
+   }
+  },
+  "officialLangFrenchOnly": {
+   "info": "Knowledge of official languages for the population in",
+   "definition": "Knowledge of official languages for the population in private households: French only.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "officialLangFrenchOnly"
+   }
+  },
+  "officialLangNeitherEnglishNorFrench": {
+   "info": "Knowledge of official languages for the population in",
+   "definition": "Knowledge of official languages for the population in private households: Neither English nor French.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "officialLangNeitherEnglishNorFrench"
+   }
+  },
+  "officialLangTotal": {
+   "info": "Total",
+   "definition": "Total - Knowledge of official languages for the population in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "officialLangTotal"
+   }
+  },
+  "orthodoxChristianAdherents": {
+   "info": "Orthodox Christian adherents",
+   "definition": "Orthodox Christian adherents (2020 U.S. Religion Census).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "orthodoxChristianAdherents"
+   }
+  },
+  "orthodoxChristian_share": {
+   "info": "Orthodox Christian adherents as a share of the population",
+   "definition": "Orthodox Christian adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "usa": "orthodoxChristian_share"
+   }
+  },
+  "otherRacePopulation": {
+   "info": "Number of residents identifying as Native Hawaiian/Other",
+   "definition": "Number of residents identifying as Native Hawaiian/Other Pacific Islander alone, some other race alone, or two or more races.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "otherRacePopulation"
+   }
+  },
+  "otherReligionPopulation": {
+   "info": "Derived",
+   "definition": "Derived (not a native CBS ArcGIS field): population of areas whose religionCode == 6 (Other-religion (CBS 'Other religion' code)), i.e. pop_approx where the area's dominant-religion classification is Other-religion (CBS 'Other religion' code) lowercase, else 0. CBS reports religion as a single per-area categorical classification (see the religionCode feature above), not a population breakdown -- this reconstructs a real, verified per-religion population count from that classification, analogous to foreignBornPopulation's derivation below. Computed by pycensus.clients.cbs.cbs.loader.load() after fetching (never fetched from ArcGIS directly, hence empty 'codes').",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "israel": "otherReligionPopulation"
+   }
+  },
+  "otherReligiosityPopulation": {
+   "info": "Derived",
+   "definition": "Derived (not a native CBS ArcGIS field): population of areas whose religiosityCode == 6, i.e. pop_approx where the area's dominant religious-observance classification matches that code, else 0. Named distinctly from the global-schema canonical 'religiousPopulation' feature (a different concept -- 'has any religion affiliation' vs. this field's 'degree of observance among the Jewish population') to avoid a semantic collision on canonical-name matching. Computed by pycensus.clients.cbs.cbs.loader.load() after fetching (never fetched from ArcGIS directly, hence empty 'codes').",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "israel": "otherReligiosityPopulation"
+   }
+  },
+  "populationCatholic": {
+   "info": "Catholic population",
+   "definition": "Catholic population.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "mexico": "populationCatholic"
+   }
+  },
+  "populationEvangelicalProtestant": {
+   "info": "Evangelical/Protestant population",
+   "definition": "Evangelical/Protestant population.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "mexico": "populationEvangelicalProtestant"
+   }
+  },
+  "populationNoReligion": {
+   "info": "Population with no religion",
+   "definition": "Population with no religion.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "mexico": "populationNoReligion"
+   }
+  },
+  "populationOtherOrNoReligion": {
+   "info": "Population with other religion, none or no information",
+   "definition": "Population with other religion, none or no information. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "germany": "populationOtherOrNoReligion"
+   }
+  },
+  "populationOtherReligion": {
+   "info": "Population of other/non-Catholic religions",
+   "definition": "Population of other/non-Catholic religions.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "mexico": "populationOtherReligion"
+   }
+  },
+  "populationProtestant": {
+   "info": "Population that is Protestant",
+   "definition": "Population that is Protestant (Evangelical Church). (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "germany": "populationProtestant"
+   }
+  },
+  "populationRomanCatholic": {
+   "info": "Population that is Roman Catholic",
+   "definition": "Population that is Roman Catholic. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "germany": "populationRomanCatholic"
+   }
+  },
+  "religionAnabaptist": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Anabaptist.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionAnabaptist"
+   }
+  },
+  "religionAnglican": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Anglican.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionAnglican"
+   }
+  },
+  "religionBaptist": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Baptist.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionBaptist"
+   }
+  },
+  "religionBuddhist": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Buddhist.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionBuddhist"
+   }
+  },
+  "religionCatholic": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Catholic.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionCatholic"
+   }
+  },
+  "religionChristian": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Christian.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionChristian"
+   }
+  },
+  "religionChristianNOS": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Christian, n.o.s..",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionChristianNOS"
+   }
+  },
+  "religionChristianOrthodox": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Christian Orthodox.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionChristianOrthodox"
+   }
+  },
+  "religionCode": {
+   "info": "CBS's own per-area dominant-religion classification code",
+   "definition": "CBS's own per-area dominant-religion classification code (live-verified 2026-08-25 against both the locality layer's 'Religion_Code' and the statistical-area layer's 'Religion_Stat_Code' fields, same code scheme in both: 1=Jewish, 2=Muslim, 3=Christian, 5=Druze, 6=Other religion). A single categorical code per area, not a population breakdown -- used internally by pycensus.clients.cbs.cbs.loader.load() to derive the 5 real per-religion population columns below (jewishPopulation, muslimPopulation, ...), then dropped before returning (a raw 1-6 category code is meaningless to sum/average, unlike those derived counts). Not itself exposed as a column.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "israel": "religionCode"
+   }
+  },
+  "religionHindu": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Hindu.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionHindu"
+   }
+  },
+  "religionJehovahSWitness": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Jehovah's Witness.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionJehovahSWitness"
+   }
+  },
+  "religionJewish": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Jewish.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionJewish"
+   }
+  },
+  "religionLatterDaySaints": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Latter Day Saints.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionLatterDaySaints"
+   }
+  },
+  "religionLutheran": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Lutheran.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionLutheran"
+   }
+  },
+  "religionMethodistAndWesleyanHoliness": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Methodist and Wesleyan (Holiness).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionMethodistAndWesleyanHoliness"
+   }
+  },
+  "religionMuslim": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Muslim.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionMuslim"
+   }
+  },
+  "religionNoReligionAndSecularPerspectives": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: No religion and secular perspectives.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionNoReligionAndSecularPerspectives"
+   }
+  },
+  "religionOtherChristianAndChristianRelatedTraditions": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Other Christian and Christian-related traditions.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionOtherChristianAndChristianRelatedTraditions"
+   }
+  },
+  "religionOtherReligionsAndSpiritualTraditions": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Other religions and spiritual traditions.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionOtherReligionsAndSpiritualTraditions"
+   }
+  },
+  "religionPentecostalAndOtherCharismatic": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Pentecostal and other Charismatic.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionPentecostalAndOtherCharismatic"
+   }
+  },
+  "religionPresbyterian": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Presbyterian.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionPresbyterian"
+   }
+  },
+  "religionReformed": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Reformed.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionReformed"
+   }
+  },
+  "religionSikh": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Sikh.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionSikh"
+   }
+  },
+  "religionTotal": {
+   "info": "Total",
+   "definition": "Total - Religion for the population in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionTotal"
+   }
+  },
+  "religionTraditionalNorthAmericanIndigenousSpirituality": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Traditional (North American Indigenous) spirituality.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionTraditionalNorthAmericanIndigenousSpirituality"
+   }
+  },
+  "religionUnitedChurch": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: United Church.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religionUnitedChurch"
+   }
+  },
+  "religiosityCode": {
+   "info": "CBS's own per-area 'degree of religiosity' classification",
+   "definition": "CBS's own per-area 'degree of religiosity' classification code among the Jewish population (live-verified 2026-08-25 against both the locality and statistical-area layers, same field name and code scheme on both: 1=secular (חילוני), 2=traditional (מסורתי), 3=religious/very religious (דתי/דתי מאוד), 4=Haredi/ultra-Orthodox (חרדי), 6=other (אחר). A single categorical code per area (real variation confirmed for Beersheba's statistical areas: 51 secular / 15 traditional / 1 religious / 16 unclassified out of 83), not a population breakdown -- used internally by pycensus.clients.cbs.cbs.loader.load() to derive the 5 real per-category population columns below, then dropped before returning (a raw 1-6 category code is meaningless to sum/average). Not itself exposed as a column.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "israel": "religiosityCode"
+   }
+  },
+  "religiousObservantPopulation": {
+   "info": "Derived",
+   "definition": "Derived (not a native CBS ArcGIS field): population of areas whose religiosityCode == 3, i.e. pop_approx where the area's dominant religious-observance classification matches that code, else 0. Named distinctly from the global-schema canonical 'religiousPopulation' feature (a different concept -- 'has any religion affiliation' vs. this field's 'degree of observance among the Jewish population') to avoid a semantic collision on canonical-name matching. Computed by pycensus.clients.cbs.cbs.loader.load() after fetching (never fetched from ArcGIS directly, hence empty 'codes').",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "israel": "religiousObservantPopulation"
+   }
+  },
+  "religiousPopulation": {
+   "info": "Population reporting a religion",
+   "definition": "Population reporting a religion (total minus no religion). (2021 Census, City of Toronto neighbourhood profile.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "religiousPopulation",
+    "chile": "religiousPopulation",
+    "mexico": "religiousPopulation"
+   }
+  },
+  "religious_adherents": {
+   "info": "Members counted by the religious congregations",
+   "definition": "Members counted by the religious congregations",
+   "type": "count",
+   "unit": "persons",
+   "subtopic": "religion",
+   "children": {
+    "usa": "religious_adherents"
+   },
+   "global_schema_name": "religiousPopulation"
+  },
+  "religious_congregations": {
+   "info": "Number of religious congregations",
+   "definition": "Number of religious congregations",
+   "type": "count",
+   "unit": "congregations",
+   "subtopic": "religion",
+   "children": {
+    "usa": "religious_congregations"
+   }
+  },
+  "secularPopulation": {
+   "info": "Derived",
+   "definition": "Derived (not a native CBS ArcGIS field): population of areas whose religiosityCode == 1, i.e. pop_approx where the area's dominant religious-observance classification matches that code, else 0. Named distinctly from the global-schema canonical 'religiousPopulation' feature (a different concept -- 'has any religion affiliation' vs. this field's 'degree of observance among the Jewish population') to avoid a semantic collision on canonical-name matching. Computed by pycensus.clients.cbs.cbs.loader.load() after fetching (never fetched from ArcGIS directly, hence empty 'codes').",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "israel": "secularPopulation"
+   }
+  },
+  "southernBaptistAdherents": {
+   "info": "Southern Baptist adherents",
+   "definition": "Southern Baptist adherents (2020 U.S. Religion Census).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "southernBaptistAdherents"
+   }
+  },
+  "southernBaptist_share": {
+   "info": "Southern Baptist adherents as a share of the population",
+   "definition": "Southern Baptist adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "usa": "southernBaptist_share"
+   }
+  },
+  "taoistTemplesRate": {
+   "info": "Registered Taoist temples per 10,000 residents of the county",
+   "definition": "Registered Taoist temples per 10,000 residents of the county (MOI temple registration statistics; published by county only).",
+   "type": "mean",
+   "unit": "per 10k",
+   "children": {
+    "taiwan": "taoistTemplesRate"
+   }
+  },
+  "templesRate": {
+   "info": "Registered temples per 10,000 residents of the county",
+   "definition": "Registered temples per 10,000 residents of the county (MOI temple registration statistics; published by county only).",
+   "type": "mean",
+   "unit": "per 10k",
+   "children": {
+    "taiwan": "templesRate"
+   }
+  },
+  "traditionalReligiosityPopulation": {
+   "info": "Derived",
+   "definition": "Derived (not a native CBS ArcGIS field): population of areas whose religiosityCode == 2, i.e. pop_approx where the area's dominant religious-observance classification matches that code, else 0. Named distinctly from the global-schema canonical 'religiousPopulation' feature (a different concept -- 'has any religion affiliation' vs. this field's 'degree of observance among the Jewish population') to avoid a semantic collision on canonical-name matching. Computed by pycensus.clients.cbs.cbs.loader.load() after fetching (never fetched from ArcGIS directly, hence empty 'codes').",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "israel": "traditionalReligiosityPopulation"
+   }
+  },
+  "visMinArab": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: Arab.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "visMinArab"
+   }
+  },
+  "visMinBlack": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: Black.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "visMinBlack"
+   }
+  },
+  "visMinChinese": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: Chinese.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "visMinChinese"
+   }
+  },
+  "visMinFilipino": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: Filipino.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "visMinFilipino"
+   }
+  },
+  "visMinJapanese": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: Japanese.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "visMinJapanese"
+   }
+  },
+  "visMinKorean": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: Korean.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "visMinKorean"
+   }
+  },
+  "visMinLatinAmerican": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: Latin American.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "visMinLatinAmerican"
+   }
+  },
+  "visMinMultipleVisibleMinorities": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: Multiple visible minorities.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "visMinMultipleVisibleMinorities"
+   }
+  },
+  "visMinNotAVisibleMinority": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: Not a visible minority.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "visMinNotAVisibleMinority"
+   }
+  },
+  "visMinSouthAsian": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: South Asian.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "visMinSouthAsian"
+   }
+  },
+  "visMinSoutheastAsian": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: Southeast Asian.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "visMinSoutheastAsian"
+   }
+  },
+  "visMinTotal": {
+   "info": "Total",
+   "definition": "Total - Visible minority for the population in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "visMinTotal"
+   }
+  },
+  "visMinTotalVisibleMinorityPopulation": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: Total visible minority population.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "visMinTotalVisibleMinorityPopulation"
+   }
+  },
+  "visMinVisibleMinorityNIE": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: Visible minority, n.i.e..",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "visMinVisibleMinorityNIE"
+   }
+  },
+  "visMinWestAsian": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: West Asian.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "visMinWestAsian"
+   }
+  },
+  "whitePopulation": {
+   "info": "Number of residents identifying as White alone",
+   "definition": "Number of residents identifying as White alone (not Hispanic or Latino origin questions notwithstanding).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "whitePopulation"
+   }
+  },
+  "yiguandaoTemplesRate": {
+   "info": "Registered Yiguandao temples per 10,000 residents of the",
+   "definition": "Registered Yiguandao temples per 10,000 residents of the county (MOI temple registration statistics; published by county only).",
+   "type": "mean",
+   "unit": "per 10k",
+   "children": {
+    "taiwan": "yiguandaoTemplesRate"
+   }
+  }
+ }
+}

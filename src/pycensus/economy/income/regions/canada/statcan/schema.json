@@ -1,0 +1,96 @@
+{
+ "country": "canada",
+ "source": "statcan",
+ "full_name": "Statistics Canada 2021 Census of Population -- Population and dwelling counts (PID 98-10-0002)",
+ "years": [
+  2021
+ ],
+ "levels": [
+  "province",
+  "municipality",
+  "dissemination-area",
+  "dissemination-block"
+ ],
+ "client": "pycensus.clients.statcan.statcan",
+ "function": "load",
+ "source_features": [
+  "population",
+  "households",
+  "dwellings",
+  "householdSizeMean",
+  "medianHouseholdIncome",
+  "meanHouseholdIncome",
+  "ownerHouseholds",
+  "renterHouseholds",
+  "educationTotalPopulation",
+  "educationPrimaryOrLessPopulation",
+  "educationSecondaryPopulation",
+  "educationOtherTertiaryPopulation",
+  "educationUniversityPopulation",
+  "commuteTotalPopulation",
+  "carCommuters",
+  "publicTransportCommuters",
+  "walkCommuters",
+  "bikeCommuters",
+  "foreignBornPopulation",
+  "jobsTotal"
+ ],
+ "features": [
+  {
+   "category": "income",
+   "feature_name": "medianHouseholdIncome",
+   "original_name": "Median total income of household in 2020 ($)",
+   "country": "canada",
+   "source": "statcan",
+   "codes": [
+    "Median total income of household in 2020 ($)"
+   ],
+   "info": "Median total household income in 2020, 2021 Census",
+   "definition": "Median total household income in 2020, 2021 Census (25% sample data), Canadian dollars. Dissemination-area only, Ontario only (98-401-X2021006). Live-verified against 4 real Toronto DAs: DA 35204609 = $44,800, DA 35203712 = $98,000, DA 35204196 = $65,000, DA 35201868 = $89,000 -- DA 35204609's value exactly matches this same field spot-checked in a prior session.",
+   "type": "median",
+   "unit": "$/year",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "households",
+   "constant_total": false,
+   "subtopic": "income",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "dissemination-block",
+    "dissemination-area",
+    "municipality",
+    "province"
+   ]
+  },
+  {
+   "category": "income",
+   "feature_name": "meanHouseholdIncome",
+   "original_name": "Average total income of household in 2020 ($)",
+   "country": "canada",
+   "source": "statcan",
+   "codes": [
+    "Average total income of household in 2020 ($)"
+   ],
+   "info": "Average total household income in 2020, 2021 Census",
+   "definition": "Average (mean) total household income in 2020, 2021 Census (25% sample data), Canadian dollars. Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = $48,800, DA 35203712 = $108,000, DA 35204196 = $89,000, DA 35201868 = $106,000.",
+   "type": "mean",
+   "unit": "$/year",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "households",
+   "constant_total": false,
+   "subtopic": "income",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "dissemination-block",
+    "dissemination-area",
+    "municipality",
+    "province"
+   ]
+  }
+ ]
+}

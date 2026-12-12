@@ -2,7 +2,7 @@
 
 Unlike :mod:`pycensus.usa`, which holds sources scoped to a single country,
 this package holds sources that cover the whole globe (e.g.
-:mod:`pycensus.census.worldwide.worldpop`), keyed by whatever AOI/country the
+:mod:`pycensus.demography.population.worldwide.worldpop`), keyed by whatever AOI/country the
 caller passes in rather than by a fixed national geography.
 
 Note:
@@ -13,4 +13,4 @@ Note:
 """
 
 # UN Degree of Urbanisation areas (was pycensus.census.worldwide)
-from pycensus.census.worldwide import un_metro_areas  # noqa: F401,E402
+from pycensus.geometry.census_units.worldwide import un_metro_areas  # noqa: F401,E402

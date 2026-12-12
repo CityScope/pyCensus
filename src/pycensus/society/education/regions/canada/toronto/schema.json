@@ -1,0 +1,293 @@
+{
+ "level": "group",
+ "columns": {
+  "edu15ApprenticeshipOrTradesCertificateOrDiploma": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: Apprenticeship or trades certificate or diploma.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu15ApprenticeshipOrTradesCertificateOrDiploma"
+   }
+  },
+  "edu15BachelorSDegree": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: Bachelor's degree.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu15BachelorSDegree"
+   }
+  },
+  "edu15BachelorSDegreeOrHigher": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: Bachelor’s degree or higher.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu15BachelorSDegreeOrHigher"
+   }
+  },
+  "edu15CollegeCEGEPOrOtherNonUniversityCertificateOrDiploma": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: College, CEGEP or other non-university certificate or diploma.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu15CollegeCEGEPOrOtherNonUniversityCertificateOrDiploma"
+   }
+  },
+  "edu15DegreeInMedicineDentistryVeterinaryMedicineOrOptometry": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: Degree in medicine, dentistry, veterinary medicine or optometry.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu15DegreeInMedicineDentistryVeterinaryMedicineOrOptometry"
+   }
+  },
+  "edu15EarnedDoctorate": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: Earned doctorate.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu15EarnedDoctorate"
+   }
+  },
+  "edu15HighSecondarySchoolDiplomaOrEquivalencyCertificate": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: High (secondary) school diploma or equivalency certificate.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu15HighSecondarySchoolDiplomaOrEquivalencyCertificate"
+   }
+  },
+  "edu15MasterSDegree": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: Master's degree.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu15MasterSDegree"
+   }
+  },
+  "edu15NoCertificateDiplomaOrDegree": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: No certificate, diploma or degree.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu15NoCertificateDiplomaOrDegree"
+   }
+  },
+  "edu15PostsecondaryCertificateDiplomaOrDegree": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: Postsecondary certificate, diploma or degree.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu15PostsecondaryCertificateDiplomaOrDegree"
+   }
+  },
+  "edu15PostsecondaryCertificateOrDiplomaBelowBachelorLevel": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: Postsecondary certificate or diploma below bachelor level.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu15PostsecondaryCertificateOrDiplomaBelowBachelorLevel"
+   }
+  },
+  "edu15Total": {
+   "info": "Total",
+   "definition": "Total - Highest certificate, diploma or degree for the population aged 15 years and over in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu15Total"
+   }
+  },
+  "edu15UniversityCertificateOrDiplomaAboveBachelorLevel": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: University certificate or diploma above bachelor level.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu15UniversityCertificateOrDiplomaAboveBachelorLevel"
+   }
+  },
+  "edu15UniversityCertificateOrDiplomaBelowBachelorLevel": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: University certificate or diploma below bachelor level.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu15UniversityCertificateOrDiplomaBelowBachelorLevel"
+   }
+  },
+  "edu25to64ApprenticeshipOrTradesCertificateOrDiploma": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: Apprenticeship or trades certificate or diploma.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu25to64ApprenticeshipOrTradesCertificateOrDiploma"
+   }
+  },
+  "edu25to64BachelorSDegree": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: Bachelor's degree.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu25to64BachelorSDegree"
+   }
+  },
+  "edu25to64BachelorSDegreeOrHigher": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: Bachelor’s degree or higher.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu25to64BachelorSDegreeOrHigher"
+   }
+  },
+  "edu25to64CollegeCEGEPOrOtherNonUniversityCertificateOrDiploma": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: College, CEGEP or other non-university certificate or diploma.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu25to64CollegeCEGEPOrOtherNonUniversityCertificateOrDiploma"
+   }
+  },
+  "edu25to64DegreeInMedicineDentistryVeterinaryMedicineOrOptometry": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: Degree in medicine, dentistry, veterinary medicine or optometry.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu25to64DegreeInMedicineDentistryVeterinaryMedicineOrOptometry"
+   }
+  },
+  "edu25to64EarnedDoctorate": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: Earned doctorate.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu25to64EarnedDoctorate"
+   }
+  },
+  "edu25to64HighSecondarySchoolDiplomaOrEquivalencyCertificate": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: High (secondary) school diploma or equivalency certificate.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu25to64HighSecondarySchoolDiplomaOrEquivalencyCertificate"
+   }
+  },
+  "edu25to64MasterSDegree": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: Master's degree.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu25to64MasterSDegree"
+   }
+  },
+  "edu25to64NoCertificateDiplomaOrDegree": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: No certificate, diploma or degree.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu25to64NoCertificateDiplomaOrDegree"
+   }
+  },
+  "edu25to64PostsecondaryCertificateDiplomaOrDegree": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: Postsecondary certificate, diploma or degree.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu25to64PostsecondaryCertificateDiplomaOrDegree"
+   }
+  },
+  "edu25to64PostsecondaryCertificateOrDiplomaBelowBachelorLevel": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: Postsecondary certificate or diploma below bachelor level.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu25to64PostsecondaryCertificateOrDiplomaBelowBachelorLevel"
+   }
+  },
+  "edu25to64Total": {
+   "info": "Total",
+   "definition": "Total - Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu25to64Total"
+   }
+  },
+  "edu25to64UniversityCertificateOrDiplomaAboveBachelorLevel": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: University certificate or diploma above bachelor level.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu25to64UniversityCertificateOrDiplomaAboveBachelorLevel"
+   }
+  },
+  "edu25to64UniversityCertificateOrDiplomaBelowBachelorLevel": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: University certificate or diploma below bachelor level.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "edu25to64UniversityCertificateOrDiplomaBelowBachelorLevel"
+   }
+  },
+  "educationOtherTertiaryPopulation": {
+   "info": "Population 15+ with a postsecondary certificate/diploma",
+   "definition": "Population 15+ with a postsecondary certificate/diploma below bachelor level. (2021 Census, City of Toronto neighbourhood profile.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "educationOtherTertiaryPopulation"
+   }
+  },
+  "educationPrimaryOrLessPopulation": {
+   "info": "Population 15+ without a certificate, diploma or degree",
+   "definition": "Population 15+ without a certificate, diploma or degree. (2021 Census, City of Toronto neighbourhood profile.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "educationPrimaryOrLessPopulation"
+   }
+  },
+  "educationSecondaryPopulation": {
+   "info": "Population 15+ whose highest credential is secondary school",
+   "definition": "Population 15+ whose highest credential is secondary school. (2021 Census, City of Toronto neighbourhood profile.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "educationSecondaryPopulation"
+   }
+  },
+  "educationUniversityPopulation": {
+   "info": "Population 15+ with a bachelor's degree or higher",
+   "definition": "Population 15+ with a bachelor's degree or higher. (2021 Census, City of Toronto neighbourhood profile.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "educationUniversityPopulation"
+   }
+  }
+ }
+}

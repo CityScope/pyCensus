@@ -8,9 +8,12 @@ concept is shared across countries it is also given the global name (`povertyPop
 the US ACS, Spain's INE or Chile's census.
 
 ```python
-from pycensus.census.countries.usa import acs5
+from pycensus.demography.population.regions.usa import acs5
+from pycensus.economy.income.regions.usa import acs5 as income
+from pycensus.topic_view import load_topics
 
 tracts = acs5.load(aoi=my_area, level="tract")
+both = load_topics([acs5, income], my_area, level="tract")      # two topics, one request
 tracts.acs5["population"]                  # the column; .density and .relative give per-area and per-total values
 ```
 
@@ -18,11 +21,12 @@ tracts.acs5["population"]                  # the column; .density and .relative 
 
 | Part | What |
 |---|---|
-| `pycensus.census.countries.<country>` | one package per country, one sub-package per source (census, income, housing, commuting, elections...) |
-| `pycensus.census.countries.eu` | EU-wide Eurostat / GISCO data (Census 2021 1 km grid, municipalities, NUTS indicators) |
-| `pycensus.census.worldwide` | WorldPop population grids and GlobalBuildingAtlas buildings, for anywhere |
-| `pycensus.cadaster` | buildings (floor area, floors, use, dwellings) from cadastres in one schema |
-| `pycensus.resolution` | how fine a dataset is: `low`, `normal` or `high` |
+| `pycensus.<domain>.<topic>` | the downloaders, one folder per topic, then `worldwide` / `regions`, country, source (demography, society, economy, transport, land, geometry) |
+| `pycensus.clients.<source>` | shared code of a source: API access, constants, boundaries, helpers (not the way to use the downloaders) |
+| `pycensus.clients.eurostat` | shared code of the EU-wide Eurostat / GISCO sources |
+| `pycensus.demography.population.worldwide` | WorldPop population grids and GlobalBuildingAtlas population model, for anywhere |
+| `pycensus.land.cadaster` | buildings (floor area, floors, use, dwellings) from cadastres in one schema |
+| `pycensus.land.urbanization` | degree of urbanisation of every 1 km cell of the world (GHSL), and the high / medium / low / very low resolution label of any native polygon |
 | `pycensus/census/global_schema.json` | the global columns |
 
 ## Resolution classes

@@ -1,0 +1,60 @@
+{
+ "country": "spain",
+ "source": "censo2021",
+ "full_name": "INE Censo de Poblacion y Viviendas 2021 (Sistema de Difusion de los Censos - SDC21)",
+ "years": [
+  2021
+ ],
+ "levels": [
+  "section",
+  "municipality",
+  "province",
+  "autonomous_community",
+  "nation"
+ ],
+ "client": "pycensus.clients.ine.censo2021",
+ "function": "load",
+ "source_features": [
+  "households",
+  "educationPrimaryOrLessPopulation",
+  "educationSecondaryPopulation",
+  "educationUniversityPopulation",
+  "laborForce",
+  "foreignBornPopulation"
+ ],
+ "features": [
+  {
+   "category": "migration",
+   "feature_name": "foreignBornPopulation",
+   "original_name": "table per.ppal; metric SPERSONAS; ID_LUGAR_NAC_EXT_N1 = Extranjero",
+   "country": "spain",
+   "source": "censo2021",
+   "table": "per.ppal",
+   "metric": "SPERSONAS",
+   "variable": "ID_LUGAR_NAC_EXT_N1",
+   "category_value": "Extranjero",
+   "info": "Residents born abroad",
+   "definition": "Residents born abroad (SDC21 per.ppal table, ID_LUGAR_NAC_EXT_N1 category 'Extranjero'). Live-verified nationwide total 7,254,795 abroad + 40,146,003 in Spain = 47,400,798, consistent with the other per.ppal breakdowns.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "nativity",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "province",
+    "autonomous_community",
+    "nation"
+   ],
+   "partitions": [
+    "birthplace_foreign_born"
+   ]
+  }
+ ]
+}

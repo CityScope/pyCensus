@@ -1,0 +1,644 @@
+{
+ "level": "group",
+ "columns": {
+  "bicycleHouseholds": {
+   "info": "Dwellings with a bicycle",
+   "definition": "Dwellings with a bicycle. Global schema bicycleHouseholds.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "bicycleHouseholds"
+   }
+  },
+  "bikeCommuters": {
+   "info": "Employed labour force whose main mode of commuting is",
+   "definition": "Employed labour force whose main mode of commuting is bicycle, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: all 4 spot-checked Toronto DAs report 0 -- consistent with real, low-count DA-level bicycle-commute cells rather than a data-loading bug (each DA's total employed labour force is only in the tens to low hundreds).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "bikeCommuters"
+   }
+  },
+  "bike_trip_share": {
+   "info": "Cycling share",
+   "definition": "Cycling share.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "regions": "bike_trip_share"
+   }
+  },
+  "brtCommuters": {
+   "info": "Commuters by the Mi Macro bus rapid transit",
+   "definition": "Commuters by the Mi Macro bus rapid transit (Macrobus, Mi Macro Periferico).",
+   "type": "count",
+   "unit": "persons",
+   "children": {
+    "regions": "brtCommuters"
+   }
+  },
+  "busCommuters": {
+   "info": "Commuters by bus, SITREN feeder line, suburban service or",
+   "definition": "Commuters by bus, SITREN feeder line, suburban service or shared taxi.",
+   "type": "count",
+   "unit": "persons",
+   "children": {
+    "regions": "busCommuters"
+   }
+  },
+  "bus_trip_share": {
+   "info": "City bus share on all trips",
+   "definition": "City bus share on all trips.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "regions": "bus_trip_share"
+   }
+  },
+  "car_driver_trip_share": {
+   "info": "Car driver share",
+   "definition": "Car driver share.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "regions": "car_driver_trip_share"
+   }
+  },
+  "car_passenger_trip_share": {
+   "info": "Car passenger share",
+   "definition": "Car passenger share.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "regions": "car_passenger_trip_share"
+   }
+  },
+  "car_trip_share": {
+   "info": "Car share of residents' trips",
+   "definition": "Car share of residents' trips.",
+   "type": "percentage",
+   "unit": "%",
+   "children": {
+    "regions": "car_trip_share"
+   }
+  },
+  "carpoolCommuters": {
+   "info": "Workers who carpool to work",
+   "definition": "Workers who carpool to work.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "carpoolCommuters"
+   }
+  },
+  "commute60PlusMinutes": {
+   "info": "Commuters with a travel time of 60 minutes or more",
+   "definition": "Commuters with a travel time of 60 minutes or more.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "commute60PlusMinutes"
+   }
+  },
+  "commuteDestCommuteToADifferentCensusSubdivisionCSDAndCensusDivisionCDWithinProvi": {
+   "info": "Commuting destination for the employed labour force aged 15",
+   "definition": "Commuting destination for the employed labour force aged 15 years and over with a usual place of work: Commute to a different census subdivision (CSD) and census division (CD) within province or territory of residence.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "commuteDestCommuteToADifferentCensusSubdivisionCSDAndCensusDivisionCDWithinProvi"
+   }
+  },
+  "commuteDestCommuteToADifferentCensusSubdivisionCSDWithinCensusDivisionCDOfReside": {
+   "info": "Commuting destination for the employed labour force aged 15",
+   "definition": "Commuting destination for the employed labour force aged 15 years and over with a usual place of work: Commute to a different census subdivision (CSD) within census division (CD) of residence.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "commuteDestCommuteToADifferentCensusSubdivisionCSDWithinCensusDivisionCDOfReside"
+   }
+  },
+  "commuteDestCommuteToADifferentProvinceOrTerritory": {
+   "info": "Commuting destination for the employed labour force aged 15",
+   "definition": "Commuting destination for the employed labour force aged 15 years and over with a usual place of work: Commute to a different province or territory.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "commuteDestCommuteToADifferentProvinceOrTerritory"
+   }
+  },
+  "commuteDestCommuteWithinCensusSubdivisionCSDOfResidence": {
+   "info": "Commuting destination for the employed labour force aged 15",
+   "definition": "Commuting destination for the employed labour force aged 15 years and over with a usual place of work: Commute within census subdivision (CSD) of residence.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "commuteDestCommuteWithinCensusSubdivisionCSDOfResidence"
+   }
+  },
+  "commuteDestTotal": {
+   "info": "Total",
+   "definition": "Total - Commuting destination for the employed labour force aged 15 years and over with a usual place of work: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "commuteDestTotal"
+   }
+  },
+  "commuteModeBicycle": {
+   "info": "Main mode of commuting for the employed labour force aged",
+   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Bicycle.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "commuteModeBicycle"
+   }
+  },
+  "commuteModeOtherMethod": {
+   "info": "Main mode of commuting for the employed labour force aged",
+   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Other method.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "commuteModeOtherMethod"
+   }
+  },
+  "commuteModePublicTransit": {
+   "info": "Main mode of commuting for the employed labour force aged",
+   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Public transit.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "commuteModePublicTransit"
+   }
+  },
+  "commuteModeTotal": {
+   "info": "Total",
+   "definition": "Total - Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "commuteModeTotal"
+   }
+  },
+  "commuteModeWalked": {
+   "info": "Main mode of commuting for the employed labour force aged",
+   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Walked.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "commuteModeWalked"
+   }
+  },
+  "commuteTime15To29Minutes": {
+   "info": "Commuting duration for the employed labour force aged 15",
+   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: 15 to 29 minutes.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "commuteTime15To29Minutes"
+   }
+  },
+  "commuteTime30To44Minutes": {
+   "info": "Commuting duration for the employed labour force aged 15",
+   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: 30 to 44 minutes.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "commuteTime30To44Minutes"
+   }
+  },
+  "commuteTime45To59Minutes": {
+   "info": "Commuting duration for the employed labour force aged 15",
+   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: 45 to 59 minutes.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "commuteTime45To59Minutes"
+   }
+  },
+  "commuteTime60MinutesAndOver": {
+   "info": "Commuting duration for the employed labour force aged 15",
+   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: 60 minutes and over.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "commuteTime60MinutesAndOver"
+   }
+  },
+  "commuteTimeLessThan15Minutes": {
+   "info": "Commuting duration for the employed labour force aged 15",
+   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Less than 15 minutes.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "commuteTimeLessThan15Minutes"
+   }
+  },
+  "commuteTimeTotal": {
+   "info": "Total",
+   "definition": "Total - Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "commuteTimeTotal"
+   }
+  },
+  "commuteTotalPopulation": {
+   "info": "Denominator for the X Commuters fields",
+   "definition": "Denominator for the X Commuters fields: employed labour force aged 15+ with a usual place of work or no fixed workplace address, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "commuteTotalPopulation"
+   }
+  },
+  "commuteUnder15Minutes": {
+   "info": "Commuters with a travel time under 15 minutes",
+   "definition": "Commuters with a travel time under 15 minutes.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "commuteUnder15Minutes"
+   }
+  },
+  "commutersNotWorkingFromHome": {
+   "info": "Workers 16+ who do not work from home",
+   "definition": "Workers 16+ who do not work from home (the total of the ACS travel-time-to-work table B08303; the table has no mean).",
+   "type": "count",
+   "unit": "persons",
+   "children": {
+    "regions": "commutersNotWorkingFromHome"
+   }
+  },
+  "commuters_bike": {
+   "info": "Workers commuting mainly by bicycle",
+   "definition": "Workers commuting mainly by bicycle.",
+   "type": "count",
+   "unit": "people",
+   "children": {
+    "regions": "commuters_bike"
+   }
+  },
+  "commuters_car": {
+   "info": "Workers commuting mainly by car",
+   "definition": "Workers commuting mainly by car.",
+   "type": "count",
+   "unit": "people",
+   "children": {
+    "regions": "commuters_car"
+   }
+  },
+  "commuters_public_transport": {
+   "info": "Workers commuting mainly by public transport",
+   "definition": "Workers commuting mainly by public transport.",
+   "type": "count",
+   "unit": "people",
+   "children": {
+    "regions": "commuters_public_transport"
+   }
+  },
+  "commuters_total": {
+   "info": "Workers with a reported main means of transport to work",
+   "definition": "Workers with a reported main means of transport to work.",
+   "type": "count",
+   "unit": "people",
+   "children": {
+    "regions": "commuters_total"
+   }
+  },
+  "commuters_walk": {
+   "info": "Workers commuting mainly on foot",
+   "definition": "Workers commuting mainly on foot.",
+   "type": "count",
+   "unit": "people",
+   "children": {
+    "regions": "commuters_walk"
+   }
+  },
+  "driveAloneCommuters": {
+   "info": "Workers who drive alone to work",
+   "definition": "Workers who drive alone to work.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "driveAloneCommuters"
+   }
+  },
+  "employerShuttleCommuters": {
+   "info": "Workers going to work in transport organised by the employer",
+   "definition": "Workers going to work in transport organised by the employer.",
+   "type": "count",
+   "unit": "persons",
+   "children": {
+    "regions": "employerShuttleCommuters"
+   }
+  },
+  "green_commute_share": {
+   "info": "Public transport + non-motorised share on commuting /",
+   "definition": "Public transport + non-motorised share on commuting / school trips.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "regions": "green_commute_share"
+   }
+  },
+  "motorcycleCommuters": {
+   "info": "Employed residents commuting mainly by motorcycle",
+   "definition": "Employed residents commuting mainly by motorcycle. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "motorcycleCommuters"
+   }
+  },
+  "motorcycleHouseholds": {
+   "info": "Dwellings with a motorcycle or scooter",
+   "definition": "Dwellings with a motorcycle or scooter. Global schema motorcycleHouseholds.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "motorcycleHouseholds"
+   }
+  },
+  "motorcycleTrips": {
+   "info": "Trips by motorcycle",
+   "definition": "Trips by motorcycle.",
+   "type": "count",
+   "unit": "trips",
+   "children": {
+    "regions": "motorcycleTrips"
+   }
+  },
+  "motorcycle_trip_share": {
+   "info": "Private motorcycle share on all trips",
+   "definition": "Private motorcycle share on all trips.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "regions": "motorcycle_trip_share"
+   }
+  },
+  "motorizedCommuters": {
+   "info": "Workers commuting by car or motorcycle",
+   "definition": "Workers commuting by car or motorcycle (all private motorized modes). (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "motorizedCommuters"
+   }
+  },
+  "mrt_trip_share": {
+   "info": "MRT share on all trips",
+   "definition": "MRT share on all trips.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "regions": "mrt_trip_share"
+   }
+  },
+  "multimodalTrips": {
+   "info": "Trips combining modes",
+   "definition": "Trips combining modes.",
+   "type": "count",
+   "unit": "trips",
+   "children": {
+    "regions": "multimodalTrips"
+   }
+  },
+  "nonmotorised_commute_share": {
+   "info": "Walking and cycling share on commuting / school trips",
+   "definition": "Walking and cycling share on commuting / school trips.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "regions": "nonmotorised_commute_share"
+   }
+  },
+  "otherModeCommuters": {
+   "info": "Workers going to work by special taxi, truck or another",
+   "definition": "Workers going to work by special taxi, truck or another means.",
+   "type": "count",
+   "unit": "persons",
+   "children": {
+    "regions": "otherModeCommuters"
+   }
+  },
+  "otherTrips": {
+   "info": "Other modes",
+   "definition": "Other modes.",
+   "type": "count",
+   "unit": "trips",
+   "children": {
+    "regions": "otherTrips"
+   }
+  },
+  "pendlerJobsAtWorkplace": {
+   "info": "Total number of employees subject to social-insurance",
+   "definition": "Total number of employees subject to social-insurance contributions (sozialversicherungspflichtig Beschaeftigte) whose workplace (Arbeitsort) is in this Gemeinde, Stichtag 30.06, from BA's 'Gemeindedaten aus der Beschaeftigungsstatistik' report -- a real, independent BA product from ../ba's AMK 'jobsTotal', though verified to match it numerically for the same Stichtag (see schema note).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "pendlerJobsAtWorkplace"
+   }
+  },
+  "placeOfWorkWorkedAtHome": {
+   "info": "Place of work status for the employed labour force aged 15",
+   "definition": "Place of work status for the employed labour force aged 15 years and over: Worked at home.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "placeOfWorkWorkedAtHome"
+   }
+  },
+  "private_motorised_commute_share": {
+   "info": "Private motorcycle and car share on commuting / school trips",
+   "definition": "Private motorcycle and car share on commuting / school trips.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "regions": "private_motorised_commute_share"
+   }
+  },
+  "publicTransportCommuters": {
+   "info": "Employed labour force whose main mode of commuting is",
+   "definition": "Employed labour force whose main mode of commuting is public transit, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = 40, DA 35203712 = 0, DA 35204196 = 30, DA 35201868 = 65.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "publicTransportCommuters"
+   }
+  },
+  "railCommuters": {
+   "info": "Commuters by the light rail",
+   "definition": "Commuters by the light rail (Tren Ligero lines 1-4).",
+   "type": "count",
+   "unit": "persons",
+   "children": {
+    "regions": "railCommuters"
+   }
+  },
+  "residentWorkers": {
+   "info": "Total number of sozialversicherungspflichtig Beschaeftigte",
+   "definition": "Total number of sozialversicherungspflichtig Beschaeftigte who live (Wohnort) in this Gemeinde, regardless of workplace, Stichtag 30.06 -- Germany's real LODES-RAC equivalent at Gemeinde level.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "residentWorkers"
+   }
+  },
+  "sameGemeindeWorkers": {
+   "info": "Sozialversicherungspflichtig Beschaeftigte whose residence",
+   "definition": "Sozialversicherungspflichtig Beschaeftigte whose residence (Wohnort) and workplace (Arbeitsort) are both in this same Gemeinde, Stichtag 30.06.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "sameGemeindeWorkers"
+   }
+  },
+  "sampleCommuters": {
+   "info": "Surveyed persons with at least one work trip",
+   "definition": "Surveyed persons with at least one work trip (not expanded): the sample behind the shares.",
+   "type": "count",
+   "unit": "persons",
+   "children": {
+    "regions": "sampleCommuters"
+   }
+  },
+  "sample_commute_trips": {
+   "info": "Surveyed commuting / school trips behind the traffic-zone",
+   "definition": "Surveyed commuting / school trips behind the traffic-zone shares (2010).",
+   "type": "count",
+   "unit": "trips",
+   "children": {
+    "regions": "sample_commute_trips"
+   }
+  },
+  "sample_out_yesterday": {
+   "info": "Surveyed residents who went out the day before",
+   "definition": "Surveyed residents who went out the day before.",
+   "type": "count",
+   "unit": "persons",
+   "children": {
+    "regions": "sample_out_yesterday"
+   }
+  },
+  "taxi_trip_share": {
+   "info": "Taxi share on all trips",
+   "definition": "Taxi share on all trips.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "regions": "taxi_trip_share"
+   }
+  },
+  "transit_commute_share": {
+   "info": "Public transport share of vehicle uses on commuting /",
+   "definition": "Public transport share of vehicle uses on commuting / school trips.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "regions": "transit_commute_share"
+   }
+  },
+  "transit_trip_share": {
+   "info": "Public transport share of residents' trips",
+   "definition": "Public transport share of residents' trips.",
+   "type": "percentage",
+   "unit": "%",
+   "children": {
+    "regions": "transit_trip_share"
+   }
+  },
+  "trips_bike": {
+   "info": "Weekday trips by bicycle",
+   "definition": "Weekday trips by bicycle.",
+   "type": "count",
+   "unit": "trips",
+   "children": {
+    "regions": "trips_bike"
+   }
+  },
+  "trips_car": {
+   "info": "Weekday trips by car",
+   "definition": "Weekday trips by car.",
+   "type": "count",
+   "unit": "trips",
+   "children": {
+    "regions": "trips_car"
+   }
+  },
+  "trips_public_transport": {
+   "info": "Weekday trips by public transport",
+   "definition": "Weekday trips by public transport.",
+   "type": "count",
+   "unit": "trips",
+   "children": {
+    "regions": "trips_public_transport"
+   }
+  },
+  "trips_total": {
+   "info": "Weekday trips starting in the zone",
+   "definition": "Weekday trips starting in the zone.",
+   "type": "count",
+   "unit": "trips",
+   "children": {
+    "regions": "trips_total"
+   }
+  },
+  "trips_walk": {
+   "info": "Weekday trips on foot",
+   "definition": "Weekday trips on foot.",
+   "type": "count",
+   "unit": "trips",
+   "children": {
+    "regions": "trips_walk"
+   }
+  },
+  "walkCommuters": {
+   "info": "Employed labour force whose main mode of commuting is",
+   "definition": "Employed labour force whose main mode of commuting is walking, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = 10, DA 35203712 = 0, DA 35204196 = 10, DA 35201868 = 10.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "walkCommuters"
+   }
+  },
+  "walk_trip_share": {
+   "info": "Walking share of residents' trips",
+   "definition": "Walking share of residents' trips.",
+   "type": "percentage",
+   "unit": "%",
+   "children": {
+    "regions": "walk_trip_share"
+   }
+  },
+  "workFromHome": {
+   "info": "Workers who work from home",
+   "definition": "Workers who work from home.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "workFromHome"
+   }
+  },
+  "workplace_in_commuters": {
+   "info": "Employees who work in the municipality and live elsewhere",
+   "definition": "Employees who work in the municipality and live elsewhere.",
+   "type": "count",
+   "unit": "people",
+   "children": {
+    "regions": "workplace_in_commuters"
+   }
+  },
+  "workplace_out_commuters": {
+   "info": "Employees who live in the municipality and work elsewhere",
+   "definition": "Employees who live in the municipality and work elsewhere.",
+   "type": "count",
+   "unit": "people",
+   "children": {
+    "regions": "workplace_out_commuters"
+   }
+  }
+ }
+}

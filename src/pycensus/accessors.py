@@ -88,9 +88,11 @@ class ColumnView:
         return self.data.div(denom, axis=0)
 
     def __getattr__(self, name: str):
+        """Delegate attribute access to the wrapped data."""
         return getattr(self.data, name)
 
     def __repr__(self) -> str:
+        """Show the wrapped data."""
         return repr(self.data)
 
 

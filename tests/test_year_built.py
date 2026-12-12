@@ -5,7 +5,7 @@ import numpy as np
 import pandas as pd
 
 from pycensus.canonical import GLOBAL_SCHEMA_PATH
-from pycensus.global_equivalents import add_global_equivalents
+from pycensus.global_names import add_global_names
 from pycensus.year_built import SHARE_NAMES, band_fractions, config, shares_from_bands
 
 
@@ -20,7 +20,7 @@ def test_band_splitting():
 def test_acs_shares_sum_to_one_and_ignore_missing():
     df = pd.DataFrame({"acs5_dwellingsBuilt1939OrEarlier": [10.0, np.nan], "acs5_dwellingsBuilt1940To1949": [10.0, np.nan],
                        "acs5_dwellingsBuilt1970To1979": [60.0, np.nan], "acs5_dwellingsBuilt2000To2009": [20.0, np.nan]})
-    sh = add_global_equivalents(df)[list(SHARE_NAMES)]
+    sh = add_global_names(df)[list(SHARE_NAMES)]
     assert np.allclose(sh.iloc[0], [0.15, 0.05, 0.6, 0.2]) and sh.iloc[1].isna().all()
 
 

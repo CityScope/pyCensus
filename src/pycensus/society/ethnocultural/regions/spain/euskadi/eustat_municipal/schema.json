@@ -1,0 +1,385 @@
+{
+ "country": "euskadi",
+ "source": "eustat_municipal",
+ "full_name": "Eustat municipal statistics (BDE PXWeb)",
+ "years": [
+  2021,
+  2024,
+  2025
+ ],
+ "levels": [
+  "municipality"
+ ],
+ "client": "pycensus.clients.eustat.eustat.municipal_indicators",
+ "function": "load_municipal_indicators",
+ "source_features": [
+  "malePopulation",
+  "femalePopulation",
+  "population0to19",
+  "population20to64",
+  "over65Population",
+  "foreignBornPopulation",
+  "bornInEuskadiPopulation",
+  "bornElsewhereInSpainPopulation",
+  "nationalitySpainPopulation",
+  "nationalityEasternEuropePopulation",
+  "nationalityOtherEuropePopulation",
+  "nationalityMaghrebPopulation",
+  "nationalityOtherAfricaPopulation",
+  "nationalitySouthAmericaPopulation",
+  "nationalityOtherAmericaPopulation",
+  "nationalityAsiaOceaniaPopulation",
+  "population10plus",
+  "educationPrimaryOrLessPopulation",
+  "educationSecondaryPopulation",
+  "educationOtherTertiaryPopulation",
+  "educationUniversityPopulation",
+  "population16plus",
+  "laborForce",
+  "employedResidents",
+  "unemployedResidents",
+  "inactivePopulation",
+  "households",
+  "households1Person",
+  "households2Persons",
+  "households3to5Persons",
+  "households6PlusPersons",
+  "householdSizeMean",
+  "dwellingsOwned",
+  "dwellingsRented",
+  "dwellingsOtherTenure",
+  "incomePersonalMean",
+  "incomePersonalWorkMean",
+  "incomePersonalDisposableMean",
+  "incomeFamilyMean",
+  "foreignEU27Population",
+  "foreignOtherPopulation"
+ ],
+ "features": [
+  {
+   "category": "migration",
+   "feature_name": "foreignBornPopulation",
+   "original_name": "PX_010154_cepv1_ep16c.px",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "PX_010154_cepv1_ep16c.px"
+   ],
+   "info": "Eustat municipal statistic 'foreignBornPopulation'",
+   "definition": "Eustat municipal statistic 'foreignBornPopulation' (BDE table PX_010154_cepv1_ep16c.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "nativity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "municipality"
+   ]
+  },
+  {
+   "category": "migration",
+   "feature_name": "bornInEuskadiPopulation",
+   "original_name": "PX_010154_cepv1_ep16c.px",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "PX_010154_cepv1_ep16c.px"
+   ],
+   "info": "Eustat municipal statistic 'bornInEuskadiPopulation'",
+   "definition": "Eustat municipal statistic 'bornInEuskadiPopulation' (BDE table PX_010154_cepv1_ep16c.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "nativity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "municipality"
+   ]
+  },
+  {
+   "category": "migration",
+   "feature_name": "bornElsewhereInSpainPopulation",
+   "original_name": "PX_010154_cepv1_ep16c.px",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "PX_010154_cepv1_ep16c.px"
+   ],
+   "info": "Eustat municipal statistic 'bornElsewhereInSpainPopulation'",
+   "definition": "Eustat municipal statistic 'bornElsewhereInSpainPopulation' (BDE table PX_010154_cepv1_ep16c.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "nativity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "municipality"
+   ]
+  },
+  {
+   "category": "migration",
+   "feature_name": "nationalitySpainPopulation",
+   "original_name": "PX_010154_cepv1_ep18.px",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "PX_010154_cepv1_ep18.px"
+   ],
+   "info": "Eustat municipal statistic 'nationalitySpainPopulation'",
+   "definition": "Eustat municipal statistic 'nationalitySpainPopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "nativity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "municipality"
+   ]
+  },
+  {
+   "category": "migration",
+   "feature_name": "nationalityEasternEuropePopulation",
+   "original_name": "PX_010154_cepv1_ep18.px",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "PX_010154_cepv1_ep18.px"
+   ],
+   "info": "Eustat municipal statistic",
+   "definition": "Eustat municipal statistic 'nationalityEasternEuropePopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "nativity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "municipality"
+   ]
+  },
+  {
+   "category": "migration",
+   "feature_name": "nationalityOtherEuropePopulation",
+   "original_name": "PX_010154_cepv1_ep18.px",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "PX_010154_cepv1_ep18.px"
+   ],
+   "info": "Eustat municipal statistic",
+   "definition": "Eustat municipal statistic 'nationalityOtherEuropePopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "nativity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "municipality"
+   ]
+  },
+  {
+   "category": "migration",
+   "feature_name": "nationalityMaghrebPopulation",
+   "original_name": "PX_010154_cepv1_ep18.px",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "PX_010154_cepv1_ep18.px"
+   ],
+   "info": "Eustat municipal statistic 'nationalityMaghrebPopulation'",
+   "definition": "Eustat municipal statistic 'nationalityMaghrebPopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "nativity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "municipality"
+   ]
+  },
+  {
+   "category": "migration",
+   "feature_name": "nationalityOtherAfricaPopulation",
+   "original_name": "PX_010154_cepv1_ep18.px",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "PX_010154_cepv1_ep18.px"
+   ],
+   "info": "Eustat municipal statistic",
+   "definition": "Eustat municipal statistic 'nationalityOtherAfricaPopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "nativity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "municipality"
+   ]
+  },
+  {
+   "category": "migration",
+   "feature_name": "nationalitySouthAmericaPopulation",
+   "original_name": "PX_010154_cepv1_ep18.px",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "PX_010154_cepv1_ep18.px"
+   ],
+   "info": "Eustat municipal statistic",
+   "definition": "Eustat municipal statistic 'nationalitySouthAmericaPopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "nativity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "municipality"
+   ]
+  },
+  {
+   "category": "migration",
+   "feature_name": "nationalityOtherAmericaPopulation",
+   "original_name": "PX_010154_cepv1_ep18.px",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "PX_010154_cepv1_ep18.px"
+   ],
+   "info": "Eustat municipal statistic",
+   "definition": "Eustat municipal statistic 'nationalityOtherAmericaPopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "nativity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "municipality"
+   ]
+  },
+  {
+   "category": "migration",
+   "feature_name": "nationalityAsiaOceaniaPopulation",
+   "original_name": "PX_010154_cepv1_ep18.px",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "PX_010154_cepv1_ep18.px"
+   ],
+   "info": "Eustat municipal statistic",
+   "definition": "Eustat municipal statistic 'nationalityAsiaOceaniaPopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "nativity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "municipality"
+   ]
+  },
+  {
+   "category": "migration",
+   "feature_name": "foreignEU27Population",
+   "original_name": "foreignEU27Population",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "foreignEU27Population"
+   ],
+   "info": "Residents with the nationality of another EU27 country",
+   "definition": "Residents with the nationality of another EU27 country. (Eustat, by census section, 2025-01-01.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "nativity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "municipality"
+   ]
+  },
+  {
+   "category": "migration",
+   "feature_name": "foreignOtherPopulation",
+   "original_name": "foreignOtherPopulation",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "foreignOtherPopulation"
+   ],
+   "info": "Residents with a non-EU27 foreign nationality",
+   "definition": "Residents with a non-EU27 foreign nationality. (Eustat, by census section, 2025-01-01.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "nativity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "municipality"
+   ]
+  }
+ ]
+}

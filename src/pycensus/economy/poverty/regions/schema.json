@@ -1,0 +1,114 @@
+{
+ "level": "group",
+ "columns": {
+  "activeBusinessCount": {
+   "info": "Count of active businesses per parish, from the Departament",
+   "definition": "Count of active businesses (Es_Activa=1) per parish, from the Departament d'Estadistica's real business register (sig.govern.ad ArcGIS FeatureServer, item 'REE_Ubicacio', layer 'Ubicacio empreses'). Live current-state snapshot, not tied to a historical vintage year -- the loader returns the same current value for any requested year. Verified 2026-08-23: nationwide sum is 8,142 active businesses across the 7 real parishes (Andorra la Vella 3667, Escaldes-Engordany 1399, Encamp 998, La Massana 976, Sant Julia de Loria 438, Canillo 335, Ordino 329) -- the capital parish having far the most active businesses is a real, independently plausible sanity check. Integer PARROQUIA field (1-7) cross-verified live to match the ISO 3166-2:AD parish code suffix embedded in the same row's building-address code (vc_pkBloc_id_c).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "andorra": "activeBusinessCount"
+   }
+  },
+  "atRiskOfPovertyRate": {
+   "info": "Share of persons with an equivalised disposable income",
+   "definition": "Share of persons with an equivalised disposable income below 60 % of the national median (Eurostat ilc_li41, EU-SILC, NUTS 2; stored as a 0-1 share).",
+   "type": "mean",
+   "unit": "share (0-1, shown as %)",
+   "children": {
+    "europe": "atRiskOfPovertyRate"
+   }
+  },
+  "deprivation_index": {
+   "info": "Ordinal deprivation class of the small area",
+   "definition": "Ordinal deprivation class of the small area (higher = more deprived in Mexico; see the source for its scale).",
+   "type": "index",
+   "unit": "class",
+   "children": {
+    "mexico": "deprivation_index"
+   }
+  },
+  "income_poverty_rate": {
+   "info": "Share of the population below the official income poverty",
+   "definition": "Share of the population below the official income poverty line.",
+   "type": "percentage",
+   "unit": "%",
+   "children": {
+    "chile": "income_poverty_rate"
+   }
+  },
+  "licoAtTotal": {
+   "info": "Total",
+   "definition": "Total - LICO low-income status in 2020 for the population in private households to whom the low-income concept is applicable: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "licoAtTotal"
+   }
+  },
+  "limAtTotal": {
+   "info": "Total",
+   "definition": "Total - LIM low-income status in 2020 for the population in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "limAtTotal"
+   }
+  },
+  "multidimensional_poverty_rate": {
+   "info": "Share of the population in multidimensional poverty",
+   "definition": "Share of the population in multidimensional poverty.",
+   "type": "percentage",
+   "unit": "%",
+   "children": {
+    "chile": "multidimensional_poverty_rate"
+   }
+  },
+  "povertyBelow100": {
+   "info": "Number of people with income below 100% of the poverty",
+   "definition": "Number of people with income below 100% of the poverty threshold.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "povertyBelow100"
+   }
+  },
+  "povertyPopulation": {
+   "info": "People in low income",
+   "definition": "People in low income (LIM-AT). (2021 Census, City of Toronto neighbourhood profile.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "povertyPopulation",
+    "usa": "povertyPopulation"
+   }
+  },
+  "snapHouseholds": {
+   "info": "Households that received Food Stamps/SNAP in the past 12",
+   "definition": "Households that received Food Stamps/SNAP in the past 12 months.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "snapHouseholds"
+   }
+  },
+  "socialDynamicsIndex": {
+   "info": "Social dynamics class -1, 0, +1",
+   "definition": "Social dynamics class -1 (negative), 0 (stable), +1 (positive).",
+   "type": "index",
+   "unit": "",
+   "children": {
+    "germany": "socialDynamicsIndex"
+   }
+  },
+  "social_status_index": {
+   "info": "Ordinal social status class of the small area",
+   "definition": "Ordinal social status class of the small area (higher = better status).",
+   "type": "index",
+   "unit": "class",
+   "children": {
+    "germany": "social_status_index"
+   }
+  }
+ }
+}

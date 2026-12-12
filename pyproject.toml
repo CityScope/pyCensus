@@ -1,6 +1,6 @@
 [project]
 name = "pycensus"
-version = "1.0.0"
+version = "1.1.0"
 description = "Common-schema loaders for national census sources, ready to drop into a geohierarchy.GeoHierarchy."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -55,6 +55,10 @@ gpu = ["cupy-cuda12x>=13.0"]
 #   python -m venv .venv-rapids && .venv-rapids/bin/pip install cudf-cu12 cugraph-cu12 --extra-index-url=https://pypi.nvidia.com
 # and point TRANSITLOS_RAPIDS_PYTHON at that environment's python; the pipeline calls it in a subprocess only when it exists.
 rapids = ["cudf-cu12", "cugraph-cu12"]
+# Statistics (pycensus.stats): which census variables go with an outcome, with correlated variables taken into account. Not needed to load census data.
+stats = ["scipy>=1.11", "scikit-learn>=1.4", "pyproj>=3.6"]
+# Gradient-boosting attribution (pycensus.stats.attribution): SHAP per block and double machine learning.
+stats-boosting = ["pycensus[stats]", "lightgbm>=4.0", "shap>=0.45"]
 
 [tool.hatch.metadata]
 allow-direct-references = true   # the sibling packages are git dependencies (github.com/CityScope)

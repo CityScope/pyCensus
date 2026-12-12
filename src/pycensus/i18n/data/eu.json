@@ -1,0 +1,27 @@
+{
+ "columns": {
+  "level_of_service": "Zerbitzu-maila",
+  "stop_score": "Geltokiaren puntuazioa",
+  "trips": "Bidaiak"
+ },
+ "modes": {
+  "walk": "Oinez",
+  "bicycle": "Bizikleta",
+  "car": "Autoa",
+  "bus": "Autobusa",
+  "metro": "Metroa",
+  "tram": "Tranbia",
+  "rail": "Trena",
+  "transit": "Garraio publikoa"
+ },
+ "bins": {},
+ "ui": {
+  "level_of_service": "Zerbitzu-maila",
+  "legend": "Legenda",
+  "layers": "Geruzak",
+  "search": "Bilatu",
+  "working_day": "Lanegun",
+  "saturday": "Larunbata",
+  "sunday": "Igandea"
+ }
+}

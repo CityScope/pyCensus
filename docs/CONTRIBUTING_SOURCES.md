@@ -31,7 +31,7 @@ written for an AI agent but valid for anyone, is [AGENT_GUIDE_NEW_CITY_OR_COUNTR
    GeoDataFrame with `GEOID`, geometry and the schema's columns (`<source>_<feature_name>`). Download once into the cache
    (`pycensus.cache`), never into the repository; files a browser has to download go in the agent guide's manual-download
    table.
-4. **Global columns**: map each local column to the global vocabulary (same name, `reference/global_equivalents.json`, or
+4. **Global columns**: map each local column to the global vocabulary (same name, a `children` entry of the global schema, or
    `derived_columns.py`); add a global column to `census/global_schema.json` only when the concept recurs across countries.
 5. **Keys**: a source that needs one reads it with `pycensus.api_keys.resolve_api_key("<name>", "<ENV_VAR>")` (the file
    `~/.config/ptlos/api_keys.json`); add the name to `api_keys.example.json` and to the agent guide's keys table.
@@ -49,6 +49,12 @@ checks it.
    `load(aoi, cache_dir=None)` returning one row per building through `standardize(df, source, country)`.
 2. Register it in `cadaster/__init__.py`: `SOURCES[<key>] = "countries.<country>.<source>"` and its place in
    `BY_COUNTRY[<ISO3>]` (most local first: a regional cadastre before the national one).
+
+## A transport / mobility source
+
+See [TRANSPORT_SOURCES.md](TRANSPORT_SOURCES.md): where it goes (`transport/mobility/regions/<country>/<subregion>/<source>`),
+downloading and cache rules, what the docstring must say, the shared vocabulary of modes, distance bins and speeds, the source prefix
+in column names and which source to show at which level.
 
 ## Before you open a pull request
 

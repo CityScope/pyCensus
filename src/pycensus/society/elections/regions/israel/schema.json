@@ -1,0 +1,55 @@
+{
+ "level": "group",
+ "columns": {
+  "national_left_block_share": {
+   "info": "Share of valid votes won by left / centre-left parties",
+   "definition": "Share of valid votes won by left / centre-left parties (blocs defined in each downloader's blocs.json) (national election)",
+   "type": "share",
+   "unit": "0-1",
+   "global_schema_name": "elec_national_left_share",
+   "children": {
+    "knesset": "elec_national_{year}_left_share"
+   }
+  },
+  "national_other_share": {
+   "info": "Share of valid votes won by all other parties",
+   "definition": "Share of valid votes won by all other parties (national election)",
+   "type": "share",
+   "unit": "0-1",
+   "global_schema_name": "elec_national_other_share",
+   "children": {
+    "knesset": "elec_national_{year}_other_share"
+   }
+  },
+  "national_right_block_share": {
+   "info": "Share of valid votes won by right / centre-right parties",
+   "definition": "Share of valid votes won by right / centre-right parties (national election)",
+   "type": "share",
+   "unit": "0-1",
+   "global_schema_name": "elec_national_right_share",
+   "children": {
+    "knesset": "elec_national_{year}_right_share"
+   }
+  },
+  "national_total_votes": {
+   "info": "Valid votes cast",
+   "definition": "Valid votes cast (national election)",
+   "type": "count",
+   "unit": "votes",
+   "global_schema_name": "elec_national_total_votes",
+   "children": {
+    "knesset": "elec_national_{year}_total_votes"
+   }
+  },
+  "national_turnout_rate": {
+   "info": "Ballots cast divided by registered electors",
+   "definition": "Ballots cast divided by registered electors (0-1) (national election)",
+   "type": "rate",
+   "unit": "0-1",
+   "global_schema_name": "elec_national_turnout_rate",
+   "children": {
+    "knesset": "elec_national_{year}_turnout_rate"
+   }
+  }
+ }
+}

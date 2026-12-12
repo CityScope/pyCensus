@@ -1,0 +1,77 @@
+{
+ "level": "group",
+ "columns": {
+  "dwellings": {
+   "info": "Number of dwellings",
+   "definition": "Number of dwellings (occupied or not). (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "ine_manzana": "dwellings"
+   }
+  },
+  "dwellingsApartment": {
+   "info": "DwellingsApartment",
+   "definition": "dwellingsApartment (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "ine_manzana": "dwellingsApartment"
+   }
+  },
+  "dwellingsHouse": {
+   "info": "DwellingsHouse",
+   "definition": "dwellingsHouse (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "ine_manzana": "dwellingsHouse"
+   }
+  },
+  "dwellingsMediagua": {
+   "info": "DwellingsMediagua",
+   "definition": "dwellingsMediagua (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "ine_manzana": "dwellingsMediagua"
+   }
+  },
+  "dwellingsMobile": {
+   "info": "DwellingsMobile",
+   "definition": "dwellingsMobile (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "ine_manzana": "dwellingsMobile"
+   }
+  },
+  "dwellingsOtherType": {
+   "info": "DwellingsOtherType",
+   "definition": "dwellingsOtherType (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "ine_manzana": "dwellingsOtherType"
+   }
+  },
+  "dwellingsTenement": {
+   "info": "DwellingsTenement",
+   "definition": "dwellingsTenement (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "ine_manzana": "dwellingsTenement"
+   }
+  },
+  "renterHouseholds": {
+   "info": "Households that rent their dwelling",
+   "definition": "Households that rent their dwelling. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "ine_manzana": "renterHouseholds"
+   }
+  }
+ }
+}

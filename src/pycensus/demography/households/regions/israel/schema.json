@@ -1,0 +1,59 @@
+{
+ "level": "group",
+ "columns": {
+  "householdSizeMean": {
+   "info": "Average persons per household",
+   "definition": "Average persons per household.",
+   "type": "rate",
+   "unit": "persons",
+   "children": {
+    "cbs": "householdSizeMean"
+   }
+  },
+  "households": {
+   "info": "Approximate number of households in the locality",
+   "definition": "Approximate number of households in the locality.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "cbs": "households"
+   }
+  },
+  "householdsOwnerRate": {
+   "info": "Share of households that own their dwelling",
+   "definition": "Share of households that own their dwelling.",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "cbs": "householdsOwnerRate"
+   }
+  },
+  "householdsWithParkingRate": {
+   "info": "Share of households with a parking space",
+   "definition": "Share of households with a parking space. Verified live 2026-08-22: Beersheba (SETL_CODE=9000) Parking_pcnt=62.9.",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "cbs": "householdsWithParkingRate"
+   }
+  },
+  "householdsWithYoungAdultsRate": {
+   "info": "Share of households with a resident aged 18-24",
+   "definition": "Share of households with a resident aged 18-24. Verified live 2026-08-22: Beersheba (SETL_CODE=9000) hh18_24_pcnt=21.",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "cbs": "householdsWithYoungAdultsRate"
+   }
+  },
+  "householdsWithYoungChildrenRate": {
+   "info": "Share of households with a child aged 0-5",
+   "definition": "Share of households with a child aged 0-5. Verified live 2026-08-22: Beersheba (SETL_CODE=9000) hh0_5_pcnt=16.5.",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "cbs": "householdsWithYoungChildrenRate"
+   }
+  }
+ }
+}

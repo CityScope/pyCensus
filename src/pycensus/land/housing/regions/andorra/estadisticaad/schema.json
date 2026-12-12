@@ -1,0 +1,65 @@
+{
+ "country": "andorra",
+ "source": "estadisticaad",
+ "full_name": "Departament d'Estadistica - Poblacio 2010-2025 (population by locality/year)",
+ "years": [
+  2003,
+  2010,
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "levels": [
+  "nation",
+  "parish"
+ ],
+ "client": "pycensus.clients.estadisticaad.estadisticaad",
+ "function": "load",
+ "source_features": [
+  "population",
+  "buildingCount",
+  "activeBusinessCount",
+  "foreignBornPopulation"
+ ],
+ "features": [
+  {
+   "category": "housing",
+   "feature_name": "buildingCount",
+   "original_name": "edif_2019",
+   "country": "andorra",
+   "source": "estadisticaad",
+   "codes": [
+    "edif_2019"
+   ],
+   "info": "Count of building-footprint polygons per parish, from the",
+   "definition": "Count of building-footprint polygons per parish, from the Departament d'Estadistica's hosted 'Edificis 2019' layer (sig.govern.ad ArcGIS FeatureServer, item 'Edificis 2019', layer 'Edificis Andorra 2019'). Single vintage year (2019); no other year is published under this item. Verified 2026-08-23: nationwide sum is 21,529 buildings across the 7 real parishes (Andorra la Vella 4655, La Massana 3904, Escaldes-Engordany 3518, Sant Julia de Loria 3030, Encamp 2623, Canillo 2175, Ordino 1624) -- the capital parish having the most buildings is a real, independently plausible sanity check.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "population",
+   "constant_total": true,
+   "constant_density": false,
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "native_levels": [
+    "parish",
+    "nation"
+   ]
+  }
+ ]
+}

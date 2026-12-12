@@ -1,0 +1,153 @@
+{
+ "country": "taiwan",
+ "source": "moi",
+ "full_name": "MOI RIS resident population by sex (現住人口數按性別、身分分), ODRP013",
+ "years": [
+  2025
+ ],
+ "levels": [
+  "village",
+  "district",
+  "county_city",
+  "nation"
+ ],
+ "client": "pycensus.clients.moi.moi",
+ "function": "load",
+ "source_features": [
+  "population",
+  "malePopulation",
+  "femalePopulation",
+  "households",
+  "ethnoculturalMinority",
+  "under18Population",
+  "adultPopulation",
+  "over65Population",
+  "medianAge",
+  "population15plus",
+  "educationPrimaryOrLessPopulation",
+  "educationSecondaryPopulation",
+  "educationUniversityPopulation",
+  "educationOtherTertiaryPopulation",
+  "householdsOrdinary",
+  "householdsBusiness",
+  "householdsSinglePerson",
+  "births",
+  "deaths",
+  "marriages",
+  "taxpayerUnits",
+  "meanHouseholdIncome",
+  "medianHouseholdIncome",
+  "incomeFirstQuartile",
+  "incomeThirdQuartile",
+  "templesRate",
+  "buddhistTemplesRate",
+  "taoistTemplesRate",
+  "yiguandaoTemplesRate"
+ ],
+ "features": [
+  {
+   "category": "income",
+   "feature_name": "meanHouseholdIncome",
+   "original_name": "income_mean",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "income_mean"
+   ],
+   "info": "Mean total income per taxpayer unit",
+   "definition": "Mean total income per taxpayer unit. (Ministry of Finance income tax statistics by village.)",
+   "type": "mean",
+   "unit": "TWD",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "households",
+   "subtopic": "income",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ]
+  },
+  {
+   "category": "income",
+   "feature_name": "medianHouseholdIncome",
+   "original_name": "income_median",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "income_median"
+   ],
+   "info": "Median total income per taxpayer unit",
+   "definition": "Median total income per taxpayer unit. (Ministry of Finance income tax statistics by village.)",
+   "type": "median",
+   "unit": "TWD",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "households",
+   "subtopic": "income",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ]
+  },
+  {
+   "category": "income",
+   "feature_name": "incomeFirstQuartile",
+   "original_name": "income_q1",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "income_q1"
+   ],
+   "info": "First quartile of total income per taxpayer unit",
+   "definition": "First quartile of total income per taxpayer unit. (Ministry of Finance income tax statistics by village.)",
+   "type": "median",
+   "unit": "TWD",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "households",
+   "subtopic": "income",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ]
+  },
+  {
+   "category": "income",
+   "feature_name": "incomeThirdQuartile",
+   "original_name": "income_q3",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "income_q3"
+   ],
+   "info": "Third quartile of total income per taxpayer unit",
+   "definition": "Third quartile of total income per taxpayer unit. (Ministry of Finance income tax statistics by village.)",
+   "type": "median",
+   "unit": "TWD",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "households",
+   "subtopic": "income",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ]
+  }
+ ]
+}

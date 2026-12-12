@@ -1,0 +1,233 @@
+{
+ "level": "group",
+ "columns": {
+  "municipal_left_block_share": {
+   "info": "Share of valid votes won by left / centre-left parties",
+   "definition": "Share of valid votes won by left / centre-left parties (blocs defined in each downloader's blocs.json) (municipal election)",
+   "type": "share",
+   "unit": "0-1",
+   "global_schema_name": "elec_municipal_left_share",
+   "children": {
+    "andorra": "municipal_left_block_share",
+    "canada": "municipal_left_block_share",
+    "germany": "municipal_left_block_share",
+    "spain": "municipal_left_block_share",
+    "taiwan": "municipal_left_block_share",
+    "usa": "municipal_left_block_share"
+   }
+  },
+  "municipal_other_share": {
+   "info": "Share of valid votes won by all other parties",
+   "definition": "Share of valid votes won by all other parties (municipal election)",
+   "type": "share",
+   "unit": "0-1",
+   "global_schema_name": "elec_municipal_other_share",
+   "children": {
+    "andorra": "municipal_other_share",
+    "canada": "municipal_other_share",
+    "germany": "municipal_other_share",
+    "spain": "municipal_other_share",
+    "taiwan": "municipal_other_share",
+    "usa": "municipal_other_share"
+   }
+  },
+  "municipal_right_block_share": {
+   "info": "Share of valid votes won by right / centre-right parties",
+   "definition": "Share of valid votes won by right / centre-right parties (municipal election)",
+   "type": "share",
+   "unit": "0-1",
+   "global_schema_name": "elec_municipal_right_share",
+   "children": {
+    "andorra": "municipal_right_block_share",
+    "canada": "municipal_right_block_share",
+    "germany": "municipal_right_block_share",
+    "spain": "municipal_right_block_share",
+    "taiwan": "municipal_right_block_share",
+    "usa": "municipal_right_block_share"
+   }
+  },
+  "municipal_total_votes": {
+   "info": "Valid votes cast",
+   "definition": "Valid votes cast (municipal election)",
+   "type": "count",
+   "unit": "votes",
+   "global_schema_name": "elec_municipal_total_votes",
+   "children": {
+    "andorra": "municipal_total_votes",
+    "canada": "municipal_total_votes",
+    "germany": "municipal_total_votes",
+    "spain": "municipal_total_votes",
+    "taiwan": "municipal_total_votes",
+    "usa": "municipal_total_votes"
+   }
+  },
+  "municipal_turnout_rate": {
+   "info": "Ballots cast divided by registered electors",
+   "definition": "Ballots cast divided by registered electors (0-1) (municipal election)",
+   "type": "rate",
+   "unit": "0-1",
+   "global_schema_name": "elec_municipal_turnout_rate",
+   "children": {
+    "andorra": "municipal_turnout_rate",
+    "canada": "municipal_turnout_rate",
+    "germany": "municipal_turnout_rate",
+    "spain": "municipal_turnout_rate",
+    "taiwan": "municipal_turnout_rate",
+    "usa": "municipal_turnout_rate"
+   }
+  },
+  "national_left_block_share": {
+   "info": "Share of valid votes won by left / centre-left parties",
+   "definition": "Share of valid votes won by left / centre-left parties (blocs defined in each downloader's blocs.json) (national election)",
+   "type": "share",
+   "unit": "0-1",
+   "global_schema_name": "elec_national_left_share",
+   "children": {
+    "andorra": "national_left_block_share",
+    "canada": "national_left_block_share",
+    "chile": "national_left_block_share",
+    "germany": "national_left_block_share",
+    "israel": "national_left_block_share",
+    "mexico": "national_left_block_share",
+    "spain": "national_left_block_share",
+    "taiwan": "national_left_block_share",
+    "usa": "national_left_block_share"
+   }
+  },
+  "national_other_share": {
+   "info": "Share of valid votes won by all other parties",
+   "definition": "Share of valid votes won by all other parties (national election)",
+   "type": "share",
+   "unit": "0-1",
+   "global_schema_name": "elec_national_other_share",
+   "children": {
+    "andorra": "national_other_share",
+    "canada": "national_other_share",
+    "chile": "national_other_share",
+    "germany": "national_other_share",
+    "israel": "national_other_share",
+    "mexico": "national_other_share",
+    "spain": "national_other_share",
+    "taiwan": "national_other_share",
+    "usa": "national_other_share"
+   }
+  },
+  "national_right_block_share": {
+   "info": "Share of valid votes won by right / centre-right parties",
+   "definition": "Share of valid votes won by right / centre-right parties (national election)",
+   "type": "share",
+   "unit": "0-1",
+   "global_schema_name": "elec_national_right_share",
+   "children": {
+    "andorra": "national_right_block_share",
+    "canada": "national_right_block_share",
+    "chile": "national_right_block_share",
+    "germany": "national_right_block_share",
+    "israel": "national_right_block_share",
+    "mexico": "national_right_block_share",
+    "spain": "national_right_block_share",
+    "taiwan": "national_right_block_share",
+    "usa": "national_right_block_share"
+   }
+  },
+  "national_total_votes": {
+   "info": "Valid votes cast",
+   "definition": "Valid votes cast (national election)",
+   "type": "count",
+   "unit": "votes",
+   "global_schema_name": "elec_national_total_votes",
+   "children": {
+    "andorra": "national_total_votes",
+    "canada": "national_total_votes",
+    "chile": "national_total_votes",
+    "germany": "national_total_votes",
+    "israel": "national_total_votes",
+    "mexico": "national_total_votes",
+    "spain": "national_total_votes",
+    "taiwan": "national_total_votes",
+    "usa": "national_total_votes"
+   }
+  },
+  "national_turnout_rate": {
+   "info": "Ballots cast divided by registered electors",
+   "definition": "Ballots cast divided by registered electors (0-1) (national election)",
+   "type": "rate",
+   "unit": "0-1",
+   "global_schema_name": "elec_national_turnout_rate",
+   "children": {
+    "andorra": "national_turnout_rate",
+    "canada": "national_turnout_rate",
+    "chile": "national_turnout_rate",
+    "germany": "national_turnout_rate",
+    "israel": "national_turnout_rate",
+    "mexico": "national_turnout_rate",
+    "spain": "national_turnout_rate",
+    "taiwan": "national_turnout_rate",
+    "usa": "national_turnout_rate"
+   }
+  },
+  "state_left_block_share": {
+   "info": "Share of valid votes won by left / centre-left parties",
+   "definition": "Share of valid votes won by left / centre-left parties (blocs defined in each downloader's blocs.json) (state election)",
+   "type": "share",
+   "unit": "0-1",
+   "global_schema_name": "elec_state_left_share",
+   "children": {
+    "canada": "state_left_block_share",
+    "germany": "state_left_block_share",
+    "spain": "state_left_block_share",
+    "usa": "state_left_block_share"
+   }
+  },
+  "state_other_share": {
+   "info": "Share of valid votes won by all other parties",
+   "definition": "Share of valid votes won by all other parties (state election)",
+   "type": "share",
+   "unit": "0-1",
+   "global_schema_name": "elec_state_other_share",
+   "children": {
+    "canada": "state_other_share",
+    "germany": "state_other_share",
+    "spain": "state_other_share",
+    "usa": "state_other_share"
+   }
+  },
+  "state_right_block_share": {
+   "info": "Share of valid votes won by right / centre-right parties",
+   "definition": "Share of valid votes won by right / centre-right parties (state election)",
+   "type": "share",
+   "unit": "0-1",
+   "global_schema_name": "elec_state_right_share",
+   "children": {
+    "canada": "state_right_block_share",
+    "germany": "state_right_block_share",
+    "spain": "state_right_block_share",
+    "usa": "state_right_block_share"
+   }
+  },
+  "state_total_votes": {
+   "info": "Valid votes cast",
+   "definition": "Valid votes cast (state election)",
+   "type": "count",
+   "unit": "votes",
+   "global_schema_name": "elec_state_total_votes",
+   "children": {
+    "canada": "state_total_votes",
+    "germany": "state_total_votes",
+    "spain": "state_total_votes",
+    "usa": "state_total_votes"
+   }
+  },
+  "state_turnout_rate": {
+   "info": "Ballots cast divided by registered electors",
+   "definition": "Ballots cast divided by registered electors (0-1) (state election)",
+   "type": "rate",
+   "unit": "0-1",
+   "global_schema_name": "elec_state_turnout_rate",
+   "children": {
+    "germany": "state_turnout_rate",
+    "spain": "state_turnout_rate"
+   }
+  }
+ }
+}

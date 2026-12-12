@@ -1,0 +1,33 @@
+{
+ "country": "spain",
+ "source": "ine_urban",
+ "full_name": "INE Urban Indicators (table 69334), 2021: share of commuting trips to work by public transport",
+ "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=69334",
+ "levels": [
+  "municipality"
+ ],
+ "features": [
+  {
+   "category": "commuting",
+   "feature_name": "transit_share",
+   "original_name": "transit_share",
+   "info": "Share of commuting trips to work by public transport",
+   "definition": "Share of the commuting trips to work made by public transport (both sexes, 2021).",
+   "type": "share",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "copy",
+   "native_levels": [
+    "municipality"
+   ],
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": false,
+   "relative_to": "trips to work",
+   "derived_from": [
+    "trips_total"
+   ]
+  }
+ ]
+}

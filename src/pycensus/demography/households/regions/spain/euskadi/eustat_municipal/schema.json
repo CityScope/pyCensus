@@ -1,0 +1,234 @@
+{
+ "country": "euskadi",
+ "source": "eustat_municipal",
+ "full_name": "Eustat municipal statistics (BDE PXWeb)",
+ "years": [
+  2021,
+  2024,
+  2025
+ ],
+ "levels": [
+  "municipality"
+ ],
+ "client": "pycensus.clients.eustat.eustat.municipal_indicators",
+ "function": "load_municipal_indicators",
+ "source_features": [
+  "malePopulation",
+  "femalePopulation",
+  "population0to19",
+  "population20to64",
+  "over65Population",
+  "foreignBornPopulation",
+  "bornInEuskadiPopulation",
+  "bornElsewhereInSpainPopulation",
+  "nationalitySpainPopulation",
+  "nationalityEasternEuropePopulation",
+  "nationalityOtherEuropePopulation",
+  "nationalityMaghrebPopulation",
+  "nationalityOtherAfricaPopulation",
+  "nationalitySouthAmericaPopulation",
+  "nationalityOtherAmericaPopulation",
+  "nationalityAsiaOceaniaPopulation",
+  "population10plus",
+  "educationPrimaryOrLessPopulation",
+  "educationSecondaryPopulation",
+  "educationOtherTertiaryPopulation",
+  "educationUniversityPopulation",
+  "population16plus",
+  "laborForce",
+  "employedResidents",
+  "unemployedResidents",
+  "inactivePopulation",
+  "households",
+  "households1Person",
+  "households2Persons",
+  "households3to5Persons",
+  "households6PlusPersons",
+  "householdSizeMean",
+  "dwellingsOwned",
+  "dwellingsRented",
+  "dwellingsOtherTenure",
+  "incomePersonalMean",
+  "incomePersonalWorkMean",
+  "incomePersonalDisposableMean",
+  "incomeFamilyMean",
+  "foreignEU27Population",
+  "foreignOtherPopulation"
+ ],
+ "features": [
+  {
+   "category": "housing",
+   "feature_name": "households",
+   "original_name": "PX_122404_cemv_viv08a.px",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "PX_122404_cemv_viv08a.px"
+   ],
+   "info": "Eustat municipal statistic 'households'",
+   "definition": "Eustat municipal statistic 'households' (BDE table PX_122404_cemv_viv08a.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "municipality"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "households1Person",
+   "original_name": "PX_122404_cemv_viv08a.px",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "PX_122404_cemv_viv08a.px"
+   ],
+   "info": "Eustat municipal statistic 'households1Person'",
+   "definition": "Eustat municipal statistic 'households1Person' (BDE table PX_122404_cemv_viv08a.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "municipality"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "households2Persons",
+   "original_name": "PX_122404_cemv_viv08a.px",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "PX_122404_cemv_viv08a.px"
+   ],
+   "info": "Eustat municipal statistic 'households2Persons'",
+   "definition": "Eustat municipal statistic 'households2Persons' (BDE table PX_122404_cemv_viv08a.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "municipality"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "households3to5Persons",
+   "original_name": "PX_122404_cemv_viv08a.px",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "PX_122404_cemv_viv08a.px"
+   ],
+   "info": "Eustat municipal statistic 'households3to5Persons'",
+   "definition": "Eustat municipal statistic 'households3to5Persons' (BDE table PX_122404_cemv_viv08a.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "municipality"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "households6PlusPersons",
+   "original_name": "PX_122404_cemv_viv08a.px",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "PX_122404_cemv_viv08a.px"
+   ],
+   "info": "Eustat municipal statistic 'households6PlusPersons'",
+   "definition": "Eustat municipal statistic 'households6PlusPersons' (BDE table PX_122404_cemv_viv08a.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "municipality"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "householdSizeMean",
+   "original_name": "PX_122404_cemv_viv08a.px",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "PX_122404_cemv_viv08a.px"
+   ],
+   "info": "Eustat municipal statistic 'householdSizeMean'",
+   "definition": "Eustat municipal statistic 'householdSizeMean' (BDE table PX_122404_cemv_viv08a.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "mean",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "municipality"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsOtherTenure",
+   "original_name": "PX_122404_cemv_viv09a.px",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "PX_122404_cemv_viv09a.px"
+   ],
+   "info": "Eustat municipal statistic 'dwellingsOtherTenure'",
+   "definition": "Eustat municipal statistic 'dwellingsOtherTenure' (BDE table PX_122404_cemv_viv09a.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "tenure",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "municipality"
+   ]
+  }
+ ]
+}

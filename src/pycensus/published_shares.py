@@ -49,7 +49,7 @@ def document_text(url: str, cache_dir: Optional[str] = None) -> str:
 
 
 def fetch(figures: Dict[str, dict], cache_dir: Optional[str] = None, verify: bool = True) -> Dict[str, dict]:
-    """``figures``: {key: {"transit_share": 0-1, "url": ..., "pattern": regex that must occur in the document, ...}} -> the same, checked.
+    """``figures``: {key: {"transit_share": 0-1, "url": ..., "pattern": regex that must occur in the document, "also": [more regexes], ...}} -> the same, checked.
 
     Args:
         figures: Figures with their source and check pattern.
@@ -66,7 +66,8 @@ def fetch(figures: Dict[str, dict], cache_dir: Optional[str] = None, verify: boo
     for k, f in figures.items():
         if verify:
             txt = document_text(f["url"], cache_dir)
-            if not re.search(f["pattern"], txt, flags=re.S):
-                raise RuntimeError(f"{k}: figure pattern {f['pattern']!r} not found in {f['url']} -- the publication changed")
+            for pat in [f["pattern"], *f.get("also", [])]:   # "also": the document's other figures this entry quotes (read from a chart or a table)
+                if not re.search(pat, txt, flags=re.S):
+                    raise RuntimeError(f"{k}: figure pattern {pat!r} not found in {f['url']} -- the publication changed")
         out[k] = dict(f)
     return out

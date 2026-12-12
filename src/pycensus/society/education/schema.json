@@ -1,0 +1,437 @@
+{
+ "level": "group",
+ "columns": {
+  "academicDegreeRate": {
+   "info": "Share of residents age 25+ holding an academic",
+   "definition": "Share of residents age 25+ holding an academic degree/certificate.",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "regions": "academicDegreeRate"
+   }
+  },
+  "edu15ApprenticeshipOrTradesCertificateOrDiploma": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: Apprenticeship or trades certificate or diploma.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu15ApprenticeshipOrTradesCertificateOrDiploma"
+   }
+  },
+  "edu15BachelorSDegree": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: Bachelor's degree.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu15BachelorSDegree"
+   }
+  },
+  "edu15BachelorSDegreeOrHigher": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: Bachelor’s degree or higher.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu15BachelorSDegreeOrHigher"
+   }
+  },
+  "edu15CollegeCEGEPOrOtherNonUniversityCertificateOrDiploma": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: College, CEGEP or other non-university certificate or diploma.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu15CollegeCEGEPOrOtherNonUniversityCertificateOrDiploma"
+   }
+  },
+  "edu15DegreeInMedicineDentistryVeterinaryMedicineOrOptometry": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: Degree in medicine, dentistry, veterinary medicine or optometry.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu15DegreeInMedicineDentistryVeterinaryMedicineOrOptometry"
+   }
+  },
+  "edu15EarnedDoctorate": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: Earned doctorate.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu15EarnedDoctorate"
+   }
+  },
+  "edu15HighSecondarySchoolDiplomaOrEquivalencyCertificate": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: High (secondary) school diploma or equivalency certificate.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu15HighSecondarySchoolDiplomaOrEquivalencyCertificate"
+   }
+  },
+  "edu15MasterSDegree": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: Master's degree.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu15MasterSDegree"
+   }
+  },
+  "edu15NoCertificateDiplomaOrDegree": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: No certificate, diploma or degree.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu15NoCertificateDiplomaOrDegree"
+   }
+  },
+  "edu15PostsecondaryCertificateDiplomaOrDegree": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: Postsecondary certificate, diploma or degree.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu15PostsecondaryCertificateDiplomaOrDegree"
+   }
+  },
+  "edu15PostsecondaryCertificateOrDiplomaBelowBachelorLevel": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: Postsecondary certificate or diploma below bachelor level.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu15PostsecondaryCertificateOrDiplomaBelowBachelorLevel"
+   }
+  },
+  "edu15Total": {
+   "info": "Total",
+   "definition": "Total - Highest certificate, diploma or degree for the population aged 15 years and over in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu15Total"
+   }
+  },
+  "edu15UniversityCertificateOrDiplomaAboveBachelorLevel": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: University certificate or diploma above bachelor level.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu15UniversityCertificateOrDiplomaAboveBachelorLevel"
+   }
+  },
+  "edu15UniversityCertificateOrDiplomaBelowBachelorLevel": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: University certificate or diploma below bachelor level.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu15UniversityCertificateOrDiplomaBelowBachelorLevel"
+   }
+  },
+  "edu25to64ApprenticeshipOrTradesCertificateOrDiploma": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: Apprenticeship or trades certificate or diploma.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu25to64ApprenticeshipOrTradesCertificateOrDiploma"
+   }
+  },
+  "edu25to64BachelorSDegree": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: Bachelor's degree.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu25to64BachelorSDegree"
+   }
+  },
+  "edu25to64BachelorSDegreeOrHigher": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: Bachelor’s degree or higher.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu25to64BachelorSDegreeOrHigher"
+   }
+  },
+  "edu25to64CollegeCEGEPOrOtherNonUniversityCertificateOrDiploma": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: College, CEGEP or other non-university certificate or diploma.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu25to64CollegeCEGEPOrOtherNonUniversityCertificateOrDiploma"
+   }
+  },
+  "edu25to64DegreeInMedicineDentistryVeterinaryMedicineOrOptometry": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: Degree in medicine, dentistry, veterinary medicine or optometry.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu25to64DegreeInMedicineDentistryVeterinaryMedicineOrOptometry"
+   }
+  },
+  "edu25to64EarnedDoctorate": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: Earned doctorate.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu25to64EarnedDoctorate"
+   }
+  },
+  "edu25to64HighSecondarySchoolDiplomaOrEquivalencyCertificate": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: High (secondary) school diploma or equivalency certificate.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu25to64HighSecondarySchoolDiplomaOrEquivalencyCertificate"
+   }
+  },
+  "edu25to64MasterSDegree": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: Master's degree.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu25to64MasterSDegree"
+   }
+  },
+  "edu25to64NoCertificateDiplomaOrDegree": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: No certificate, diploma or degree.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu25to64NoCertificateDiplomaOrDegree"
+   }
+  },
+  "edu25to64PostsecondaryCertificateDiplomaOrDegree": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: Postsecondary certificate, diploma or degree.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu25to64PostsecondaryCertificateDiplomaOrDegree"
+   }
+  },
+  "edu25to64PostsecondaryCertificateOrDiplomaBelowBachelorLevel": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: Postsecondary certificate or diploma below bachelor level.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu25to64PostsecondaryCertificateOrDiplomaBelowBachelorLevel"
+   }
+  },
+  "edu25to64Total": {
+   "info": "Total",
+   "definition": "Total - Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu25to64Total"
+   }
+  },
+  "edu25to64UniversityCertificateOrDiplomaAboveBachelorLevel": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: University certificate or diploma above bachelor level.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu25to64UniversityCertificateOrDiplomaAboveBachelorLevel"
+   }
+  },
+  "edu25to64UniversityCertificateOrDiplomaBelowBachelorLevel": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: University certificate or diploma below bachelor level.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "edu25to64UniversityCertificateOrDiplomaBelowBachelorLevel"
+   }
+  },
+  "educationBachelorsDegree": {
+   "info": "Number of adults 25+ whose highest completed education is a",
+   "definition": "Number of adults 25+ whose highest completed education is a bachelor's degree (no higher degree).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "educationBachelorsDegree"
+   }
+  },
+  "educationBachelorsPlus": {
+   "info": "Number of adults 25+ whose highest completed education is a",
+   "definition": "Number of adults 25+ whose highest completed education is a bachelor's degree or higher.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "educationBachelorsPlus"
+   }
+  },
+  "educationDoctorateDegree": {
+   "info": "Number of adults 25+ whose highest completed education is a",
+   "definition": "Number of adults 25+ whose highest completed education is a doctorate degree.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "educationDoctorateDegree"
+   }
+  },
+  "educationHighSchool": {
+   "info": "Population 25+ with high school diploma or equivalent",
+   "definition": "Population 25+ with high school diploma or equivalent (no college).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "educationHighSchool"
+   }
+  },
+  "educationLessThanHs": {
+   "info": "Number of adults 25+ whose highest completed education is",
+   "definition": "Number of adults 25+ whose highest completed education is below a high school diploma.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "educationLessThanHs"
+   }
+  },
+  "educationMastersDegree": {
+   "info": "Number of adults 25+ whose highest completed education is a",
+   "definition": "Number of adults 25+ whose highest completed education is a master's degree.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "educationMastersDegree"
+   }
+  },
+  "educationMeanGrade": {
+   "info": "Mean grade of schooling completed",
+   "definition": "Mean grade of schooling completed (population 15+).",
+   "type": "mean",
+   "unit": "grade",
+   "children": {
+    "regions": "educationMeanGrade"
+   }
+  },
+  "educationOtherTertiaryPopulation": {
+   "info": "Population aged 15+ in private households whose highest",
+   "definition": "Population aged 15+ in private households whose highest credential is a postsecondary certificate or diploma below bachelor level (trades, apprenticeship, college/CEGEP, or university certificate below bachelor), 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = 70, DA 35203712 = 125, DA 35204196 = 60, DA 35201868 = 155.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "educationOtherTertiaryPopulation"
+   }
+  },
+  "educationPostBasicPopulation": {
+   "info": "Population aged 18+ with post-basic education",
+   "definition": "Population aged 18+ with post-basic education (upper secondary or higher).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "educationPostBasicPopulation"
+   }
+  },
+  "educationPrimaryOrLessPopulation": {
+   "info": "Population aged 15+ in private households with no",
+   "definition": "Population aged 15+ in private households with no certificate, diploma or degree, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = 25, DA 35203712 = 75, DA 35204196 = 65, DA 35201868 = 160.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "educationPrimaryOrLessPopulation"
+   }
+  },
+  "educationProfessionalDegree": {
+   "info": "Number of adults 25+ whose highest completed education is a",
+   "definition": "Number of adults 25+ whose highest completed education is a professional school degree (e.g. JD, MD).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "educationProfessionalDegree"
+   }
+  },
+  "educationSecondaryPopulation": {
+   "info": "Population aged 15+ in private households whose highest",
+   "definition": "Population aged 15+ in private households whose highest credential is a high school diploma or equivalency certificate, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = 130, DA 35203712 = 70, DA 35204196 = 35, DA 35201868 = 245.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "educationSecondaryPopulation"
+   }
+  },
+  "educationSomeCollege": {
+   "info": "Population 25+ with some college or associate degree",
+   "definition": "Population 25+ with some college or associate degree.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "educationSomeCollege"
+   }
+  },
+  "educationTotalPopulation": {
+   "info": "Denominator for the educationXPopulation fields",
+   "definition": "Denominator for the educationXPopulation fields: population aged 15+ in private households with a highest-certificate-attained response, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "educationTotalPopulation"
+   }
+  },
+  "educationUniversityPopulation": {
+   "info": "Population aged 15+ in private households whose highest",
+   "definition": "Population aged 15+ in private households whose highest credential is a bachelor's degree or higher, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = 90, DA 35203712 = 85, DA 35204196 = 225, DA 35201868 = 195.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "educationUniversityPopulation"
+   }
+  },
+  "illiteratePopulation15plus": {
+   "info": "Population aged 15+ who is illiterate",
+   "definition": "Population aged 15+ who is illiterate.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "illiteratePopulation15plus"
+   }
+  },
+  "meanSchoolingYears": {
+   "info": "Mean years of schooling of people aged 18 or more",
+   "definition": "Mean years of schooling of people aged 18 or more. (INE Censo 2024, block level.)",
+   "type": "mean",
+   "unit": "years",
+   "children": {
+    "regions": "meanSchoolingYears"
+   }
+  },
+  "noSchoolingPopulation15plus": {
+   "info": "Population aged 15+ with no schooling",
+   "definition": "Population aged 15+ with no schooling.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "noSchoolingPopulation15plus"
+   }
+  },
+  "tertiaryEducationShare25to64": {
+   "info": "Share of the population aged 25-64 with tertiary education",
+   "definition": "Share of the population aged 25-64 with tertiary education, ISCED 5-8 (Eurostat edat_lfse_04, Labour Force Survey, NUTS 2; stored as a 0-1 share).",
+   "type": "mean",
+   "unit": "share (0-1, shown as %)",
+   "children": {
+    "regions": "tertiaryEducationShare25to64"
+   }
+  }
+ }
+}

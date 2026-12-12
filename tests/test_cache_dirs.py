@@ -33,9 +33,9 @@ def test_no_cwd_pollution(monkeypatch, tmp_path):
     cwd = tmp_path / "cwd"
     cwd.mkdir()
     monkeypatch.chdir(cwd)
-    from pycensus.census.countries.spain.catastro import loader as catastro
-    from pycensus.census.countries.usa.housing import loader as housing
-    from pycensus.elections_common import default_elections_cache
+    from pycensus.clients.catastro import loader as catastro
+    from pycensus.land.housing.regions.usa.housing import loader as housing
+    from pycensus.society.elections.common import default_elections_cache
 
     default_elections_cache()
     assert catastro._cache(None) == Path(tempfile.gettempdir()) / "pycensus-cache" / "data" / "spain" / "raw" / "catastro"

@@ -1,0 +1,42 @@
+{
+ "level": "group",
+ "columns": {
+  "employedResidents": {
+   "info": "Eustat municipal statistic 'employedResidents'",
+   "definition": "Eustat municipal statistic 'employedResidents' (BDE table PX_050407_cempa_empa_pa12.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "euskadi": "employedResidents"
+   }
+  },
+  "inactivePopulation": {
+   "info": "Eustat municipal statistic 'inactivePopulation'",
+   "definition": "Eustat municipal statistic 'inactivePopulation' (BDE table PX_050407_cempa_empa_pa12.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "euskadi": "inactivePopulation"
+   }
+  },
+  "laborForce": {
+   "info": "Economically active population",
+   "definition": "Economically active population (SDC21 per.ppal table, ID_RELA2 category 'Activo'). The SDC21 API has no employed / unemployed split (variable ID_RELA answers 404), so employedResidents and unemployedResidents come from regional sources (Eustat for the Basque Country).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "censo2021": "laborForce",
+    "euskadi": "laborForce"
+   }
+  },
+  "unemployedResidents": {
+   "info": "Eustat municipal statistic 'unemployedResidents'",
+   "definition": "Eustat municipal statistic 'unemployedResidents' (BDE table PX_050407_cempa_empa_pa12.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "euskadi": "unemployedResidents"
+   }
+  }
+ }
+}

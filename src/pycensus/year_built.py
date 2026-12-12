@@ -46,7 +46,7 @@ def band_fractions(first: Optional[int], last: Optional[int], edges: Sequence[in
     return np.array([max(0, min(b, hi) - max(a, lo)) / span for lo, hi in zip(cuts[:-1], cuts[1:])], dtype=float)
 
 
-def shares_from_bands(df, columns: Dict[str, Sequence[Optional[int]]], scale: float = 1.0):
+def shares_from_bands(df, columns: Dict[str, Sequence[Optional[int]]], scale: float = 1.0) -> pd.DataFrame:
     """`DataFrame` with the four `SHARE_NAMES` columns (NaN where no band has data); `scale` 100 gives percentages.
 
     Args:

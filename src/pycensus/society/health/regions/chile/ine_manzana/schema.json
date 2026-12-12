@@ -1,0 +1,84 @@
+{
+ "country": "chile",
+ "source": "ine_manzana",
+ "full_name": "INE Chile Censo 2024 block-level base (manzana-entidad)",
+ "years": [
+  2024
+ ],
+ "levels": [
+  "manzana"
+ ],
+ "client": "pycensus.clients.ine_chile.ine.manzana",
+ "function": "load",
+ "source_features": [
+  "population",
+  "malePopulation",
+  "femalePopulation",
+  "population0to5",
+  "population6to13",
+  "population14to17",
+  "population18to24",
+  "population25to44",
+  "population45to59",
+  "population60plus",
+  "foreignBornPopulation",
+  "ethnoculturalMinority",
+  "religiousPopulation",
+  "disabledPopulation",
+  "employedResidents",
+  "unemployedResidents",
+  "selfEmployedResidents",
+  "carCommuters",
+  "publicTransportCommuters",
+  "walkCommuters",
+  "bikeCommuters",
+  "motorcycleCommuters",
+  "dwellings",
+  "households",
+  "singlePersonHouseholds",
+  "dwellingsHouse",
+  "dwellingsApartment",
+  "dwellingsTenement",
+  "dwellingsMediagua",
+  "dwellingsMobile",
+  "dwellingsIndigenous",
+  "dwellingsOtherType",
+  "meanSchoolingYears",
+  "under18Population",
+  "educationPrimaryOrLessPopulation",
+  "educationSecondaryPopulation",
+  "educationUniversityPopulation",
+  "laborForce",
+  "ownerHouseholds",
+  "renterHouseholds",
+  "motorizedCommuters",
+  "adultPopulation"
+ ],
+ "features": [
+  {
+   "category": "population",
+   "feature_name": "disabledPopulation",
+   "info": "Residents with a disability or long-term limitation",
+   "definition": "Residents with a disability or long-term limitation. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "original_name": "n_discapacidad",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_discapacidad"
+   ],
+   "subtopic": "disability",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  }
+ ]
+}

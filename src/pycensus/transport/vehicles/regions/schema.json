@@ -1,0 +1,134 @@
+{
+ "level": "group",
+ "columns": {
+  "carCommuters": {
+   "info": "Employed labour force whose main mode of commuting is car",
+   "definition": "Employed labour force whose main mode of commuting is car, truck or van (as driver or passenger), 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = 20, DA 35203712 = 85, DA 35204196 = 60, DA 35201868 = 200.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "carCommuters",
+    "chile": "carCommuters",
+    "usa": "carCommuters"
+   }
+  },
+  "carHouseholds": {
+   "info": "Dwellings/households with an automobile or light truck",
+   "definition": "Dwellings/households with an automobile or light truck. Matches global_schema.json's carHouseholds ('households with at least one car or more').",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "mexico": "carHouseholds",
+    "usa": "carHouseholds"
+   }
+  },
+  "cars": {
+   "info": "Aggregate number of vehicles available to occupied housing",
+   "definition": "Aggregate number of vehicles available to occupied housing units. Global schema cars.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "cars"
+   }
+  },
+  "carsPerThousandInhabitants": {
+   "info": "Registered passenger cars per thousand inhabitants",
+   "definition": "Registered passenger cars per thousand inhabitants (Eurostat tran_r_vehst, NUTS 2).",
+   "type": "mean",
+   "unit": "cars/1000 residents",
+   "children": {
+    "europe": "carsPerThousandInhabitants"
+   }
+  },
+  "commuteModeCarTruckOrVan": {
+   "info": "Main mode of commuting for the employed labour force aged",
+   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Car, truck or van.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "commuteModeCarTruckOrVan"
+   }
+  },
+  "commuteModeCarTruckOrVanAsADriver": {
+   "info": "Main mode of commuting for the employed labour force aged",
+   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Car, truck or van - as a driver.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "commuteModeCarTruckOrVanAsADriver"
+   }
+  },
+  "commuteModeCarTruckOrVanAsAPassenger": {
+   "info": "Main mode of commuting for the employed labour force aged",
+   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Car, truck or van - as a passenger.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "canada": "commuteModeCarTruckOrVanAsAPassenger"
+   }
+  },
+  "households2plusVehicleRate": {
+   "info": "Share of households owning 2 or more vehicles",
+   "definition": "Share of households owning 2 or more vehicles.",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "israel": "households2plusVehicleRate"
+   }
+  },
+  "householdsNoVehicleRate": {
+   "info": "Share of households owning no vehicle",
+   "definition": "Share of households owning no vehicle.",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "israel": "householdsNoVehicleRate"
+   }
+  },
+  "twoCarHouseholds": {
+   "info": "Households with two or more vehicles available",
+   "definition": "Households with two or more vehicles available. Global schema twoCarHouseholds.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "twoCarHouseholds"
+   }
+  },
+  "vehiclesHouseholds0": {
+   "info": "Number of households with no vehicles available",
+   "definition": "Number of households with no vehicles available.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "vehiclesHouseholds0"
+   }
+  },
+  "vehiclesHouseholds1": {
+   "info": "Number of households with exactly 1 vehicle available",
+   "definition": "Number of households with exactly 1 vehicle available.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "vehiclesHouseholds1"
+   }
+  },
+  "vehiclesHouseholds2": {
+   "info": "Number of households with exactly 2 vehicles available",
+   "definition": "Number of households with exactly 2 vehicles available.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "vehiclesHouseholds2"
+   }
+  },
+  "vehiclesHouseholds3Plus": {
+   "info": "Number of households with 3 or more vehicles available",
+   "definition": "Number of households with 3 or more vehicles available.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "usa": "vehiclesHouseholds3Plus"
+   }
+  }
+ }
+}

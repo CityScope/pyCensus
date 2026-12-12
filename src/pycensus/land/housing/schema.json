@@ -1,0 +1,1589 @@
+{
+ "level": "group",
+ "columns": {
+  "bedrooms1Bedroom": {
+   "info": "Occupied private dwellings by number of bedrooms",
+   "definition": "Occupied private dwellings by number of bedrooms: 1 bedroom.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "bedrooms1Bedroom"
+   }
+  },
+  "bedrooms2Bedrooms": {
+   "info": "Occupied private dwellings by number of bedrooms",
+   "definition": "Occupied private dwellings by number of bedrooms: 2 bedrooms.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "bedrooms2Bedrooms"
+   }
+  },
+  "bedrooms3Bedrooms": {
+   "info": "Occupied private dwellings by number of bedrooms",
+   "definition": "Occupied private dwellings by number of bedrooms: 3 bedrooms.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "bedrooms3Bedrooms"
+   }
+  },
+  "bedrooms4OrMoreBedrooms": {
+   "info": "Occupied private dwellings by number of bedrooms",
+   "definition": "Occupied private dwellings by number of bedrooms: 4 or more bedrooms.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "bedrooms4OrMoreBedrooms"
+   }
+  },
+  "bedroomsNoBedrooms": {
+   "info": "Occupied private dwellings by number of bedrooms",
+   "definition": "Occupied private dwellings by number of bedrooms: No bedrooms.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "bedroomsNoBedrooms"
+   }
+  },
+  "bedroomsTotal": {
+   "info": "Total",
+   "definition": "Total - Occupied private dwellings by number of bedrooms: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "bedroomsTotal"
+   }
+  },
+  "buildingCount": {
+   "info": "Count of building-footprint polygons per parish, from the",
+   "definition": "Count of building-footprint polygons per parish, from the Departament d'Estadistica's hosted 'Edificis 2019' layer (sig.govern.ad ArcGIS FeatureServer, item 'Edificis 2019', layer 'Edificis Andorra 2019'). Single vintage year (2019); no other year is published under this item. Verified 2026-08-23: nationwide sum is 21,529 buildings across the 7 real parishes (Andorra la Vella 4655, La Massana 3904, Escaldes-Engordany 3518, Sant Julia de Loria 3030, Encamp 2623, Canillo 2175, Ordino 1624) -- the capital parish having the most buildings is a real, independently plausible sanity check.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "buildingCount"
+   }
+  },
+  "buildingsBuilt1919To1948": {
+   "info": "Buildings built 1919 to 1948",
+   "definition": "Buildings built 1919 to 1948. (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "buildingsBuilt1919To1948"
+   }
+  },
+  "buildingsBuilt1949To1978": {
+   "info": "Buildings built 1949 to 1978",
+   "definition": "Buildings built 1949 to 1978. (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "buildingsBuilt1949To1978"
+   }
+  },
+  "buildingsBuilt1979To1990": {
+   "info": "Buildings built 1979 to 1990",
+   "definition": "Buildings built 1979 to 1990. (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "buildingsBuilt1979To1990"
+   }
+  },
+  "buildingsBuilt1991To2000": {
+   "info": "Buildings built 1991 to 2000",
+   "definition": "Buildings built 1991 to 2000. (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "buildingsBuilt1991To2000"
+   }
+  },
+  "buildingsBuilt2001To2010": {
+   "info": "Buildings built 2001 to 2010",
+   "definition": "Buildings built 2001 to 2010. (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "buildingsBuilt2001To2010"
+   }
+  },
+  "buildingsBuilt2011To2019": {
+   "info": "Buildings built 2011 to 2019",
+   "definition": "Buildings built 2011 to 2019. (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "buildingsBuilt2011To2019"
+   }
+  },
+  "buildingsBuilt2020OrLater": {
+   "info": "Buildings built 2020 or later",
+   "definition": "Buildings built 2020 or later. (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "buildingsBuilt2020OrLater"
+   }
+  },
+  "buildingsBuiltBefore1919": {
+   "info": "Buildings built before 1919",
+   "definition": "Buildings built before 1919. (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "buildingsBuiltBefore1919"
+   }
+  },
+  "buildingsBuiltTotal": {
+   "info": "Total buildings with residential space",
+   "definition": "Total buildings with residential space (denominator of the year-built bands). (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "buildingsBuiltTotal"
+   }
+  },
+  "built1960OrBefore": {
+   "info": "Occupied private dwellings by period of construction",
+   "definition": "Occupied private dwellings by period of construction: 1960 or before.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "built1960OrBefore"
+   }
+  },
+  "built1961To1980": {
+   "info": "Occupied private dwellings by period of construction",
+   "definition": "Occupied private dwellings by period of construction: 1961 to 1980.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "built1961To1980"
+   }
+  },
+  "built1981To1990": {
+   "info": "Occupied private dwellings by period of construction",
+   "definition": "Occupied private dwellings by period of construction: 1981 to 1990.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "built1981To1990"
+   }
+  },
+  "built1991To2000": {
+   "info": "Occupied private dwellings by period of construction",
+   "definition": "Occupied private dwellings by period of construction: 1991 to 2000.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "built1991To2000"
+   }
+  },
+  "built2001To2005": {
+   "info": "Occupied private dwellings by period of construction",
+   "definition": "Occupied private dwellings by period of construction: 2001 to 2005.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "built2001To2005"
+   }
+  },
+  "built2006To2010": {
+   "info": "Occupied private dwellings by period of construction",
+   "definition": "Occupied private dwellings by period of construction: 2006 to 2010.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "built2006To2010"
+   }
+  },
+  "built2011To2015": {
+   "info": "Occupied private dwellings by period of construction",
+   "definition": "Occupied private dwellings by period of construction: 2011 to 2015.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "built2011To2015"
+   }
+  },
+  "built2016To2021": {
+   "info": "Occupied private dwellings by period of construction",
+   "definition": "Occupied private dwellings by period of construction: 2016 to 2021.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "built2016To2021"
+   }
+  },
+  "builtTotal": {
+   "info": "Total",
+   "definition": "Total - Occupied private dwellings by period of construction: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "builtTotal"
+   }
+  },
+  "catastro_building_units": {
+   "info": "Building units registered in the cadastre",
+   "definition": "Building units (dwellings, shops, offices, garages...) registered in the cadastre. NaN in Gipuzkoa. (Catastro INSPIRE buildings / foral cadastre, aggregated by building centroid.)",
+   "type": "count",
+   "unit": "units",
+   "children": {
+    "regions": "catastro_building_units"
+   }
+  },
+  "catastro_buildings": {
+   "info": "Buildings whose centroid lies in the section",
+   "definition": "Buildings (cadastral building footprints, annexes included) whose centroid lies in the section. (Catastro INSPIRE buildings / foral cadastre, aggregated by building centroid.)",
+   "type": "count",
+   "unit": "buildings",
+   "children": {
+    "regions": "catastro_buildings"
+   }
+  },
+  "catastro_dwellings": {
+   "info": "Dwellings registered in the cadastre",
+   "definition": "Dwellings registered in the cadastre (sum of numberOfDwellings). State Catastro, NaN in Gipuzkoa. (Catastro INSPIRE buildings / foral cadastre, aggregated by building centroid.)",
+   "type": "count",
+   "unit": "dwellings",
+   "children": {
+    "regions": "catastro_dwellings"
+   }
+  },
+  "catastro_dwellings_per_building": {
+   "info": "Mean number of dwellings per residential building",
+   "definition": "Mean number of dwellings per residential building. NaN in Gipuzkoa. (Catastro INSPIRE buildings / foral cadastre, aggregated by building centroid.)",
+   "type": "mean",
+   "unit": "dwellings",
+   "children": {
+    "regions": "catastro_dwellings_per_building"
+   }
+  },
+  "catastro_floor_area_m2_total": {
+   "info": "Total gross floor area of the buildings",
+   "definition": "Total gross floor area of the buildings (m2, cadastral 'value'). NaN in Gipuzkoa (no floor area published). (Catastro INSPIRE buildings / foral cadastre, aggregated by building centroid.)",
+   "type": "count",
+   "unit": "m2",
+   "children": {
+    "regions": "catastro_floor_area_m2_total"
+   }
+  },
+  "catastro_floors_mean": {
+   "info": "Mean number of floors above ground",
+   "definition": "Mean number of floors above ground (Araba, Bizkaia, Navarra and the state Catastro where populated). (Catastro INSPIRE buildings / foral cadastre, aggregated by building centroid.)",
+   "type": "mean",
+   "unit": "floors",
+   "children": {
+    "regions": "catastro_floors_mean"
+   }
+  },
+  "catastro_footprint_m2_total": {
+   "info": "Total building footprint area of the buildings of the",
+   "definition": "Total building footprint area (m2) of the buildings of the section. (Catastro INSPIRE buildings / foral cadastre, aggregated by building centroid.)",
+   "type": "count",
+   "unit": "m2",
+   "children": {
+    "regions": "catastro_footprint_m2_total"
+   }
+  },
+  "catastro_height_mean_m": {
+   "info": "Mean building height",
+   "definition": "Mean building height (m): Gipuzkoa (B5M average height), Araba and Navarra (cadastral height); NaN elsewhere. (Catastro INSPIRE buildings / foral cadastre, aggregated by building centroid.)",
+   "type": "mean",
+   "unit": "m",
+   "children": {
+    "regions": "catastro_height_mean_m"
+   }
+  },
+  "catastro_residential_share": {
+   "info": "Fraction of the buildings whose current use is residential",
+   "definition": "Fraction of the buildings whose current use is residential. NaN in Gipuzkoa (no use published). (Catastro INSPIRE buildings / foral cadastre, aggregated by building centroid.)",
+   "type": "mean",
+   "unit": "fraction",
+   "children": {
+    "regions": "catastro_residential_share"
+   }
+  },
+  "catastro_share_built_1945_1969": {
+   "info": "Fraction of the buildings with a known construction year",
+   "definition": "Fraction of the buildings with a known construction year built from 1945 to 1969. (Catastro INSPIRE buildings / foral cadastre, aggregated by building centroid.)",
+   "type": "mean",
+   "unit": "fraction",
+   "children": {
+    "regions": "catastro_share_built_1945_1969"
+   }
+  },
+  "catastro_share_built_1970_1999": {
+   "info": "Fraction of the buildings with a known construction year",
+   "definition": "Fraction of the buildings with a known construction year built from 1970 to 1999. (Catastro INSPIRE buildings / foral cadastre, aggregated by building centroid.)",
+   "type": "mean",
+   "unit": "fraction",
+   "children": {
+    "regions": "catastro_share_built_1970_1999"
+   }
+  },
+  "catastro_share_built_before_1945": {
+   "info": "Fraction of the buildings with a known construction year",
+   "definition": "Fraction of the buildings with a known construction year built before 1945. (Catastro INSPIRE buildings / foral cadastre, aggregated by building centroid.)",
+   "type": "mean",
+   "unit": "fraction",
+   "children": {
+    "regions": "catastro_share_built_before_1945"
+   }
+  },
+  "catastro_share_built_before_1960": {
+   "info": "Fraction of the buildings with a known construction year",
+   "definition": "Fraction of the buildings with a known construction year built before 1960. (Catastro INSPIRE buildings / foral cadastre, aggregated by building centroid.)",
+   "type": "mean",
+   "unit": "fraction",
+   "children": {
+    "regions": "catastro_share_built_before_1960"
+   }
+  },
+  "catastro_share_built_since_2000": {
+   "info": "Fraction of the buildings with a known construction year",
+   "definition": "Fraction of the buildings with a known construction year built in 2000 or later. (Catastro INSPIRE buildings / foral cadastre, aggregated by building centroid.)",
+   "type": "mean",
+   "unit": "fraction",
+   "children": {
+    "regions": "catastro_share_built_since_2000"
+   }
+  },
+  "catastro_year_built_median": {
+   "info": "Median year of construction of the buildings with a known",
+   "definition": "Median year of construction of the buildings with a known year (1900 is often a catch-all for older buildings). (Catastro INSPIRE buildings / foral cadastre, aggregated by building centroid.)",
+   "type": "median",
+   "unit": "year",
+   "children": {
+    "regions": "catastro_year_built_median"
+   }
+  },
+  "conditionMajorRepairsNeeded": {
+   "info": "Occupied private dwellings by dwelling condition",
+   "definition": "Occupied private dwellings by dwelling condition: Major repairs needed.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "conditionMajorRepairsNeeded"
+   }
+  },
+  "conditionOnlyRegularMaintenanceAndMinorRepairsNeeded": {
+   "info": "Occupied private dwellings by dwelling condition",
+   "definition": "Occupied private dwellings by dwelling condition: Only regular maintenance and minor repairs needed.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "conditionOnlyRegularMaintenanceAndMinorRepairsNeeded"
+   }
+  },
+  "conditionTotal": {
+   "info": "Total",
+   "definition": "Total - Occupied private dwellings by dwelling condition: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "conditionTotal"
+   }
+  },
+  "condoCondominium": {
+   "info": "Occupied private dwellings by condominium status",
+   "definition": "Occupied private dwellings by condominium status: Condominium.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "condoCondominium"
+   }
+  },
+  "condoNotCondominium": {
+   "info": "Occupied private dwellings by condominium status",
+   "definition": "Occupied private dwellings by condominium status: Not condominium.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "condoNotCondominium"
+   }
+  },
+  "condoTotal": {
+   "info": "Total",
+   "definition": "Total - Occupied private dwellings by condominium status: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "condoTotal"
+   }
+  },
+  "contractRentMedian": {
+   "info": "Median contract rent",
+   "definition": "Median contract rent (USD).",
+   "type": "median",
+   "unit": "",
+   "children": {
+    "regions": "contractRentMedian"
+   }
+  },
+  "dwellingApartmentInABuildingThatHasFewerThanFiveStoreys": {
+   "info": "Occupied private dwellings by structural type of dwelling",
+   "definition": "Occupied private dwellings by structural type of dwelling: Apartment in a building that has fewer than five storeys.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingApartmentInABuildingThatHasFewerThanFiveStoreys"
+   }
+  },
+  "dwellingApartmentInABuildingThatHasFiveOrMoreStoreys": {
+   "info": "Occupied private dwellings by structural type of dwelling",
+   "definition": "Occupied private dwellings by structural type of dwelling: Apartment in a building that has five or more storeys.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingApartmentInABuildingThatHasFiveOrMoreStoreys"
+   }
+  },
+  "dwellingApartmentOrFlatInADuplex": {
+   "info": "Occupied private dwellings by structural type of dwelling",
+   "definition": "Occupied private dwellings by structural type of dwelling: Apartment or flat in a duplex.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingApartmentOrFlatInADuplex"
+   }
+  },
+  "dwellingMovableDwelling": {
+   "info": "Occupied private dwellings by structural type of dwelling",
+   "definition": "Occupied private dwellings by structural type of dwelling: Movable dwelling.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingMovableDwelling"
+   }
+  },
+  "dwellingOtherSingleAttachedHouse": {
+   "info": "Occupied private dwellings by structural type of dwelling",
+   "definition": "Occupied private dwellings by structural type of dwelling: Other single-attached house.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingOtherSingleAttachedHouse"
+   }
+  },
+  "dwellingRowHouse": {
+   "info": "Occupied private dwellings by structural type of dwelling",
+   "definition": "Occupied private dwellings by structural type of dwelling: Row house.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingRowHouse"
+   }
+  },
+  "dwellingSemiDetachedHouse": {
+   "info": "Occupied private dwellings by structural type of dwelling",
+   "definition": "Occupied private dwellings by structural type of dwelling: Semi-detached house.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingSemiDetachedHouse"
+   }
+  },
+  "dwellingSingleDetachedHouse": {
+   "info": "Occupied private dwellings by structural type of dwelling",
+   "definition": "Occupied private dwellings by structural type of dwelling: Single-detached house.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingSingleDetachedHouse"
+   }
+  },
+  "dwellingTotal": {
+   "info": "Total",
+   "definition": "Total - Occupied private dwellings by structural type of dwelling: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingTotal"
+   }
+  },
+  "dwellings": {
+   "info": "Total private dwellings, 2021 Census, including",
+   "definition": "Total private dwellings, 2021 Census (100% data), including unoccupied/seasonal dwellings (superset of 'households'). Verified: Canada total 16,284,235, Ontario 5,929,250. Dissemination-block rows come from the 2021 Geographic Attribute File (column DBTDWELL2021_IDTLOG2021).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellings"
+   }
+  },
+  "dwellingsApartment": {
+   "info": "DwellingsApartment",
+   "definition": "dwellingsApartment (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsApartment"
+   }
+  },
+  "dwellingsBuilt1939OrEarlier": {
+   "info": "Housing units built 1939 or earlier",
+   "definition": "Housing units built 1939 or earlier (ACS B25034, year structure built).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsBuilt1939OrEarlier"
+   }
+  },
+  "dwellingsBuilt1940To1949": {
+   "info": "Housing units built 1940 to 1949",
+   "definition": "Housing units built 1940 to 1949 (ACS B25034, year structure built).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsBuilt1940To1949"
+   }
+  },
+  "dwellingsBuilt1950To1959": {
+   "info": "Housing units built 1950 to 1959",
+   "definition": "Housing units built 1950 to 1959 (ACS B25034, year structure built).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsBuilt1950To1959"
+   }
+  },
+  "dwellingsBuilt1960To1969": {
+   "info": "Housing units built 1960 to 1969",
+   "definition": "Housing units built 1960 to 1969 (ACS B25034, year structure built).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsBuilt1960To1969"
+   }
+  },
+  "dwellingsBuilt1970To1979": {
+   "info": "Housing units built 1970 to 1979",
+   "definition": "Housing units built 1970 to 1979 (ACS B25034, year structure built).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsBuilt1970To1979"
+   }
+  },
+  "dwellingsBuilt1980To1989": {
+   "info": "Housing units built 1980 to 1989",
+   "definition": "Housing units built 1980 to 1989 (ACS B25034, year structure built).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsBuilt1980To1989"
+   }
+  },
+  "dwellingsBuilt1990To1999": {
+   "info": "Housing units built 1990 to 1999",
+   "definition": "Housing units built 1990 to 1999 (ACS B25034, year structure built).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsBuilt1990To1999"
+   }
+  },
+  "dwellingsBuilt2000To2009": {
+   "info": "Housing units built 2000 to 2009",
+   "definition": "Housing units built 2000 to 2009 (ACS B25034, year structure built).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsBuilt2000To2009"
+   }
+  },
+  "dwellingsBuilt2010To2019": {
+   "info": "Housing units built 2010 to 2019",
+   "definition": "Housing units built 2010 to 2019 (2010 to 2013 in vintages up to 2019) (ACS B25034, year structure built).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsBuilt2010To2019"
+   }
+  },
+  "dwellingsBuilt2020OrLater": {
+   "info": "Housing units built 2020 or later",
+   "definition": "Housing units built 2020 or later (2014 or later in ACS vintages up to 2019; always after 2000) (ACS B25034, year structure built).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsBuilt2020OrLater"
+   }
+  },
+  "dwellingsBuiltTotal": {
+   "info": "Total housing units",
+   "definition": "Total housing units (universe of the year-structure-built table) (ACS B25034, year structure built).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsBuiltTotal"
+   }
+  },
+  "dwellingsCellphone": {
+   "info": "Dwellings with a cellphone",
+   "definition": "Dwellings with a cellphone.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsCellphone"
+   }
+  },
+  "dwellingsComputer": {
+   "info": "Dwellings with a computer",
+   "definition": "Dwellings with a computer.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsComputer"
+   }
+  },
+  "dwellingsDirtFloor": {
+   "info": "Dwellings with an earth floor",
+   "definition": "Dwellings with an earth floor.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsDirtFloor"
+   }
+  },
+  "dwellingsDrainage": {
+   "info": "Dwellings connected to a drainage / sewer system",
+   "definition": "Dwellings connected to a drainage / sewer system.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsDrainage"
+   }
+  },
+  "dwellingsHouse": {
+   "info": "DwellingsHouse",
+   "definition": "dwellingsHouse (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsHouse"
+   }
+  },
+  "dwellingsInternet": {
+   "info": "Dwellings with internet access",
+   "definition": "Dwellings with internet access.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsInternet"
+   }
+  },
+  "dwellingsLandline": {
+   "info": "Dwellings with a landline telephone",
+   "definition": "Dwellings with a landline telephone.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsLandline"
+   }
+  },
+  "dwellingsMediagua": {
+   "info": "DwellingsMediagua",
+   "definition": "dwellingsMediagua (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsMediagua"
+   }
+  },
+  "dwellingsMobile": {
+   "info": "DwellingsMobile",
+   "definition": "dwellingsMobile (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsMobile"
+   }
+  },
+  "dwellingsNoElectricity": {
+   "info": "Dwellings without electricity",
+   "definition": "Dwellings without electricity.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsNoElectricity"
+   }
+  },
+  "dwellingsNoICT": {
+   "info": "Dwellings with none of the listed ICT goods",
+   "definition": "Dwellings with none of the listed ICT goods (radio, TV, computer, phone, internet...).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsNoICT"
+   }
+  },
+  "dwellingsOneRoom": {
+   "info": "Dwellings with a single room",
+   "definition": "Dwellings with a single room.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsOneRoom"
+   }
+  },
+  "dwellingsOtherType": {
+   "info": "DwellingsOtherType",
+   "definition": "dwellingsOtherType (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsOtherType"
+   }
+  },
+  "dwellingsOwned": {
+   "info": "Eustat municipal statistic 'dwellingsOwned'",
+   "definition": "Eustat municipal statistic 'dwellingsOwned' (BDE table PX_122404_cemv_viv09a.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsOwned"
+   }
+  },
+  "dwellingsPipedWater": {
+   "info": "Dwellings with piped water inside the dwelling",
+   "definition": "Dwellings with piped water inside the dwelling.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsPipedWater"
+   }
+  },
+  "dwellingsRefrigerator": {
+   "info": "Dwellings with a refrigerator",
+   "definition": "Dwellings with a refrigerator.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsRefrigerator"
+   }
+  },
+  "dwellingsRented": {
+   "info": "Eustat municipal statistic 'dwellingsRented'",
+   "definition": "Eustat municipal statistic 'dwellingsRented' (BDE table PX_122404_cemv_viv09a.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsRented"
+   }
+  },
+  "dwellingsTelevision": {
+   "info": "Dwellings with a television",
+   "definition": "Dwellings with a television.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsTelevision"
+   }
+  },
+  "dwellingsTenement": {
+   "info": "DwellingsTenement",
+   "definition": "dwellingsTenement (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsTenement"
+   }
+  },
+  "dwellingsWashingMachine": {
+   "info": "Dwellings with a washing machine",
+   "definition": "Dwellings with a washing machine.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "dwellingsWashingMachine"
+   }
+  },
+  "homeSizeM2Mean": {
+   "info": "Average floor area per dwelling in square metres",
+   "definition": "Average floor area per dwelling in square metres (Zensus 2022, 100 m grid).",
+   "type": "mean",
+   "unit": "m2",
+   "children": {
+    "regions": "homeSizeM2Mean"
+   }
+  },
+  "homeValueMedian": {
+   "info": "Median value of owner-occupied housing units",
+   "definition": "Median value of owner-occupied housing units (USD).",
+   "type": "median",
+   "unit": "",
+   "children": {
+    "regions": "homeValueMedian"
+   }
+  },
+  "home_value_median": {
+   "info": "Median value of owner-occupied units",
+   "definition": "Median value of owner-occupied units.",
+   "type": "median",
+   "unit": "currency",
+   "children": {
+    "regions": "home_value_median"
+   }
+  },
+  "home_value_median_2000": {
+   "info": "Median value of owner-occupied units, USD",
+   "definition": "Median value of owner-occupied units, USD (Census 2000 SF3 re-tabulated to 2020 tracts)",
+   "type": "median",
+   "unit": "USD",
+   "children": {
+    "regions": "home_value_median_2000"
+   }
+  },
+  "home_value_median_2016": {
+   "info": "Median value of owner-occupied units, USD",
+   "definition": "Median value of owner-occupied units, USD (ACS 2012-16)",
+   "type": "median",
+   "unit": "USD",
+   "children": {
+    "regions": "home_value_median_2016"
+   }
+  },
+  "house_price_cagr_2016_2025_rate": {
+   "info": "Annualised FHFA tract house price growth 2016-2025",
+   "definition": "Annualised FHFA tract house price growth 2016-2025, fraction (0-1)/yr",
+   "type": "rate",
+   "unit": "",
+   "children": {
+    "regions": "house_price_cagr_2016_2025_rate"
+   }
+  },
+  "house_price_index": {
+   "info": "House price index of the small area",
+   "definition": "House price index of the small area.",
+   "type": "index",
+   "unit": "index",
+   "children": {
+    "regions": "house_price_index"
+   }
+  },
+  "house_price_index_fhfa_2006": {
+   "info": "FHFA all-transactions house price index, 2000=100, tract",
+   "definition": "FHFA all-transactions house price index, 2000=100, tract (year 2006)",
+   "type": "index",
+   "unit": "index",
+   "children": {
+    "regions": "house_price_index_fhfa_2006"
+   }
+  },
+  "house_price_index_fhfa_2016": {
+   "info": "FHFA all-transactions house price index, 2000=100, tract",
+   "definition": "FHFA all-transactions house price index, 2000=100, tract (year 2016)",
+   "type": "index",
+   "unit": "index",
+   "children": {
+    "regions": "house_price_index_fhfa_2016"
+   }
+  },
+  "house_price_index_fhfa_zip": {
+   "info": "FHFA ZIP5 house price index, 2000=100, mapped to tracts via",
+   "definition": "FHFA ZIP5 house price index, 2000=100, mapped to tracts via ZCTA (year 2025)",
+   "type": "index",
+   "unit": "index",
+   "children": {
+    "regions": "house_price_index_fhfa_zip"
+   }
+  },
+  "house_price_index_fhfa_zip_2006": {
+   "info": "FHFA ZIP5 house price index, 2000=100, mapped to tracts via",
+   "definition": "FHFA ZIP5 house price index, 2000=100, mapped to tracts via ZCTA (year 2006)",
+   "type": "index",
+   "unit": "index",
+   "children": {
+    "regions": "house_price_index_fhfa_zip_2006"
+   }
+  },
+  "house_price_index_fhfa_zip_2016": {
+   "info": "FHFA ZIP5 house price index, 2000=100, mapped to tracts via",
+   "definition": "FHFA ZIP5 house price index, 2000=100, mapped to tracts via ZCTA (year 2016)",
+   "type": "index",
+   "unit": "index",
+   "children": {
+    "regions": "house_price_index_fhfa_zip_2016"
+   }
+  },
+  "householdsRenter": {
+   "info": "Number of households occupied by a renter",
+   "definition": "Number of households occupied by a renter.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "householdsRenter"
+   }
+  },
+  "householdsRenterRate": {
+   "info": "Share of households that rent their dwelling",
+   "definition": "Share of households that rent their dwelling.",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "regions": "householdsRenterRate"
+   }
+  },
+  "housingIndicatorAcceptableHousing": {
+   "info": "Occupied private dwellings by housing indicators",
+   "definition": "Occupied private dwellings by housing indicators: Acceptable housing.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "housingIndicatorAcceptableHousing"
+   }
+  },
+  "housingIndicatorTotal": {
+   "info": "Total",
+   "definition": "Total - Occupied private dwellings by housing indicators: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "housingIndicatorTotal"
+   }
+  },
+  "housingUnits": {
+   "info": "Total housing units",
+   "definition": "Total housing units.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "housingUnits"
+   }
+  },
+  "hud_fmr_2br_county_rent_mean_FY2019": {
+   "info": "HUD Fair Market Rent, 2-bedroom, USD/month, county",
+   "definition": "HUD Fair Market Rent, 2-bedroom, USD/month (FY2019), county",
+   "type": "mean",
+   "unit": "USD",
+   "children": {
+    "regions": "hud_fmr_2br_county_rent_mean_FY2019"
+   }
+  },
+  "hud_fmr_2br_county_rent_mean_FY2022": {
+   "info": "HUD Fair Market Rent, 2-bedroom, USD/month, county",
+   "definition": "HUD Fair Market Rent, 2-bedroom, USD/month (FY2022), county",
+   "type": "mean",
+   "unit": "USD",
+   "children": {
+    "regions": "hud_fmr_2br_county_rent_mean_FY2022"
+   }
+  },
+  "hud_fmr_2br_county_rent_mean_FY2026": {
+   "info": "HUD Fair Market Rent, 2-bedroom, USD/month, county",
+   "definition": "HUD Fair Market Rent, 2-bedroom, USD/month (FY2026), county",
+   "type": "mean",
+   "unit": "USD",
+   "children": {
+    "regions": "hud_fmr_2br_county_rent_mean_FY2026"
+   }
+  },
+  "hud_safmr_2br_rent_mean_FY2019": {
+   "info": "HUD Small Area FMR, 2-bedroom, USD/month, ZIP mapped to",
+   "definition": "HUD Small Area FMR, 2-bedroom, USD/month (FY2019), ZIP mapped to tracts",
+   "type": "mean",
+   "unit": "USD",
+   "children": {
+    "regions": "hud_safmr_2br_rent_mean_FY2019"
+   }
+  },
+  "hud_safmr_2br_rent_mean_FY2022": {
+   "info": "HUD Small Area FMR, 2-bedroom, USD/month, ZIP mapped to",
+   "definition": "HUD Small Area FMR, 2-bedroom, USD/month (FY2022), ZIP mapped to tracts",
+   "type": "mean",
+   "unit": "USD",
+   "children": {
+    "regions": "hud_safmr_2br_rent_mean_FY2022"
+   }
+  },
+  "hud_safmr_2br_rent_mean_FY2026": {
+   "info": "HUD Small Area FMR, 2-bedroom, USD/month, ZIP mapped to",
+   "definition": "HUD Small Area FMR, 2-bedroom, USD/month (FY2026), ZIP mapped to tracts",
+   "type": "mean",
+   "unit": "USD",
+   "children": {
+    "regions": "hud_safmr_2br_rent_mean_FY2026"
+   }
+  },
+  "institutionalizedResidentRate": {
+   "info": "Share of residents living in institutions",
+   "definition": "Share of residents living in institutions (dormitories, nursing homes, etc.). Verified live 2026-08-22: Beersheba (SETL_CODE=9000) inst_pcnt=2.9.",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "regions": "institutionalizedResidentRate"
+   }
+  },
+  "listing_median_area_m2": {
+   "info": "Median floor area of home listings, last 12 months, m2",
+   "definition": "Median floor area of home listings, last 12 months (Realtor.com Research, by ZIP), m2",
+   "type": "mean",
+   "unit": "m2",
+   "children": {
+    "regions": "listing_median_area_m2"
+   }
+  },
+  "listing_price_per_m2": {
+   "info": "Median asking price per m2 of home listings, last 12",
+   "definition": "Median asking price per m2 of home listings, last 12 months (Realtor.com Research, by ZIP), USD/m2",
+   "type": "mean",
+   "unit": "USD",
+   "children": {
+    "regions": "listing_price_per_m2"
+   }
+  },
+  "occupantsPerDwellingMean": {
+   "info": "Average occupants per occupied dwelling",
+   "definition": "Average occupants per occupied dwelling.",
+   "type": "mean",
+   "unit": "people",
+   "children": {
+    "regions": "occupantsPerDwellingMean"
+   }
+  },
+  "occupiedDwellings": {
+   "info": "Occupied private dwellings",
+   "definition": "Occupied private dwellings.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "occupiedDwellings"
+   }
+  },
+  "ownerOfOwnerHouseholdsWithAMortgage": {
+   "info": "Owner households in non-farm, non-reserve private dwellings",
+   "definition": "Owner households in non-farm, non-reserve private dwellings: % of owner households with a mortgage.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "ownerOfOwnerHouseholdsWithAMortgage"
+   }
+  },
+  "owner_share": {
+   "info": "Owner-occupied share of occupied units",
+   "definition": "Owner-occupied share of occupied units.",
+   "type": "rate",
+   "unit": "0-1",
+   "children": {
+    "regions": "owner_share"
+   }
+  },
+  "owner_share_2000": {
+   "info": "Owner-occupied share of occupied units, %",
+   "definition": "Owner-occupied share of occupied units, % (Census 2000 SF3 re-tabulated to 2020 tracts)",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "regions": "owner_share_2000"
+   }
+  },
+  "owner_share_2016": {
+   "info": "Owner-occupied share of occupied units, %",
+   "definition": "Owner-occupied share of occupied units, % (ACS 2012-16)",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "regions": "owner_share_2016"
+   }
+  },
+  "particularDwellings": {
+   "info": "Total private dwellings",
+   "definition": "Total private dwellings.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "particularDwellings"
+   }
+  },
+  "populationDensity": {
+   "info": "Resident population divided by the locality's built-up land",
+   "definition": "Resident population divided by the locality's built-up land area.",
+   "type": "density",
+   "unit": "people/km²",
+   "children": {
+    "regions": "populationDensity"
+   }
+  },
+  "realPricePresaleCount": {
+   "info": "Number of usable pre-sale records in the year",
+   "definition": "Number of usable pre-sale records in the year.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "realPricePresaleCount"
+   }
+  },
+  "realPricePresaleM2": {
+   "info": "Median pre-sale price, NTD per m2, terminated contracts",
+   "definition": "Median pre-sale (預售屋) price, NTD per m2, terminated contracts excluded.",
+   "type": "median",
+   "unit": "NTD/m2",
+   "children": {
+    "regions": "realPricePresaleM2"
+   }
+  },
+  "realPriceSaleCount": {
+   "info": "Number of usable residential sale records in the year",
+   "definition": "Number of usable residential sale records in the year.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "realPriceSaleCount"
+   }
+  },
+  "realPriceSalePing": {
+   "info": "RealPriceSaleM2 converted to NTD per ping",
+   "definition": "realPriceSaleM2 converted to NTD per ping (1 ping = 3.3058 m2).",
+   "type": "median",
+   "unit": "NTD/ping",
+   "children": {
+    "regions": "realPriceSalePing"
+   }
+  },
+  "realRentCount": {
+   "info": "Number of usable residential rental records in the year",
+   "definition": "Number of usable residential rental records in the year.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "realRentCount"
+   }
+  },
+  "rentBurdenMedian": {
+   "info": "Median gross rent as a percentage of household income",
+   "definition": "Median gross rent as a percentage of household income.",
+   "type": "median",
+   "unit": "%",
+   "children": {
+    "regions": "rentBurdenMedian"
+   }
+  },
+  "rentBurdenPopulation": {
+   "info": "Number of renter-occupied housing units for which gross",
+   "definition": "Number of renter-occupied housing units for which gross rent as a percentage of household income is computed.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "rentBurdenPopulation"
+   }
+  },
+  "rentBurdened": {
+   "info": "Number of renter households paying 35% or more of household",
+   "definition": "Number of renter households paying 35% or more of household income toward gross rent.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "rentBurdened"
+   }
+  },
+  "rentMedianGross": {
+   "info": "Median gross rent of renter-occupied housing units",
+   "definition": "Median gross rent (contract rent plus utilities) of renter-occupied housing units.",
+   "type": "median",
+   "unit": "",
+   "children": {
+    "regions": "rentMedianGross"
+   }
+  },
+  "rentPerM2Mean": {
+   "info": "Average net cold rent per m2 of rented dwellings in the 100",
+   "definition": "Average net cold rent per m2 (EUR) of rented dwellings in the 100 m cell. (Zensus 2022; suppressed for small cells.)",
+   "type": "mean",
+   "unit": "EUR/m2",
+   "children": {
+    "regions": "rentPerM2Mean"
+   }
+  },
+  "rent_burden_median": {
+   "info": "Median gross rent as % of household income",
+   "definition": "Median gross rent as % of household income (ACS 2020-24)",
+   "type": "median",
+   "unit": "%",
+   "children": {
+    "regions": "rent_burden_median"
+   }
+  },
+  "rent_burden_median_2000": {
+   "info": "Median gross rent as % of household income",
+   "definition": "Median gross rent as % of household income (Census 2000 SF3 re-tabulated to 2020 tracts)",
+   "type": "median",
+   "unit": "%",
+   "children": {
+    "regions": "rent_burden_median_2000"
+   }
+  },
+  "rent_burden_median_2016": {
+   "info": "Median gross rent as % of household income",
+   "definition": "Median gross rent as % of household income (ACS 2012-16)",
+   "type": "median",
+   "unit": "%",
+   "children": {
+    "regions": "rent_burden_median_2016"
+   }
+  },
+  "rent_burdened_share": {
+   "info": "Renter households paying >=30fraction of income on rent",
+   "definition": "Renter households paying >=30fraction (0-1) of income on rent, fraction (0-1) (ACS 2020-24)",
+   "type": "rate",
+   "unit": "",
+   "children": {
+    "regions": "rent_burdened_share"
+   }
+  },
+  "rent_burdened_share_2016": {
+   "info": "Renter households paying >=30% of income on rent, %",
+   "definition": "Renter households paying >=30% of income on rent, % (ACS 2012-16)",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "regions": "rent_burdened_share_2016"
+   }
+  },
+  "rent_median": {
+   "info": "Median monthly gross rent",
+   "definition": "Median monthly gross rent.",
+   "type": "median",
+   "unit": "currency/month",
+   "children": {
+    "regions": "rent_median"
+   }
+  },
+  "rent_median_2000": {
+   "info": "Median gross rent, USD/month",
+   "definition": "Median gross rent, USD/month (Census 2000 SF3 re-tabulated to 2020 tracts)",
+   "type": "median",
+   "unit": "USD",
+   "children": {
+    "regions": "rent_median_2000"
+   }
+  },
+  "rent_median_2016": {
+   "info": "Median gross rent, USD/month",
+   "definition": "Median gross rent, USD/month (ACS 2012-16)",
+   "type": "median",
+   "unit": "USD",
+   "children": {
+    "regions": "rent_median_2016"
+   }
+  },
+  "rent_per_m2_median": {
+   "info": "Median monthly rent per m2",
+   "definition": "Median monthly rent per m2.",
+   "type": "median",
+   "unit": "currency/m2/month",
+   "children": {
+    "regions": "rent_per_m2_median"
+   }
+  },
+  "rent_per_room_mean": {
+   "info": "Median gross rent divided by median rooms, USD/room/month",
+   "definition": "Median gross rent divided by median rooms, USD/room/month (ACS 2020-24)",
+   "type": "mean",
+   "unit": "USD",
+   "children": {
+    "regions": "rent_per_room_mean"
+   }
+  },
+  "rent_per_room_mean_2000": {
+   "info": "Median gross rent divided by median rooms, USD/room/month",
+   "definition": "Median gross rent divided by median rooms, USD/room/month (Census 2000 SF3 re-tabulated to 2020 tracts)",
+   "type": "mean",
+   "unit": "USD",
+   "children": {
+    "regions": "rent_per_room_mean_2000"
+   }
+  },
+  "rent_per_room_mean_2016": {
+   "info": "Median gross rent divided by median rooms, USD/room/month",
+   "definition": "Median gross rent divided by median rooms, USD/room/month (ACS 2012-16)",
+   "type": "mean",
+   "unit": "USD",
+   "children": {
+    "regions": "rent_per_room_mean_2016"
+   }
+  },
+  "renterHouseholds": {
+   "info": "Number of private households living in a rented dwelling",
+   "definition": "Number of private households living in a rented dwelling, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = 180, DA 35203712 = 10, DA 35204196 = 100, DA 35201868 = 95.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "renterHouseholds"
+   }
+  },
+  "renter_share": {
+   "info": "Renter-occupied share of occupied units",
+   "definition": "Renter-occupied share of occupied units.",
+   "type": "rate",
+   "unit": "0-1",
+   "children": {
+    "regions": "renter_share"
+   }
+  },
+  "renter_share_2000": {
+   "info": "Renter-occupied share of occupied units, %",
+   "definition": "Renter-occupied share of occupied units, % (Census 2000 SF3 re-tabulated to 2020 tracts)",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "regions": "renter_share_2000"
+   }
+  },
+  "renter_share_2016": {
+   "info": "Renter-occupied share of occupied units, %",
+   "definition": "Renter-occupied share of occupied units, % (ACS 2012-16)",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "regions": "renter_share_2016"
+   }
+  },
+  "roomsMean": {
+   "info": "Average number of rooms per dwelling",
+   "definition": "Average number of rooms per dwelling (2021 Census, City of Toronto neighbourhood profile).",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "regions": "roomsMean"
+   }
+  },
+  "roomsMedian": {
+   "info": "Median number of rooms per housing unit",
+   "definition": "Median number of rooms per housing unit.",
+   "type": "median",
+   "unit": "",
+   "children": {
+    "regions": "roomsMedian"
+   }
+  },
+  "rooms_median": {
+   "info": "Median rooms per housing unit",
+   "definition": "Median rooms per housing unit (ACS 2020-24)",
+   "type": "median",
+   "unit": "rooms",
+   "children": {
+    "regions": "rooms_median"
+   }
+  },
+  "rooms_median_2000": {
+   "info": "Median rooms per housing unit",
+   "definition": "Median rooms per housing unit (Census 2000 SF3 re-tabulated to 2020 tracts)",
+   "type": "median",
+   "unit": "rooms",
+   "children": {
+    "regions": "rooms_median_2000"
+   }
+  },
+  "rooms_median_2016": {
+   "info": "Median rooms per housing unit",
+   "definition": "Median rooms per housing unit (ACS 2012-16)",
+   "type": "median",
+   "unit": "rooms",
+   "children": {
+    "regions": "rooms_median_2016"
+   }
+  },
+  "sale_price_per_m2_median": {
+   "info": "Median transaction price per m2 of residential floor area",
+   "definition": "Median transaction price per m2 of residential floor area.",
+   "type": "median",
+   "unit": "currency/m2",
+   "children": {
+    "regions": "sale_price_per_m2_median"
+   }
+  },
+  "suitabilityNotSuitable": {
+   "info": "Private households by housing suitability",
+   "definition": "Private households by housing suitability: Not suitable.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "suitabilityNotSuitable"
+   }
+  },
+  "suitabilitySuitable": {
+   "info": "Private households by housing suitability",
+   "definition": "Private households by housing suitability: Suitable.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "suitabilitySuitable"
+   }
+  },
+  "suitabilityTotal": {
+   "info": "Total",
+   "definition": "Total - Private households by housing suitability: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "suitabilityTotal"
+   }
+  },
+  "taxpayerUnits": {
+   "info": "Taxpayer units",
+   "definition": "Taxpayer units (households filing income tax). (Ministry of Finance income tax statistics by village.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "taxpayerUnits"
+   }
+  },
+  "temporaryUseDwellings": {
+   "info": "Private dwellings for temporary use",
+   "definition": "Private dwellings for temporary use.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "temporaryUseDwellings"
+   }
+  },
+  "tenantAverageMonthlyShelterCostsForRentedDwellings": {
+   "info": "Tenant households in non-farm, non-reserve private dwellings",
+   "definition": "Tenant households in non-farm, non-reserve private dwellings: Average monthly shelter costs for rented dwellings ($).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "tenantAverageMonthlyShelterCostsForRentedDwellings"
+   }
+  },
+  "tenantInCoreHousingNeed": {
+   "info": "Tenant households in non-farm, non-reserve private dwellings",
+   "definition": "Tenant households in non-farm, non-reserve private dwellings: % in core housing need.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "tenantInCoreHousingNeed"
+   }
+  },
+  "tenantMedianMonthlyShelterCostsForRentedDwellings": {
+   "info": "Tenant households in non-farm, non-reserve private dwellings",
+   "definition": "Tenant households in non-farm, non-reserve private dwellings: Median monthly shelter costs for rented dwellings ($).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "tenantMedianMonthlyShelterCostsForRentedDwellings"
+   }
+  },
+  "tenantOfTenantHouseholdsInSubsidizedHousing": {
+   "info": "Tenant households in non-farm, non-reserve private dwellings",
+   "definition": "Tenant households in non-farm, non-reserve private dwellings: % of tenant households in subsidized housing.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "tenantOfTenantHouseholdsInSubsidizedHousing"
+   }
+  },
+  "tenantTotal": {
+   "info": "Total",
+   "definition": "Total - Tenant households in non-farm, non-reserve private dwellings: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "tenantTotal"
+   }
+  },
+  "tenureRenter": {
+   "info": "Private households by tenure",
+   "definition": "Private households by tenure: Renter.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "tenureRenter"
+   }
+  },
+  "unitsAttached1": {
+   "info": "Housing units in 1-unit attached structures",
+   "definition": "Housing units in 1-unit attached structures.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "unitsAttached1"
+   }
+  },
+  "unitsDetached1": {
+   "info": "Housing units in 1-unit detached structures",
+   "definition": "Housing units in 1-unit detached structures.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "unitsDetached1"
+   }
+  },
+  "unitsMobileHome": {
+   "info": "Housing units that are mobile homes",
+   "definition": "Housing units that are mobile homes.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "unitsMobileHome"
+   }
+  },
+  "unitsMulti10to19": {
+   "info": "Housing units in structures with 10-19 units",
+   "definition": "Housing units in structures with 10-19 units.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "unitsMulti10to19"
+   }
+  },
+  "unitsMulti20Plus": {
+   "info": "Housing units in structures with 20 or more units",
+   "definition": "Housing units in structures with 20 or more units.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "unitsMulti20Plus"
+   }
+  },
+  "unitsSmallMulti2to9": {
+   "info": "Housing units in structures with 2-9 units",
+   "definition": "Housing units in structures with 2-9 units.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "unitsSmallMulti2to9"
+   }
+  },
+  "vacancyRate": {
+   "info": "Share of dwellings that are vacant",
+   "definition": "Share (%) of dwellings that are vacant. (Zensus 2022 100 m grid.)",
+   "type": "mean",
+   "unit": "%",
+   "children": {
+    "regions": "vacancyRate"
+   }
+  },
+  "vacantDwellings": {
+   "info": "Uninhabited private dwellings",
+   "definition": "Uninhabited private dwellings.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "vacantDwellings"
+   }
+  },
+  "vacantHousingUnits": {
+   "info": "Vacant housing units",
+   "definition": "Vacant housing units.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "regions": "vacantHousingUnits"
+   }
+  },
+  "yearBuiltMedian": {
+   "info": "Median year the housing structure was built",
+   "definition": "Median year the housing structure was built.",
+   "type": "median",
+   "unit": "",
+   "children": {
+    "regions": "yearBuiltMedian"
+   }
+  }
+ }
+}

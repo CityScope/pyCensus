@@ -1,0 +1,126 @@
+{
+ "level": "group",
+ "columns": {
+  "building_id": {
+   "info": "Source identifier of the building",
+   "definition": "Source identifier of the building (unique within source).",
+   "type": "string",
+   "unit": "",
+   "children": {
+    "regions": "building_id",
+    "worldwide": "building_id"
+   }
+  },
+  "built_area_m2": {
+   "info": "Gross floor area above ground",
+   "definition": "Gross floor area above ground: the source's official floor area when it has one, else sum over parts of part footprint x floors, else footprint x height / floor_height_m (see built_area_method).",
+   "type": "float",
+   "unit": "",
+   "children": {
+    "regions": "built_area_m2",
+    "worldwide": "built_area_m2"
+   }
+  },
+  "dwellings": {
+   "info": "Number of dwellings",
+   "definition": "Number of dwellings (housing units).",
+   "type": "float",
+   "unit": "",
+   "children": {
+    "regions": "dwellings"
+   }
+  },
+  "floors_above": {
+   "info": "Floors above ground",
+   "definition": "Floors above ground (for buildings made of parts: footprint-weighted mean of the parts).",
+   "type": "float",
+   "unit": "",
+   "children": {
+    "regions": "floors_above"
+   }
+  },
+  "floors_below": {
+   "info": "Floors below ground",
+   "definition": "Floors below ground.",
+   "type": "float",
+   "unit": "",
+   "children": {
+    "regions": "floors_below"
+   }
+  },
+  "footprint_m2": {
+   "info": "Ground footprint area",
+   "definition": "Ground footprint area (true area, not projected).",
+   "type": "float",
+   "unit": "",
+   "children": {
+    "regions": "footprint_m2",
+    "worldwide": "footprint_m2"
+   }
+  },
+  "height_m": {
+   "info": "Height above ground",
+   "definition": "Height above ground.",
+   "type": "float",
+   "unit": "",
+   "children": {
+    "regions": "height_m",
+    "worldwide": "height_m"
+   }
+  },
+  "population_day": {
+   "info": "People in the building during the day, if the source has it",
+   "definition": "People in the building during the day, if the source has it.",
+   "type": "float",
+   "unit": "",
+   "children": {
+    "regions": "population_day"
+   }
+  },
+  "population_night": {
+   "info": "Residents estimated by the source for the building, if the",
+   "definition": "Residents estimated by the source for the building (night-time), if the source has it.",
+   "type": "float",
+   "unit": "",
+   "children": {
+    "regions": "population_night"
+   }
+  },
+  "units": {
+   "info": "Number of building units where the source counts them",
+   "definition": "Number of building units (dwellings + premises) where the source counts them.",
+   "type": "float",
+   "unit": "",
+   "children": {
+    "regions": "units"
+   }
+  },
+  "use_class": {
+   "info": "Unified main use",
+   "definition": "Unified main use (see each source schema's use_map).",
+   "type": "category",
+   "unit": "",
+   "children": {
+    "regions": "use_class"
+   }
+  },
+  "use_original": {
+   "info": "The source's own use / occupancy code",
+   "definition": "The source's own use / occupancy code.",
+   "type": "string",
+   "unit": "",
+   "children": {
+    "regions": "use_original"
+   }
+  },
+  "year_built": {
+   "info": "Year of construction",
+   "definition": "Year of construction (start of lifespan where that is what the source records).",
+   "type": "float",
+   "unit": "",
+   "children": {
+    "regions": "year_built"
+   }
+  }
+ }
+}

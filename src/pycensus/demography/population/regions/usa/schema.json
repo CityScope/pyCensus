@@ -1,0 +1,139 @@
+{
+ "level": "group",
+ "columns": {
+  "age18to64Population": {
+   "info": "Number of residents aged 18 to 64 years",
+   "definition": "Number of residents aged 18 to 64 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "dhc": "age18to64Population"
+   }
+  },
+  "civilianPopulation18plusVeterans": {
+   "info": "Civilian population aged 18+",
+   "definition": "Civilian population aged 18+ (universe of the veteran status table).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "civilianPopulation18plusVeterans"
+   }
+  },
+  "femalePopulation": {
+   "info": "Number of residents who are female",
+   "definition": "Number of residents who are female.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "dhc": "femalePopulation"
+   }
+  },
+  "malePopulation": {
+   "info": "Number of residents who are male",
+   "definition": "Number of residents who are male.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "dhc": "malePopulation"
+   }
+  },
+  "medianAge": {
+   "info": "Median age of the population",
+   "definition": "Median age of the population.",
+   "type": "median",
+   "unit": "years",
+   "children": {
+    "acs1": "medianAge",
+    "acs5": "medianAge"
+   }
+  },
+  "over65Population": {
+   "info": "Number of residents aged 65 years or older",
+   "definition": "Number of residents aged 65 years or older.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "dhc": "over65Population"
+   }
+  },
+  "population": {
+   "info": "Number of people residing in the geographic area",
+   "definition": "Number of people residing in the geographic area.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs1": "population",
+    "acs3": "population",
+    "acs5": "population",
+    "dhc": "population"
+   }
+  },
+  "population16plus": {
+   "info": "Number of residents aged 16 years or older",
+   "definition": "Number of residents aged 16 years or older.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs1": "population16plus",
+    "acs3": "population16plus",
+    "acs5": "population16plus"
+   }
+  },
+  "population25plus": {
+   "info": "Population aged 25 years or older",
+   "definition": "Population aged 25 years or older (denominator for educational attainment breakdowns).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs1": "population25plus",
+    "acs3": "population25plus",
+    "acs5": "population25plus"
+   }
+  },
+  "under18Population": {
+   "info": "Number of residents younger than 18 years old",
+   "definition": "Number of residents younger than 18 years old.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "dhc": "under18Population"
+   }
+  },
+  "urbanPopulation": {
+   "info": "Residents of 2020 Census urban areas",
+   "definition": "Residents of 2020 Census urban areas (table P2 URBAN AND RURAL, !!Total:!!Urban).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "dhc": "urbanPopulation"
+   }
+  },
+  "veteranPopulation": {
+   "info": "Civilian veterans aged 18+",
+   "definition": "Civilian veterans aged 18+.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "veteranPopulation"
+   }
+  },
+  "womenAge15to50": {
+   "info": "Number of women aged 15 to 50 years",
+   "definition": "Number of women aged 15 to 50 years (denominator for recent-fertility breakdowns).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "womenAge15to50"
+   }
+  },
+  "womenWithBirthPast12Months": {
+   "info": "Number of women aged 15 to 50 who had a birth in the past",
+   "definition": "Number of women aged 15 to 50 who had a birth in the past 12 months.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "womenWithBirthPast12Months"
+   }
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "level": "group",
+ "columns": {
+  "carCommuters": {
+   "info": "Number of workers whose primary commute mode is car, truck",
+   "definition": "Number of workers whose primary commute mode is car, truck, or van. Matches global_schema.json's carCommuters exactly.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs1": "carCommuters",
+    "acs5": "carCommuters"
+   }
+  },
+  "carHouseholds": {
+   "info": "Households with at least one vehicle available",
+   "definition": "Households with at least one vehicle available. Global schema carHouseholds.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "carHouseholds"
+   }
+  },
+  "cars": {
+   "info": "Aggregate number of vehicles available to occupied housing",
+   "definition": "Aggregate number of vehicles available to occupied housing units. Global schema cars.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "cars"
+   }
+  },
+  "twoCarHouseholds": {
+   "info": "Households with two or more vehicles available",
+   "definition": "Households with two or more vehicles available. Global schema twoCarHouseholds.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "twoCarHouseholds"
+   }
+  },
+  "vehiclesHouseholds0": {
+   "info": "Number of households with no vehicles available",
+   "definition": "Number of households with no vehicles available.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs1": "vehiclesHouseholds0",
+    "acs5": "vehiclesHouseholds0"
+   }
+  },
+  "vehiclesHouseholds1": {
+   "info": "Number of households with exactly 1 vehicle available",
+   "definition": "Number of households with exactly 1 vehicle available.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "vehiclesHouseholds1"
+   }
+  },
+  "vehiclesHouseholds2": {
+   "info": "Number of households with exactly 2 vehicles available",
+   "definition": "Number of households with exactly 2 vehicles available.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "vehiclesHouseholds2"
+   }
+  },
+  "vehiclesHouseholds3Plus": {
+   "info": "Number of households with 3 or more vehicles available",
+   "definition": "Number of households with 3 or more vehicles available.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "vehiclesHouseholds3Plus"
+   }
+  }
+ }
+}

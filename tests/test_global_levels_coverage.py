@@ -26,7 +26,7 @@ with open(REPO_SRC / "reference" / "global_levels.json") as f:
 
 GLOBAL_LEVELS = {entry["geometry_level"] for entry in _GLOBAL_LEVELS_DATA["geometry_levels"]}
 
-LEVELS_JSON_PATHS = sorted((REPO_SRC / "census" / "countries").glob("*/schema/levels.json"))
+LEVELS_JSON_PATHS = sorted((REPO_SRC / "clients").glob("*/schema/levels.json"))
 
 
 def test_global_levels_json_has_seven_canonical_levels():

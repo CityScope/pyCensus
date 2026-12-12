@@ -1,0 +1,189 @@
+{
+ "country": "chile",
+ "source": "elections",
+ "full_name": "Chile Servel mesa-level election results (presidential 2025), Voronoi-of-geocoded-locales catchments, resampled to H3 res 8 and manzana/zona",
+ "years": [
+  2025
+ ],
+ "levels": [
+  "manzana",
+  "zona"
+ ],
+ "features": [
+  {
+   "category": "elections",
+   "feature_name": "elec_national_2025_total_votes",
+   "original_name": "elec_national_2025_total_votes",
+   "country": "chile",
+   "source": "elections",
+   "codes": [
+    "elec_national_2025_total_votes"
+   ],
+   "type": "count",
+   "unit": "votes",
+   "info": "Valid votes cast, 2025 presidential runoff",
+   "definition": "Valid votes cast (candidates + blank), 2025 presidential runoff",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "subtopic": "results",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "local",
+    "zona"
+   ]
+  },
+  {
+   "category": "elections",
+   "feature_name": "elec_national_2025_turnout_rate",
+   "original_name": "elec_national_2025_turnout_rate",
+   "country": "chile",
+   "source": "elections",
+   "codes": [
+    "elec_national_2025_turnout_rate"
+   ],
+   "type": "rate",
+   "unit": "0-1",
+   "info": "Ballots cast / registered electors, 2025 presidential runoff",
+   "definition": "Ballots cast / registered electors, 2025 presidential runoff",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "elec_national_2025_total_votes",
+   "subtopic": "results",
+   "measurement": "derived",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "local",
+    "zona"
+   ]
+  },
+  {
+   "category": "elections",
+   "feature_name": "elec_national_2025_left_share",
+   "original_name": "elec_national_2025_left_share",
+   "country": "chile",
+   "source": "elections",
+   "codes": [
+    "elec_national_2025_left_share"
+   ],
+   "type": "share",
+   "unit": "0-1",
+   "info": "Share of total votes for bloc left, 2025 presidential runoff",
+   "definition": "Share of total votes for bloc left, 2025 presidential runoff",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "elec_national_2025_total_votes",
+   "subtopic": "results",
+   "measurement": "derived",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "local",
+    "zona"
+   ]
+  },
+  {
+   "category": "elections",
+   "feature_name": "elec_national_2025_right_share",
+   "original_name": "elec_national_2025_right_share",
+   "country": "chile",
+   "source": "elections",
+   "codes": [
+    "elec_national_2025_right_share"
+   ],
+   "type": "share",
+   "unit": "0-1",
+   "info": "Share of total votes for bloc right, 2025 presidential",
+   "definition": "Share of total votes for bloc right, 2025 presidential runoff",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "elec_national_2025_total_votes",
+   "subtopic": "results",
+   "measurement": "derived",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "local",
+    "zona"
+   ]
+  },
+  {
+   "category": "elections",
+   "feature_name": "elec_national_2025_other_share",
+   "original_name": "elec_national_2025_other_share",
+   "country": "chile",
+   "source": "elections",
+   "codes": [
+    "elec_national_2025_other_share"
+   ],
+   "type": "share",
+   "unit": "0-1",
+   "info": "Share of total votes for bloc other, 2025 presidential",
+   "definition": "Share of total votes for bloc other, 2025 presidential runoff",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "elec_national_2025_total_votes",
+   "subtopic": "results",
+   "measurement": "derived",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "local",
+    "zona"
+   ]
+  },
+  {
+   "category": "elections",
+   "feature_name": "elec_national_2025_party_jeannette_jara_roman_share",
+   "original_name": "elec_national_2025_party_jeannette_jara_roman_share",
+   "country": "chile",
+   "source": "elections",
+   "codes": [
+    "elec_national_2025_party_jeannette_jara_roman_share"
+   ],
+   "type": "share",
+   "unit": "0-1",
+   "info": "Share of total votes for party/candidate",
+   "definition": "Share of total votes for party/candidate party_jeannette_jara_roman, 2025 presidential runoff",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "elec_national_2025_total_votes",
+   "subtopic": "results",
+   "measurement": "derived",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "local",
+    "zona"
+   ]
+  },
+  {
+   "category": "elections",
+   "feature_name": "elec_national_2025_party_jose_antonio_kast_rist_share",
+   "original_name": "elec_national_2025_party_jose_antonio_kast_rist_share",
+   "country": "chile",
+   "source": "elections",
+   "codes": [
+    "elec_national_2025_party_jose_antonio_kast_rist_share"
+   ],
+   "type": "share",
+   "unit": "0-1",
+   "info": "Share of total votes for party/candidate",
+   "definition": "Share of total votes for party/candidate party_jose_antonio_kast_rist, 2025 presidential runoff",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "elec_national_2025_total_votes",
+   "subtopic": "results",
+   "measurement": "derived",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "local",
+    "zona"
+   ]
+  }
+ ]
+}

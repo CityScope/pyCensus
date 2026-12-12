@@ -1,0 +1,356 @@
+{
+ "country": "chile",
+ "source": "ine_manzana",
+ "full_name": "INE Chile Censo 2024 block-level base (manzana-entidad)",
+ "years": [
+  2024
+ ],
+ "levels": [
+  "manzana"
+ ],
+ "client": "pycensus.clients.ine_chile.ine.manzana",
+ "function": "load",
+ "source_features": [
+  "population",
+  "malePopulation",
+  "femalePopulation",
+  "population0to5",
+  "population6to13",
+  "population14to17",
+  "population18to24",
+  "population25to44",
+  "population45to59",
+  "population60plus",
+  "foreignBornPopulation",
+  "ethnoculturalMinority",
+  "religiousPopulation",
+  "disabledPopulation",
+  "employedResidents",
+  "unemployedResidents",
+  "selfEmployedResidents",
+  "carCommuters",
+  "publicTransportCommuters",
+  "walkCommuters",
+  "bikeCommuters",
+  "motorcycleCommuters",
+  "dwellings",
+  "households",
+  "singlePersonHouseholds",
+  "dwellingsHouse",
+  "dwellingsApartment",
+  "dwellingsTenement",
+  "dwellingsMediagua",
+  "dwellingsMobile",
+  "dwellingsIndigenous",
+  "dwellingsOtherType",
+  "meanSchoolingYears",
+  "under18Population",
+  "educationPrimaryOrLessPopulation",
+  "educationSecondaryPopulation",
+  "educationUniversityPopulation",
+  "laborForce",
+  "ownerHouseholds",
+  "renterHouseholds",
+  "motorizedCommuters",
+  "adultPopulation"
+ ],
+ "features": [
+  {
+   "category": "population",
+   "feature_name": "population",
+   "info": "Number of people residing in the geographic area",
+   "definition": "Number of people residing in the geographic area. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "original_name": "n_per",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_per"
+   ],
+   "subtopic": "total",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "malePopulation",
+   "info": "Number of residents who are male",
+   "definition": "Number of residents who are male. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "original_name": "n_hombres",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_hombres"
+   ],
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "femalePopulation",
+   "info": "Number of residents who are female",
+   "definition": "Number of residents who are female. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "original_name": "n_mujeres",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_mujeres"
+   ],
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  },
+  {
+   "category": "population",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "feature_name": "population0to5",
+   "original_name": "n_edad_0_5",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_edad_0_5"
+   ],
+   "info": "People aged 0-5",
+   "definition": "People aged 0-5. (INE Censo 2024, block level.)",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  },
+  {
+   "category": "population",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "feature_name": "population6to13",
+   "original_name": "n_edad_6_13",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_edad_6_13"
+   ],
+   "info": "People aged 6-13",
+   "definition": "People aged 6-13. (INE Censo 2024, block level.)",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  },
+  {
+   "category": "population",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "feature_name": "population14to17",
+   "original_name": "n_edad_14_17",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_edad_14_17"
+   ],
+   "info": "People aged 14-17",
+   "definition": "People aged 14-17. (INE Censo 2024, block level.)",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  },
+  {
+   "category": "population",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "feature_name": "population18to24",
+   "original_name": "n_edad_18_24",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_edad_18_24"
+   ],
+   "info": "People aged 18-24",
+   "definition": "People aged 18-24. (INE Censo 2024, block level.)",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  },
+  {
+   "category": "population",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "feature_name": "population25to44",
+   "original_name": "n_edad_25_44",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_edad_25_44"
+   ],
+   "info": "People aged 25-44",
+   "definition": "People aged 25-44. (INE Censo 2024, block level.)",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  },
+  {
+   "category": "population",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "feature_name": "population45to59",
+   "original_name": "n_edad_45_59",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_edad_45_59"
+   ],
+   "info": "People aged 45-59",
+   "definition": "People aged 45-59. (INE Censo 2024, block level.)",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  },
+  {
+   "category": "population",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "feature_name": "population60plus",
+   "original_name": "n_edad_60_mas",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_edad_60_mas"
+   ],
+   "info": "People aged 60+",
+   "definition": "People aged 60+. (INE Censo 2024, block level.)",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "under18Population",
+   "info": "Number of residents younger than 18 years old",
+   "definition": "Number of residents younger than 18 years old. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "original_name": "n_edad_0_5+n_edad_6_13+n_edad_14_17",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_edad_0_5",
+    "n_edad_6_13",
+    "n_edad_14_17"
+   ],
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "adultPopulation",
+   "info": "Number of residents aged 18 years or older",
+   "definition": "Number of residents aged 18 years or older. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "original_name": "n_edad_18_24+n_edad_25_44+n_edad_45_59+n_edad_60_mas",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_edad_18_24",
+    "n_edad_25_44",
+    "n_edad_45_59",
+    "n_edad_60_mas"
+   ],
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  }
+ ]
+}

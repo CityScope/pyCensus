@@ -1,0 +1,239 @@
+{
+ "level": "group",
+ "columns": {
+  "classWorkerAllClassesOfWorkers": {
+   "info": "Labour force aged 15 years and over by class of worker",
+   "definition": "Labour force aged 15 years and over by class of worker including job permanency: All classes of workers.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "classWorkerAllClassesOfWorkers"
+   }
+  },
+  "classWorkerClassOfWorkerNotApplicable": {
+   "info": "Labour force aged 15 years and over by class of worker",
+   "definition": "Labour force aged 15 years and over by class of worker including job permanency: Class of worker - not applicable.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "classWorkerClassOfWorkerNotApplicable"
+   }
+  },
+  "classWorkerEmployee": {
+   "info": "Labour force aged 15 years and over by class of worker",
+   "definition": "Labour force aged 15 years and over by class of worker including job permanency: Employee.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "classWorkerEmployee"
+   }
+  },
+  "classWorkerSelfEmployed": {
+   "info": "Labour force aged 15 years and over by class of worker",
+   "definition": "Labour force aged 15 years and over by class of worker including job permanency: Self-employed.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "classWorkerSelfEmployed"
+   }
+  },
+  "classWorkerTotal": {
+   "info": "Total",
+   "definition": "Total - Labour force aged 15 years and over by class of worker including job permanency: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "classWorkerTotal"
+   }
+  },
+  "employedResidents": {
+   "info": "Employed residents aged 15+",
+   "definition": "Employed residents aged 15+. (2021 Census, City of Toronto neighbourhood profile.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "employedResidents"
+   }
+  },
+  "employmentRate": {
+   "info": "Employment rate",
+   "definition": "Employment rate (2021 Census, City of Toronto neighbourhood profile).",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "neighbourhood_profiles": "employmentRate"
+   }
+  },
+  "industryAllIndustries": {
+   "info": "Labour force aged 15 years and over by industry",
+   "definition": "Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017: All industries.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "industryAllIndustries"
+   }
+  },
+  "industryIndustryNotApplicable": {
+   "info": "Labour force aged 15 years and over by industry",
+   "definition": "Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017: Industry - not applicable.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "industryIndustryNotApplicable"
+   }
+  },
+  "industryTotal": {
+   "info": "Total",
+   "definition": "Total - Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "industryTotal"
+   }
+  },
+  "laborForce": {
+   "info": "Labour force, aged 15+",
+   "definition": "Labour force (employed + unemployed), aged 15+. (2021 Census, City of Toronto neighbourhood profile.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "laborForce"
+   }
+  },
+  "labourEmployed": {
+   "info": "Population aged 15 years and over by labour force status",
+   "definition": "Population aged 15 years and over by labour force status: Employed.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "labourEmployed"
+   }
+  },
+  "labourInTheLabourForce": {
+   "info": "Population aged 15 years and over by labour force status",
+   "definition": "Population aged 15 years and over by labour force status: In the labour force.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "labourInTheLabourForce"
+   }
+  },
+  "labourNotInTheLabourForce": {
+   "info": "Population aged 15 years and over by labour force status",
+   "definition": "Population aged 15 years and over by labour force status: Not in the labour force.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "labourNotInTheLabourForce"
+   }
+  },
+  "labourTotal": {
+   "info": "Total",
+   "definition": "Total - Population aged 15 years and over by labour force status: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "labourTotal"
+   }
+  },
+  "labourUnemployed": {
+   "info": "Population aged 15 years and over by labour force status",
+   "definition": "Population aged 15 years and over by labour force status: Unemployed.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "labourUnemployed"
+   }
+  },
+  "occupationAllOccupations": {
+   "info": "Labour force aged 15 years and over by occupation",
+   "definition": "Labour force aged 15 years and over by occupation - Broad category - National Occupational Classification (NOC) 2021: All occupations.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "occupationAllOccupations"
+   }
+  },
+  "occupationOccupationNotApplicable": {
+   "info": "Labour force aged 15 years and over by occupation",
+   "definition": "Labour force aged 15 years and over by occupation - Broad category - National Occupational Classification (NOC) 2021: Occupation - not applicable.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "occupationOccupationNotApplicable"
+   }
+  },
+  "occupationTotal": {
+   "info": "Total",
+   "definition": "Total - Labour force aged 15 years and over by occupation - Broad category - National Occupational Classification (NOC) 2021: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "occupationTotal"
+   }
+  },
+  "participationRate": {
+   "info": "Participation rate",
+   "definition": "Participation rate (2021 Census, City of Toronto neighbourhood profile).",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "neighbourhood_profiles": "participationRate"
+   }
+  },
+  "placeOfWorkNoFixedWorkplaceAddress": {
+   "info": "Place of work status for the employed labour force aged 15",
+   "definition": "Place of work status for the employed labour force aged 15 years and over: No fixed workplace address.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "placeOfWorkNoFixedWorkplaceAddress"
+   }
+  },
+  "placeOfWorkTotal": {
+   "info": "Total",
+   "definition": "Total - Place of work status for the employed labour force aged 15 years and over: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "placeOfWorkTotal"
+   }
+  },
+  "placeOfWorkUsualPlaceOfWork": {
+   "info": "Place of work status for the employed labour force aged 15",
+   "definition": "Place of work status for the employed labour force aged 15 years and over: Usual place of work.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "placeOfWorkUsualPlaceOfWork"
+   }
+  },
+  "placeOfWorkWorkedOutsideCanada": {
+   "info": "Place of work status for the employed labour force aged 15",
+   "definition": "Place of work status for the employed labour force aged 15 years and over: Worked outside Canada.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "placeOfWorkWorkedOutsideCanada"
+   }
+  },
+  "unemployedResidents": {
+   "info": "Unemployed residents aged 15+",
+   "definition": "Unemployed residents aged 15+. (2021 Census, City of Toronto neighbourhood profile.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "neighbourhood_profiles": "unemployedResidents"
+   }
+  },
+  "unemploymentRate": {
+   "info": "Unemployment rate",
+   "definition": "Unemployment rate (2021 Census, City of Toronto neighbourhood profile).",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "neighbourhood_profiles": "unemploymentRate"
+   }
+  }
+ }
+}

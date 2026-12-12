@@ -1,0 +1,62 @@
+{
+ "country": "eu",
+ "source": "eurostat",
+ "full_name": "Eurostat regional statistics (dissemination API, NUTS 2 / NUTS 3)",
+ "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data",
+ "levels": [
+  "nuts2",
+  "nuts3"
+ ],
+ "client": "pycensus.clients.eurostat.eurostat",
+ "function": "load",
+ "source_features": [
+  "population",
+  "populationDensityKm2",
+  "gdpPerCapitaPps",
+  "householdDisposableIncomePerCapitaPps",
+  "unemploymentRate",
+  "employmentRate20to64",
+  "atRiskOfPovertyRate",
+  "tertiaryEducationShare25to64",
+  "carsPerThousandInhabitants"
+ ],
+ "features": [
+  {
+   "category": "education",
+   "feature_name": "tertiaryEducationShare25to64",
+   "original_name": "edat_lfse_04",
+   "country": "eu",
+   "source": "eurostat",
+   "codes": [
+    "edat_lfse_04"
+   ],
+   "info": "Share of the population aged 25-64 with tertiary education",
+   "definition": "Share of the population aged 25-64 with tertiary education, ISCED 5-8 (Eurostat edat_lfse_04, Labour Force Survey, NUTS 2; stored as a 0-1 share).",
+   "type": "mean",
+   "unit": "share (0-1, shown as %)",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "constant_total": false,
+   "constant_density": false,
+   "eurostat": {
+    "dataset": "edat_lfse_04",
+    "filters": {
+     "sex": "T",
+     "age": "Y25-64",
+     "isced11": "ED5-8"
+    },
+    "nuts_level": 2,
+    "scale": 0.01
+   },
+   "subtopic": "attainment",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "nuts3",
+    "nuts2"
+   ]
+  }
+ ]
+}

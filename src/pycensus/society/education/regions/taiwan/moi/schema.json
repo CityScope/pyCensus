@@ -1,0 +1,157 @@
+{
+ "country": "taiwan",
+ "source": "moi",
+ "full_name": "MOI RIS resident population by sex (現住人口數按性別、身分分), ODRP013",
+ "years": [
+  2025
+ ],
+ "levels": [
+  "village",
+  "district",
+  "county_city",
+  "nation"
+ ],
+ "client": "pycensus.clients.moi.moi",
+ "function": "load",
+ "source_features": [
+  "population",
+  "malePopulation",
+  "femalePopulation",
+  "households",
+  "ethnoculturalMinority",
+  "under18Population",
+  "adultPopulation",
+  "over65Population",
+  "medianAge",
+  "population15plus",
+  "educationPrimaryOrLessPopulation",
+  "educationSecondaryPopulation",
+  "educationUniversityPopulation",
+  "educationOtherTertiaryPopulation",
+  "householdsOrdinary",
+  "householdsBusiness",
+  "householdsSinglePerson",
+  "births",
+  "deaths",
+  "marriages",
+  "taxpayerUnits",
+  "meanHouseholdIncome",
+  "medianHouseholdIncome",
+  "incomeFirstQuartile",
+  "incomeThirdQuartile",
+  "templesRate",
+  "buddhistTemplesRate",
+  "taoistTemplesRate",
+  "yiguandaoTemplesRate"
+ ],
+ "features": [
+  {
+   "category": "education",
+   "feature_name": "educationPrimaryOrLessPopulation",
+   "original_name": "edu_primary_or_less_total",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "edu_primary_or_less_total"
+   ],
+   "info": "Residents 15+ whose highest education is primary school or",
+   "definition": "Residents 15+ whose highest education is primary school or less (illiterate, self-taught, primary). Global schema educationPrimaryOrLessPopulation.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "attainment",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ]
+  },
+  {
+   "category": "education",
+   "feature_name": "educationSecondaryPopulation",
+   "original_name": "edu_secondary_total",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "edu_secondary_total"
+   ],
+   "info": "Residents 15+ whose highest education is junior or senior",
+   "definition": "Residents 15+ whose highest education is junior or senior high school (incl. vocational). Global schema educationSecondaryPopulation.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "attainment",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ]
+  },
+  {
+   "category": "education",
+   "feature_name": "educationUniversityPopulation",
+   "original_name": "edu_university_total",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "edu_university_total"
+   ],
+   "info": "Residents 15+ with a completed bachelor, master or doctorate",
+   "definition": "Residents 15+ with a completed bachelor, master or doctorate. Global schema educationUniversityPopulation.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "attainment",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ]
+  },
+  {
+   "category": "education",
+   "feature_name": "educationOtherTertiaryPopulation",
+   "original_name": "edu_other_tertiary_total",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "edu_other_tertiary_total"
+   ],
+   "info": "Residents 15+ with junior-college studies or incomplete",
+   "definition": "Residents 15+ with junior-college studies or incomplete university-level studies. Global schema educationOtherTertiaryPopulation.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "attainment",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ]
+  }
+ ]
+}

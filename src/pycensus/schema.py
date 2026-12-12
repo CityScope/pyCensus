@@ -22,6 +22,11 @@ from typing import Dict, List, Literal, Optional
 import geohierarchy as gh
 from pathlib import Path
 
+from pycensus import _legacy
+
+
+DEFAULT_WEIGHTS = ("built_area", "area")   # values of a schema's ``resampling_weight`` that name a kind of weight, not a column
+
 
 @dataclass
 class ColumnDef:
@@ -112,6 +117,8 @@ class ColumnSchema:
                 ``religiousPopulation``), or ``None`` if this column is
                 fetched directly rather than derived.
         """
+        if weight_by in DEFAULT_WEIGHTS:   # the keywords of the resampling procedure (docs/COLUMN_NAMES.md section 7), not columns: the geoweighted default applies
+            weight_by = None
         self.columns[name] = ColumnDef(
             name=name,
             codes=codes,
@@ -224,12 +231,12 @@ class ColumnSchema:
 
 
 def schema_dir(country: str) -> Path:
-    """The schema folder of a census source package: ``census/worldwide/schema`` or ``census/countries/<country>/schema``."""
+    """The schema folder of a census source package: ``census/worldwide/schema`` or ``clients/<country>/schema``."""
     base = Path(__file__).parent / "census"
-    return (base / "worldwide" if country == "worldwide" else base / "countries" / country) / "schema"
+    return (base / "worldwide" if country == "worldwide" else base.parent / "clients" / _legacy.CLIENT_FOLDER.get(country, country)) / "schema"
 
 
 def schema_dirs() -> list:
     """Every census schema folder: the worldwide sources first, then each country."""
     base = Path(__file__).parent / "census"
-    return [base / "worldwide" / "schema", *sorted(p for p in (base / "countries").glob("*/schema") if p.is_dir())]
+    return [base / "worldwide" / "schema", *sorted(p for p in (base.parent / "clients").glob("*/schema") if p.is_dir())]

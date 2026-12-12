@@ -1,0 +1,14 @@
+{
+ "level": "group",
+ "columns": {
+  "atRiskOfPovertyRate": {
+   "info": "Share of persons with an equivalised disposable income",
+   "definition": "Share of persons with an equivalised disposable income below 60 % of the national median (Eurostat ilc_li41, EU-SILC, NUTS 2; stored as a 0-1 share).",
+   "type": "mean",
+   "unit": "share (0-1, shown as %)",
+   "children": {
+    "eurostat": "atRiskOfPovertyRate"
+   }
+  }
+ }
+}

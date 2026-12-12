@@ -1,0 +1,104 @@
+{
+ "level": "group",
+ "columns": {
+  "bike_trip_share": {
+   "info": "Cycling share",
+   "definition": "Cycling share.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "hamburg": "bike_trip_share"
+   }
+  },
+  "car_driver_trip_share": {
+   "info": "Car driver share",
+   "definition": "Car driver share.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "hamburg": "car_driver_trip_share"
+   }
+  },
+  "car_passenger_trip_share": {
+   "info": "Car passenger share",
+   "definition": "Car passenger share.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "hamburg": "car_passenger_trip_share"
+   }
+  },
+  "car_trip_share": {
+   "info": "Car share of residents' trips",
+   "definition": "Car share of residents' trips.",
+   "type": "percentage",
+   "unit": "%",
+   "children": {
+    "hamburg": "car_trip_share"
+   }
+  },
+  "pendlerJobsAtWorkplace": {
+   "info": "Total number of employees subject to social-insurance",
+   "definition": "Total number of employees subject to social-insurance contributions (sozialversicherungspflichtig Beschaeftigte) whose workplace (Arbeitsort) is in this Gemeinde, Stichtag 30.06, from BA's 'Gemeindedaten aus der Beschaeftigungsstatistik' report -- a real, independent BA product from ../ba's AMK 'jobsTotal', though verified to match it numerically for the same Stichtag (see schema note).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "ba_pendler": "pendlerJobsAtWorkplace"
+   }
+  },
+  "residentWorkers": {
+   "info": "Total number of sozialversicherungspflichtig Beschaeftigte",
+   "definition": "Total number of sozialversicherungspflichtig Beschaeftigte who live (Wohnort) in this Gemeinde, regardless of workplace, Stichtag 30.06 -- Germany's real LODES-RAC equivalent at Gemeinde level.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "ba_pendler": "residentWorkers"
+   }
+  },
+  "sameGemeindeWorkers": {
+   "info": "Sozialversicherungspflichtig Beschaeftigte whose residence",
+   "definition": "Sozialversicherungspflichtig Beschaeftigte whose residence (Wohnort) and workplace (Arbeitsort) are both in this same Gemeinde, Stichtag 30.06.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "ba_pendler": "sameGemeindeWorkers"
+   }
+  },
+  "transit_trip_share": {
+   "info": "Public transport share of residents' trips",
+   "definition": "Public transport share of residents' trips.",
+   "type": "percentage",
+   "unit": "%",
+   "children": {
+    "hamburg": "transit_trip_share"
+   }
+  },
+  "walk_trip_share": {
+   "info": "Walking share of residents' trips",
+   "definition": "Walking share of residents' trips.",
+   "type": "percentage",
+   "unit": "%",
+   "children": {
+    "hamburg": "walk_trip_share"
+   }
+  },
+  "workplace_in_commuters": {
+   "info": "Employees who work in the municipality and live elsewhere",
+   "definition": "Employees who work in the municipality and live elsewhere.",
+   "type": "count",
+   "unit": "people",
+   "children": {
+    "ba_pendler": "einpendler"
+   }
+  },
+  "workplace_out_commuters": {
+   "info": "Employees who live in the municipality and work elsewhere",
+   "definition": "Employees who live in the municipality and work elsewhere.",
+   "type": "count",
+   "unit": "people",
+   "children": {
+    "ba_pendler": "auspendler"
+   }
+  }
+ }
+}

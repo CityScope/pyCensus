@@ -1,0 +1,83 @@
+{
+ "level": "group",
+ "columns": {
+  "educationBachelorsDegree": {
+   "info": "Number of adults 25+ whose highest completed education is a",
+   "definition": "Number of adults 25+ whose highest completed education is a bachelor's degree (no higher degree).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "educationBachelorsDegree"
+   }
+  },
+  "educationBachelorsPlus": {
+   "info": "Number of adults 25+ whose highest completed education is a",
+   "definition": "Number of adults 25+ whose highest completed education is a bachelor's degree or higher.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs1": "educationBachelorsPlus",
+    "acs5": "educationBachelorsPlus"
+   }
+  },
+  "educationDoctorateDegree": {
+   "info": "Number of adults 25+ whose highest completed education is a",
+   "definition": "Number of adults 25+ whose highest completed education is a doctorate degree.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "educationDoctorateDegree"
+   }
+  },
+  "educationHighSchool": {
+   "info": "Population 25+ with high school diploma or equivalent",
+   "definition": "Population 25+ with high school diploma or equivalent (no college).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs1": "educationHighSchool",
+    "acs3": "educationHighSchool",
+    "acs5": "educationHighSchool"
+   }
+  },
+  "educationLessThanHs": {
+   "info": "Number of adults 25+ whose highest completed education is",
+   "definition": "Number of adults 25+ whose highest completed education is below a high school diploma.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs1": "educationLessThanHs",
+    "acs5": "educationLessThanHs"
+   }
+  },
+  "educationMastersDegree": {
+   "info": "Number of adults 25+ whose highest completed education is a",
+   "definition": "Number of adults 25+ whose highest completed education is a master's degree.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "educationMastersDegree"
+   }
+  },
+  "educationProfessionalDegree": {
+   "info": "Number of adults 25+ whose highest completed education is a",
+   "definition": "Number of adults 25+ whose highest completed education is a professional school degree (e.g. JD, MD).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "educationProfessionalDegree"
+   }
+  },
+  "educationSomeCollege": {
+   "info": "Population 25+ with some college or associate degree",
+   "definition": "Population 25+ with some college or associate degree.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs1": "educationSomeCollege",
+    "acs3": "educationSomeCollege",
+    "acs5": "educationSomeCollege"
+   }
+  }
+ }
+}
