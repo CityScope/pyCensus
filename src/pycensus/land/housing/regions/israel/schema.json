@@ -1,0 +1,32 @@
+{
+ "level": "group",
+ "columns": {
+  "householdsRenterRate": {
+   "info": "Share of households that rent their dwelling",
+   "definition": "Share of households that rent their dwelling.",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "cbs": "householdsRenterRate"
+   }
+  },
+  "institutionalizedResidentRate": {
+   "info": "Share of residents living in institutions",
+   "definition": "Share of residents living in institutions (dormitories, nursing homes, etc.). Verified live 2026-08-22: Beersheba (SETL_CODE=9000) inst_pcnt=2.9.",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "cbs": "institutionalizedResidentRate"
+   }
+  },
+  "populationDensity": {
+   "info": "Resident population divided by the locality's built-up land",
+   "definition": "Resident population divided by the locality's built-up land area.",
+   "type": "density",
+   "unit": "people/km²",
+   "children": {
+    "cbs": "populationDensity"
+   }
+  }
+ }
+}

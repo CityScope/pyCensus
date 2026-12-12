@@ -1,0 +1,122 @@
+{
+ "level": "group",
+ "columns": {
+  "ageMedian": {
+   "info": "Median age of residents",
+   "definition": "Median age of residents.",
+   "type": "rate",
+   "unit": "years",
+   "children": {
+    "cbs": "ageMedian"
+   }
+  },
+  "ageMedianFemale": {
+   "info": "Median age of female residents",
+   "definition": "Median age of female residents. Verified live 2026-08-22: Beersheba (SETL_CODE=9000) w_age_median=35.",
+   "type": "rate",
+   "unit": "years",
+   "children": {
+    "cbs": "ageMedianFemale"
+   }
+  },
+  "ageMedianMale": {
+   "info": "Median age of male residents",
+   "definition": "Median age of male residents. Verified live 2026-08-22: Beersheba (SETL_CODE=9000) m_age_median=32.",
+   "type": "rate",
+   "unit": "years",
+   "children": {
+    "cbs": "ageMedianMale"
+   }
+  },
+  "dependencyRatio": {
+   "info": "Dependents per 1,000 working-age residents",
+   "definition": "Dependents (under 20, over 64) per 1,000 working-age residents.",
+   "type": "rate",
+   "unit": "per 1000",
+   "children": {
+    "cbs": "dependencyRatio"
+   }
+  },
+  "femalePopulation": {
+   "info": "Derived",
+   "definition": "Derived (no native CBS count): round(pop_approx * 100 / (100 + sexRatio)), female residents.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "cbs": "femalePopulation"
+   }
+  },
+  "malePopulation": {
+   "info": "Derived",
+   "definition": "Derived (no native CBS count): round(pop_approx * sexRatio / (100 + sexRatio)), male residents -- sexRatio is males per 100 females of the same population.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "cbs": "malePopulation"
+   }
+  },
+  "over65Population": {
+   "info": "Derived",
+   "definition": "Derived (no native CBS count): round(age65_pcnt / 100 * pop_approx), residents aged 65 and over -- age65_pcnt is a share of the same pop_approx.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "cbs": "over65Population"
+   }
+  },
+  "population": {
+   "info": "Approximate resident population of the locality",
+   "definition": "Approximate resident population of the locality (2022 census).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "cbs": "population"
+   }
+  },
+  "populationChangeSince2008": {
+   "info": "Percent population change since the 2008 census",
+   "definition": "Percent population change since the 2008 census.",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "cbs": "populationChangeSince2008"
+   }
+  },
+  "populationShare019": {
+   "info": "Share of residents aged 0-19",
+   "definition": "Share of residents aged 0-19.",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "cbs": "populationShare019"
+   }
+  },
+  "populationShare2064": {
+   "info": "Share of residents aged 20-64",
+   "definition": "Share of residents aged 20-64.",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "cbs": "populationShare2064"
+   }
+  },
+  "populationShare65plus": {
+   "info": "Share of residents aged 65 and over",
+   "definition": "Share of residents aged 65 and over.",
+   "type": "rate",
+   "unit": "%",
+   "children": {
+    "cbs": "populationShare65plus"
+   }
+  },
+  "sexRatio": {
+   "info": "Males per 100 females",
+   "definition": "Males per 100 females.",
+   "type": "rate",
+   "unit": "",
+   "children": {
+    "cbs": "sexRatio"
+   }
+  }
+ }
+}

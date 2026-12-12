@@ -1,0 +1,372 @@
+{
+ "country": "israel",
+ "source": "cbs",
+ "full_name": "CBS Census 2022 (locality-level, 2021 boundary vintage)",
+ "description": "Real field codes verified against a live query of CBS's own ArcGIS-hosted 'census_2022_setl_all_2021' layer (see pycensus.israel.constants.CENSUS_SETL_2022_URL) on 2026-08-19, e.g. SETL_CODE=9000 (Be'er Sheva) returning pop_approx=217580.0 -- consistent with Be'er Sheva's well-documented population of roughly 210,000+.",
+ "source_url": "https://services8.arcgis.com/JcXY3lLZni6BK4El/arcgis/rest/services/%D7%A9%D7%9B%D7%91%D7%AA_%D7%99%D7%99%D7%A9%D7%95%D7%91%D7%99%D7%9D_2021_%D7%A0%D7%AA%D7%95%D7%A0%D7%99_%D7%9E%D7%A4%D7%A7%D7%93_2022/FeatureServer/1",
+ "years": [
+  2022
+ ],
+ "levels": [
+  "locality",
+  "statistical_area"
+ ],
+ "client": "pycensus.clients.cbs.cbs",
+ "function": "load",
+ "source_features": [
+  "population",
+  "households",
+  "populationDensity",
+  "populationChangeSince2008",
+  "sexRatio",
+  "ageMedian",
+  "populationShare019",
+  "populationShare2064",
+  "populationShare65plus",
+  "dependencyRatio",
+  "householdSizeMean",
+  "employmentRate",
+  "selfEmployedRate",
+  "employeesMedianAnnualWage",
+  "workOutsideLocalityRate",
+  "academicDegreeRate",
+  "householdsOwnerRate",
+  "householdsRenterRate",
+  "householdsNoVehicleRate",
+  "households2plusVehicleRate",
+  "foreignResidentRate",
+  "institutionalizedResidentRate",
+  "ageMedianMale",
+  "ageMedianFemale",
+  "laborForceParticipationRate",
+  "workHoursMeanWeekly",
+  "selfEmployedMedianAnnualWage",
+  "topWageDecileEmployeesRate",
+  "householdsWithYoungChildrenRate",
+  "householdsWithYoungAdultsRate",
+  "childrenBornMean",
+  "foreignBornPopulation",
+  "householdsWithParkingRate",
+  "religionCode",
+  "jewishPopulation",
+  "muslimPopulation",
+  "christianPopulation",
+  "druzePopulation",
+  "otherReligionPopulation",
+  "religiosityCode",
+  "secularPopulation",
+  "traditionalReligiosityPopulation",
+  "religiousObservantPopulation",
+  "haredimPopulation",
+  "otherReligiosityPopulation",
+  "over65Population",
+  "malePopulation",
+  "femalePopulation"
+ ],
+ "features": [
+  {
+   "category": "population",
+   "feature_name": "population",
+   "original_name": "pop_approx",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [
+    "pop_approx"
+   ],
+   "info": "Approximate resident population of the locality",
+   "definition": "Approximate resident population of the locality (2022 census).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "divide_area_weighted",
+   "subtopic": "total",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "locality"
+   ]
+  },
+  {
+   "feature_name": "populationChangeSince2008",
+   "original_name": "change_pcnt",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [
+    "change_pcnt"
+   ],
+   "info": "Percent population change since the 2008 census",
+   "definition": "Percent population change since the 2008 census.",
+   "type": "rate",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "relative_to": "population",
+   "resampling_weight": "population",
+   "subtopic": "total",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "locality"
+   ]
+  },
+  {
+   "feature_name": "sexRatio",
+   "original_name": "sexRatio",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [
+    "sexRatio"
+   ],
+   "info": "Males per 100 females",
+   "definition": "Males per 100 females.",
+   "type": "rate",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "locality"
+   ]
+  },
+  {
+   "feature_name": "ageMedian",
+   "original_name": "age_median",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [
+    "age_median"
+   ],
+   "info": "Median age of residents",
+   "definition": "Median age of residents.",
+   "type": "rate",
+   "unit": "years",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "locality"
+   ]
+  },
+  {
+   "feature_name": "populationShare019",
+   "original_name": "age0_19_pcnt",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [
+    "age0_19_pcnt"
+   ],
+   "info": "Share of residents aged 0-19",
+   "definition": "Share of residents aged 0-19.",
+   "type": "rate",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "relative_to": "population",
+   "resampling_weight": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "locality"
+   ]
+  },
+  {
+   "feature_name": "populationShare2064",
+   "original_name": "age20_64_pcnt",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [
+    "age20_64_pcnt"
+   ],
+   "info": "Share of residents aged 20-64",
+   "definition": "Share of residents aged 20-64.",
+   "type": "rate",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "relative_to": "population",
+   "resampling_weight": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "locality"
+   ]
+  },
+  {
+   "feature_name": "populationShare65plus",
+   "original_name": "age65_pcnt",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [
+    "age65_pcnt"
+   ],
+   "info": "Share of residents aged 65 and over",
+   "definition": "Share of residents aged 65 and over.",
+   "type": "rate",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "relative_to": "population",
+   "resampling_weight": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "locality"
+   ]
+  },
+  {
+   "feature_name": "dependencyRatio",
+   "original_name": "DependencyRatio",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [
+    "DependencyRatio"
+   ],
+   "info": "Dependents per 1,000 working-age residents",
+   "definition": "Dependents (under 20, over 64) per 1,000 working-age residents.",
+   "type": "rate",
+   "unit": "per 1000",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "locality"
+   ]
+  },
+  {
+   "feature_name": "ageMedianMale",
+   "original_name": "m_age_median",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [
+    "m_age_median"
+   ],
+   "info": "Median age of male residents",
+   "definition": "Median age of male residents. Verified live 2026-08-22: Beersheba (SETL_CODE=9000) m_age_median=32.",
+   "type": "rate",
+   "unit": "years",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "locality"
+   ]
+  },
+  {
+   "feature_name": "ageMedianFemale",
+   "original_name": "w_age_median",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [
+    "w_age_median"
+   ],
+   "info": "Median age of female residents",
+   "definition": "Median age of female residents. Verified live 2026-08-22: Beersheba (SETL_CODE=9000) w_age_median=35.",
+   "type": "rate",
+   "unit": "years",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "locality"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "over65Population",
+   "original_name": "age65_pcnt, pop_approx (derived)",
+   "info": "Derived",
+   "definition": "Derived (no native CBS count): round(age65_pcnt / 100 * pop_approx), residents aged 65 and over -- age65_pcnt is a share of the same pop_approx.",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [],
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "divide_area_weighted",
+   "relative_to": "population",
+   "resampling_weight": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "native_levels": [
+    "locality"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "malePopulation",
+   "original_name": "sexRatio, pop_approx (derived)",
+   "info": "Derived",
+   "definition": "Derived (no native CBS count): round(pop_approx * sexRatio / (100 + sexRatio)), male residents -- sexRatio is males per 100 females of the same population.",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [],
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "divide_area_weighted",
+   "relative_to": "population",
+   "resampling_weight": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "native_levels": [
+    "locality"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "femalePopulation",
+   "original_name": "sexRatio, pop_approx (derived)",
+   "info": "Derived",
+   "definition": "Derived (no native CBS count): round(pop_approx * 100 / (100 + sexRatio)), female residents.",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [],
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "divide_area_weighted",
+   "relative_to": "population",
+   "resampling_weight": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "native_levels": [
+    "locality"
+   ]
+  }
+ ]
+}

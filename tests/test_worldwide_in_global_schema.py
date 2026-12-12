@@ -10,9 +10,11 @@ PKG = Path(pycensus.__file__).resolve().parent
 
 def test_census_worldwide_columns_are_global():
     glob = {f["feature_name"] for f in json.loads((PKG / "census" / "global_schema.json").read_text())}
-    eq = json.loads((PKG / "reference" / "global_equivalents.json").read_text())["equivalents"]
-    files = sorted((PKG / "census" / "worldwide" / "schema").glob("*_schema.json"))
-    assert {f.name for f in files} >= {"worldpop_schema.json", "gba_schema.json"}
+    from pycensus.global_names import equivalents
+
+    eq = equivalents()
+    files = sorted((PKG / "demography" / "population" / "worldwide").glob("*/schema.json"))
+    assert {f.parent.name for f in files} >= {"worldpop", "gba"}
     for f in files:
         d = json.loads(f.read_text())
         for feat in d["features"]:
@@ -25,8 +27,8 @@ def _names(fields):
 
 
 def test_cadaster_worldwide_fields_are_global():
-    glob = _names(json.loads((PKG / "cadaster" / "global_schema.json").read_text())["fields"])
-    files = sorted((PKG / "cadaster" / "worldwide").glob("*/schema.json"))
+    glob = _names(json.loads((PKG / "land" / "cadaster" / "global_schema.json").read_text())["fields"])
+    files = sorted((PKG / "land" / "cadaster" / "worldwide").glob("*/schema.json"))
     assert files
     for f in files:
         assert _names(json.loads(f.read_text())["fields"]) <= glob, f

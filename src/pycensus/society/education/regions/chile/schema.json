@@ -1,0 +1,41 @@
+{
+ "level": "group",
+ "columns": {
+  "educationPrimaryOrLessPopulation": {
+   "info": "Number of adults whose highest completed education is",
+   "definition": "Number of adults whose highest completed education is primary education or less. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "ine_manzana": "educationPrimaryOrLessPopulation"
+   }
+  },
+  "educationSecondaryPopulation": {
+   "info": "Number of adults whose highest completed education is",
+   "definition": "Number of adults whose highest completed education is secondary education (high school diploma or equivalent) or more. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "ine_manzana": "educationSecondaryPopulation"
+   }
+  },
+  "educationUniversityPopulation": {
+   "info": "Number of adults whose highest completed education is a",
+   "definition": "Number of adults whose highest completed education is a bachelor's degree or more. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "ine_manzana": "educationUniversityPopulation"
+   }
+  },
+  "meanSchoolingYears": {
+   "info": "Mean years of schooling of people aged 18 or more",
+   "definition": "Mean years of schooling of people aged 18 or more. (INE Censo 2024, block level.)",
+   "type": "mean",
+   "unit": "years",
+   "children": {
+    "ine_manzana": "meanSchoolingYears"
+   }
+  }
+ }
+}

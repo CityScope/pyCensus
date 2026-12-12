@@ -1,0 +1,23 @@
+{
+ "level": "group",
+ "columns": {
+  "gdpPerCapitaPps": {
+   "info": "Gross domestic product at current market prices per",
+   "definition": "Gross domestic product at current market prices per inhabitant in purchasing power standards (EU27 from 2020), by place of production (Eurostat nama_10r_3gdp, NUTS 3).",
+   "type": "mean",
+   "unit": "PPS (EU27 2020)/person/year",
+   "children": {
+    "eurostat": "gdpPerCapitaPps"
+   }
+  },
+  "householdDisposableIncomePerCapitaPps": {
+   "info": "Net disposable income of private households per inhabitant",
+   "definition": "Net disposable income of private households per inhabitant, purchasing power standards based on final consumption (Eurostat nama_10r_2hhinc, B6N, NUTS 2).",
+   "type": "mean",
+   "unit": "PPS (EU27 2020)/person/year",
+   "children": {
+    "eurostat": "householdDisposableIncomePerCapitaPps"
+   }
+  }
+ }
+}

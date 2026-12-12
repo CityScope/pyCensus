@@ -1,0 +1,59 @@
+{
+ "level": "group",
+ "columns": {
+  "incomeFamilyMean": {
+   "info": "Eustat municipal statistic 'incomeFamilyMean'",
+   "definition": "Eustat municipal statistic 'incomeFamilyMean' (BDE table PX_173402_crpf_rpf_rf18s.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "mean",
+   "unit": "EUR",
+   "children": {
+    "eustat_municipal": "incomeFamilyMean"
+   }
+  },
+  "incomePersonalDisposableMean": {
+   "info": "Eustat municipal statistic 'incomePersonalDisposableMean'",
+   "definition": "Eustat municipal statistic 'incomePersonalDisposableMean' (BDE table PX_173402_crpf_rpf_rp11s.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "mean",
+   "unit": "EUR",
+   "children": {
+    "eustat_municipal": "incomePersonalDisposableMean"
+   }
+  },
+  "incomePersonalMean": {
+   "info": "Eustat municipal statistic 'incomePersonalMean'",
+   "definition": "Eustat municipal statistic 'incomePersonalMean' (BDE table PX_173402_crpf_rpf_rp11s.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "mean",
+   "unit": "EUR",
+   "children": {
+    "eustat_municipal": "incomePersonalMean"
+   }
+  },
+  "incomePersonalWorkMean": {
+   "info": "Eustat municipal statistic 'incomePersonalWorkMean'",
+   "definition": "Eustat municipal statistic 'incomePersonalWorkMean' (BDE table PX_173402_crpf_rpf_rp11s.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "mean",
+   "unit": "EUR",
+   "children": {
+    "eustat_municipal": "incomePersonalWorkMean"
+   }
+  },
+  "population0to19": {
+   "info": "Eustat municipal statistic 'population0to19'",
+   "definition": "Eustat municipal statistic 'population0to19' (BDE table PX_010154_cepv1_ep06b.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "eustat_municipal": "population0to19"
+   }
+  },
+  "population20to64": {
+   "info": "Eustat municipal statistic 'population20to64'",
+   "definition": "Eustat municipal statistic 'population20to64' (BDE table PX_010154_cepv1_ep06b.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "eustat_municipal": "population20to64"
+   }
+  }
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "country": "euskadi",
+ "source": "eustat_municipal",
+ "full_name": "Eustat municipal statistics (BDE PXWeb)",
+ "years": [
+  2021,
+  2024,
+  2025
+ ],
+ "levels": [
+  "municipality"
+ ],
+ "client": "pycensus.clients.eustat.eustat.municipal_indicators",
+ "function": "load_municipal_indicators",
+ "source_features": [
+  "malePopulation",
+  "femalePopulation",
+  "population0to19",
+  "population20to64",
+  "over65Population",
+  "foreignBornPopulation",
+  "bornInEuskadiPopulation",
+  "bornElsewhereInSpainPopulation",
+  "nationalitySpainPopulation",
+  "nationalityEasternEuropePopulation",
+  "nationalityOtherEuropePopulation",
+  "nationalityMaghrebPopulation",
+  "nationalityOtherAfricaPopulation",
+  "nationalitySouthAmericaPopulation",
+  "nationalityOtherAmericaPopulation",
+  "nationalityAsiaOceaniaPopulation",
+  "population10plus",
+  "educationPrimaryOrLessPopulation",
+  "educationSecondaryPopulation",
+  "educationOtherTertiaryPopulation",
+  "educationUniversityPopulation",
+  "population16plus",
+  "laborForce",
+  "employedResidents",
+  "unemployedResidents",
+  "inactivePopulation",
+  "households",
+  "households1Person",
+  "households2Persons",
+  "households3to5Persons",
+  "households6PlusPersons",
+  "householdSizeMean",
+  "dwellingsOwned",
+  "dwellingsRented",
+  "dwellingsOtherTenure",
+  "incomePersonalMean",
+  "incomePersonalWorkMean",
+  "incomePersonalDisposableMean",
+  "incomeFamilyMean",
+  "foreignEU27Population",
+  "foreignOtherPopulation"
+ ],
+ "features": [
+  {
+   "category": "population",
+   "feature_name": "population0to19",
+   "original_name": "PX_010154_cepv1_ep06b.px",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "PX_010154_cepv1_ep06b.px"
+   ],
+   "info": "Eustat municipal statistic 'population0to19'",
+   "definition": "Eustat municipal statistic 'population0to19' (BDE table PX_010154_cepv1_ep06b.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "income",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "municipality"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "population20to64",
+   "original_name": "PX_010154_cepv1_ep06b.px",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "PX_010154_cepv1_ep06b.px"
+   ],
+   "info": "Eustat municipal statistic 'population20to64'",
+   "definition": "Eustat municipal statistic 'population20to64' (BDE table PX_010154_cepv1_ep06b.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "income",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "municipality"
+   ]
+  },
+  {
+   "category": "income",
+   "feature_name": "incomePersonalMean",
+   "original_name": "PX_173402_crpf_rpf_rp11s.px",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "PX_173402_crpf_rpf_rp11s.px"
+   ],
+   "info": "Eustat municipal statistic 'incomePersonalMean'",
+   "definition": "Eustat municipal statistic 'incomePersonalMean' (BDE table PX_173402_crpf_rpf_rp11s.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "mean",
+   "unit": "EUR",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "income",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "municipality"
+   ]
+  },
+  {
+   "category": "income",
+   "feature_name": "incomePersonalWorkMean",
+   "original_name": "PX_173402_crpf_rpf_rp11s.px",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "PX_173402_crpf_rpf_rp11s.px"
+   ],
+   "info": "Eustat municipal statistic 'incomePersonalWorkMean'",
+   "definition": "Eustat municipal statistic 'incomePersonalWorkMean' (BDE table PX_173402_crpf_rpf_rp11s.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "mean",
+   "unit": "EUR",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "income",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "municipality"
+   ]
+  },
+  {
+   "category": "income",
+   "feature_name": "incomePersonalDisposableMean",
+   "original_name": "PX_173402_crpf_rpf_rp11s.px",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "PX_173402_crpf_rpf_rp11s.px"
+   ],
+   "info": "Eustat municipal statistic 'incomePersonalDisposableMean'",
+   "definition": "Eustat municipal statistic 'incomePersonalDisposableMean' (BDE table PX_173402_crpf_rpf_rp11s.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "mean",
+   "unit": "EUR",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "income",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "municipality"
+   ]
+  },
+  {
+   "category": "income",
+   "feature_name": "incomeFamilyMean",
+   "original_name": "PX_173402_crpf_rpf_rf18s.px",
+   "country": "euskadi",
+   "source": "eustat_municipal",
+   "codes": [
+    "PX_173402_crpf_rpf_rf18s.px"
+   ],
+   "info": "Eustat municipal statistic 'incomeFamilyMean'",
+   "definition": "Eustat municipal statistic 'incomeFamilyMean' (BDE table PX_173402_crpf_rpf_rf18s.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "mean",
+   "unit": "EUR",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "income",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "municipality"
+   ]
+  }
+ ]
+}

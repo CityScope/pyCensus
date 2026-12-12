@@ -1,0 +1,120 @@
+{
+ "country": "spain",
+ "source": "censo2021",
+ "full_name": "INE Censo de Poblacion y Viviendas 2021 (Sistema de Difusion de los Censos - SDC21)",
+ "years": [
+  2021
+ ],
+ "levels": [
+  "section",
+  "municipality",
+  "province",
+  "autonomous_community",
+  "nation"
+ ],
+ "client": "pycensus.clients.ine.censo2021",
+ "function": "load",
+ "source_features": [
+  "households",
+  "educationPrimaryOrLessPopulation",
+  "educationSecondaryPopulation",
+  "educationUniversityPopulation",
+  "laborForce",
+  "foreignBornPopulation"
+ ],
+ "features": [
+  {
+   "category": "education",
+   "feature_name": "educationPrimaryOrLessPopulation",
+   "original_name": "table per.ppal; metric SPERSONAS; ID_ESREAL_GR5 = Educación primaria e inferior",
+   "country": "spain",
+   "source": "censo2021",
+   "table": "per.ppal",
+   "metric": "SPERSONAS",
+   "variable": "ID_ESREAL_GR5",
+   "category_value": "Educación primaria e inferior",
+   "info": "Persons whose highest completed education is primary",
+   "definition": "Persons whose highest completed education is primary education or less (SDC21 per.ppal table, ID_ESREAL_GR5 category 'Educacion primaria e inferior').",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "adultPopulation",
+   "subtopic": "attainment",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "province",
+    "autonomous_community",
+    "nation"
+   ]
+  },
+  {
+   "category": "education",
+   "feature_name": "educationSecondaryPopulation",
+   "original_name": "table per.ppal; metric SPERSONAS; ID_ESREAL_GR5 = ['Primera etapa de Educación Secundaria y similar', 'Segunda etapa de Educación Secundaria y Educación Postsecundaria no Superior']",
+   "country": "spain",
+   "source": "censo2021",
+   "table": "per.ppal",
+   "metric": "SPERSONAS",
+   "variable": "ID_ESREAL_GR5",
+   "category_value": [
+    "Primera etapa de Educación Secundaria y similar",
+    "Segunda etapa de Educación Secundaria y Educación Postsecundaria no Superior"
+   ],
+   "info": "Persons whose highest completed education is lower or upper",
+   "definition": "Persons whose highest completed education is lower or upper secondary / post-secondary non-tertiary education (SDC21 per.ppal table, ID_ESREAL_GR5, both secondary categories summed).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "adultPopulation",
+   "subtopic": "attainment",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "province",
+    "autonomous_community",
+    "nation"
+   ]
+  },
+  {
+   "category": "education",
+   "feature_name": "educationUniversityPopulation",
+   "original_name": "table per.ppal; metric SPERSONAS; ID_ESREAL_GR5 = Educación Superior",
+   "country": "spain",
+   "source": "censo2021",
+   "table": "per.ppal",
+   "metric": "SPERSONAS",
+   "variable": "ID_ESREAL_GR5",
+   "category_value": "Educación Superior",
+   "info": "Persons whose highest completed education is",
+   "definition": "Persons whose highest completed education is tertiary/higher education (SDC21 per.ppal table, ID_ESREAL_GR5 category 'Educacion Superior'). INE's 5-level ID_ESREAL_GR5 does not separate university from other tertiary, so educationOtherTertiaryPopulation is intentionally not implemented here -- see module docstring.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "adultPopulation",
+   "subtopic": "attainment",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "province",
+    "autonomous_community",
+    "nation"
+   ]
+  }
+ ]
+}

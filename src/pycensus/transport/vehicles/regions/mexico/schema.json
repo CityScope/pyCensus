@@ -1,0 +1,14 @@
+{
+ "level": "group",
+ "columns": {
+  "carHouseholds": {
+   "info": "Dwellings/households with an automobile or light truck",
+   "definition": "Dwellings/households with an automobile or light truck. Matches global_schema.json's carHouseholds ('households with at least one car or more').",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "carHouseholds"
+   }
+  }
+ }
+}

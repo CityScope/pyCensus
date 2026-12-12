@@ -1,0 +1,333 @@
+{
+ "level": "group",
+ "columns": {
+  "adherents_share": {
+   "info": "Adherents as a share of the population",
+   "definition": "Adherents as a share of the population",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "religion_census": "adherents_share"
+   }
+  },
+  "asianPopulation": {
+   "info": "Number of residents identifying as Asian alone",
+   "definition": "Number of residents identifying as Asian alone.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "dhc": "asianPopulation"
+   }
+  },
+  "blackPopulation": {
+   "info": "Number of residents identifying as Black or African",
+   "definition": "Number of residents identifying as Black or African American alone.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "dhc": "blackPopulation"
+   }
+  },
+  "buddhist_adherents": {
+   "info": "Buddhist adherents",
+   "definition": "Buddhist adherents",
+   "type": "count",
+   "unit": "persons",
+   "subtopic": "religion",
+   "children": {
+    "religion_census": "buddhistAdherents"
+   }
+  },
+  "buddhist_share": {
+   "info": "Buddhist adherents as a share of the population",
+   "definition": "Buddhist adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "religion_census": "buddhist_share"
+   }
+  },
+  "catholic_adherents": {
+   "info": "Catholic adherents",
+   "definition": "Catholic adherents",
+   "type": "count",
+   "unit": "persons",
+   "subtopic": "religion",
+   "children": {
+    "religion_census": "catholicAdherents"
+   }
+  },
+  "catholic_share": {
+   "info": "Catholic adherents as a share of the population",
+   "definition": "Catholic adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "religion_census": "catholic_share"
+   }
+  },
+  "congregations_share": {
+   "info": "Congregations per resident",
+   "definition": "Congregations per resident (usrc_congregations / county population; multiply by 100,000 for the per-100k rate)",
+   "type": "share",
+   "unit": "",
+   "children": {
+    "religion_census": "congregations_share"
+   }
+  },
+  "foreignBornPopulation": {
+   "info": "Number of people born outside the United States",
+   "definition": "Number of people born outside the United States.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs1": "foreignBornPopulation",
+    "acs3": "foreignBornPopulation",
+    "acs5": "foreignBornPopulation"
+   }
+  },
+  "hindu_adherents": {
+   "info": "Hindu adherents",
+   "definition": "Hindu adherents",
+   "type": "count",
+   "unit": "persons",
+   "subtopic": "religion",
+   "children": {
+    "religion_census": "hinduAdherents"
+   }
+  },
+  "hindu_share": {
+   "info": "Hindu adherents as a share of the population",
+   "definition": "Hindu adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "religion_census": "hindu_share"
+   }
+  },
+  "hispanicPopulation": {
+   "info": "Number of residents of Hispanic or Latino origin",
+   "definition": "Number of residents of Hispanic or Latino origin (of any race).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "dhc": "hispanicPopulation"
+   }
+  },
+  "jewish_adherents": {
+   "info": "Jewish adherents",
+   "definition": "Jewish adherents",
+   "type": "count",
+   "unit": "persons",
+   "subtopic": "religion",
+   "children": {
+    "religion_census": "jewishAdherents"
+   }
+  },
+  "jewish_share": {
+   "info": "Jewish adherents as a share of the population",
+   "definition": "Jewish adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "religion_census": "jewish_share"
+   }
+  },
+  "ldsAdherents": {
+   "info": "Latter-day Saints adherents",
+   "definition": "Latter-day Saints adherents (2020 U.S. Religion Census).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "religion_census": "ldsAdherents"
+   }
+  },
+  "lds_share": {
+   "info": "Latter-day Saints adherents as a share of the population",
+   "definition": "Latter-day Saints adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "religion_census": "lds_share"
+   }
+  },
+  "limitedEnglishHouseholds": {
+   "info": "Households where all members 14+ speak a non-English",
+   "definition": "Households where all members 14+ speak a non-English language and speak English less than very well (limited English).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "limitedEnglishHouseholds"
+   }
+  },
+  "muslim_adherents": {
+   "info": "Muslim adherents",
+   "definition": "Muslim adherents",
+   "type": "count",
+   "unit": "persons",
+   "subtopic": "religion",
+   "children": {
+    "religion_census": "muslimAdherents"
+   },
+   "global_schema_name": "muslimPopulation"
+  },
+  "muslim_share": {
+   "info": "Muslim adherents as a share of the population",
+   "definition": "Muslim adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "religion_census": "muslim_share"
+   }
+  },
+  "nativePopulation": {
+   "info": "Number of residents identifying as American Indian or",
+   "definition": "Number of residents identifying as American Indian or Alaska Native alone.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "dhc": "nativePopulation"
+   }
+  },
+  "nativityUniverse": {
+   "info": "Total population",
+   "definition": "Total population (universe of the citizenship table).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "nativityUniverse"
+   }
+  },
+  "naturalizedCitizenPopulation": {
+   "info": "Naturalized US citizens",
+   "definition": "Naturalized US citizens.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "naturalizedCitizenPopulation"
+   }
+  },
+  "nonCitizenPopulation": {
+   "info": "Residents who are not US citizens",
+   "definition": "Residents who are not US citizens.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "nonCitizenPopulation"
+   }
+  },
+  "nondenominationalAdherents": {
+   "info": "Non-denominational Christian adherents",
+   "definition": "Non-denominational Christian adherents (2020 U.S. Religion Census).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "religion_census": "nondenominationalAdherents"
+   }
+  },
+  "nondenominational_share": {
+   "info": "Non-denominational Christian adherents as a share of the",
+   "definition": "Non-denominational Christian adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "religion_census": "nondenominational_share"
+   }
+  },
+  "nonwhitePopulation": {
+   "info": "Total population minus white population",
+   "definition": "Total population minus white population (non-white population).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "dhc": "nonwhitePopulation"
+   }
+  },
+  "orthodoxChristianAdherents": {
+   "info": "Orthodox Christian adherents",
+   "definition": "Orthodox Christian adherents (2020 U.S. Religion Census).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "religion_census": "orthodoxChristianAdherents"
+   }
+  },
+  "orthodoxChristian_share": {
+   "info": "Orthodox Christian adherents as a share of the population",
+   "definition": "Orthodox Christian adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "religion_census": "orthodoxChristian_share"
+   }
+  },
+  "otherRacePopulation": {
+   "info": "Number of residents identifying as Native Hawaiian/Other",
+   "definition": "Number of residents identifying as Native Hawaiian/Other Pacific Islander alone, some other race alone, or two or more races.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "dhc": "otherRacePopulation"
+   }
+  },
+  "religious_adherents": {
+   "info": "Members counted by the religious congregations",
+   "definition": "Members counted by the religious congregations",
+   "type": "count",
+   "unit": "persons",
+   "subtopic": "religion",
+   "children": {
+    "religion_census": "adherents"
+   },
+   "global_schema_name": "religiousPopulation"
+  },
+  "religious_congregations": {
+   "info": "Number of religious congregations",
+   "definition": "Number of religious congregations",
+   "type": "count",
+   "unit": "congregations",
+   "subtopic": "religion",
+   "children": {
+    "religion_census": "congregations"
+   }
+  },
+  "southernBaptistAdherents": {
+   "info": "Southern Baptist adherents",
+   "definition": "Southern Baptist adherents (2020 U.S. Religion Census).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "religion_census": "southernBaptistAdherents"
+   }
+  },
+  "southernBaptist_share": {
+   "info": "Southern Baptist adherents as a share of the population",
+   "definition": "Southern Baptist adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "religion_census": "southernBaptist_share"
+   }
+  },
+  "whitePopulation": {
+   "info": "Number of residents identifying as White alone",
+   "definition": "Number of residents identifying as White alone (not Hispanic or Latino origin questions notwithstanding).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "dhc": "whitePopulation"
+   }
+  }
+ },
+ "ethnoculturalMinority": {
+  "criterion": "race: not White alone",
+  "info": "People who are not White alone",
+  "partition": "us_race_alone",
+  "components": [
+   "nonwhitePopulation"
+  ],
+  "universe": "population",
+  "approximation": "White alone includes Hispanic or Latino people who identify as White; the Hispanic origin question is not used.",
+  "why": "Race is the line along which US society and its transit inequities divide, and the race-alone table is the one every US census source gives."
+ }
+}

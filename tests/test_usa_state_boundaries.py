@@ -3,7 +3,7 @@
 import geopandas as gpd
 from shapely.geometry import box
 
-from pycensus.census.countries.usa import constants, geography
+from pycensus.clients.us_census import constants, geography
 
 
 def _fake_states(year=None, cache=False):

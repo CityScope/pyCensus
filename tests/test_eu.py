@@ -1,4 +1,4 @@
-"""Tests for pycensus.census.countries.eu (Eurostat / GISCO) and pycensus.resolution, with no network.
+"""Tests for pycensus.clients.eurostat (Eurostat / GISCO), with no network.
 
 Technical aspects:
     Downloads and API calls are monkeypatched with tiny synthetic tables. The real sources were checked live on
@@ -12,18 +12,18 @@ import json
 from pathlib import Path
 
 import geopandas as gpd
+import pycensus
 import numpy as np
 import pandas as pd
 import pytest
 from shapely.geometry import box
 
-from pycensus import resolution as R
-from pycensus.census.countries import eu
-from pycensus.census.countries.eu import census_grid, constants, eurostat, lau
-from pycensus.census.countries.eu.eurostat import api
+from pycensus.clients import eu
+from pycensus.clients.eurostat import census_grid, constants, eurostat, lau
+from pycensus.clients.eurostat.eurostat import api
 
 SCHEMA_DIR = Path(eu.__file__).parent / "schema"
-GLOBAL = {f["feature_name"] for f in json.loads((Path(R.__file__).parent / "census" / "global_schema.json").read_text())}
+GLOBAL = {f["feature_name"] for f in json.loads((Path(pycensus.__file__).parent / "census" / "global_schema.json").read_text())}
 
 
 # ---- constants / schema ----------------------------------------------------------------------------------------------
@@ -36,15 +36,10 @@ def test_eurostat_codes():
 @pytest.mark.parametrize("source", ["census_grid", "lau", "eurostat"])
 def test_schema_features_are_global_and_complete(source):
     j = json.loads((SCHEMA_DIR / f"{source}_schema.json").read_text())
-    assert j["resolution"] == eu.RESOLUTION[source]
     for f in j["features"]:
         for k in ("category", "feature_name", "original_name", "definition", "type", "resampling_up", "resampling_down"):
             assert k in f, (source, f.get("feature_name"), k)
         assert f["feature_name"] in GLOBAL, f["feature_name"]
-
-
-def test_resolution_flags():
-    assert eu.RESOLUTION == {"census_grid": "high", "lau": "low", "eurostat": "low"}
 
 
 # ---- census grid -----------------------------------------------------------------------------------------------------
@@ -158,30 +153,3 @@ def test_eurostat_load_latest_year_scale_and_nesting(monkeypatch):
         eurostat.load("ES", features=["nope"])
 
 
-# ---- resolution ------------------------------------------------------------------------------------------------------
-def _units(cells, pop):
-    return gpd.GeoDataFrame({"GEOID": [str(i) for i in range(len(cells))], "population": pop}, geometry=cells, crs=3035)
-
-
-def test_resolution_classes():
-    muni = _units([box(0, 0, 4000, 4000)], [50_000])                       # one large municipality, 16 km2
-    grid = _units([box(x, y, x + 1000, y + 1000) for x in range(0, 4000, 1000) for y in range(0, 4000, 1000)], [6000] * 16)
-    assert R.classify(grid, muni).resolution == R.HIGH
-    halves = _units([box(0, 0, 2000, 4000), box(2000, 0, 4000, 4000)], [25_000, 25_000])   # split, but 8 km2 units of 25k
-    res = R.classify(halves, muni)
-    assert res.resolution == R.NORMAL and len(res.high_failures) == 2
-    assert R.classify(muni, muni).resolution == R.LOW                       # the municipality itself
-    assert R.classify(muni, is_municipal=True).resolution == R.LOW
-    small = _units([box(0, 0, 4000, 4000)], [4_000])                       # small municipality may stay whole
-    assert R.classify(small, small).resolution == R.HIGH
-    village = _units([box(0, 0, 4000, 4000)], [8_000])                     # whole, under 10k (normal) but > 5k on 16 km2
-    assert R.classify(village, village).resolution == R.NORMAL
-    with pytest.raises(ValueError):
-        R.classify(grid)
-
-
-def test_resolution_rules_of_use():
-    assert R.usable_for("high", "census_tab") and not R.usable_for("normal", "census_tab")
-    assert R.usable_for("normal", "regression") and not R.usable_for("low", "regression")
-    with pytest.raises(ValueError):
-        R.usable_for("high", "maps")

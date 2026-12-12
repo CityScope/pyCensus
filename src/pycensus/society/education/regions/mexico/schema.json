@@ -1,0 +1,59 @@
+{
+ "level": "group",
+ "columns": {
+  "educationMeanGrade": {
+   "info": "Mean grade of schooling completed",
+   "definition": "Mean grade of schooling completed (population 15+).",
+   "type": "mean",
+   "unit": "grade",
+   "children": {
+    "inegi": "educationMeanGrade"
+   }
+  },
+  "educationPostBasicPopulation": {
+   "info": "Population aged 18+ with post-basic education",
+   "definition": "Population aged 18+ with post-basic education (upper secondary or higher).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "educationPostBasicPopulation"
+   }
+  },
+  "educationPrimaryOrLessPopulation": {
+   "info": "Population 15+ with at most primary education",
+   "definition": "Population 15+ with at most primary education (no schooling + primary incomplete + primary complete). Global schema educationPrimaryOrLessPopulation.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "educationPrimaryOrLessPopulation"
+   }
+  },
+  "educationSecondaryPopulation": {
+   "info": "Population 15+ whose highest level is lower secondary",
+   "definition": "Population 15+ whose highest level is lower secondary (incomplete + complete). Global schema educationSecondaryPopulation.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "educationSecondaryPopulation"
+   }
+  },
+  "illiteratePopulation15plus": {
+   "info": "Population aged 15+ who is illiterate",
+   "definition": "Population aged 15+ who is illiterate.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "illiteratePopulation15plus"
+   }
+  },
+  "noSchoolingPopulation15plus": {
+   "info": "Population aged 15+ with no schooling",
+   "definition": "Population aged 15+ with no schooling.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "noSchoolingPopulation15plus"
+   }
+  }
+ }
+}

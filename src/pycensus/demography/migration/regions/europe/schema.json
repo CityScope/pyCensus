@@ -1,0 +1,32 @@
+{
+ "level": "group",
+ "columns": {
+  "movedFromAbroadLastYear": {
+   "info": "Usual residents who moved from outside the reporting",
+   "definition": "Usual residents who moved from outside the reporting country in the year before the census. Eurostat Census 2021 population grid (1 km, EU regulation 1799/2018), value CHG_OUT; -8888 (confidential) and -9999 (not available) are read as missing.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "census_grid": "movedFromAbroadLastYear"
+   }
+  },
+  "movedWithinCountryLastYear": {
+   "info": "Usual residents who moved within the reporting country in",
+   "definition": "Usual residents who moved within the reporting country in the year before the census. Eurostat Census 2021 population grid (1 km, EU regulation 1799/2018), value CHG_IN; -8888 (confidential) and -9999 (not available) are read as missing.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "census_grid": "movedWithinCountryLastYear"
+   }
+  },
+  "sameResidenceLastYear": {
+   "info": "Usual residents whose place of usual residence one year",
+   "definition": "Usual residents whose place of usual residence one year before the census was unchanged. Eurostat Census 2021 population grid (1 km, EU regulation 1799/2018), value SAME; -8888 (confidential) and -9999 (not available) are read as missing.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "census_grid": "sameResidenceLastYear"
+   }
+  }
+ }
+}

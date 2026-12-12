@@ -1,0 +1,41 @@
+{
+ "level": "group",
+ "columns": {
+  "educationOtherTertiaryPopulation": {
+   "info": "Residents 15+ with junior-college studies or incomplete",
+   "definition": "Residents 15+ with junior-college studies or incomplete university-level studies. Global schema educationOtherTertiaryPopulation.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "moi": "educationOtherTertiaryPopulation"
+   }
+  },
+  "educationPrimaryOrLessPopulation": {
+   "info": "Residents 15+ whose highest education is primary school or",
+   "definition": "Residents 15+ whose highest education is primary school or less (illiterate, self-taught, primary). Global schema educationPrimaryOrLessPopulation.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "moi": "educationPrimaryOrLessPopulation"
+   }
+  },
+  "educationSecondaryPopulation": {
+   "info": "Residents 15+ whose highest education is junior or senior",
+   "definition": "Residents 15+ whose highest education is junior or senior high school (incl. vocational). Global schema educationSecondaryPopulation.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "moi": "educationSecondaryPopulation"
+   }
+  },
+  "educationUniversityPopulation": {
+   "info": "Residents 15+ with a completed bachelor, master or doctorate",
+   "definition": "Residents 15+ with a completed bachelor, master or doctorate. Global schema educationUniversityPopulation.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "moi": "educationUniversityPopulation"
+   }
+  }
+ }
+}

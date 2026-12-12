@@ -1,0 +1,35 @@
+{
+ "level": "group",
+ "columns": {
+  "povertyBelow100": {
+   "info": "Number of people with income below 100% of the poverty",
+   "definition": "Number of people with income below 100% of the poverty threshold.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs1": "povertyBelow100",
+    "acs5": "povertyBelow100"
+   }
+  },
+  "povertyPopulation": {
+   "info": "Number of people whose income or economic resources are",
+   "definition": "Number of people whose income or economic resources are below the applicable official poverty threshold.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs1": "povertyPopulation",
+    "acs3": "povertyPopulation",
+    "acs5": "povertyPopulation"
+   }
+  },
+  "snapHouseholds": {
+   "info": "Households that received Food Stamps/SNAP in the past 12",
+   "definition": "Households that received Food Stamps/SNAP in the past 12 months.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "snapHouseholds"
+   }
+  }
+ }
+}

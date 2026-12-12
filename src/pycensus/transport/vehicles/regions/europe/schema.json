@@ -1,0 +1,14 @@
+{
+ "level": "group",
+ "columns": {
+  "carsPerThousandInhabitants": {
+   "info": "Registered passenger cars per thousand inhabitants",
+   "definition": "Registered passenger cars per thousand inhabitants (Eurostat tran_r_vehst, NUTS 2).",
+   "type": "mean",
+   "unit": "cars/1000 residents",
+   "children": {
+    "eurostat": "carsPerThousandInhabitants"
+   }
+  }
+ }
+}

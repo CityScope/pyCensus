@@ -1,0 +1,155 @@
+{
+ "level": "group",
+ "columns": {
+  "municipal_left_block_share": {
+   "info": "Share of valid votes won by left / centre-left parties",
+   "definition": "Share of valid votes won by left / centre-left parties (blocs defined in each downloader's blocs.json) (municipal election)",
+   "type": "share",
+   "unit": "0-1",
+   "global_schema_name": "elec_municipal_left_share",
+   "children": {
+    "wahlen_hamburg": "elec_municipal_{year}_left_share"
+   }
+  },
+  "municipal_other_share": {
+   "info": "Share of valid votes won by all other parties",
+   "definition": "Share of valid votes won by all other parties (municipal election)",
+   "type": "share",
+   "unit": "0-1",
+   "global_schema_name": "elec_municipal_other_share",
+   "children": {
+    "wahlen_hamburg": "elec_municipal_{year}_other_share"
+   }
+  },
+  "municipal_right_block_share": {
+   "info": "Share of valid votes won by right / centre-right parties",
+   "definition": "Share of valid votes won by right / centre-right parties (municipal election)",
+   "type": "share",
+   "unit": "0-1",
+   "global_schema_name": "elec_municipal_right_share",
+   "children": {
+    "wahlen_hamburg": "elec_municipal_{year}_right_share"
+   }
+  },
+  "municipal_total_votes": {
+   "info": "Valid votes cast",
+   "definition": "Valid votes cast (municipal election)",
+   "type": "count",
+   "unit": "votes",
+   "global_schema_name": "elec_municipal_total_votes",
+   "children": {
+    "wahlen_hamburg": "elec_municipal_{year}_total_votes"
+   }
+  },
+  "municipal_turnout_rate": {
+   "info": "Ballots cast divided by registered electors",
+   "definition": "Ballots cast divided by registered electors (0-1) (municipal election)",
+   "type": "rate",
+   "unit": "0-1",
+   "global_schema_name": "elec_municipal_turnout_rate",
+   "children": {
+    "wahlen_hamburg": "elec_municipal_{year}_turnout_rate"
+   }
+  },
+  "national_left_block_share": {
+   "info": "Share of valid votes won by left / centre-left parties",
+   "definition": "Share of valid votes won by left / centre-left parties (blocs defined in each downloader's blocs.json) (national election)",
+   "type": "share",
+   "unit": "0-1",
+   "global_schema_name": "elec_national_left_share",
+   "children": {
+    "wahlen_hamburg": "elec_national_{year}_left_share"
+   }
+  },
+  "national_other_share": {
+   "info": "Share of valid votes won by all other parties",
+   "definition": "Share of valid votes won by all other parties (national election)",
+   "type": "share",
+   "unit": "0-1",
+   "global_schema_name": "elec_national_other_share",
+   "children": {
+    "wahlen_hamburg": "elec_national_{year}_other_share"
+   }
+  },
+  "national_right_block_share": {
+   "info": "Share of valid votes won by right / centre-right parties",
+   "definition": "Share of valid votes won by right / centre-right parties (national election)",
+   "type": "share",
+   "unit": "0-1",
+   "global_schema_name": "elec_national_right_share",
+   "children": {
+    "wahlen_hamburg": "elec_national_{year}_right_share"
+   }
+  },
+  "national_total_votes": {
+   "info": "Valid votes cast",
+   "definition": "Valid votes cast (national election)",
+   "type": "count",
+   "unit": "votes",
+   "global_schema_name": "elec_national_total_votes",
+   "children": {
+    "wahlen_hamburg": "elec_national_{year}_total_votes"
+   }
+  },
+  "national_turnout_rate": {
+   "info": "Ballots cast divided by registered electors",
+   "definition": "Ballots cast divided by registered electors (0-1) (national election)",
+   "type": "rate",
+   "unit": "0-1",
+   "global_schema_name": "elec_national_turnout_rate",
+   "children": {
+    "wahlen_hamburg": "elec_national_{year}_turnout_rate"
+   }
+  },
+  "state_left_block_share": {
+   "info": "Share of valid votes won by left / centre-left parties",
+   "definition": "Share of valid votes won by left / centre-left parties (blocs defined in each downloader's blocs.json) (state election)",
+   "type": "share",
+   "unit": "0-1",
+   "global_schema_name": "elec_state_left_share",
+   "children": {
+    "wahlen_hamburg": "elec_state_{year}_left_share"
+   }
+  },
+  "state_other_share": {
+   "info": "Share of valid votes won by all other parties",
+   "definition": "Share of valid votes won by all other parties (state election)",
+   "type": "share",
+   "unit": "0-1",
+   "global_schema_name": "elec_state_other_share",
+   "children": {
+    "wahlen_hamburg": "elec_state_{year}_other_share"
+   }
+  },
+  "state_right_block_share": {
+   "info": "Share of valid votes won by right / centre-right parties",
+   "definition": "Share of valid votes won by right / centre-right parties (state election)",
+   "type": "share",
+   "unit": "0-1",
+   "global_schema_name": "elec_state_right_share",
+   "children": {
+    "wahlen_hamburg": "elec_state_{year}_right_share"
+   }
+  },
+  "state_total_votes": {
+   "info": "Valid votes cast",
+   "definition": "Valid votes cast (state election)",
+   "type": "count",
+   "unit": "votes",
+   "global_schema_name": "elec_state_total_votes",
+   "children": {
+    "wahlen_hamburg": "elec_state_{year}_total_votes"
+   }
+  },
+  "state_turnout_rate": {
+   "info": "Ballots cast divided by registered electors",
+   "definition": "Ballots cast divided by registered electors (0-1) (state election)",
+   "type": "rate",
+   "unit": "0-1",
+   "global_schema_name": "elec_state_turnout_rate",
+   "children": {
+    "wahlen_hamburg": "elec_state_{year}_turnout_rate"
+   }
+  }
+ }
+}

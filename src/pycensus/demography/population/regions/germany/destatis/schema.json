@@ -1,0 +1,331 @@
+{
+ "country": "germany",
+ "source": "destatis",
+ "full_name": "Destatis GENESIS-Online (Fortschreibung des Bevoelkerungsstandes)",
+ "_note": "Only 'population' is included. Live-verified 2026-08-21 against real authenticated GENESIS-Online responses (not the GAST guest account): the real value variable for statistic 12411 is 'BEVSTD' ('Bevoelkerungsstand'), not the earlier placeholder 'BEVZ01' -- BEVZ01 ('Bevoelkerung (Zensus)') is a real GENESIS variable name (found via find/find on 2026-08-19) but belongs to the separate Zensus2022 database, not GENESIS-Online's public statistic 12411 (catalogue/tables2variable?name=BEVZ01 returns 'no objects' here). See pycensus.germany.constants.GENESIS_POPULATION_TABLES and pycensus.germany.destatis.README for the exact live-verified numbers (Germany 31.12.2022 = 83,118,501; Bavaria 31.12.2022 = 13,105,221). Nation/state levels are wired in loader.py; district (Kreise) has a real, live-verified table (12411-0015) but no AGS-to-NUTS3 crosswalk yet -- see the TODO in loader.py._fetch_missing. Other fields from an earlier version of this file (POP_MALE, HH_TOTAL, INC_MED_HH, etc.) were fabricated placeholder codes never verified against any real Destatis source and have been removed rather than kept as guesses.",
+ "years": [
+  2022
+ ],
+ "levels": [
+  "nation",
+  "state",
+  "district"
+ ],
+ "client": "pycensus.clients.destatis.destatis",
+ "function": "load",
+ "source_features": [
+  "population",
+  "malePopulation",
+  "femalePopulation",
+  "foreignBornPopulation",
+  "under18Population",
+  "population18to29",
+  "population30to49",
+  "population50to64",
+  "over65Population",
+  "adultPopulation",
+  "bornAbroadPopulation",
+  "bornEU27Population",
+  "bornOtherEuropePopulation",
+  "bornOtherWorldPopulation",
+  "households",
+  "households1Person",
+  "households2Persons",
+  "households3Persons",
+  "households4Persons",
+  "households5Persons",
+  "households6PlusPersons",
+  "populationRomanCatholic",
+  "populationProtestant",
+  "populationOtherOrNoReligion",
+  "rentPerM2Mean",
+  "homeownerRate",
+  "vacancyRate",
+  "ageMean",
+  "buildingsBuiltTotal",
+  "buildingsBuiltBefore1919",
+  "buildingsBuilt1919To1948",
+  "buildingsBuilt1949To1978",
+  "buildingsBuilt1979To1990",
+  "buildingsBuilt1991To2000",
+  "buildingsBuilt2001To2010",
+  "buildingsBuilt2011To2019",
+  "buildingsBuilt2020OrLater",
+  "homeSizeM2Mean"
+ ],
+ "features": [
+  {
+   "category": "population",
+   "feature_name": "population",
+   "original_name": "BEVSTD",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "BEVSTD"
+   ],
+   "info": "Number of people residing in the geographic area",
+   "definition": "Number of people residing in the geographic area (Bevoelkerungsstand, Fortschreibung des Bevoelkerungsstandes, statistic 12411).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "divide_area_weighted",
+   "subtopic": "total",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "district",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "malePopulation",
+   "original_name": "BEVSTD_MAENNLICH",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "BEVSTD_MAENNLICH"
+   ],
+   "info": "Male population, statistic 12411, tables",
+   "definition": "Male population (Bevoelkerungsstand nach Geschlecht: maennlich), statistic 12411, tables 12411-0003/0011/0016 (nation/state/district). Not available for municipality (GISCO LAU has no sex breakdown). Live-verified 2026-08-22.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "divide_area_weighted",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "district",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "femalePopulation",
+   "original_name": "BEVSTD_WEIBLICH",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "BEVSTD_WEIBLICH"
+   ],
+   "info": "Female population, statistic 12411, tables",
+   "definition": "Female population (Bevoelkerungsstand nach Geschlecht: weiblich), statistic 12411, tables 12411-0003/0011/0016 (nation/state/district). Not available for municipality (GISCO LAU has no sex breakdown). Live-verified 2026-08-22.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "divide_area_weighted",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "district",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "under18Population",
+   "original_name": "Unter18",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "Unter18"
+   ],
+   "info": "Population under 18",
+   "definition": "Population under 18. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "grid": true,
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "district",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "population18to29",
+   "original_name": "a18bis29",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "a18bis29"
+   ],
+   "info": "Population aged 18-29",
+   "definition": "Population aged 18-29. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "grid": true,
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "district",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "population30to49",
+   "original_name": "a30bis49",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "a30bis49"
+   ],
+   "info": "Population aged 30-49",
+   "definition": "Population aged 30-49. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "grid": true,
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "district",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "population50to64",
+   "original_name": "a50bis64",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "a50bis64"
+   ],
+   "info": "Population aged 50-64",
+   "definition": "Population aged 50-64. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "grid": true,
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "district",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "over65Population",
+   "original_name": "a65undaelter",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "a65undaelter"
+   ],
+   "info": "Population aged 65 and over",
+   "definition": "Population aged 65 and over. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "grid": true,
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "district",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "adultPopulation",
+   "original_name": "a18bis29+a30bis49+a50bis64+a65undaelter",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "a18bis29+a30bis49+a50bis64+a65undaelter"
+   ],
+   "info": "Population aged 18 and over",
+   "definition": "Population aged 18 and over. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "grid": true,
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "district",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "demographics",
+   "feature_name": "ageMean",
+   "original_name": "Durchschnittsalter",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "Durchschnittsalter"
+   ],
+   "info": "Average age of the population in the cell",
+   "definition": "Average age of the population in the cell. (Zensus 2022 100 m grid.)",
+   "type": "mean",
+   "unit": "years",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "grid": true,
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "district",
+    "state",
+    "nation"
+   ]
+  }
+ ]
+}

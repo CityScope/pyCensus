@@ -1,4 +1,4 @@
-"""Tests for pycensus.census.countries.spain.censo2021: schema, api parsing, and loader.
+"""Tests for pycensus.clients.ine.censo2021: schema, api parsing, and loader.
 
 Technical aspects:
     Network-touching functions (`api.fetch_section_breakdown`'s underlying
@@ -23,8 +23,8 @@ import pandas as pd
 import pytest
 from shapely.geometry import box
 
-from pycensus.census.countries.spain.censo2021 import api, loader
-from pycensus.census.countries.spain.censo2021.schema import FEATURE_FETCH_SPEC, SCHEMA
+from pycensus.clients.ine.censo2021 import api, loader
+from pycensus.clients.ine.censo2021.schema import FEATURE_FETCH_SPEC, SCHEMA
 
 
 class TestSchema:
@@ -138,7 +138,7 @@ def _fake_breakdown_frame(geoid_prefix: str, category_values: dict) -> pd.DataFr
 class TestLoader:
     @pytest.fixture(autouse=True)
     def patch_network(self, monkeypatch):
-        import pycensus.census.countries.spain.censo2021.loader as loader_mod
+        import pycensus.clients.ine.censo2021.loader as loader_mod
 
         def fake_fetch_section_breakdown(table, metric, variable, raw_cache_path=None, timeout=180):
             if table == "hog":

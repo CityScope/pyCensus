@@ -1,0 +1,68 @@
+{
+ "level": "group",
+ "columns": {
+  "dwellingsOtherTenure": {
+   "info": "Eustat municipal statistic 'dwellingsOtherTenure'",
+   "definition": "Eustat municipal statistic 'dwellingsOtherTenure' (BDE table PX_122404_cemv_viv09a.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "eustat_municipal": "dwellingsOtherTenure"
+   }
+  },
+  "householdSizeMean": {
+   "info": "Eustat municipal statistic 'householdSizeMean'",
+   "definition": "Eustat municipal statistic 'householdSizeMean' (BDE table PX_122404_cemv_viv08a.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "eustat_municipal": "householdSizeMean"
+   }
+  },
+  "households": {
+   "info": "Eustat municipal statistic 'households'",
+   "definition": "Eustat municipal statistic 'households' (BDE table PX_122404_cemv_viv08a.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "eustat_municipal": "households"
+   }
+  },
+  "households1Person": {
+   "info": "Eustat municipal statistic 'households1Person'",
+   "definition": "Eustat municipal statistic 'households1Person' (BDE table PX_122404_cemv_viv08a.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "eustat_municipal": "households1Person"
+   }
+  },
+  "households2Persons": {
+   "info": "Eustat municipal statistic 'households2Persons'",
+   "definition": "Eustat municipal statistic 'households2Persons' (BDE table PX_122404_cemv_viv08a.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "eustat_municipal": "households2Persons"
+   }
+  },
+  "households3to5Persons": {
+   "info": "Eustat municipal statistic 'households3to5Persons'",
+   "definition": "Eustat municipal statistic 'households3to5Persons' (BDE table PX_122404_cemv_viv08a.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "eustat_municipal": "households3to5Persons"
+   }
+  },
+  "households6PlusPersons": {
+   "info": "Eustat municipal statistic 'households6PlusPersons'",
+   "definition": "Eustat municipal statistic 'households6PlusPersons' (BDE table PX_122404_cemv_viv08a.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "eustat_municipal": "households6PlusPersons"
+   }
+  }
+ }
+}

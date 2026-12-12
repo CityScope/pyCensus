@@ -9,7 +9,7 @@ import json
 import re
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent / "src" / "pycensus" / "census" / "countries"
+ROOT = Path(__file__).resolve().parent.parent / "src" / "pycensus" / "clients"
 
 _ELECTION = re.compile(r"^(\d{4})_(president|senate)_(total_votes|democrat_share|republican_share)$")
 _CBS_FIELDS = ("Foreign_pcnt", "pop_approx", "religionCode", "religiosityCode")
@@ -67,7 +67,8 @@ _FEATURE_LINE = re.compile(r'^(?P<indent>[ \t]*)"feature_name": "(?P<name>[^"]*)
 def main() -> None:
     """Insert the missing keys as text right after each `feature_name` line, so the files keep their formatting."""
     per_source = {}
-    files = sorted(glob.glob(str(ROOT / "*" / "schema" / "*_schema.json")))
+    from pycensus.naming import legacy_schema_files
+    files = [str(q) for q, _ in legacy_schema_files()]
     for f in files:
         data = json.loads(Path(f).read_text(encoding="utf-8"))
         for feat in (data.get("features") if isinstance(data, dict) else data) or []:

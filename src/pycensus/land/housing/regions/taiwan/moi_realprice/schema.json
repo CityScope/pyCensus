@@ -1,0 +1,211 @@
+{
+ "country": "taiwan",
+ "source": "moi_realprice",
+ "full_name": "MOI real-price registry open data (實價登錄), plvr.land.moi.gov.tw, data.gov.tw 18703; pycensus.land.housing.regions.taiwan.moi_realprice.load_realprice(year, level, cities)",
+ "years": [
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "levels": [
+  "district",
+  "county_city",
+  "village"
+ ],
+ "features": [
+  {
+   "category": "housing",
+   "feature_name": "realPriceSaleM2",
+   "original_name": "realPriceSaleM2",
+   "country": "taiwan",
+   "source": "moi_realprice",
+   "codes": [
+    "realPriceSaleM2"
+   ],
+   "info": "Median transaction price of residential building sales, NTD",
+   "definition": "Median transaction price of residential (住家用) building sales, NTD per m2 of floor area (parking removed). Native: district (鄉鎮市區); village only where the address names the village (rare).",
+   "type": "median",
+   "unit": "NTD/m2",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_divide",
+   "measurement": "derived",
+   "subtopic": "price",
+   "data_type": "real",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "transaction",
+    "village",
+    "district"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "realPriceSalePing",
+   "original_name": "realPriceSalePing",
+   "country": "taiwan",
+   "source": "moi_realprice",
+   "codes": [
+    "realPriceSalePing"
+   ],
+   "info": "RealPriceSaleM2 converted to NTD per ping",
+   "definition": "realPriceSaleM2 converted to NTD per ping (1 ping = 3.3058 m2).",
+   "type": "median",
+   "unit": "NTD/ping",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_divide",
+   "measurement": "derived",
+   "subtopic": "price",
+   "data_type": "real",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "transaction",
+    "village",
+    "district"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "realPricePresaleM2",
+   "original_name": "realPricePresaleM2",
+   "country": "taiwan",
+   "source": "moi_realprice",
+   "codes": [
+    "realPricePresaleM2"
+   ],
+   "info": "Median pre-sale price, NTD per m2, terminated contracts",
+   "definition": "Median pre-sale (預售屋) price, NTD per m2, terminated contracts excluded.",
+   "type": "median",
+   "unit": "NTD/m2",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_divide",
+   "measurement": "derived",
+   "subtopic": "price",
+   "data_type": "real",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "transaction",
+    "village",
+    "district"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "realRentM2",
+   "original_name": "realRentM2",
+   "country": "taiwan",
+   "source": "moi_realprice",
+   "codes": [
+    "realRentM2"
+   ],
+   "info": "Median monthly rent of residential rentals, NTD per m2 per",
+   "definition": "Median monthly rent of residential rentals, NTD per m2 per month.",
+   "type": "median",
+   "unit": "NTD/m2/month",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_divide",
+   "measurement": "derived",
+   "subtopic": "rent",
+   "data_type": "real",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "transaction",
+    "village",
+    "district"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "realPriceSaleCount",
+   "original_name": "realPriceSaleCount",
+   "country": "taiwan",
+   "source": "moi_realprice",
+   "codes": [
+    "realPriceSaleCount"
+   ],
+   "info": "Number of usable residential sale records in the year",
+   "definition": "Number of usable residential sale records in the year.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "measurement": "count",
+   "subtopic": "price",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "transaction",
+    "village",
+    "district"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "realPricePresaleCount",
+   "original_name": "realPricePresaleCount",
+   "country": "taiwan",
+   "source": "moi_realprice",
+   "codes": [
+    "realPricePresaleCount"
+   ],
+   "info": "Number of usable pre-sale records in the year",
+   "definition": "Number of usable pre-sale records in the year.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "measurement": "count",
+   "subtopic": "price",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "transaction",
+    "village",
+    "district"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "realRentCount",
+   "original_name": "realRentCount",
+   "country": "taiwan",
+   "source": "moi_realprice",
+   "codes": [
+    "realRentCount"
+   ],
+   "info": "Number of usable residential rental records in the year",
+   "definition": "Number of usable residential rental records in the year.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "measurement": "count",
+   "subtopic": "rent",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "transaction",
+    "village",
+    "district"
+   ]
+  }
+ ]
+}

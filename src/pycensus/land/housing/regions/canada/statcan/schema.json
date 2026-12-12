@@ -1,0 +1,99 @@
+{
+ "country": "canada",
+ "source": "statcan",
+ "full_name": "Statistics Canada 2021 Census of Population -- Population and dwelling counts (PID 98-10-0002)",
+ "years": [
+  2021
+ ],
+ "levels": [
+  "province",
+  "municipality",
+  "dissemination-area",
+  "dissemination-block"
+ ],
+ "client": "pycensus.clients.statcan.statcan",
+ "function": "load",
+ "source_features": [
+  "population",
+  "households",
+  "dwellings",
+  "householdSizeMean",
+  "medianHouseholdIncome",
+  "meanHouseholdIncome",
+  "ownerHouseholds",
+  "renterHouseholds",
+  "educationTotalPopulation",
+  "educationPrimaryOrLessPopulation",
+  "educationSecondaryPopulation",
+  "educationOtherTertiaryPopulation",
+  "educationUniversityPopulation",
+  "commuteTotalPopulation",
+  "carCommuters",
+  "publicTransportCommuters",
+  "walkCommuters",
+  "bikeCommuters",
+  "foreignBornPopulation",
+  "jobsTotal"
+ ],
+ "features": [
+  {
+   "category": "housing",
+   "feature_name": "dwellings",
+   "original_name": "Population and dwelling counts (13): Total private dwellings, 2021 [4], Population and dwelling counts (5): Total private dwellings, 2021 [2], DBTDWELL2021_IDTLOG2021",
+   "country": "canada",
+   "source": "statcan",
+   "codes": [
+    "Population and dwelling counts (13): Total private dwellings, 2021 [4]",
+    "Population and dwelling counts (5): Total private dwellings, 2021 [2]",
+    "DBTDWELL2021_IDTLOG2021"
+   ],
+   "info": "Total private dwellings, 2021 Census, including",
+   "definition": "Total private dwellings, 2021 Census (100% data), including unoccupied/seasonal dwellings (superset of 'households'). Verified: Canada total 16,284,235, Ontario 5,929,250. Dissemination-block rows come from the 2021 Geographic Attribute File (column DBTDWELL2021_IDTLOG2021).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "constant_total": true,
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "dissemination-block",
+    "dissemination-area",
+    "municipality",
+    "province"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "renterHouseholds",
+   "original_name": "Renter",
+   "country": "canada",
+   "source": "statcan",
+   "codes": [
+    "Renter"
+   ],
+   "info": "Number of private households living in a rented dwelling",
+   "definition": "Number of private households living in a rented dwelling, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = 180, DA 35203712 = 10, DA 35204196 = 100, DA 35201868 = 95.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "households",
+   "constant_total": true,
+   "subtopic": "rent_and_value",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "dissemination-block",
+    "dissemination-area",
+    "municipality",
+    "province"
+   ]
+  }
+ ]
+}

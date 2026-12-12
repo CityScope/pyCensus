@@ -6,7 +6,7 @@
 
 Method (areal interpolation with an ancillary layer):
   * old and new polygons are intersected; every piece is weighted by the ancillary layer inside it: ``weights`` = a GeoDataFrame of points with a ``w`` column (built floor area of
-    H3 cells or buildings, the same weights as ``pycensus.dasymetric``; population density points are the fallback). A piece with no ancillary weight takes its area, scaled so a unit
+    H3 cells or buildings, the same weights as ``geohierarchy.cell_resample``; population density points are the fallback). A piece with no ancillary weight takes its area, scaled so a unit
     without any ancillary weight is split by area alone;
   * each old unit's counts are split over its pieces in proportion to the piece weights (shares add up to 1 inside the old unit: every count is conserved, also where the
     new geometry does not cover the old unit completely: ``report['covered_share']`` says how much of the old total reached a new unit);
@@ -26,6 +26,7 @@ import pandas as pd
 
 def resample_to_latest(old: gpd.GeoDataFrame, new: gpd.GeoDataFrame, count_cols: Sequence[str] = (), mean_cols: Sequence[str] = (), mean_weight: Optional[str] = None,
                        weights: Optional[gpd.GeoDataFrame] = None, id_col: str = "GEOID") -> Tuple[gpd.GeoDataFrame, dict]:
+    """Resample the columns of an old census geometry onto the newest one: counts are split by area (or ``weights``), means weighted by ``mean_weight``."""
     crs = old.estimate_utm_crs()
     o = old[[id_col, *count_cols, *[c for c in mean_cols if c not in count_cols], *([mean_weight] if mean_weight and mean_weight not in count_cols and mean_weight not in mean_cols else []), "geometry"]].to_crs(crs).rename(columns={id_col: "_old"})
     n = new[[id_col, "geometry"]].to_crs(crs).rename(columns={id_col: "_new"})

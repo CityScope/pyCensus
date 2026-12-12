@@ -1,0 +1,41 @@
+{
+ "level": "group",
+ "columns": {
+  "economicallyInactivePopulation": {
+   "info": "Economically inactive population",
+   "definition": "Economically inactive population (12+).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "economicallyInactivePopulation"
+   }
+  },
+  "employedResidents": {
+   "info": "Employed population",
+   "definition": "Employed population. Matches global_schema.json's employedResidents exactly.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "employedResidents"
+   }
+  },
+  "laborForce": {
+   "info": "Economically active population",
+   "definition": "Economically active population.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "laborForce"
+   }
+  },
+  "unemployedResidents": {
+   "info": "Unemployed population",
+   "definition": "Unemployed population. Matches global_schema.json's unemployedResidents exactly.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "unemployedResidents"
+   }
+  }
+ }
+}

@@ -1,0 +1,254 @@
+{
+ "country": "chile",
+ "source": "ine_manzana",
+ "full_name": "INE Chile Censo 2024 block-level base (manzana-entidad)",
+ "years": [
+  2024
+ ],
+ "levels": [
+  "manzana"
+ ],
+ "client": "pycensus.clients.ine_chile.ine.manzana",
+ "function": "load",
+ "source_features": [
+  "population",
+  "malePopulation",
+  "femalePopulation",
+  "population0to5",
+  "population6to13",
+  "population14to17",
+  "population18to24",
+  "population25to44",
+  "population45to59",
+  "population60plus",
+  "foreignBornPopulation",
+  "ethnoculturalMinority",
+  "religiousPopulation",
+  "disabledPopulation",
+  "employedResidents",
+  "unemployedResidents",
+  "selfEmployedResidents",
+  "carCommuters",
+  "publicTransportCommuters",
+  "walkCommuters",
+  "bikeCommuters",
+  "motorcycleCommuters",
+  "dwellings",
+  "households",
+  "singlePersonHouseholds",
+  "dwellingsHouse",
+  "dwellingsApartment",
+  "dwellingsTenement",
+  "dwellingsMediagua",
+  "dwellingsMobile",
+  "dwellingsIndigenous",
+  "dwellingsOtherType",
+  "meanSchoolingYears",
+  "under18Population",
+  "educationPrimaryOrLessPopulation",
+  "educationSecondaryPopulation",
+  "educationUniversityPopulation",
+  "laborForce",
+  "ownerHouseholds",
+  "renterHouseholds",
+  "motorizedCommuters",
+  "adultPopulation"
+ ],
+ "features": [
+  {
+   "category": "housing",
+   "feature_name": "dwellings",
+   "info": "Number of dwellings",
+   "definition": "Number of dwellings (occupied or not). (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "households",
+   "original_name": "n_vp",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_vp"
+   ],
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  },
+  {
+   "category": "population",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "feature_name": "dwellingsHouse",
+   "original_name": "n_tipo_viv_casa",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_tipo_viv_casa"
+   ],
+   "info": "DwellingsHouse",
+   "definition": "dwellingsHouse (INE Censo 2024, block level.)",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  },
+  {
+   "category": "population",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "feature_name": "dwellingsApartment",
+   "original_name": "n_tipo_viv_depto",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_tipo_viv_depto"
+   ],
+   "info": "DwellingsApartment",
+   "definition": "dwellingsApartment (INE Censo 2024, block level.)",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  },
+  {
+   "category": "population",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "feature_name": "dwellingsTenement",
+   "original_name": "n_tipo_viv_pieza",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_tipo_viv_pieza"
+   ],
+   "info": "DwellingsTenement",
+   "definition": "dwellingsTenement (INE Censo 2024, block level.)",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  },
+  {
+   "category": "population",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "feature_name": "dwellingsMediagua",
+   "original_name": "n_tipo_viv_mediagua",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_tipo_viv_mediagua"
+   ],
+   "info": "DwellingsMediagua",
+   "definition": "dwellingsMediagua (INE Censo 2024, block level.)",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  },
+  {
+   "category": "population",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "feature_name": "dwellingsMobile",
+   "original_name": "n_tipo_viv_movil",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_tipo_viv_movil"
+   ],
+   "info": "DwellingsMobile",
+   "definition": "dwellingsMobile (INE Censo 2024, block level.)",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  },
+  {
+   "category": "population",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "feature_name": "dwellingsOtherType",
+   "original_name": "n_tipo_viv_otro",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_tipo_viv_otro"
+   ],
+   "info": "DwellingsOtherType",
+   "definition": "dwellingsOtherType (INE Censo 2024, block level.)",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "renterHouseholds",
+   "info": "Households that rent their dwelling",
+   "definition": "Households that rent their dwelling. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "households",
+   "original_name": "n_tenencia_arrendada_contrato+n_tenencia_arrendada_sin_contrato",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_tenencia_arrendada_contrato",
+    "n_tenencia_arrendada_sin_contrato"
+   ],
+   "subtopic": "rent_and_value",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  }
+ ]
+}

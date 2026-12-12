@@ -1,0 +1,91 @@
+{
+ "level": "group",
+ "columns": {
+  "broadbandHouseholds": {
+   "info": "Households with a broadband internet subscription",
+   "definition": "Households with a broadband internet subscription.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "broadbandHouseholds"
+   }
+  },
+  "familyHouseholds": {
+   "info": "Family households",
+   "definition": "Family households.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "familyHouseholds"
+   }
+  },
+  "householdSizeMean": {
+   "info": "Average number of people per household",
+   "definition": "Average number of people per household.",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "acs1": "householdSizeMean",
+    "acs3": "householdSizeMean",
+    "acs5": "householdSizeMean"
+   }
+  },
+  "households": {
+   "info": "Number of residential or private households in the",
+   "definition": "Number of residential or private households in the geographic area.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs1": "households",
+    "acs3": "households",
+    "acs5": "households"
+   }
+  },
+  "householdsOwner": {
+   "info": "Number of households occupied by their owner",
+   "definition": "Number of households occupied by their owner.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs1": "householdsOwner",
+    "acs5": "householdsOwner"
+   }
+  },
+  "householdsWithChildren": {
+   "info": "Number of households with one or more people under 18 years",
+   "definition": "Number of households with one or more people under 18 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "householdsWithChildren"
+   }
+  },
+  "livingAloneHouseholds": {
+   "info": "One-person non-family households",
+   "definition": "One-person (living alone) non-family households.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "livingAloneHouseholds"
+   }
+  },
+  "noComputerHouseholds": {
+   "info": "Households with no computer",
+   "definition": "Households with no computer.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "noComputerHouseholds"
+   }
+  },
+  "noInternetHouseholds": {
+   "info": "Households with no internet access",
+   "definition": "Households with no internet access.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "noInternetHouseholds"
+   }
+  }
+ }
+}

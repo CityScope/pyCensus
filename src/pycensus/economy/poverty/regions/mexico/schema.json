@@ -1,0 +1,14 @@
+{
+ "level": "group",
+ "columns": {
+  "deprivation_index": {
+   "info": "Ordinal deprivation class of the small area",
+   "definition": "Ordinal deprivation class of the small area (higher = more deprived in Mexico; see the source for its scale).",
+   "type": "index",
+   "unit": "class",
+   "children": {
+    "coneval": "deprivationIndex"
+   }
+  }
+ }
+}

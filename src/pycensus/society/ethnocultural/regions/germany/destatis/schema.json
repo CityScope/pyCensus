@@ -1,0 +1,290 @@
+{
+ "country": "germany",
+ "source": "destatis",
+ "full_name": "Destatis GENESIS-Online (Fortschreibung des Bevoelkerungsstandes)",
+ "_note": "Only 'population' is included. Live-verified 2026-08-21 against real authenticated GENESIS-Online responses (not the GAST guest account): the real value variable for statistic 12411 is 'BEVSTD' ('Bevoelkerungsstand'), not the earlier placeholder 'BEVZ01' -- BEVZ01 ('Bevoelkerung (Zensus)') is a real GENESIS variable name (found via find/find on 2026-08-19) but belongs to the separate Zensus2022 database, not GENESIS-Online's public statistic 12411 (catalogue/tables2variable?name=BEVZ01 returns 'no objects' here). See pycensus.germany.constants.GENESIS_POPULATION_TABLES and pycensus.germany.destatis.README for the exact live-verified numbers (Germany 31.12.2022 = 83,118,501; Bavaria 31.12.2022 = 13,105,221). Nation/state levels are wired in loader.py; district (Kreise) has a real, live-verified table (12411-0015) but no AGS-to-NUTS3 crosswalk yet -- see the TODO in loader.py._fetch_missing. Other fields from an earlier version of this file (POP_MALE, HH_TOTAL, INC_MED_HH, etc.) were fabricated placeholder codes never verified against any real Destatis source and have been removed rather than kept as guesses.",
+ "years": [
+  2022
+ ],
+ "levels": [
+  "nation",
+  "state",
+  "district"
+ ],
+ "client": "pycensus.clients.destatis.destatis",
+ "function": "load",
+ "source_features": [
+  "population",
+  "malePopulation",
+  "femalePopulation",
+  "foreignBornPopulation",
+  "under18Population",
+  "population18to29",
+  "population30to49",
+  "population50to64",
+  "over65Population",
+  "adultPopulation",
+  "bornAbroadPopulation",
+  "bornEU27Population",
+  "bornOtherEuropePopulation",
+  "bornOtherWorldPopulation",
+  "households",
+  "households1Person",
+  "households2Persons",
+  "households3Persons",
+  "households4Persons",
+  "households5Persons",
+  "households6PlusPersons",
+  "populationRomanCatholic",
+  "populationProtestant",
+  "populationOtherOrNoReligion",
+  "rentPerM2Mean",
+  "homeownerRate",
+  "vacancyRate",
+  "ageMean",
+  "buildingsBuiltTotal",
+  "buildingsBuiltBefore1919",
+  "buildingsBuilt1919To1948",
+  "buildingsBuilt1949To1978",
+  "buildingsBuilt1979To1990",
+  "buildingsBuilt1991To2000",
+  "buildingsBuilt2001To2010",
+  "buildingsBuilt2011To2019",
+  "buildingsBuilt2020OrLater",
+  "homeSizeM2Mean"
+ ],
+ "features": [
+  {
+   "category": "migration",
+   "feature_name": "foreignBornPopulation",
+   "original_name": "AUSLAENDER_INSGESAMT",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "AUSLAENDER_INSGESAMT"
+   ],
+   "info": "Number of foreign nationals registered in the",
+   "definition": "Number of foreign nationals (Auslaender) registered in the Auslaenderzentralregister (AZR), statistic 12521 ('Auslaenderstatistik'), table 12521-0040 ('Auslaender: Kreise, Stichtag, Geschlecht') -- district level only. Not the same legal concept as 'born outside the country' (a citizen born abroad is not counted; a person born in Germany without German citizenship is), but this is the real, independent AZR-derived foreign-population figure GENESIS-Online actually publishes, and is used as pyCensus's canonical foreignBornPopulation field for Germany. Live-verified 2026-08-23: Muenchen (Kreis AGS 09162), 31.12.2022, male=260,335 + female=245,420 = 505,760.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "divide_area_weighted",
+   "relative_to": "population",
+   "subtopic": "nativity",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "district",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "migration",
+   "feature_name": "bornAbroadPopulation",
+   "original_name": "Ausland_Sonstige",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "Ausland_Sonstige"
+   ],
+   "info": "Population born abroad",
+   "definition": "Population born abroad. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "grid": true,
+   "subtopic": "nativity",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "district",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "migration",
+   "feature_name": "bornEU27Population",
+   "original_name": "EU27_Land",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "EU27_Land"
+   ],
+   "info": "Population born in another EU27 country",
+   "definition": "Population born in another EU27 country. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "grid": true,
+   "subtopic": "nativity",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "district",
+    "state",
+    "nation"
+   ],
+   "partitions": [
+    "de_origin_of_foreign_born"
+   ]
+  },
+  {
+   "category": "migration",
+   "feature_name": "bornOtherEuropePopulation",
+   "original_name": "Sonstiges_Europa",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "Sonstiges_Europa"
+   ],
+   "info": "Population born in a non-EU European country",
+   "definition": "Population born in a non-EU European country. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "grid": true,
+   "subtopic": "nativity",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "district",
+    "state",
+    "nation"
+   ],
+   "partitions": [
+    "de_origin_of_foreign_born"
+   ]
+  },
+  {
+   "category": "migration",
+   "feature_name": "bornOtherWorldPopulation",
+   "original_name": "Sonstige_Welt",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "Sonstige_Welt"
+   ],
+   "info": "Population born outside Europe",
+   "definition": "Population born outside Europe. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "grid": true,
+   "subtopic": "nativity",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "district",
+    "state",
+    "nation"
+   ],
+   "partitions": [
+    "de_origin_of_foreign_born"
+   ]
+  },
+  {
+   "category": "religion",
+   "feature_name": "populationRomanCatholic",
+   "original_name": "Roemisch_katholisch",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "Roemisch_katholisch"
+   ],
+   "info": "Population that is Roman Catholic",
+   "definition": "Population that is Roman Catholic. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "grid": true,
+   "subtopic": "religion",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "district",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "religion",
+   "feature_name": "populationProtestant",
+   "original_name": "Evangelisch",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "Evangelisch"
+   ],
+   "info": "Population that is Protestant",
+   "definition": "Population that is Protestant (Evangelical Church). (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "grid": true,
+   "subtopic": "religion",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "district",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "religion",
+   "feature_name": "populationOtherOrNoReligion",
+   "original_name": "Sonstige_keine_ohneAngabe",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "Sonstige_keine_ohneAngabe"
+   ],
+   "info": "Population with other religion, none or no information",
+   "definition": "Population with other religion, none or no information. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "grid": true,
+   "subtopic": "religion",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "district",
+    "state",
+    "nation"
+   ]
+  }
+ ]
+}

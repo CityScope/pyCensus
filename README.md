@@ -1,5 +1,25 @@
 # pyCensus
 
+Census and building data of many countries in one shared schema, organised by topic.
+
+```bash
+pip install "pycensus @ git+https://github.com/CityScope/pyCensus.git"
+```
+
+## Try it
+
+Nothing to install: each notebook installs the package and downloads its data on Google Colab.
+
+| Notebook | |
+|---|---|
+| Census data of other countries | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CityScope/pyCensus/blob/main/examples/countries_quickstart.ipynb) |
+| pyCensus quickstart | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CityScope/pyCensus/blob/main/examples/quickstart.ipynb) |
+| pycensus.stats in five minutes | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CityScope/pyCensus/blob/main/examples/stats_quickstart.ipynb) |
+
+Documentation and API reference: https://cityscope.github.io/pyCensus/
+
+---
+
 Common-schema census loaders for the [geohierarchy](../geohierarchy) package.
 
 Each source loads national/regional census (or census-like) data into a plain
@@ -8,13 +28,16 @@ for `geohierarchy.GeoHierarchy.add_level`. Importing a source registers a
 matching accessor on the GeoDataFrame, e.g.:
 
 ```python
-from pycensus.census.countries.usa import acs5
+from pycensus.demography.population.regions.usa import acs5
 
-gdf = acs5.load(aoi=my_aoi, level="tract")
+gdf = acs5.load(aoi=my_aoi, level="tract")      # the population columns of the ACS 5-year, one folder per topic
 gdf.acs5["population"]                  # raw values
 gdf.acs5["population"].density          # value / geometry area (m2)
 gdf.acs5["poverty_below_1_00"].relative # value / its registered total column
 ```
+
+Downloaders are organised by topic: `pycensus/<domain>/<topic>/<worldwide|regions>/<country>/<source>/` (domains: demography, society, economy,
+transport, land, geometry). `pycensus.clients.<country>` only holds the code the sources of a country share (API access, constants, boundaries, helpers).
 
 Logical column names (`population`, `households`, `gdp`, ...) are shared
 across sources and countries wherever the underlying concept matches, so a
@@ -49,6 +72,30 @@ or, with plain pip:
 pip install -e .
 ```
 
+Optional statistics (which census variables go with an outcome such as a transit score, with correlated variables taken into account):
+
+```bash
+pip install -e ".[stats]"      # adds scipy, scikit-learn, pyproj  (examples/stats_quickstart.ipynb runs every call in seconds)
+```
+
+```python
+from pycensus import stats
+X = stats.prepare.ratio_columns(df, columns)                       # counts -> shares, money/density -> log
+stats.screening.univariate(X, y, w)                                # one variable at a time (weighted R2, Spearman)
+stats.models.heldout_r2(X, y, w, metro)                            # ridge / gradient boosting / within-metro, scored on unseen metros
+blocks = stats.blocks.collinearity_blocks(X)                       # variables that move together
+stats.blocks.block_importance(X, y, w, metro, blocks)              # R2 lost when a whole block is removed
+stats.outcomewide.effects(Y, score, w, metro, controls)            # every variable as an outcome of the score, group-clustered bootstrap
+D = stats.density.buffer_densities(lon, lat, pop, jobs, ulon, ulat)  # people / jobs / both per km2 within 0.5-10 km
+stats.density.scan_radii(D, score, w, metro)                       # which radius works best as a control
+cs = stats.chain.evaluate_control_sets(blocks, y, w, metro, targets, "density", base)   # every subset of control blocks once
+cs.orders(); cs.shapley(); cs.table()                              # all orders (relative influence vs density), order-free share of the fit
+stats.decomposition.gelbach(X, y, w, metro, control_groups)        # raw effect = part explained by each control group + what is left
+stats.factors.weighted_pca(X, w, 2)                                # correlated controls as factors
+stats.attribution.shap_blocks(X, y, w, metro, blocks)              # boosting + SHAP per block (extra: pip install ".[stats-boosting]")
+stats.spatial.residual_moran(x, y, residual)                       # is a geographic term needed
+```
+
 ## API keys
 
 Some sources need an API key or token. Keys are resolved in order: an
@@ -62,7 +109,7 @@ that don't need auth.
 
 ```python
 import pycensus
-from pycensus.census.countries.usa import acs5
+from pycensus.demography.population.regions.usa import acs5
 
 gdf = acs5.load(aoi=my_aoi, level="tract")
 ```
@@ -96,7 +143,7 @@ pyCensus never writes into the current working directory. Every loader takes `ca
 ```python
 import pycensus
 from pycensus.cache import get_cache_dir
-from pycensus.census.countries.usa import acs5
+from pycensus.demography.population.regions.usa import acs5
 
 gdf = acs5.load(states=["MA"], level="tract", cache_dir="/data/my_project/cache")   # explicit
 # or: export PYCENSUS_CACHE_DIR=/data/my_project/cache   (then omit cache_dir)

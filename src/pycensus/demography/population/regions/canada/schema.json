@@ -1,0 +1,330 @@
+{
+ "level": "group",
+ "columns": {
+  "age0To14Years": {
+   "info": "Age groups of the population",
+   "definition": "Age groups of the population: 0 to 14 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "age0To14Years"
+   }
+  },
+  "age0To4Years": {
+   "info": "Age groups of the population",
+   "definition": "Age groups of the population: 0 to 4 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "age0To4Years"
+   }
+  },
+  "age10To14Years": {
+   "info": "Age groups of the population",
+   "definition": "Age groups of the population: 10 to 14 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "age10To14Years"
+   }
+  },
+  "age15To19Years": {
+   "info": "Age groups of the population",
+   "definition": "Age groups of the population: 15 to 19 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "age15To19Years"
+   }
+  },
+  "age15To64Years": {
+   "info": "Age groups of the population",
+   "definition": "Age groups of the population: 15 to 64 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "age15To64Years"
+   }
+  },
+  "age20To24Years": {
+   "info": "Age groups of the population",
+   "definition": "Age groups of the population: 20 to 24 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "age20To24Years"
+   }
+  },
+  "age25To29Years": {
+   "info": "Age groups of the population",
+   "definition": "Age groups of the population: 25 to 29 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "age25To29Years"
+   }
+  },
+  "age30To34Years": {
+   "info": "Age groups of the population",
+   "definition": "Age groups of the population: 30 to 34 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "age30To34Years"
+   }
+  },
+  "age35To39Years": {
+   "info": "Age groups of the population",
+   "definition": "Age groups of the population: 35 to 39 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "age35To39Years"
+   }
+  },
+  "age40To44Years": {
+   "info": "Age groups of the population",
+   "definition": "Age groups of the population: 40 to 44 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "age40To44Years"
+   }
+  },
+  "age45To49Years": {
+   "info": "Age groups of the population",
+   "definition": "Age groups of the population: 45 to 49 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "age45To49Years"
+   }
+  },
+  "age50To54Years": {
+   "info": "Age groups of the population",
+   "definition": "Age groups of the population: 50 to 54 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "age50To54Years"
+   }
+  },
+  "age55To59Years": {
+   "info": "Age groups of the population",
+   "definition": "Age groups of the population: 55 to 59 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "age55To59Years"
+   }
+  },
+  "age5To9Years": {
+   "info": "Age groups of the population",
+   "definition": "Age groups of the population: 5 to 9 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "age5To9Years"
+   }
+  },
+  "age60To64Years": {
+   "info": "Age groups of the population",
+   "definition": "Age groups of the population: 60 to 64 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "age60To64Years"
+   }
+  },
+  "age65To69Years": {
+   "info": "Age groups of the population",
+   "definition": "Age groups of the population: 65 to 69 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "age65To69Years"
+   }
+  },
+  "age65YearsAndOver": {
+   "info": "Age groups of the population",
+   "definition": "Age groups of the population: 65 years and over.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "age65YearsAndOver"
+   }
+  },
+  "age70To74Years": {
+   "info": "Age groups of the population",
+   "definition": "Age groups of the population: 70 to 74 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "age70To74Years"
+   }
+  },
+  "age75To79Years": {
+   "info": "Age groups of the population",
+   "definition": "Age groups of the population: 75 to 79 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "age75To79Years"
+   }
+  },
+  "age80To84Years": {
+   "info": "Age groups of the population",
+   "definition": "Age groups of the population: 80 to 84 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "age80To84Years"
+   }
+  },
+  "age85YearsAndOver": {
+   "info": "Age groups of the population",
+   "definition": "Age groups of the population: 85 years and over.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "age85YearsAndOver"
+   }
+  },
+  "ageMean": {
+   "info": "Average age of the population",
+   "definition": "Average age of the population (2021 Census, City of Toronto neighbourhood profile).",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "toronto": "ageMean"
+   }
+  },
+  "ageTotal": {
+   "info": "Total",
+   "definition": "Total - Age groups of the population: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "ageTotal"
+   }
+  },
+  "hhTypeWithChildren": {
+   "info": "Household type",
+   "definition": "Household type: With children.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhTypeWithChildren"
+   }
+  },
+  "hhTypeWithoutChildren": {
+   "info": "Household type",
+   "definition": "Household type: Without children.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhTypeWithoutChildren"
+   }
+  },
+  "licoAt0To17Years": {
+   "info": "LICO low-income status in 2020 for the population in",
+   "definition": "LICO low-income status in 2020 for the population in private households to whom the low-income concept is applicable: 0 to 17 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "licoAt0To17Years"
+   }
+  },
+  "licoAt18To64Years": {
+   "info": "LICO low-income status in 2020 for the population in",
+   "definition": "LICO low-income status in 2020 for the population in private households to whom the low-income concept is applicable: 18 to 64 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "licoAt18To64Years"
+   }
+  },
+  "licoAt65YearsAndOver": {
+   "info": "LICO low-income status in 2020 for the population in",
+   "definition": "LICO low-income status in 2020 for the population in private households to whom the low-income concept is applicable: 65 years and over.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "licoAt65YearsAndOver"
+   }
+  },
+  "limAt0To17Years": {
+   "info": "LIM low-income status in 2020 for the population in private",
+   "definition": "LIM low-income status in 2020 for the population in private households: 0 to 17 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "limAt0To17Years"
+   }
+  },
+  "limAt18To64Years": {
+   "info": "LIM low-income status in 2020 for the population in private",
+   "definition": "LIM low-income status in 2020 for the population in private households: 18 to 64 years.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "limAt18To64Years"
+   }
+  },
+  "limAt65YearsAndOver": {
+   "info": "LIM low-income status in 2020 for the population in private",
+   "definition": "LIM low-income status in 2020 for the population in private households: 65 years and over.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "limAt65YearsAndOver"
+   }
+  },
+  "medianAge": {
+   "info": "Median age of the population",
+   "definition": "Median age of the population (2021 Census, City of Toronto neighbourhood profile).",
+   "type": "median",
+   "unit": "",
+   "children": {
+    "toronto": "medianAge"
+   }
+  },
+  "over65Population": {
+   "info": "Population aged 65 and over",
+   "definition": "Population aged 65 and over. (2021 Census, City of Toronto neighbourhood profile.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "over65Population"
+   }
+  },
+  "personsHhChildren": {
+   "info": "Persons in private households",
+   "definition": "Persons in private households: Children.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "personsHhChildren"
+   }
+  },
+  "population": {
+   "info": "Total population, 2021 Census",
+   "definition": "Total population, 2021 Census (100% data). Verified against the real downloaded 98100002.csv: Canada total 36,991,981, Ontario 14,223,942, City of Toronto 2,794,356 -- all match StatCan's own published 2021 Census figures. DA-level rows come from the companion cube PID 98-10-0015 (98100002 stops at CSD level), same '...Population, 2021 [1]' column under a '(5)' variable-count label instead of '(13)'. Dissemination-block rows come from the 2021 Geographic Attribute File (catalogue 92-151-X, column DBPOP2021_IDPOP2021) -- verified live 2026-08-22: block-level sums reproduce the DA-level PID 98-10-0015 totals exactly for all 3,743 real Toronto DAs.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "statcan": "population",
+    "toronto": "population"
+   }
+  },
+  "under18Population": {
+   "info": "Population under 18 in private households",
+   "definition": "Population under 18 in private households. (2021 Census, City of Toronto neighbourhood profile.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "under18Population"
+   }
+  }
+ }
+}

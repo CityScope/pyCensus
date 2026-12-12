@@ -1,0 +1,41 @@
+{
+ "level": "group",
+ "columns": {
+  "dwellingsIndigenous": {
+   "info": "DwellingsIndigenous",
+   "definition": "dwellingsIndigenous (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "ine_manzana": "dwellingsIndigenous"
+   }
+  },
+  "foreignBornPopulation": {
+   "info": "Number of residents born outside the country in which the",
+   "definition": "Number of residents born outside the country in which the geographic area is located. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "ine_manzana": "foreignBornPopulation"
+   }
+  },
+  "ethnoculturalMinority": {
+   "info": "Number of residents belonging to an ethnic, racial",
+   "definition": "Number of residents belonging to an ethnic, racial, Indigenous, or other officially defined minority population category according to the country's census classification. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "ine_manzana": "ethnoculturalMinority"
+   }
+  },
+  "religiousPopulation": {
+   "info": "Number of residents reporting affiliation with any religion",
+   "definition": "Number of residents reporting affiliation with any religion or religious denomination. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "ine_manzana": "religiousPopulation"
+   }
+  }
+ }
+}

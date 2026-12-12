@@ -1,0 +1,127 @@
+{
+ "country": "canada",
+ "source": "statcan",
+ "full_name": "Statistics Canada 2021 Census of Population -- Population and dwelling counts (PID 98-10-0002)",
+ "years": [
+  2021
+ ],
+ "levels": [
+  "province",
+  "municipality",
+  "dissemination-area",
+  "dissemination-block"
+ ],
+ "client": "pycensus.clients.statcan.statcan",
+ "function": "load",
+ "source_features": [
+  "population",
+  "households",
+  "dwellings",
+  "householdSizeMean",
+  "medianHouseholdIncome",
+  "meanHouseholdIncome",
+  "ownerHouseholds",
+  "renterHouseholds",
+  "educationTotalPopulation",
+  "educationPrimaryOrLessPopulation",
+  "educationSecondaryPopulation",
+  "educationOtherTertiaryPopulation",
+  "educationUniversityPopulation",
+  "commuteTotalPopulation",
+  "carCommuters",
+  "publicTransportCommuters",
+  "walkCommuters",
+  "bikeCommuters",
+  "foreignBornPopulation",
+  "jobsTotal"
+ ],
+ "features": [
+  {
+   "category": "housing",
+   "feature_name": "households",
+   "original_name": "Population and dwelling counts (13): Private dwellings occupied by usual residents, 2021 [7], Population and dwelling counts (5): Private dwellings occupied by usual residents, 2021 [3], DBURDWELL2021_IDRHLOG2021",
+   "country": "canada",
+   "source": "statcan",
+   "codes": [
+    "Population and dwelling counts (13): Private dwellings occupied by usual residents, 2021 [7]",
+    "Population and dwelling counts (5): Private dwellings occupied by usual residents, 2021 [3]",
+    "DBURDWELL2021_IDRHLOG2021"
+   ],
+   "info": "Private dwellings occupied by usual residents, 2021 Census",
+   "definition": "Private dwellings occupied by usual residents, 2021 Census (100% data) -- StatCan's definition of an occupied private dwelling is equivalent to a private household. Verified: Canada total 14,978,941, Ontario 5,491,201, City of Toronto row present in the real downloaded file. Dissemination-block rows come from the 2021 Geographic Attribute File (column DBURDWELL2021_IDRHLOG2021, same 'occupied by usual residents' definition).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "constant_total": true,
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "dissemination-block",
+    "dissemination-area",
+    "municipality",
+    "province"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "householdSizeMean",
+   "original_name": "Average household size",
+   "country": "canada",
+   "source": "statcan",
+   "codes": [
+    "Average household size"
+   ],
+   "info": "Average number of persons per private household, 2021 Census",
+   "definition": "Average number of persons per private household, 2021 Census (100% data). Dissemination-area only, Ontario only, from catalogue 98-401-X2021006 (Census Profile comprehensive bulk CSV, real per-province download GEONO=006_Ontario, verified live 2026-08-23). Live-verified against 4 real Toronto DAs: DA 35204609 (downtown core) = 1.9, DA 35203712 (Scarborough) = 3, DA 35204196 (North York) = 2.1, DA 35201868 (Etobicoke) = 3.4.",
+   "type": "mean",
+   "unit": "persons/household",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "households",
+   "constant_total": false,
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "dissemination-block",
+    "dissemination-area",
+    "municipality",
+    "province"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "ownerHouseholds",
+   "original_name": "Owner",
+   "country": "canada",
+   "source": "statcan",
+   "codes": [
+    "Owner"
+   ],
+   "info": "Number of private households living in a dwelling owned by",
+   "definition": "Number of private households living in a dwelling owned by a household member, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = 0 (all-renter DA), DA 35203712 = 125, DA 35204196 = 110, DA 35201868 = 165.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "households",
+   "constant_total": true,
+   "subtopic": "tenure",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "dissemination-block",
+    "dissemination-area",
+    "municipality",
+    "province"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "level": "group",
+ "columns": {
+  "incomeFirstQuartile": {
+   "info": "First quartile of total income per taxpayer unit",
+   "definition": "First quartile of total income per taxpayer unit. (Ministry of Finance income tax statistics by village.)",
+   "type": "median",
+   "unit": "TWD",
+   "children": {
+    "moi": "incomeFirstQuartile"
+   }
+  },
+  "incomeThirdQuartile": {
+   "info": "Third quartile of total income per taxpayer unit",
+   "definition": "Third quartile of total income per taxpayer unit. (Ministry of Finance income tax statistics by village.)",
+   "type": "median",
+   "unit": "TWD",
+   "children": {
+    "moi": "incomeThirdQuartile"
+   }
+  },
+  "meanHouseholdIncome": {
+   "info": "Mean total income per taxpayer unit",
+   "definition": "Mean total income per taxpayer unit. (Ministry of Finance income tax statistics by village.)",
+   "type": "mean",
+   "unit": "TWD",
+   "children": {
+    "moi": "meanHouseholdIncome"
+   }
+  },
+  "medianHouseholdIncome": {
+   "info": "Median total income per taxpayer unit",
+   "definition": "Median total income per taxpayer unit. (Ministry of Finance income tax statistics by village.)",
+   "type": "median",
+   "unit": "TWD",
+   "children": {
+    "moi": "medianHouseholdIncome"
+   }
+  }
+ }
+}

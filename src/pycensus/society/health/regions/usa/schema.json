@@ -1,0 +1,41 @@
+{
+ "level": "group",
+ "columns": {
+  "disabilityPopulation": {
+   "info": "People with a disability",
+   "definition": "People with a disability.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "disabilityPopulation"
+   }
+  },
+  "disabilityUniverse": {
+   "info": "Civilian noninstitutionalized population",
+   "definition": "Civilian noninstitutionalized population (universe of the disability table).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "disabilityUniverse"
+   }
+  },
+  "healthInsuranceUniverse": {
+   "info": "Civilian noninstitutionalized population",
+   "definition": "Civilian noninstitutionalized population (universe of the health-insurance table).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "healthInsuranceUniverse"
+   }
+  },
+  "uninsuredPopulation": {
+   "info": "People with no health insurance coverage",
+   "definition": "People with no health insurance coverage.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "acs5": "uninsuredPopulation"
+   }
+  }
+ }
+}

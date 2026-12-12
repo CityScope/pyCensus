@@ -1,0 +1,65 @@
+{
+ "country": "andorra",
+ "source": "estadisticaad",
+ "full_name": "Departament d'Estadistica - Poblacio 2010-2025 (population by locality/year)",
+ "years": [
+  2003,
+  2010,
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "levels": [
+  "nation",
+  "parish"
+ ],
+ "client": "pycensus.clients.estadisticaad.estadisticaad",
+ "function": "load",
+ "source_features": [
+  "population",
+  "buildingCount",
+  "activeBusinessCount",
+  "foreignBornPopulation"
+ ],
+ "features": [
+  {
+   "category": "economy",
+   "feature_name": "activeBusinessCount",
+   "original_name": "empreses_actives",
+   "country": "andorra",
+   "source": "estadisticaad",
+   "codes": [
+    "empreses_actives"
+   ],
+   "info": "Count of active businesses per parish, from the Departament",
+   "definition": "Count of active businesses (Es_Activa=1) per parish, from the Departament d'Estadistica's real business register (sig.govern.ad ArcGIS FeatureServer, item 'REE_Ubicacio', layer 'Ubicacio empreses'). Live current-state snapshot, not tied to a historical vintage year -- the loader returns the same current value for any requested year. Verified 2026-08-23: nationwide sum is 8,142 active businesses across the 7 real parishes (Andorra la Vella 3667, Escaldes-Engordany 1399, Encamp 998, La Massana 976, Sant Julia de Loria 438, Canillo 335, Ordino 329) -- the capital parish having far the most active businesses is a real, independently plausible sanity check. Integer PARROQUIA field (1-7) cross-verified live to match the ISO 3166-2:AD parish code suffix embedded in the same row's building-address code (vc_pkBloc_id_c).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "population",
+   "constant_total": true,
+   "constant_density": false,
+   "subtopic": "poverty",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "native_levels": [
+    "parish",
+    "nation"
+   ]
+  }
+ ]
+}

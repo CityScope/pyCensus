@@ -1,0 +1,160 @@
+{
+ "country": "chile",
+ "source": "ine_manzana",
+ "full_name": "INE Chile Censo 2024 block-level base (manzana-entidad)",
+ "years": [
+  2024
+ ],
+ "levels": [
+  "manzana"
+ ],
+ "client": "pycensus.clients.ine_chile.ine.manzana",
+ "function": "load",
+ "source_features": [
+  "population",
+  "malePopulation",
+  "femalePopulation",
+  "population0to5",
+  "population6to13",
+  "population14to17",
+  "population18to24",
+  "population25to44",
+  "population45to59",
+  "population60plus",
+  "foreignBornPopulation",
+  "ethnoculturalMinority",
+  "religiousPopulation",
+  "disabledPopulation",
+  "employedResidents",
+  "unemployedResidents",
+  "selfEmployedResidents",
+  "carCommuters",
+  "publicTransportCommuters",
+  "walkCommuters",
+  "bikeCommuters",
+  "motorcycleCommuters",
+  "dwellings",
+  "households",
+  "singlePersonHouseholds",
+  "dwellingsHouse",
+  "dwellingsApartment",
+  "dwellingsTenement",
+  "dwellingsMediagua",
+  "dwellingsMobile",
+  "dwellingsIndigenous",
+  "dwellingsOtherType",
+  "meanSchoolingYears",
+  "under18Population",
+  "educationPrimaryOrLessPopulation",
+  "educationSecondaryPopulation",
+  "educationUniversityPopulation",
+  "laborForce",
+  "ownerHouseholds",
+  "renterHouseholds",
+  "motorizedCommuters",
+  "adultPopulation"
+ ],
+ "features": [
+  {
+   "category": "employment",
+   "feature_name": "employedResidents",
+   "info": "Number of employed people who reside in the geographic",
+   "definition": "Number of employed people who reside in the geographic area, regardless of where they work. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "laborForce",
+   "original_name": "n_ocupado",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_ocupado"
+   ],
+   "subtopic": "employment",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  },
+  {
+   "category": "employment",
+   "feature_name": "unemployedResidents",
+   "info": "Number of unemployed residents who are part of the labor",
+   "definition": "Number of unemployed residents who are part of the labor force and actively available for or seeking work according to the applicable census definition. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "laborForce",
+   "original_name": "n_desocupado",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_desocupado"
+   ],
+   "subtopic": "employment",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  },
+  {
+   "category": "employment",
+   "feature_name": "selfEmployedResidents",
+   "info": "Employed residents working on their own account",
+   "definition": "Employed residents working on their own account. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "employedResidents",
+   "original_name": "n_cise_rec_independientes",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_cise_rec_independientes"
+   ],
+   "subtopic": "employment",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  },
+  {
+   "category": "employment",
+   "feature_name": "laborForce",
+   "info": "Number of residents who are economically active and form",
+   "definition": "Number of residents who are economically active and form the labor force, including employed and unemployed people according to the applicable census definition. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "adultPopulation",
+   "original_name": "n_ocupado+n_desocupado",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_ocupado",
+    "n_desocupado"
+   ],
+   "subtopic": "employment",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ]
+  }
+ ]
+}

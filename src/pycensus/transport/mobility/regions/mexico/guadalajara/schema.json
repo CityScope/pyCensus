@@ -1,0 +1,113 @@
+{
+ "level": "group",
+ "columns": {
+  "brtCommuters": {
+   "info": "Commuters by the Mi Macro bus rapid transit",
+   "definition": "Commuters by the Mi Macro bus rapid transit (Macrobus, Mi Macro Periferico).",
+   "type": "count",
+   "unit": "persons",
+   "children": {
+    "imeplan_eod": "brtCommuters"
+   }
+  },
+  "busCommuters": {
+   "info": "Commuters by bus, SITREN feeder line, suburban service or",
+   "definition": "Commuters by bus, SITREN feeder line, suburban service or shared taxi.",
+   "type": "count",
+   "unit": "persons",
+   "children": {
+    "imeplan_eod": "busCommuters"
+   }
+  },
+  "commuters_bike": {
+   "info": "Workers commuting mainly by bicycle",
+   "definition": "Workers commuting mainly by bicycle.",
+   "type": "count",
+   "unit": "people",
+   "children": {
+    "imeplan_eod": "bikeCommuters"
+   }
+  },
+  "commuters_car": {
+   "info": "Workers commuting mainly by car",
+   "definition": "Workers commuting mainly by car.",
+   "type": "count",
+   "unit": "people",
+   "children": {
+    "imeplan_eod": "carCommuters"
+   }
+  },
+  "commuters_public_transport": {
+   "info": "Workers commuting mainly by public transport",
+   "definition": "Workers commuting mainly by public transport.",
+   "type": "count",
+   "unit": "people",
+   "children": {
+    "imeplan_eod": "publicTransportCommuters"
+   }
+  },
+  "commuters_total": {
+   "info": "Workers with a reported main means of transport to work",
+   "definition": "Workers with a reported main means of transport to work.",
+   "type": "count",
+   "unit": "people",
+   "children": {
+    "imeplan_eod": "commuteTotal"
+   }
+  },
+  "commuters_walk": {
+   "info": "Workers commuting mainly on foot",
+   "definition": "Workers commuting mainly on foot.",
+   "type": "count",
+   "unit": "people",
+   "children": {
+    "imeplan_eod": "walkCommuters"
+   }
+  },
+  "employerShuttleCommuters": {
+   "info": "Commuters in transport organised by the employer",
+   "definition": "Commuters in transport organised by the employer.",
+   "type": "count",
+   "unit": "persons",
+   "children": {
+    "imeplan_eod": "employerShuttleCommuters"
+   }
+  },
+  "motorcycleCommuters": {
+   "info": "Commuters by motorcycle",
+   "definition": "Commuters by motorcycle.",
+   "type": "count",
+   "unit": "persons",
+   "children": {
+    "imeplan_eod": "motorcycleCommuters"
+   }
+  },
+  "otherModeCommuters": {
+   "info": "Commuters by taxi, ride-hailing, motorcycle taxi, school",
+   "definition": "Commuters by taxi, ride-hailing, motorcycle taxi, school transport or informal transport.",
+   "type": "count",
+   "unit": "persons",
+   "children": {
+    "imeplan_eod": "otherModeCommuters"
+   }
+  },
+  "railCommuters": {
+   "info": "Commuters by the light rail",
+   "definition": "Commuters by the light rail (Tren Ligero lines 1-4).",
+   "type": "count",
+   "unit": "persons",
+   "children": {
+    "imeplan_eod": "railCommuters"
+   }
+  },
+  "sampleCommuters": {
+   "info": "Surveyed persons with at least one work trip",
+   "definition": "Surveyed persons with at least one work trip (not expanded): the sample behind the shares.",
+   "type": "count",
+   "unit": "persons",
+   "children": {
+    "imeplan_eod": "sampleCommuters"
+   }
+  }
+ }
+}

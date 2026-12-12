@@ -1,0 +1,58 @@
+{
+ "country": "eu",
+ "source": "eurostat",
+ "full_name": "Eurostat regional statistics (dissemination API, NUTS 2 / NUTS 3)",
+ "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data",
+ "levels": [
+  "nuts2",
+  "nuts3"
+ ],
+ "client": "pycensus.clients.eurostat.eurostat",
+ "function": "load",
+ "source_features": [
+  "population",
+  "populationDensityKm2",
+  "gdpPerCapitaPps",
+  "householdDisposableIncomePerCapitaPps",
+  "unemploymentRate",
+  "employmentRate20to64",
+  "atRiskOfPovertyRate",
+  "tertiaryEducationShare25to64",
+  "carsPerThousandInhabitants"
+ ],
+ "features": [
+  {
+   "category": "income",
+   "feature_name": "atRiskOfPovertyRate",
+   "original_name": "ilc_li41",
+   "country": "eu",
+   "source": "eurostat",
+   "codes": [
+    "ilc_li41"
+   ],
+   "info": "Share of persons with an equivalised disposable income",
+   "definition": "Share of persons with an equivalised disposable income below 60 % of the national median (Eurostat ilc_li41, EU-SILC, NUTS 2; stored as a 0-1 share).",
+   "type": "mean",
+   "unit": "share (0-1, shown as %)",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "constant_total": false,
+   "constant_density": false,
+   "eurostat": {
+    "dataset": "ilc_li41",
+    "filters": {},
+    "nuts_level": 2,
+    "scale": 0.01
+   },
+   "subtopic": "poverty",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "nuts3",
+    "nuts2"
+   ]
+  }
+ ]
+}

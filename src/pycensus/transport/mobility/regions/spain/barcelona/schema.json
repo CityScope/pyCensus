@@ -1,0 +1,16 @@
+{
+ "level": "feature",
+ "columns": {
+  "transit_share": {
+   "info": "Share of the trips made by public transport",
+   "definition": "Share of the trips (or commuting trips) made by public transport, in the source's own universe.",
+   "type": "share",
+   "unit": "",
+   "children": {
+    "emef_districts": "share_transit"
+   },
+   "measurement": "estimate",
+   "count": false
+  }
+ }
+}

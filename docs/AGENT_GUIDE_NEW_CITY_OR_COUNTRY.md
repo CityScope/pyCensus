@@ -9,7 +9,7 @@ Read first: `GLOBAL_CENSUS_COLUMNS.md` (every global column, what it means, whic
 2. **Check the source with a known total.** Sum the population (or households) of what you loaded and compare with an independent figure (the agency's published total, Wikipedia). A 200 response that is an HTML error page is not data.
 3. **Sub-municipal data only** where it exists: the finest published unit (block, enumeration area, grid cell, statistical area, census tract). Municipality-only data is a last resort and must be flagged. Exceptions the study accepts: Andorra parishes, travel-survey zones, small municipalities, a district level when nothing finer exists.
 4. **Elections are sub-county**: precinct / polling place / station / mesa results with the **official electoral districts as the native geometry**, then resampled to the census levels (see `elections_common.py`). County- or municipality-only election data is not accepted when polling-unit data exist.
-5. **Keep original column names.** A source column keeps its own prefixed name (`acs5_povertyBelow100`); the global column repeats the value under the shared name. If a global column's name is unlike its source column, **both** exist (the global one and the original). See `reference/global_equivalents.json`.
+5. **Keep original column names.** A source column keeps its own prefixed name (`acs5_povertyBelow100`); the global column repeats the value under the shared name. If a global column's name is unlike its source column, **both** exist (the global one and the original). See the `children` of the global schema.
 6. **Shared cache**: raw downloads go to the shared cache (`TransitLOSStudies/cache/...`, reachable as `cache/pycensus`), never into the package or the repo. Large files: the pre-commit hook (`tools/check_large_files.py`) refuses a file over 10 MB once and never commits one over 50 MB; raw data belongs in the cache, not in git.
 7. API keys: `pycensus.api_keys.resolve_api_key` (argument -> env var -> `api_keys.json`, gitignored). If a source needs a key you do not have, leave the module honestly blocked (section 7) and document how to get one.
 8. Never `git commit` / `git push` for the user.
@@ -21,7 +21,7 @@ The schema files (where each one lives and what it must contain): [SCHEMAS.md](S
 ```
 src/pycensus/
   census/global_schema.json        the global columns (category, feature_name, definition, type, unit, relative_to, resampling_up/down, resampling_weight)
-  reference/global_equivalents.json   local->global renames ("equivalents"), local twins that keep the original meaning ("originals"), period patterns ("latest_patterns")
+  census/global_schema.json            the top mapping schema: `children` (topic + common name), `originals`, `latest_patterns`
   reference/global_levels.json        geometry levels: nation, state, province, municipality, ... down to the finest, with resampling rules between them
   reference/year_built_bands.json     construction-year bands -> dwellings_built_* shares
   derived_columns.py                add_derived_columns + add_gap_columns: global columns computed from local ones (copy / sum / rate x base / commute bins / area)
@@ -44,18 +44,16 @@ python tools/census_coverage.py ../TransitLOSStudies/city_science_network/<city>
 python tools/generate_column_docs.py        # after any schema change
 ```
 
-## 1b. Resolution class (every new source must declare it)
+## 1b. Resolution of the native polygons
 
-Every source and level carries `resolution` = `low` / `normal` / `high` (`pycensus/resolution.py`), computed with
-`resolution.classify(units, municipalities)` on real data, never typed by hand:
+The resolution belongs to each native polygon, not to a source (`geohierarchy.resolution`, data from `pycensus.land.urbanization`): the 1 km cells of the
+degree-of-urbanisation grid whose centre lies in the polygon count 1 (rural), 2 (suburban), 3 (urban cluster) or 4 (urban centre) rural-equivalent cells.
 
-* **low**: finest unit is the municipality or larger.
-* **normal**: sub-municipal in every municipality (or county) of 10,000 residents or more; small municipalities may stay whole.
-* **high**: normal, and **no unit with more than 5,000 residents is larger than 1 km2**.
+* **high**: at most 4 rural-equivalent cells, or at most 2 cells of any type.
+* **medium**: at most 16. **low**: at most 64. **very low**: more. No polygon is better than its area allows (high at most 5 km2, medium 20 km2, low 100 km2).
 
-Rules of use: regressions never use `low`; the census tab uses only `high` (`resolution.usable_for`). Put the class in
-the source's schema JSON (`"resolution"`) and as `RESOLUTION` in its loader, and record the classifier's failures in
-the country README.
+Loaders and pipelines add the label only when asked (`resolution=True`), and then write it per cell and column group. Transit fits use `high` only;
+census-variable statistics need `high` too, except in municipalities under 10,000 inhabitants. List the native levels of each column in the source's schema.
 
 In an EU country, start from `census/countries/eu` (keyless, all member states): the Census 2021 1 km grid is `high`, so it
 already satisfies the census tab for population, sex, broad age, employment, place of birth and recent moves; look
@@ -84,7 +82,7 @@ Take the list of `missing`/`empty`/`partial` columns from `census_coverage.py` a
 
 | Step | When | How |
 |---|---|---|
-| a. rename | the source has the concept under another name | add `local -> global` to `global_equivalents.json["equivalents"]` (the pipeline then writes both columns) |
+| a. rename | the source has the concept under another name | map the column in the topic schemas down to the source and add the topic and its common name to the `children` of the global feature (the pipeline then writes both columns) |
 | b. derive | the concept is a sum / rate / combination of source columns | add a rule to `derived_columns.py` (`_COPY_RULES` first present column, `_SUM_RULES` sum of all, `_RATE_RULES` rate x base column, `_COMMUTE_BINS` mean commute from bin mid-points; the file shows the form). State the approximation in a comment (e.g. births = women who gave birth in the last 12 months). |
 | c. second table of the same source | the agency publishes it in another table | extend the loader's extra tables (e.g. Zensus 2022 `EXTRA_TABLES` "home_size" -> `homeSizeM2Mean`) and add the feature to the schema |
 | d. other agency | tax, social security, labour, transport, health, housing registries | a new `<source>` subpackage for the same country (Chile: `ine`, `casen`, `sii`; Germany: `destatis`, `ba`, `ba_pendler`; Canada: `statcan`, `toronto`) |
@@ -108,7 +106,7 @@ Only when a concept recurs or is clearly useful across countries and is not alre
 ## 4. Elections
 
 * Find the **finest result unit** (precinct / polling place / station / mesa / circuit) and the polygons of the **official electoral districts**; where polygons do not exist (Chile voting locals), build a Voronoi of the locals clipped to the commune and weight by WorldPop (`chile/elections/loader.py`).
-* Counts are resampled, shares recomputed (`elections_common.finalize`). Output names `elec_<scope>_<year><type>_<measure>` with scopes `national`, `state`, `municipal`; the global column (`elec_national_left_share`...) holds the **latest** election of that scope (patterns in `global_equivalents.json["latest_patterns"]`).
+* Counts are resampled, shares recomputed (`elections_common.finalize`). Output names `elec_<scope>_<year><type>_<measure>` with scopes `national`, `state`, `municipal`; the global column (`elec_national_left_share`...) holds the **latest** election of that scope (patterns in the `latest_patterns` of the global schema).
 * Party -> left / right / other mapping lives in the country's election constants; cite the source of the classification.
 * If the official site blocks scripted download (403), cache the files by hand in `cache/pycensus/<country>/raw/elections` and make the loader read the cache first (Spain `*_MESA.zip` pattern). Browser-only exports (Servel per-mesa, INE Mexico portals) are listed as "needs manual export" in the country README.
 

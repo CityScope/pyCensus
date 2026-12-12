@@ -1,0 +1,122 @@
+{
+ "level": "group",
+ "columns": {
+  "bus_trip_share": {
+   "info": "City bus share on all trips",
+   "definition": "City bus share on all trips.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "taipei": "bus_trip_share"
+   }
+  },
+  "car_trip_share": {
+   "info": "Car share of residents' trips",
+   "definition": "Car share of residents' trips.",
+   "type": "percentage",
+   "unit": "%",
+   "children": {
+    "taipei": "car_trip_share"
+   }
+  },
+  "green_commute_share": {
+   "info": "Public transport + non-motorised share on commuting /",
+   "definition": "Public transport + non-motorised share on commuting / school trips.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "taipei": "green_commute_share"
+   }
+  },
+  "motorcycle_trip_share": {
+   "info": "Private motorcycle share on all trips",
+   "definition": "Private motorcycle share on all trips.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "taipei": "motorcycle_trip_share"
+   }
+  },
+  "mrt_trip_share": {
+   "info": "MRT share on all trips",
+   "definition": "MRT share on all trips.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "taipei": "mrt_trip_share"
+   }
+  },
+  "nonmotorised_commute_share": {
+   "info": "Walking and cycling share on commuting / school trips",
+   "definition": "Walking and cycling share on commuting / school trips.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "taipei": "nonmotorised_commute_share"
+   }
+  },
+  "private_motorised_commute_share": {
+   "info": "Private motorcycle and car share on commuting / school trips",
+   "definition": "Private motorcycle and car share on commuting / school trips.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "taipei": "private_motorised_commute_share"
+   }
+  },
+  "sample_commute_trips": {
+   "info": "Surveyed commuting / school trips behind the traffic-zone",
+   "definition": "Surveyed commuting / school trips behind the traffic-zone shares (2010).",
+   "type": "count",
+   "unit": "trips",
+   "children": {
+    "taipei": "sample_commute_trips"
+   }
+  },
+  "sample_out_yesterday": {
+   "info": "Surveyed residents who went out the day before",
+   "definition": "Surveyed residents who went out the day before.",
+   "type": "count",
+   "unit": "persons",
+   "children": {
+    "taipei": "sample_out_yesterday"
+   }
+  },
+  "taxi_trip_share": {
+   "info": "Taxi share on all trips",
+   "definition": "Taxi share on all trips.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "taipei": "taxi_trip_share"
+   }
+  },
+  "transit_commute_share": {
+   "info": "Public transport share of vehicle uses on commuting /",
+   "definition": "Public transport share of vehicle uses on commuting / school trips.",
+   "type": "percentage",
+   "unit": "share (0-1)",
+   "children": {
+    "taipei": "transit_commute_share"
+   }
+  },
+  "transit_trip_share": {
+   "info": "Public transport share of residents' trips",
+   "definition": "Public transport share of residents' trips.",
+   "type": "percentage",
+   "unit": "%",
+   "children": {
+    "taipei": "transit_trip_share"
+   }
+  },
+  "walk_trip_share": {
+   "info": "Walking share of residents' trips",
+   "definition": "Walking share of residents' trips.",
+   "type": "percentage",
+   "unit": "%",
+   "children": {
+    "taipei": "walk_trip_share"
+   }
+  }
+ }
+}

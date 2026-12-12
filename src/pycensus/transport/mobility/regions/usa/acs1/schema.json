@@ -1,0 +1,178 @@
+{
+ "country": "usa",
+ "source": "acs1",
+ "full_name": "US Census ACS 1-year",
+ "years": [
+  2018,
+  2019,
+  2021,
+  2022,
+  2023
+ ],
+ "levels": [
+  "nation",
+  "region",
+  "division",
+  "state",
+  "county",
+  "county_subdivision",
+  "place",
+  "alaska_native_regional_corporation",
+  "american_indian_alaska_native_area",
+  "metropolitan_statistical_area",
+  "metropolitan_division",
+  "combined_statistical_area",
+  "urban_area",
+  "congressional_district",
+  "public_use_microdata_area",
+  "school_district_elementary",
+  "school_district_secondary",
+  "school_district_unified"
+ ],
+ "client": "pycensus.clients.us_census.acs1",
+ "function": "load",
+ "source_features": [
+  "population",
+  "households",
+  "householdsOwner",
+  "householdsRenter",
+  "householdSizeMean",
+  "population16plus",
+  "foreignBornPopulation",
+  "medianHouseholdIncome",
+  "incomeMeanCapita",
+  "povertyPopulation",
+  "povertyBelow100",
+  "laborForce",
+  "unemployedResidents",
+  "workers",
+  "carCommuters",
+  "publicTransportCommuters",
+  "walkCommuters",
+  "bikeCommuters",
+  "commutersNotWorkingFromHome",
+  "vehiclesHouseholds0",
+  "rentBurdenPopulation",
+  "rentBurdened",
+  "rentMedianGross",
+  "population25plus",
+  "medianAge",
+  "educationLessThanHs",
+  "educationBachelorsPlus",
+  "educationHighSchool",
+  "educationSomeCollege"
+ ],
+ "features": [
+  {
+   "feature_name": "publicTransportCommuters",
+   "original_name": "B08301_010",
+   "country": "usa",
+   "source": "acs1",
+   "codes": [
+    "B08301_010"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "workers",
+   "unit": "",
+   "info": "Number of workers whose primary commute mode is public",
+   "definition": "Number of workers whose primary commute mode is public transportation. Matches global_schema.json's publicTransportCommuters exactly.",
+   "subtopic": "commute_mode",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "walkCommuters",
+   "original_name": "B08301_019",
+   "country": "usa",
+   "source": "acs1",
+   "codes": [
+    "B08301_019"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "workers",
+   "unit": "",
+   "info": "Number of workers who walk to work",
+   "definition": "Number of workers who walk to work. Matches global_schema.json's walkCommuters exactly.",
+   "subtopic": "commute_mode",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "bikeCommuters",
+   "original_name": "B08301_018",
+   "country": "usa",
+   "source": "acs1",
+   "codes": [
+    "B08301_018"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "workers",
+   "unit": "",
+   "info": "Number of workers who commute by bicycle",
+   "definition": "Number of workers who commute by bicycle. Matches global_schema.json's bikeCommuters exactly.",
+   "subtopic": "commute_mode",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "commutersNotWorkingFromHome",
+   "original_name": "B08303_001",
+   "country": "usa",
+   "source": "acs1",
+   "codes": [
+    "B08303_001"
+   ],
+   "type": "count",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "unit": "persons",
+   "info": "Workers 16+ who do not work from home",
+   "definition": "Workers 16+ who do not work from home (the total of the ACS travel-time-to-work table B08303; the table has no mean).",
+   "subtopic": "commute_mode",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  }
+ ]
+}

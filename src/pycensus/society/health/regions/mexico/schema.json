@@ -1,0 +1,59 @@
+{
+ "level": "group",
+ "columns": {
+  "healthInsuranceIMSSPopulation": {
+   "info": "Population entitled to IMSS health services",
+   "definition": "Population entitled to IMSS (private-sector social security) health services.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "healthInsuranceIMSSPopulation"
+   }
+  },
+  "healthInsuranceISSSTEPopulation": {
+   "info": "Population entitled to ISSSTE health services",
+   "definition": "Population entitled to ISSSTE (public-servants) health services.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "healthInsuranceISSSTEPopulation"
+   }
+  },
+  "populationDisability": {
+   "info": "Population with a disability",
+   "definition": "Population with a disability.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "populationDisability"
+   }
+  },
+  "populationLimitation": {
+   "info": "Population with a limitation in daily activity",
+   "definition": "Population with a limitation in daily activity.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "populationLimitation"
+   }
+  },
+  "populationWithHealthcare": {
+   "info": "Population affiliated to a health service",
+   "definition": "Population affiliated to a health service.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "populationWithHealthcare"
+   }
+  },
+  "populationWithoutHealthcare": {
+   "info": "Population not affiliated to any health service",
+   "definition": "Population not affiliated to any health service.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "populationWithoutHealthcare"
+   }
+  }
+ }
+}

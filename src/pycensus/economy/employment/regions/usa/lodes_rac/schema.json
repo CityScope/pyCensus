@@ -1,0 +1,205 @@
+{
+ "country": "usa",
+ "source": "lodes_rac",
+ "full_name": "US Census LODES RAC (Residence Area Characteristics)",
+ "features": [
+  {
+   "feature_name": "jobsTotal",
+   "original_name": "C000",
+   "country": "usa",
+   "source": "lodes_rac",
+   "codes": [
+    "C000"
+   ],
+   "type": "count",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "info": "Total number of jobs",
+   "definition": "Total number of jobs.",
+   "measurement": "count",
+   "subtopic": "jobs",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "block",
+    "tract",
+    "county",
+    "state"
+   ]
+  },
+  {
+   "feature_name": "jobsIncomeLow",
+   "original_name": "CE01",
+   "country": "usa",
+   "source": "lodes_rac",
+   "codes": [
+    "CE01"
+   ],
+   "type": "count",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "jobsTotal",
+   "info": "Number of jobs with earnings $1,250/month or less",
+   "definition": "Number of jobs with earnings $1,250/month or less.",
+   "measurement": "count",
+   "subtopic": "jobs_by_earnings",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "block",
+    "tract",
+    "county",
+    "state"
+   ]
+  },
+  {
+   "feature_name": "jobsIncomeMid",
+   "original_name": "CE02",
+   "country": "usa",
+   "source": "lodes_rac",
+   "codes": [
+    "CE02"
+   ],
+   "type": "count",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "jobsTotal",
+   "info": "Number of jobs with earnings $1,251/month to $3,333/month",
+   "definition": "Number of jobs with earnings $1,251/month to $3,333/month.",
+   "measurement": "count",
+   "subtopic": "jobs_by_earnings",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "block",
+    "tract",
+    "county",
+    "state"
+   ]
+  },
+  {
+   "feature_name": "jobsIncomeHigh",
+   "original_name": "CE03",
+   "country": "usa",
+   "source": "lodes_rac",
+   "codes": [
+    "CE03"
+   ],
+   "type": "count",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "jobsTotal",
+   "info": "Number of jobs with earnings greater than $3,333/month",
+   "definition": "Number of jobs with earnings greater than $3,333/month.",
+   "measurement": "count",
+   "subtopic": "jobs_by_earnings",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "block",
+    "tract",
+    "county",
+    "state"
+   ]
+  },
+  {
+   "feature_name": "jobsAgeYoung",
+   "original_name": "CA01",
+   "country": "usa",
+   "source": "lodes_rac",
+   "codes": [
+    "CA01"
+   ],
+   "type": "count",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "jobsTotal",
+   "info": "Number of jobs held by workers aged 29 or younger",
+   "definition": "Number of jobs held by workers aged 29 or younger.",
+   "measurement": "count",
+   "subtopic": "jobs_by_age",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "block",
+    "tract",
+    "county",
+    "state"
+   ]
+  },
+  {
+   "feature_name": "jobsAgePrime",
+   "original_name": "CA02",
+   "country": "usa",
+   "source": "lodes_rac",
+   "codes": [
+    "CA02"
+   ],
+   "type": "count",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "jobsTotal",
+   "info": "Number of jobs held by workers aged 30 to 54",
+   "definition": "Number of jobs held by workers aged 30 to 54.",
+   "measurement": "count",
+   "subtopic": "jobs_by_age",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "block",
+    "tract",
+    "county",
+    "state"
+   ]
+  },
+  {
+   "feature_name": "jobsAgeOlder",
+   "original_name": "CA03",
+   "country": "usa",
+   "source": "lodes_rac",
+   "codes": [
+    "CA03"
+   ],
+   "type": "count",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "jobsTotal",
+   "info": "Number of jobs held by workers aged 55 or older",
+   "definition": "Number of jobs held by workers aged 55 or older.",
+   "measurement": "count",
+   "subtopic": "jobs_by_age",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "block",
+    "tract",
+    "county",
+    "state"
+   ]
+  }
+ ],
+ "years": [
+  2019,
+  2020,
+  2021
+ ],
+ "levels": [
+  "state",
+  "county",
+  "census_tract",
+  "block"
+ ],
+ "native_levels": [
+  "state",
+  "county",
+  "tract",
+  "block"
+ ]
+}

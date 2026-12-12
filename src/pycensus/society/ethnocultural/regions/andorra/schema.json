@@ -1,0 +1,25 @@
+{
+ "level": "group",
+ "columns": {
+  "foreignBornPopulation": {
+   "info": "Number of residents with a non-Andorran nationality, per",
+   "definition": "Number of residents with a non-Andorran nationality ('Estrangera'), per parish, from the Departament d'Estadistica's real 'Nota de premsa' bulletin (A001/A003, section 2.2 'Poblacio per nacionalitat', PDF bulk publication -- no queryable FeatureServer/table carries this breakdown, verified 2026-08-23). This is a nationality-based proxy for foreign-born, not literal place-of-birth (Andorra's published statistics are nationality-based, like most small-country sources) -- matched to pyCensus's canonical 'foreignBornPopulation' name for cross-country comparability. Single dated snapshot (28-Feb-2025 estimate, bulletin published 13-Mar-2025); the loader fetches this regardless of the requested year, like buildingCount/activeBusinessCount. Verified live 2026-08-23: nationwide sum is 48,008 out of 87,486 total (54.9%), consistent with Andorra's well-documented ~45-55% foreign-resident share; parish breakdown (Andorra la Vella 13,376, Escaldes-Engordany 8,518, Encamp 7,378, La Massana 6,976, Sant Julia de Loria 4,436, Canillo 4,381, Ordino 2,943) cross-validated internally against the same bulletin's Andorrana+Estrangera=Total identity for every column.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "estadisticaad": "foreignBornPopulation"
+   }
+  }
+ },
+ "ethnoculturalMinority": {
+  "criterion": "people born abroad",
+  "info": "People born abroad",
+  "partition": "birthplace_foreign_born",
+  "components": [
+   "foreignBornPopulation"
+  ],
+  "universe": "population",
+  "approximation": "No country of birth in the statistics loaded; includes people from rich countries.",
+  "why": "The only exclusive origin cut the Andorran statistics give."
+ }
+}

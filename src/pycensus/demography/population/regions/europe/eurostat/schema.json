@@ -1,0 +1,95 @@
+{
+ "country": "eu",
+ "source": "eurostat",
+ "full_name": "Eurostat regional statistics (dissemination API, NUTS 2 / NUTS 3)",
+ "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data",
+ "levels": [
+  "nuts2",
+  "nuts3"
+ ],
+ "client": "pycensus.clients.eurostat.eurostat",
+ "function": "load",
+ "source_features": [
+  "population",
+  "populationDensityKm2",
+  "gdpPerCapitaPps",
+  "householdDisposableIncomePerCapitaPps",
+  "unemploymentRate",
+  "employmentRate20to64",
+  "atRiskOfPovertyRate",
+  "tertiaryEducationShare25to64",
+  "carsPerThousandInhabitants"
+ ],
+ "features": [
+  {
+   "category": "population",
+   "feature_name": "population",
+   "original_name": "demo_r_pjangrp3",
+   "country": "eu",
+   "source": "eurostat",
+   "codes": [
+    "demo_r_pjangrp3"
+   ],
+   "info": "Population on 1 January",
+   "definition": "Population on 1 January (Eurostat demo_r_pjangrp3, sex T, age TOTAL, NUTS 3).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "population",
+   "constant_total": true,
+   "constant_density": false,
+   "eurostat": {
+    "dataset": "demo_r_pjangrp3",
+    "filters": {
+     "sex": "T",
+     "age": "TOTAL",
+     "unit": "NR"
+    },
+    "nuts_level": 3,
+    "scale": 1
+   },
+   "subtopic": "age_sex",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "native_levels": [
+    "nuts3",
+    "nuts2"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "populationDensityKm2",
+   "original_name": "demo_r_d3dens",
+   "country": "eu",
+   "source": "eurostat",
+   "codes": [
+    "demo_r_d3dens"
+   ],
+   "info": "Population density, residents per km2 of land",
+   "definition": "Population density, residents per km2 of land (Eurostat demo_r_d3dens, NUTS 3).",
+   "type": "mean",
+   "unit": "residents/km2",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "built_area",
+   "constant_total": false,
+   "constant_density": false,
+   "eurostat": {
+    "dataset": "demo_r_d3dens",
+    "filters": {},
+    "nuts_level": 3,
+    "scale": 1
+   },
+   "subtopic": "total",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "nuts3",
+    "nuts2"
+   ]
+  }
+ ]
+}

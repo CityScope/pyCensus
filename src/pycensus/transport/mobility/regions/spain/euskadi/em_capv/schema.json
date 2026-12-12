@@ -1,0 +1,222 @@
+{
+ "country": "spain",
+ "source": "em_capv",
+ "full_name": "Estudio de la Movilidad de la CAPV 2021 -- weekday trips by mode per comarca of origin (capitals apart)",
+ "description": "Row totals of the study's origin-destination matrices (Tablas 120-141, absolute values): weekday trips of the population aged 7+ that start in each zone, all purposes, by mode. Zones: the 20 comarcas of the Basque Country, with Vitoria-Gasteiz, Bilbao and Donostia / San Sebastian as zones of their own.",
+ "source_url": "https://www.euskadi.eus/contenidos/documentacion/em2021/es_def/adjuntos/Informe_encuesta+telefonia-CAST.pdf",
+ "years": [
+  2021
+ ],
+ "levels": [
+  "eustat_zone"
+ ],
+ "features": [
+  {
+   "category": "commuting",
+   "feature_name": "tripsTotal",
+   "original_name": "Tabla 120",
+   "codes": [
+    "Tabla 120"
+   ],
+   "info": "Weekday trips starting in the zone",
+   "definition": "Weekday trips starting in the zone.",
+   "type": "count",
+   "unit": "trips",
+   "resampling_up": "sum",
+   "resampling_down": "divide_population_weighted",
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "comarca",
+    "eustat_zone"
+   ]
+  },
+  {
+   "category": "commuting",
+   "feature_name": "carTrips",
+   "original_name": "Tabla 123",
+   "codes": [
+    "Tabla 123"
+   ],
+   "info": "By car",
+   "definition": "By car.",
+   "type": "count",
+   "unit": "trips",
+   "resampling_up": "sum",
+   "resampling_down": "divide_population_weighted",
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "comarca",
+    "eustat_zone"
+   ]
+  },
+  {
+   "category": "commuting",
+   "feature_name": "publicTransportTrips",
+   "original_name": "Tabla 126",
+   "codes": [
+    "Tabla 126"
+   ],
+   "info": "By public transport",
+   "definition": "By public transport (transporte colectivo).",
+   "type": "count",
+   "unit": "trips",
+   "resampling_up": "sum",
+   "resampling_down": "divide_population_weighted",
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "comarca",
+    "eustat_zone"
+   ]
+  },
+  {
+   "category": "commuting",
+   "feature_name": "walkTrips",
+   "original_name": "Tabla 129",
+   "codes": [
+    "Tabla 129"
+   ],
+   "info": "On foot",
+   "definition": "On foot.",
+   "type": "count",
+   "unit": "trips",
+   "resampling_up": "sum",
+   "resampling_down": "divide_population_weighted",
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "comarca",
+    "eustat_zone"
+   ]
+  },
+  {
+   "category": "commuting",
+   "feature_name": "bikeTrips",
+   "original_name": "Tabla 132",
+   "codes": [
+    "Tabla 132"
+   ],
+   "info": "By bicycle",
+   "definition": "By bicycle.",
+   "type": "count",
+   "unit": "trips",
+   "resampling_up": "sum",
+   "resampling_down": "divide_population_weighted",
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "comarca",
+    "eustat_zone"
+   ]
+  },
+  {
+   "category": "commuting",
+   "feature_name": "multimodalTrips",
+   "original_name": "Tabla 135",
+   "codes": [
+    "Tabla 135"
+   ],
+   "info": "Multimodal",
+   "definition": "Multimodal.",
+   "type": "count",
+   "unit": "trips",
+   "resampling_up": "sum",
+   "resampling_down": "divide_population_weighted",
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "comarca",
+    "eustat_zone"
+   ]
+  },
+  {
+   "category": "commuting",
+   "feature_name": "motorcycleTrips",
+   "original_name": "Tabla 138",
+   "codes": [
+    "Tabla 138"
+   ],
+   "info": "By motorcycle",
+   "definition": "By motorcycle.",
+   "type": "count",
+   "unit": "trips",
+   "resampling_up": "sum",
+   "resampling_down": "divide_population_weighted",
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "comarca",
+    "eustat_zone"
+   ]
+  },
+  {
+   "category": "commuting",
+   "feature_name": "otherTrips",
+   "original_name": "Tabla 141",
+   "codes": [
+    "Tabla 141"
+   ],
+   "info": "Other modes",
+   "definition": "Other modes.",
+   "type": "count",
+   "unit": "trips",
+   "resampling_up": "sum",
+   "resampling_down": "divide_population_weighted",
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "comarca",
+    "eustat_zone"
+   ]
+  },
+  {
+   "category": "commuting",
+   "feature_name": "share_transit",
+   "original_name": "share_transit",
+   "info": "Share of displacements by public transport",
+   "definition": "Share of the weekday trips of the residents of a zone made by public transport (trips by public transport / all trips).",
+   "type": "share",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "copy",
+   "native_levels": [
+    "eustat_zone"
+   ],
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": false,
+   "relative_to": "trips",
+   "derived_from": [
+    "publicTransportTrips",
+    "tripsTotal"
+   ]
+  }
+ ]
+}

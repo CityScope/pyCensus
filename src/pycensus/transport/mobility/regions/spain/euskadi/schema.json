@@ -1,0 +1,84 @@
+{
+ "level": "group",
+ "columns": {
+  "motorcycleTrips": {
+   "info": "Trips by motorcycle",
+   "definition": "Trips by motorcycle.",
+   "type": "count",
+   "unit": "trips",
+   "children": {
+    "donostia_pmus": "motorcycleTrips",
+    "em_capv": "motorcycleTrips"
+   }
+  },
+  "multimodalTrips": {
+   "info": "Trips combining modes",
+   "definition": "Trips combining modes.",
+   "type": "count",
+   "unit": "trips",
+   "children": {
+    "donostia_pmus": "multimodalTrips",
+    "em_capv": "multimodalTrips"
+   }
+  },
+  "otherTrips": {
+   "info": "Other modes",
+   "definition": "Other modes.",
+   "type": "count",
+   "unit": "trips",
+   "children": {
+    "em_capv": "otherTrips"
+   }
+  },
+  "trips_bike": {
+   "info": "Weekday trips by bicycle",
+   "definition": "Weekday trips by bicycle.",
+   "type": "count",
+   "unit": "trips",
+   "children": {
+    "donostia_pmus": "bikeTrips",
+    "em_capv": "bikeTrips"
+   }
+  },
+  "trips_car": {
+   "info": "Weekday trips by car",
+   "definition": "Weekday trips by car.",
+   "type": "count",
+   "unit": "trips",
+   "children": {
+    "donostia_pmus": "carTrips",
+    "em_capv": "carTrips"
+   }
+  },
+  "trips_public_transport": {
+   "info": "Weekday trips by public transport",
+   "definition": "Weekday trips by public transport.",
+   "type": "count",
+   "unit": "trips",
+   "children": {
+    "donostia_pmus": "publicTransportTrips",
+    "em_capv": "publicTransportTrips"
+   }
+  },
+  "trips_total": {
+   "info": "Weekday trips starting in the zone",
+   "definition": "Weekday trips starting in the zone.",
+   "type": "count",
+   "unit": "trips",
+   "children": {
+    "donostia_pmus": "tripsTotal",
+    "em_capv": "tripsTotal"
+   }
+  },
+  "trips_walk": {
+   "info": "Weekday trips on foot",
+   "definition": "Weekday trips on foot.",
+   "type": "count",
+   "unit": "trips",
+   "children": {
+    "donostia_pmus": "walkTrips",
+    "em_capv": "walkTrips"
+   }
+  }
+ }
+}

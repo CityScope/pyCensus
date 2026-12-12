@@ -1,0 +1,50 @@
+{
+ "level": "group",
+ "columns": {
+  "employedResidents": {
+   "info": "Number of employed people who reside in the geographic",
+   "definition": "Number of employed people who reside in the geographic area, regardless of where they work. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "ine_manzana": "employedResidents"
+   }
+  },
+  "laborForce": {
+   "info": "Number of residents who are economically active and form",
+   "definition": "Number of residents who are economically active and form the labor force, including employed and unemployed people according to the applicable census definition. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "ine_manzana": "laborForce"
+   }
+  },
+  "selfEmployedResidents": {
+   "info": "Employed residents working on their own account",
+   "definition": "Employed residents working on their own account. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "ine_manzana": "selfEmployedResidents"
+   }
+  },
+  "unemployedResidents": {
+   "info": "Number of unemployed residents who are part of the labor",
+   "definition": "Number of unemployed residents who are part of the labor force and actively available for or seeking work according to the applicable census definition. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "ine_manzana": "unemployedResidents"
+   }
+  },
+  "workplace_jobs_total": {
+   "info": "Jobs located in the area",
+   "definition": "Jobs located in the area (by workplace).",
+   "type": "count",
+   "unit": "jobs",
+   "children": {
+    "sii": "jobsTotal"
+   }
+  }
+ }
+}

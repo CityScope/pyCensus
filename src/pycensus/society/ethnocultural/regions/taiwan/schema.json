@@ -1,0 +1,50 @@
+{
+ "level": "group",
+ "columns": {
+  "buddhistTemplesRate": {
+   "info": "Registered Buddhist temples per 10,000 residents of the",
+   "definition": "Registered Buddhist temples per 10,000 residents of the county (MOI temple registration statistics; published by county only).",
+   "type": "mean",
+   "unit": "per 10k",
+   "children": {
+    "moi": "buddhistTemplesRate"
+   }
+  },
+  "ethnoculturalMinority": {
+   "info": "Indigenous/aboriginal resident population, MOI RIS ODRP013",
+   "definition": "Indigenous/aboriginal resident population (原住民人口, 平地原住民+山地原住民), MOI RIS ODRP013 -- sum of aborigine_plain_total_m/f and aborigine_mountain_total_m/f, computed in pycensus.clients.moi.moi.loader._fetch_all_villages. Matches global_schema.json's ethnoculturalMinority.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "moi": "ethnoculturalMinority"
+   }
+  },
+  "taoistTemplesRate": {
+   "info": "Registered Taoist temples per 10,000 residents of the county",
+   "definition": "Registered Taoist temples per 10,000 residents of the county (MOI temple registration statistics; published by county only).",
+   "type": "mean",
+   "unit": "per 10k",
+   "children": {
+    "moi": "taoistTemplesRate"
+   }
+  },
+  "templesRate": {
+   "info": "Registered temples per 10,000 residents of the county",
+   "definition": "Registered temples per 10,000 residents of the county (MOI temple registration statistics; published by county only).",
+   "type": "mean",
+   "unit": "per 10k",
+   "children": {
+    "moi": "templesRate"
+   }
+  },
+  "yiguandaoTemplesRate": {
+   "info": "Registered Yiguandao temples per 10,000 residents of the",
+   "definition": "Registered Yiguandao temples per 10,000 residents of the county (MOI temple registration statistics; published by county only).",
+   "type": "mean",
+   "unit": "per 10k",
+   "children": {
+    "moi": "yiguandaoTemplesRate"
+   }
+  }
+ }
+}

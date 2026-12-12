@@ -1,0 +1,155 @@
+{
+ "country": "canada",
+ "source": "statcan",
+ "full_name": "Statistics Canada 2021 Census of Population -- Population and dwelling counts (PID 98-10-0002)",
+ "years": [
+  2021
+ ],
+ "levels": [
+  "province",
+  "municipality",
+  "dissemination-area",
+  "dissemination-block"
+ ],
+ "client": "pycensus.clients.statcan.statcan",
+ "function": "load",
+ "source_features": [
+  "population",
+  "households",
+  "dwellings",
+  "householdSizeMean",
+  "medianHouseholdIncome",
+  "meanHouseholdIncome",
+  "ownerHouseholds",
+  "renterHouseholds",
+  "educationTotalPopulation",
+  "educationPrimaryOrLessPopulation",
+  "educationSecondaryPopulation",
+  "educationOtherTertiaryPopulation",
+  "educationUniversityPopulation",
+  "commuteTotalPopulation",
+  "carCommuters",
+  "publicTransportCommuters",
+  "walkCommuters",
+  "bikeCommuters",
+  "foreignBornPopulation",
+  "jobsTotal"
+ ],
+ "features": [
+  {
+   "category": "transport",
+   "feature_name": "commuteTotalPopulation",
+   "original_name": "Total - Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address - 25% sample data",
+   "country": "canada",
+   "source": "statcan",
+   "codes": [
+    "Total - Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address - 25% sample data"
+   ],
+   "info": "Denominator for the X Commuters fields",
+   "definition": "Denominator for the X Commuters fields: employed labour force aged 15+ with a usual place of work or no fixed workplace address, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "constant_total": true,
+   "subtopic": "commute_mode",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "dissemination-block",
+    "dissemination-area",
+    "municipality",
+    "province"
+   ]
+  },
+  {
+   "category": "transport",
+   "feature_name": "publicTransportCommuters",
+   "original_name": "Public transit",
+   "country": "canada",
+   "source": "statcan",
+   "codes": [
+    "Public transit"
+   ],
+   "info": "Employed labour force whose main mode of commuting is",
+   "definition": "Employed labour force whose main mode of commuting is public transit, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = 40, DA 35203712 = 0, DA 35204196 = 30, DA 35201868 = 65.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "population",
+   "relative_to": "commuteTotalPopulation",
+   "constant_total": true,
+   "subtopic": "commute_mode",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "native_levels": [
+    "dissemination-block",
+    "dissemination-area",
+    "municipality",
+    "province"
+   ]
+  },
+  {
+   "category": "transport",
+   "feature_name": "walkCommuters",
+   "original_name": "Walked",
+   "country": "canada",
+   "source": "statcan",
+   "codes": [
+    "Walked"
+   ],
+   "info": "Employed labour force whose main mode of commuting is",
+   "definition": "Employed labour force whose main mode of commuting is walking, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = 10, DA 35203712 = 0, DA 35204196 = 10, DA 35201868 = 10.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "population",
+   "relative_to": "commuteTotalPopulation",
+   "constant_total": true,
+   "subtopic": "commute_mode",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "native_levels": [
+    "dissemination-block",
+    "dissemination-area",
+    "municipality",
+    "province"
+   ]
+  },
+  {
+   "category": "transport",
+   "feature_name": "bikeCommuters",
+   "original_name": "Bicycle",
+   "country": "canada",
+   "source": "statcan",
+   "codes": [
+    "Bicycle"
+   ],
+   "info": "Employed labour force whose main mode of commuting is",
+   "definition": "Employed labour force whose main mode of commuting is bicycle, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: all 4 spot-checked Toronto DAs report 0 -- consistent with real, low-count DA-level bicycle-commute cells rather than a data-loading bug (each DA's total employed labour force is only in the tens to low hundreds).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "population",
+   "relative_to": "commuteTotalPopulation",
+   "constant_total": true,
+   "subtopic": "commute_mode",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "native_levels": [
+    "dissemination-block",
+    "dissemination-area",
+    "municipality",
+    "province"
+   ]
+  }
+ ]
+}

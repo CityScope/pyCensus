@@ -1,0 +1,33 @@
+{
+ "country": "spain",
+ "source": "encuesta_domiciliaria",
+ "full_name": "Zaragoza household mobility survey (PMUS 2017): trips of the residents per district",
+ "url": "https://www.zaragoza.es/sede/portal/movilidad/plan-movilidad/e-domiciliaria",
+ "levels": [
+  "district"
+ ],
+ "features": [
+  {
+   "category": "commuting",
+   "feature_name": "transit",
+   "original_name": "transit",
+   "info": "Share of trips by public transport",
+   "definition": "Share of the expanded trips of the residents of a district made by public transport.",
+   "type": "share",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "copy",
+   "native_levels": [
+    "district"
+   ],
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": false,
+   "relative_to": "trips of the residents of the district",
+   "derived_from": [
+    "trips_total"
+   ]
+  }
+ ]
+}

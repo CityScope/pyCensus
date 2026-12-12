@@ -1,0 +1,176 @@
+{
+ "level": "group",
+ "columns": {
+  "immigration1980To1990": {
+   "info": "Immigrant status and period of immigration for the",
+   "definition": "Immigrant status and period of immigration for the population in private households: 1980 to 1990.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "immigration1980To1990"
+   }
+  },
+  "immigration1991To2000": {
+   "info": "Immigrant status and period of immigration for the",
+   "definition": "Immigrant status and period of immigration for the population in private households: 1991 to 2000.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "immigration1991To2000"
+   }
+  },
+  "immigration2001To2010": {
+   "info": "Immigrant status and period of immigration for the",
+   "definition": "Immigrant status and period of immigration for the population in private households: 2001 to 2010.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "immigration2001To2010"
+   }
+  },
+  "immigration2011To2021": {
+   "info": "Immigrant status and period of immigration for the",
+   "definition": "Immigrant status and period of immigration for the population in private households: 2011 to 2021.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "immigration2011To2021"
+   }
+  },
+  "immigrationBefore1980": {
+   "info": "Immigrant status and period of immigration for the",
+   "definition": "Immigrant status and period of immigration for the population in private households: Before 1980.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "immigrationBefore1980"
+   }
+  },
+  "immigrationImmigrants": {
+   "info": "Immigrant status and period of immigration for the",
+   "definition": "Immigrant status and period of immigration for the population in private households: Immigrants.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "immigrationImmigrants"
+   }
+  },
+  "immigrationNonImmigrants": {
+   "info": "Immigrant status and period of immigration for the",
+   "definition": "Immigrant status and period of immigration for the population in private households: Non-immigrants.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "immigrationNonImmigrants"
+   }
+  },
+  "immigrationNonPermanentResidents": {
+   "info": "Immigrant status and period of immigration for the",
+   "definition": "Immigrant status and period of immigration for the population in private households: Non-permanent residents.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "immigrationNonPermanentResidents"
+   }
+  },
+  "immigrationTotal": {
+   "info": "Total",
+   "definition": "Total - Immigrant status and period of immigration for the population in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "immigrationTotal"
+   }
+  },
+  "mobility1yMigrants": {
+   "info": "Mobility status 1 year ago",
+   "definition": "Mobility status 1 year ago: Migrants.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "mobility1yMigrants"
+   }
+  },
+  "mobility1yMovers": {
+   "info": "Mobility status 1 year ago",
+   "definition": "Mobility status 1 year ago: Movers.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "mobility1yMovers"
+   }
+  },
+  "mobility1yNonMigrants": {
+   "info": "Mobility status 1 year ago",
+   "definition": "Mobility status 1 year ago: Non-migrants.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "mobility1yNonMigrants"
+   }
+  },
+  "mobility1yNonMovers": {
+   "info": "Mobility status 1 year ago",
+   "definition": "Mobility status 1 year ago: Non-movers.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "mobility1yNonMovers"
+   }
+  },
+  "mobility1yTotal": {
+   "info": "Total",
+   "definition": "Total - Mobility status 1 year ago: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "mobility1yTotal"
+   }
+  },
+  "mobility5yMigrants": {
+   "info": "Mobility status 5 years ago",
+   "definition": "Mobility status 5 years ago: Migrants.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "mobility5yMigrants"
+   }
+  },
+  "mobility5yMovers": {
+   "info": "Mobility status 5 years ago",
+   "definition": "Mobility status 5 years ago: Movers.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "mobility5yMovers"
+   }
+  },
+  "mobility5yNonMigrants": {
+   "info": "Mobility status 5 years ago",
+   "definition": "Mobility status 5 years ago: Non-migrants.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "mobility5yNonMigrants"
+   }
+  },
+  "mobility5yNonMovers": {
+   "info": "Mobility status 5 years ago",
+   "definition": "Mobility status 5 years ago: Non-movers.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "mobility5yNonMovers"
+   }
+  },
+  "mobility5yTotal": {
+   "info": "Total",
+   "definition": "Total - Mobility status 5 years ago: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "mobility5yTotal"
+   }
+  }
+ }
+}

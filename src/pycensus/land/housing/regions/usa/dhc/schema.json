@@ -1,0 +1,96 @@
+{
+ "country": "usa",
+ "source": "dhc",
+ "full_name": "US Census DHC 2020",
+ "years": [
+  2020
+ ],
+ "levels": [
+  "nation",
+  "region",
+  "division",
+  "state",
+  "county",
+  "county_subdivision",
+  "place",
+  "census_tract",
+  "block_group",
+  "block",
+  "congressional_district",
+  "public_use_microdata_area",
+  "zcta",
+  "school_district",
+  "american_indian_alaska_native_area",
+  "alaska_native_regional_corporation",
+  "hawaiian_home_land"
+ ],
+ "native_levels": [
+  "state",
+  "county",
+  "tract",
+  "blockgroup",
+  "block",
+  "county_subdivision",
+  "place",
+  "congressional_district",
+  "public_use_microdata_area",
+  "zcta",
+  "school_district"
+ ],
+ "client": "pycensus.clients.us_census.dhc",
+ "function": "load",
+ "source_features": [
+  "population",
+  "housingUnits",
+  "malePopulation",
+  "femalePopulation",
+  "under18Population",
+  "age18to64Population",
+  "over65Population",
+  "urbanPopulation",
+  "whitePopulation",
+  "blackPopulation",
+  "nativePopulation",
+  "asianPopulation",
+  "otherRacePopulation",
+  "hispanicPopulation",
+  "nonwhitePopulation"
+ ],
+ "features": [
+  {
+   "category": "population",
+   "feature_name": "housingUnits",
+   "original_name": "H1_001N",
+   "country": "usa",
+   "source": "dhc",
+   "codes": [
+    "H1_001N"
+   ],
+   "info": "Total number of housing units in the geographic area",
+   "definition": "Total number of housing units (occupied and vacant) in the geographic area.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "absolute_field": "",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "block",
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  }
+ ]
+}

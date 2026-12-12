@@ -1,0 +1,501 @@
+{
+ "level": "group",
+ "columns": {
+  "adultPopulation": {
+   "info": "Population aged 18 and over in private households",
+   "definition": "Population aged 18 and over in private households. (2021 Census, City of Toronto neighbourhood profile.)",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "adultPopulation"
+   }
+  },
+  "familySizeMean": {
+   "info": "Average size of census families",
+   "definition": "Average size of census families (2021 Census, City of Toronto neighbourhood profile).",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "toronto": "familySizeMean"
+   }
+  },
+  "generationFirstGeneration": {
+   "info": "Generation status for the population in private households",
+   "definition": "Generation status for the population in private households: First generation.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "generationFirstGeneration"
+   }
+  },
+  "generationSecondGeneration": {
+   "info": "Generation status for the population in private households",
+   "definition": "Generation status for the population in private households: Second generation.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "generationSecondGeneration"
+   }
+  },
+  "generationThirdGenerationOrMore": {
+   "info": "Generation status for the population in private households",
+   "definition": "Generation status for the population in private households: Third generation or more.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "generationThirdGenerationOrMore"
+   }
+  },
+  "generationTotal": {
+   "info": "Total",
+   "definition": "Total - Generation status for the population in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "generationTotal"
+   }
+  },
+  "hhSize1Person": {
+   "info": "Private households by household size",
+   "definition": "Private households by household size: 1 person.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhSize1Person"
+   }
+  },
+  "hhSize2Persons": {
+   "info": "Private households by household size",
+   "definition": "Private households by household size: 2 persons.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhSize2Persons"
+   }
+  },
+  "hhSize3Persons": {
+   "info": "Private households by household size",
+   "definition": "Private households by household size: 3 persons.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhSize3Persons"
+   }
+  },
+  "hhSize4Persons": {
+   "info": "Private households by household size",
+   "definition": "Private households by household size: 4 persons.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhSize4Persons"
+   }
+  },
+  "hhSize5OrMorePersons": {
+   "info": "Private households by household size",
+   "definition": "Private households by household size: 5 or more persons.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhSize5OrMorePersons"
+   }
+  },
+  "hhSizeMean": {
+   "info": "Average household size",
+   "definition": "Average household size (2021 Census, City of Toronto neighbourhood profile).",
+   "type": "mean",
+   "unit": "",
+   "children": {
+    "toronto": "hhSizeMean"
+   }
+  },
+  "hhSizeTotal": {
+   "info": "Total",
+   "definition": "Total - Private households by household size: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhSizeTotal"
+   }
+  },
+  "hhTypeCoupleFamilyHouseholds": {
+   "info": "Household type",
+   "definition": "Household type: Couple-family households.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhTypeCoupleFamilyHouseholds"
+   }
+  },
+  "hhTypeMultigenerationalHouseholds": {
+   "info": "Household type",
+   "definition": "Household type: Multigenerational households.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhTypeMultigenerationalHouseholds"
+   }
+  },
+  "hhTypeMultipleCensusFamilyHouseholds": {
+   "info": "Household type",
+   "definition": "Household type: Multiple-census-family households.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhTypeMultipleCensusFamilyHouseholds"
+   }
+  },
+  "hhTypeOneCensusFamilyHouseholdsWithAdditionalPersons": {
+   "info": "Household type",
+   "definition": "Household type: One-census-family households with additional persons.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhTypeOneCensusFamilyHouseholdsWithAdditionalPersons"
+   }
+  },
+  "hhTypeOneCensusFamilyHouseholdsWithoutAdditionalPersons": {
+   "info": "Household type",
+   "definition": "Household type: One-census-family households without additional persons.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhTypeOneCensusFamilyHouseholdsWithoutAdditionalPersons"
+   }
+  },
+  "hhTypeOneParentFamilyHouseholds": {
+   "info": "Household type",
+   "definition": "Household type: One-parent-family households.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhTypeOneParentFamilyHouseholds"
+   }
+  },
+  "hhTypeOnePersonHouseholds": {
+   "info": "Household type",
+   "definition": "Household type: One-person households.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhTypeOnePersonHouseholds"
+   }
+  },
+  "hhTypeTotal": {
+   "info": "Total",
+   "definition": "Total - Household type: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhTypeTotal"
+   }
+  },
+  "hhTypeTwoOrMorePersonNonCensusFamilyHouseholds": {
+   "info": "Household type",
+   "definition": "Household type: Two-or-more-person non-census-family households.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhTypeTwoOrMorePersonNonCensusFamilyHouseholds"
+   }
+  },
+  "householdSizeMean": {
+   "info": "Average number of persons per private household, 2021 Census",
+   "definition": "Average number of persons per private household, 2021 Census (100% data). Dissemination-area only, Ontario only, from catalogue 98-401-X2021006 (Census Profile comprehensive bulk CSV, real per-province download GEONO=006_Ontario, verified live 2026-08-23). Live-verified against 4 real Toronto DAs: DA 35204609 (downtown core) = 1.9, DA 35203712 (Scarborough) = 3, DA 35204196 (North York) = 2.1, DA 35201868 (Etobicoke) = 3.4.",
+   "type": "mean",
+   "unit": "persons/household",
+   "children": {
+    "statcan": "householdSizeMean"
+   }
+  },
+  "households": {
+   "info": "Private dwellings occupied by usual residents, 2021 Census",
+   "definition": "Private dwellings occupied by usual residents, 2021 Census (100% data) -- StatCan's definition of an occupied private dwelling is equivalent to a private household. Verified: Canada total 14,978,941, Ontario 5,491,201, City of Toronto row present in the real downloaded file. Dissemination-block rows come from the 2021 Geographic Attribute File (column DBURDWELL2021_IDRHLOG2021, same 'occupied by usual residents' definition).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "statcan": "households",
+    "toronto": "households"
+   }
+  },
+  "maritalLivingCommonLaw": {
+   "info": "Marital status for the total population aged 15 years and",
+   "definition": "Marital status for the total population aged 15 years and over: Living common-law.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "maritalLivingCommonLaw"
+   }
+  },
+  "maritalLivingCommonLawDivorced": {
+   "info": "Marital status for the total population aged 15 years and",
+   "definition": "Marital status for the total population aged 15 years and over: Living common law - Divorced.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "maritalLivingCommonLawDivorced"
+   }
+  },
+  "maritalLivingCommonLawNeverMarried": {
+   "info": "Marital status for the total population aged 15 years and",
+   "definition": "Marital status for the total population aged 15 years and over: Living common law - Never married.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "maritalLivingCommonLawNeverMarried"
+   }
+  },
+  "maritalLivingCommonLawSeparated": {
+   "info": "Marital status for the total population aged 15 years and",
+   "definition": "Marital status for the total population aged 15 years and over: Living common law - Separated.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "maritalLivingCommonLawSeparated"
+   }
+  },
+  "maritalLivingCommonLawWidowed": {
+   "info": "Marital status for the total population aged 15 years and",
+   "definition": "Marital status for the total population aged 15 years and over: Living common law - Widowed.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "maritalLivingCommonLawWidowed"
+   }
+  },
+  "maritalMarried": {
+   "info": "Marital status for the total population aged 15 years and",
+   "definition": "Marital status for the total population aged 15 years and over: Married.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "maritalMarried"
+   }
+  },
+  "maritalMarriedOrLivingCommonLaw": {
+   "info": "Marital status for the total population aged 15 years and",
+   "definition": "Marital status for the total population aged 15 years and over: Married or living common-law.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "maritalMarriedOrLivingCommonLaw"
+   }
+  },
+  "maritalNotMarriedAndNotLivingCommonLaw": {
+   "info": "Marital status for the total population aged 15 years and",
+   "definition": "Marital status for the total population aged 15 years and over: Not married and not living common-law.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "maritalNotMarriedAndNotLivingCommonLaw"
+   }
+  },
+  "maritalNotMarriedAndNotLivingCommonLawDivorced": {
+   "info": "Marital status for the total population aged 15 years and",
+   "definition": "Marital status for the total population aged 15 years and over: Not married and not living common law - Divorced.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "maritalNotMarriedAndNotLivingCommonLawDivorced"
+   }
+  },
+  "maritalNotMarriedAndNotLivingCommonLawNeverMarried": {
+   "info": "Marital status for the total population aged 15 years and",
+   "definition": "Marital status for the total population aged 15 years and over: Not married and not living common law - Never married.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "maritalNotMarriedAndNotLivingCommonLawNeverMarried"
+   }
+  },
+  "maritalNotMarriedAndNotLivingCommonLawSeparated": {
+   "info": "Marital status for the total population aged 15 years and",
+   "definition": "Marital status for the total population aged 15 years and over: Not married and not living common law - Separated.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "maritalNotMarriedAndNotLivingCommonLawSeparated"
+   }
+  },
+  "maritalNotMarriedAndNotLivingCommonLawWidowed": {
+   "info": "Marital status for the total population aged 15 years and",
+   "definition": "Marital status for the total population aged 15 years and over: Not married and not living common law - Widowed.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "maritalNotMarriedAndNotLivingCommonLawWidowed"
+   }
+  },
+  "maritalTotal": {
+   "info": "Total",
+   "definition": "Total - Marital status for the total population aged 15 years and over: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "maritalTotal"
+   }
+  },
+  "ownerAverageMonthlyShelterCostsForOwnedDwellings": {
+   "info": "Owner households in non-farm, non-reserve private dwellings",
+   "definition": "Owner households in non-farm, non-reserve private dwellings: Average monthly shelter costs for owned dwellings ($).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "ownerAverageMonthlyShelterCostsForOwnedDwellings"
+   }
+  },
+  "ownerAverageValueOfDwellings": {
+   "info": "Owner households in non-farm, non-reserve private dwellings",
+   "definition": "Owner households in non-farm, non-reserve private dwellings: Average value of dwellings ($).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "ownerAverageValueOfDwellings"
+   }
+  },
+  "ownerHouseholds": {
+   "info": "Number of private households living in a dwelling owned by",
+   "definition": "Number of private households living in a dwelling owned by a household member, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = 0 (all-renter DA), DA 35203712 = 125, DA 35204196 = 110, DA 35201868 = 165.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "statcan": "ownerHouseholds"
+   }
+  },
+  "ownerInCoreHousingNeed": {
+   "info": "Owner households in non-farm, non-reserve private dwellings",
+   "definition": "Owner households in non-farm, non-reserve private dwellings: % in core housing need.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "ownerInCoreHousingNeed"
+   }
+  },
+  "ownerMedianMonthlyShelterCostsForOwnedDwellings": {
+   "info": "Owner households in non-farm, non-reserve private dwellings",
+   "definition": "Owner households in non-farm, non-reserve private dwellings: Median monthly shelter costs for owned dwellings ($).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "ownerMedianMonthlyShelterCostsForOwnedDwellings"
+   }
+  },
+  "ownerMedianValueOfDwellings": {
+   "info": "Owner households in non-farm, non-reserve private dwellings",
+   "definition": "Owner households in non-farm, non-reserve private dwellings: Median value of dwellings ($).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "ownerMedianValueOfDwellings"
+   }
+  },
+  "ownerTotal": {
+   "info": "Total",
+   "definition": "Total - Owner households in non-farm, non-reserve private dwellings: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "ownerTotal"
+   }
+  },
+  "personsHhLivingAlone": {
+   "info": "Persons in private households",
+   "definition": "Persons in private households: Living alone.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "personsHhLivingAlone"
+   }
+  },
+  "personsHhLivingWithNonRelativesOnly": {
+   "info": "Persons in private households",
+   "definition": "Persons in private households: Living with non-relatives only.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "personsHhLivingWithNonRelativesOnly"
+   }
+  },
+  "personsHhLivingWithOtherRelatives": {
+   "info": "Persons in private households",
+   "definition": "Persons in private households: Living with other relatives.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "personsHhLivingWithOtherRelatives"
+   }
+  },
+  "personsHhMarriedSpousesOrCommonLawPartners": {
+   "info": "Persons in private households",
+   "definition": "Persons in private households: Married spouses or common-law partners.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "personsHhMarriedSpousesOrCommonLawPartners"
+   }
+  },
+  "personsHhParentsInOneParentFamilies": {
+   "info": "Persons in private households",
+   "definition": "Persons in private households: Parents in one-parent families.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "personsHhParentsInOneParentFamilies"
+   }
+  },
+  "personsHhTotal": {
+   "info": "Total",
+   "definition": "Total - Persons in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "personsHhTotal"
+   }
+  },
+  "personsHhTotalPersonsInCensusFamilies": {
+   "info": "Persons in private households",
+   "definition": "Persons in private households: Total - Persons in census families.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "personsHhTotalPersonsInCensusFamilies"
+   }
+  },
+  "personsHhTotalPersonsNotInCensusFamiliesInPrivateHouseholds": {
+   "info": "Persons in private households",
+   "definition": "Persons in private households: Total - Persons not in census families in private households - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "personsHhTotalPersonsNotInCensusFamiliesInPrivateHouseholds"
+   }
+  },
+  "tenureDwellingProvidedByTheLocalGovernmentFirstNationOrIndianBand": {
+   "info": "Private households by tenure",
+   "definition": "Private households by tenure: Dwelling provided by the local government, First Nation or Indian band.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "tenureDwellingProvidedByTheLocalGovernmentFirstNationOrIndianBand"
+   }
+  },
+  "tenureOwner": {
+   "info": "Private households by tenure",
+   "definition": "Private households by tenure: Owner.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "tenureOwner"
+   }
+  },
+  "tenureTotal": {
+   "info": "Total",
+   "definition": "Total - Private households by tenure: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "tenureTotal"
+   }
+  }
+ }
+}

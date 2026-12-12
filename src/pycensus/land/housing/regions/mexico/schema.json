@@ -1,0 +1,176 @@
+{
+ "level": "group",
+ "columns": {
+  "dwellings": {
+   "info": "Total private dwellings",
+   "definition": "Total private dwellings.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "dwellings"
+   }
+  },
+  "dwellingsCellphone": {
+   "info": "Dwellings with a cellphone",
+   "definition": "Dwellings with a cellphone.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "dwellingsCellphone"
+   }
+  },
+  "dwellingsComputer": {
+   "info": "Dwellings with a computer",
+   "definition": "Dwellings with a computer.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "dwellingsComputer"
+   }
+  },
+  "dwellingsDirtFloor": {
+   "info": "Dwellings with an earth floor",
+   "definition": "Dwellings with an earth floor.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "dwellingsDirtFloor"
+   }
+  },
+  "dwellingsDrainage": {
+   "info": "Dwellings connected to a drainage / sewer system",
+   "definition": "Dwellings connected to a drainage / sewer system.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "dwellingsDrainage"
+   }
+  },
+  "dwellingsInternet": {
+   "info": "Dwellings with internet access",
+   "definition": "Dwellings with internet access.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "dwellingsInternet"
+   }
+  },
+  "dwellingsLandline": {
+   "info": "Dwellings with a landline telephone",
+   "definition": "Dwellings with a landline telephone.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "dwellingsLandline"
+   }
+  },
+  "dwellingsNoElectricity": {
+   "info": "Dwellings without electricity",
+   "definition": "Dwellings without electricity.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "dwellingsNoElectricity"
+   }
+  },
+  "dwellingsNoICT": {
+   "info": "Dwellings with none of the listed ICT goods",
+   "definition": "Dwellings with none of the listed ICT goods (radio, TV, computer, phone, internet...).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "dwellingsNoICT"
+   }
+  },
+  "dwellingsOneRoom": {
+   "info": "Dwellings with a single room",
+   "definition": "Dwellings with a single room.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "dwellingsOneRoom"
+   }
+  },
+  "dwellingsPipedWater": {
+   "info": "Dwellings with piped water inside the dwelling",
+   "definition": "Dwellings with piped water inside the dwelling.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "dwellingsPipedWater"
+   }
+  },
+  "dwellingsRefrigerator": {
+   "info": "Dwellings with a refrigerator",
+   "definition": "Dwellings with a refrigerator.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "dwellingsRefrigerator"
+   }
+  },
+  "dwellingsTelevision": {
+   "info": "Dwellings with a television",
+   "definition": "Dwellings with a television.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "dwellingsTelevision"
+   }
+  },
+  "dwellingsWashingMachine": {
+   "info": "Dwellings with a washing machine",
+   "definition": "Dwellings with a washing machine.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "dwellingsWashingMachine"
+   }
+  },
+  "occupantsPerDwellingMean": {
+   "info": "Average occupants per occupied dwelling",
+   "definition": "Average occupants per occupied dwelling.",
+   "type": "mean",
+   "unit": "people",
+   "children": {
+    "inegi": "occupantsPerDwellingMean"
+   }
+  },
+  "occupiedDwellings": {
+   "info": "Occupied private dwellings",
+   "definition": "Occupied private dwellings.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "occupiedDwellings"
+   }
+  },
+  "particularDwellings": {
+   "info": "Total private dwellings",
+   "definition": "Total private dwellings.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "particularDwellings"
+   }
+  },
+  "temporaryUseDwellings": {
+   "info": "Private dwellings for temporary use",
+   "definition": "Private dwellings for temporary use.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "temporaryUseDwellings"
+   }
+  },
+  "vacantDwellings": {
+   "info": "Uninhabited private dwellings",
+   "definition": "Uninhabited private dwellings.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "inegi": "vacantDwellings"
+   }
+  }
+ }
+}

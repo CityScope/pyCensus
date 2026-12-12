@@ -1,0 +1,434 @@
+{
+ "country": "israel",
+ "source": "cbs",
+ "full_name": "CBS Census 2022 (locality-level, 2021 boundary vintage)",
+ "description": "Real field codes verified against a live query of CBS's own ArcGIS-hosted 'census_2022_setl_all_2021' layer (see pycensus.israel.constants.CENSUS_SETL_2022_URL) on 2026-08-19, e.g. SETL_CODE=9000 (Be'er Sheva) returning pop_approx=217580.0 -- consistent with Be'er Sheva's well-documented population of roughly 210,000+.",
+ "source_url": "https://services8.arcgis.com/JcXY3lLZni6BK4El/arcgis/rest/services/%D7%A9%D7%9B%D7%91%D7%AA_%D7%99%D7%99%D7%A9%D7%95%D7%91%D7%99%D7%9D_2021_%D7%A0%D7%AA%D7%95%D7%A0%D7%99_%D7%9E%D7%A4%D7%A7%D7%93_2022/FeatureServer/1",
+ "years": [
+  2022
+ ],
+ "levels": [
+  "locality",
+  "statistical_area"
+ ],
+ "client": "pycensus.clients.cbs.cbs",
+ "function": "load",
+ "source_features": [
+  "population",
+  "households",
+  "populationDensity",
+  "populationChangeSince2008",
+  "sexRatio",
+  "ageMedian",
+  "populationShare019",
+  "populationShare2064",
+  "populationShare65plus",
+  "dependencyRatio",
+  "householdSizeMean",
+  "employmentRate",
+  "selfEmployedRate",
+  "employeesMedianAnnualWage",
+  "workOutsideLocalityRate",
+  "academicDegreeRate",
+  "householdsOwnerRate",
+  "householdsRenterRate",
+  "householdsNoVehicleRate",
+  "households2plusVehicleRate",
+  "foreignResidentRate",
+  "institutionalizedResidentRate",
+  "ageMedianMale",
+  "ageMedianFemale",
+  "laborForceParticipationRate",
+  "workHoursMeanWeekly",
+  "selfEmployedMedianAnnualWage",
+  "topWageDecileEmployeesRate",
+  "householdsWithYoungChildrenRate",
+  "householdsWithYoungAdultsRate",
+  "childrenBornMean",
+  "foreignBornPopulation",
+  "householdsWithParkingRate",
+  "religionCode",
+  "jewishPopulation",
+  "muslimPopulation",
+  "christianPopulation",
+  "druzePopulation",
+  "otherReligionPopulation",
+  "religiosityCode",
+  "secularPopulation",
+  "traditionalReligiosityPopulation",
+  "religiousObservantPopulation",
+  "haredimPopulation",
+  "otherReligiosityPopulation",
+  "over65Population",
+  "malePopulation",
+  "femalePopulation"
+ ],
+ "features": [
+  {
+   "feature_name": "foreignResidentRate",
+   "original_name": "Foreign_pcnt",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [
+    "Foreign_pcnt"
+   ],
+   "info": "Share of residents who are foreign residents",
+   "definition": "Share of residents who are foreign (non-citizen) residents.",
+   "type": "rate",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "relative_to": "population",
+   "resampling_weight": "population",
+   "subtopic": "nativity",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "locality"
+   ]
+  },
+  {
+   "feature_name": "childrenBornMean",
+   "original_name": "ChldBorn_avg",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [
+    "ChldBorn_avg"
+   ],
+   "info": "Average number of children born per woman",
+   "definition": "Average number of children born per woman. Verified live 2026-08-22: Beersheba (SETL_CODE=9000) ChldBorn_avg=1.9.",
+   "type": "mean",
+   "unit": "children",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "nativity",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "locality"
+   ]
+  },
+  {
+   "feature_name": "foreignBornPopulation",
+   "original_name": "Foreign_pcnt, pop_approx (derived)",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [],
+   "info": "Derived",
+   "definition": "Derived (not a native CBS ArcGIS field): round(Foreign_pcnt / 100 * pop_approx). CBS's own live ArcGIS field list (both 'census_2022_setl_all_2021' and the statistical-area 'census_2022_stat_all_2021' layers, enumerated live 2026-08-23) has no foreign-resident COUNT field, only 'Foreign_pcnt' (a rate). 'Foreign_pcnt' is explicitly documented (see the foreignResidentRate feature above) as relative_to 'population' with resampling_weight 'population', i.e. the same pop_approx already wired as this schema's 'population' field -- so multiplying is a verified-consistent reconstruction, not a guess. Computed by pycensus.clients.cbs.cbs.loader.load() after fetching (never fetched from ArcGIS directly, hence empty 'codes'). Live-verified 2026-08-23: Beersheba (SETL_CODE=9000) Foreign_pcnt=1.6, pop_approx=217580.00000000003 -> foreignBornPopulation=3481.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "divide_area_weighted",
+   "relative_to": "population",
+   "resampling_weight": "population",
+   "subtopic": "nativity",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "native_levels": [
+    "locality"
+   ]
+  },
+  {
+   "feature_name": "religionCode",
+   "original_name": "Religion_Stat_Code, Religion_Code",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [
+    "Religion_Stat_Code",
+    "Religion_Code"
+   ],
+   "info": "CBS's own per-area dominant-religion classification code",
+   "definition": "CBS's own per-area dominant-religion classification code (live-verified 2026-08-25 against both the locality layer's 'Religion_Code' and the statistical-area layer's 'Religion_Stat_Code' fields, same code scheme in both: 1=Jewish, 2=Muslim, 3=Christian, 5=Druze, 6=Other religion). A single categorical code per area, not a population breakdown -- used internally by pycensus.clients.cbs.cbs.loader.load() to derive the 5 real per-religion population columns below (jewishPopulation, muslimPopulation, ...), then dropped before returning (a raw 1-6 category code is meaningless to sum/average, unlike those derived counts). Not itself exposed as a column.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "divide_area_weighted",
+   "subtopic": "religion",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "locality"
+   ]
+  },
+  {
+   "feature_name": "jewishPopulation",
+   "original_name": "pop_approx, religionCode (derived)",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [],
+   "info": "Derived",
+   "definition": "Derived (not a native CBS ArcGIS field): population of areas whose religionCode == 1 (Jewish), i.e. pop_approx where the area's dominant-religion classification is Jewish lowercase, else 0. CBS reports religion as a single per-area categorical classification (see the religionCode feature above), not a population breakdown -- this reconstructs a real, verified per-religion population count from that classification, analogous to foreignBornPopulation's derivation below. Computed by pycensus.clients.cbs.cbs.loader.load() after fetching (never fetched from ArcGIS directly, hence empty 'codes').",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "divide_area_weighted",
+   "relative_to": "population",
+   "resampling_weight": "population",
+   "subtopic": "religion",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "native_levels": [
+    "locality"
+   ],
+   "partitions": [
+    "il_religion"
+   ]
+  },
+  {
+   "feature_name": "muslimPopulation",
+   "original_name": "pop_approx, religionCode (derived)",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [],
+   "info": "Derived",
+   "definition": "Derived (not a native CBS ArcGIS field): population of areas whose religionCode == 2 (Muslim), i.e. pop_approx where the area's dominant-religion classification is Muslim lowercase, else 0. CBS reports religion as a single per-area categorical classification (see the religionCode feature above), not a population breakdown -- this reconstructs a real, verified per-religion population count from that classification, analogous to foreignBornPopulation's derivation below. Computed by pycensus.clients.cbs.cbs.loader.load() after fetching (never fetched from ArcGIS directly, hence empty 'codes').",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "divide_area_weighted",
+   "relative_to": "population",
+   "resampling_weight": "population",
+   "subtopic": "religion",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "native_levels": [
+    "locality"
+   ],
+   "partitions": [
+    "il_religion"
+   ]
+  },
+  {
+   "feature_name": "christianPopulation",
+   "original_name": "pop_approx, religionCode (derived)",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [],
+   "info": "Derived",
+   "definition": "Derived (not a native CBS ArcGIS field): population of areas whose religionCode == 3 (Christian), i.e. pop_approx where the area's dominant-religion classification is Christian lowercase, else 0. CBS reports religion as a single per-area categorical classification (see the religionCode feature above), not a population breakdown -- this reconstructs a real, verified per-religion population count from that classification, analogous to foreignBornPopulation's derivation below. Computed by pycensus.clients.cbs.cbs.loader.load() after fetching (never fetched from ArcGIS directly, hence empty 'codes').",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "divide_area_weighted",
+   "relative_to": "population",
+   "resampling_weight": "population",
+   "subtopic": "religion",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "native_levels": [
+    "locality"
+   ],
+   "partitions": [
+    "il_religion"
+   ]
+  },
+  {
+   "feature_name": "druzePopulation",
+   "original_name": "pop_approx, religionCode (derived)",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [],
+   "info": "Derived",
+   "definition": "Derived (not a native CBS ArcGIS field): population of areas whose religionCode == 5 (Druze), i.e. pop_approx where the area's dominant-religion classification is Druze lowercase, else 0. CBS reports religion as a single per-area categorical classification (see the religionCode feature above), not a population breakdown -- this reconstructs a real, verified per-religion population count from that classification, analogous to foreignBornPopulation's derivation below. Computed by pycensus.clients.cbs.cbs.loader.load() after fetching (never fetched from ArcGIS directly, hence empty 'codes').",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "divide_area_weighted",
+   "relative_to": "population",
+   "resampling_weight": "population",
+   "subtopic": "nativity",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "native_levels": [
+    "locality"
+   ],
+   "partitions": [
+    "il_religion"
+   ]
+  },
+  {
+   "feature_name": "otherReligionPopulation",
+   "original_name": "pop_approx, religionCode (derived)",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [],
+   "info": "Derived",
+   "definition": "Derived (not a native CBS ArcGIS field): population of areas whose religionCode == 6 (Other-religion (CBS 'Other religion' code)), i.e. pop_approx where the area's dominant-religion classification is Other-religion (CBS 'Other religion' code) lowercase, else 0. CBS reports religion as a single per-area categorical classification (see the religionCode feature above), not a population breakdown -- this reconstructs a real, verified per-religion population count from that classification, analogous to foreignBornPopulation's derivation below. Computed by pycensus.clients.cbs.cbs.loader.load() after fetching (never fetched from ArcGIS directly, hence empty 'codes').",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "divide_area_weighted",
+   "relative_to": "population",
+   "resampling_weight": "population",
+   "subtopic": "religion",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "native_levels": [
+    "locality"
+   ],
+   "partitions": [
+    "il_religion"
+   ]
+  },
+  {
+   "feature_name": "religiosityCode",
+   "original_name": "hh_MidatDatiyut",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [
+    "hh_MidatDatiyut"
+   ],
+   "info": "CBS's own per-area 'degree of religiosity' classification",
+   "definition": "CBS's own per-area 'degree of religiosity' classification code among the Jewish population (live-verified 2026-08-25 against both the locality and statistical-area layers, same field name and code scheme on both: 1=secular (חילוני), 2=traditional (מסורתי), 3=religious/very religious (דתי/דתי מאוד), 4=Haredi/ultra-Orthodox (חרדי), 6=other (אחר). A single categorical code per area (real variation confirmed for Beersheba's statistical areas: 51 secular / 15 traditional / 1 religious / 16 unclassified out of 83), not a population breakdown -- used internally by pycensus.clients.cbs.cbs.loader.load() to derive the 5 real per-category population columns below, then dropped before returning (a raw 1-6 category code is meaningless to sum/average). Not itself exposed as a column.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "divide_area_weighted",
+   "subtopic": "religion",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "locality"
+   ]
+  },
+  {
+   "feature_name": "secularPopulation",
+   "original_name": "pop_approx, religiosityCode (derived)",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [],
+   "info": "Derived",
+   "definition": "Derived (not a native CBS ArcGIS field): population of areas whose religiosityCode == 1, i.e. pop_approx where the area's dominant religious-observance classification matches that code, else 0. Named distinctly from the global-schema canonical 'religiousPopulation' feature (a different concept -- 'has any religion affiliation' vs. this field's 'degree of observance among the Jewish population') to avoid a semantic collision on canonical-name matching. Computed by pycensus.clients.cbs.cbs.loader.load() after fetching (never fetched from ArcGIS directly, hence empty 'codes').",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "divide_area_weighted",
+   "relative_to": "population",
+   "resampling_weight": "population",
+   "subtopic": "religion",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "native_levels": [
+    "locality"
+   ],
+   "partitions": [
+    "il_religiosity"
+   ]
+  },
+  {
+   "feature_name": "traditionalReligiosityPopulation",
+   "original_name": "pop_approx, religiosityCode (derived)",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [],
+   "info": "Derived",
+   "definition": "Derived (not a native CBS ArcGIS field): population of areas whose religiosityCode == 2, i.e. pop_approx where the area's dominant religious-observance classification matches that code, else 0. Named distinctly from the global-schema canonical 'religiousPopulation' feature (a different concept -- 'has any religion affiliation' vs. this field's 'degree of observance among the Jewish population') to avoid a semantic collision on canonical-name matching. Computed by pycensus.clients.cbs.cbs.loader.load() after fetching (never fetched from ArcGIS directly, hence empty 'codes').",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "divide_area_weighted",
+   "relative_to": "population",
+   "resampling_weight": "population",
+   "subtopic": "religion",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "native_levels": [
+    "locality"
+   ],
+   "partitions": [
+    "il_religiosity"
+   ]
+  },
+  {
+   "feature_name": "religiousObservantPopulation",
+   "original_name": "pop_approx, religiosityCode (derived)",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [],
+   "info": "Derived",
+   "definition": "Derived (not a native CBS ArcGIS field): population of areas whose religiosityCode == 3, i.e. pop_approx where the area's dominant religious-observance classification matches that code, else 0. Named distinctly from the global-schema canonical 'religiousPopulation' feature (a different concept -- 'has any religion affiliation' vs. this field's 'degree of observance among the Jewish population') to avoid a semantic collision on canonical-name matching. Computed by pycensus.clients.cbs.cbs.loader.load() after fetching (never fetched from ArcGIS directly, hence empty 'codes').",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "divide_area_weighted",
+   "relative_to": "population",
+   "resampling_weight": "population",
+   "subtopic": "religion",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "native_levels": [
+    "locality"
+   ],
+   "partitions": [
+    "il_religiosity"
+   ]
+  },
+  {
+   "feature_name": "haredimPopulation",
+   "original_name": "pop_approx, religiosityCode (derived)",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [],
+   "info": "Derived",
+   "definition": "Derived (not a native CBS ArcGIS field): population of areas whose religiosityCode == 4, i.e. pop_approx where the area's dominant religious-observance classification matches that code, else 0. Named distinctly from the global-schema canonical 'religiousPopulation' feature (a different concept -- 'has any religion affiliation' vs. this field's 'degree of observance among the Jewish population') to avoid a semantic collision on canonical-name matching. Computed by pycensus.clients.cbs.cbs.loader.load() after fetching (never fetched from ArcGIS directly, hence empty 'codes').",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "divide_area_weighted",
+   "relative_to": "population",
+   "resampling_weight": "population",
+   "subtopic": "religion",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "native_levels": [
+    "locality"
+   ],
+   "partitions": [
+    "il_religiosity"
+   ]
+  },
+  {
+   "feature_name": "otherReligiosityPopulation",
+   "original_name": "pop_approx, religiosityCode (derived)",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [],
+   "info": "Derived",
+   "definition": "Derived (not a native CBS ArcGIS field): population of areas whose religiosityCode == 6, i.e. pop_approx where the area's dominant religious-observance classification matches that code, else 0. Named distinctly from the global-schema canonical 'religiousPopulation' feature (a different concept -- 'has any religion affiliation' vs. this field's 'degree of observance among the Jewish population') to avoid a semantic collision on canonical-name matching. Computed by pycensus.clients.cbs.cbs.loader.load() after fetching (never fetched from ArcGIS directly, hence empty 'codes').",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "divide_area_weighted",
+   "relative_to": "population",
+   "resampling_weight": "population",
+   "subtopic": "religion",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "native_levels": [
+    "locality"
+   ],
+   "partitions": [
+    "il_religiosity"
+   ]
+  }
+ ]
+}

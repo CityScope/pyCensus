@@ -1,0 +1,436 @@
+{
+ "country": "mexico",
+ "source": "inegi",
+ "full_name": "INEGI Censo de Poblacion y Vivienda 2020",
+ "years": [
+  2020
+ ],
+ "levels": [
+  "state",
+  "municipality",
+  "ageb"
+ ],
+ "client": "pycensus.clients.inegi.inegi",
+ "function": "load",
+ "source_features": [
+  "population",
+  "malePopulation",
+  "femalePopulation",
+  "population15plus",
+  "adultPopulation",
+  "ethnoculturalMinority",
+  "populationCatholic",
+  "populationEvangelicalProtestant",
+  "populationOtherReligion",
+  "populationNoReligion",
+  "religiousPopulation",
+  "laborForce",
+  "employedResidents",
+  "unemployedResidents",
+  "populationWithHealthcare",
+  "populationWithoutHealthcare",
+  "populationDisability",
+  "educationMeanGrade",
+  "households",
+  "dwellings",
+  "occupiedDwellings",
+  "dwellingsInternet",
+  "dwellingsComputer",
+  "dwellingsCellphone",
+  "carHouseholds",
+  "under18Population",
+  "over65Population",
+  "population0to14",
+  "population15to64",
+  "population60plus",
+  "population0to2",
+  "population18to24",
+  "bornInEntityPopulation",
+  "bornInOtherEntityPopulation",
+  "residentAbroad2015Population",
+  "indigenousHouseholdPopulation",
+  "afroMexicanPopulation",
+  "populationLimitation",
+  "illiteratePopulation15plus",
+  "noSchoolingPopulation15plus",
+  "educationPrimaryOrLessPopulation",
+  "educationSecondaryPopulation",
+  "educationPostBasicPopulation",
+  "economicallyInactivePopulation",
+  "healthInsuranceIMSSPopulation",
+  "healthInsuranceISSSTEPopulation",
+  "femaleHeadedHouseholds",
+  "particularDwellings",
+  "vacantDwellings",
+  "temporaryUseDwellings",
+  "occupantsPerDwellingMean",
+  "motorcycleHouseholds",
+  "bicycleHouseholds",
+  "dwellingsNoElectricity",
+  "dwellingsPipedWater",
+  "dwellingsDrainage",
+  "dwellingsDirtFloor",
+  "dwellingsOneRoom",
+  "dwellingsRefrigerator",
+  "dwellingsWashingMachine",
+  "dwellingsTelevision",
+  "dwellingsLandline",
+  "dwellingsNoICT"
+ ],
+ "features": [
+  {
+   "category": "population",
+   "feature_name": "population",
+   "original_name": "POBTOT",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "POBTOT"
+   ],
+   "info": "Total population",
+   "definition": "Total population.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "subtopic": "total",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "malePopulation",
+   "original_name": "POBMAS",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "POBMAS"
+   ],
+   "info": "Male population",
+   "definition": "Male population. Matches global_schema.json's malePopulation exactly.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "femalePopulation",
+   "original_name": "POBFEM",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "POBFEM"
+   ],
+   "info": "Female population",
+   "definition": "Female population. Matches global_schema.json's femalePopulation exactly.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "population15plus",
+   "original_name": "P_15YMAS",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "P_15YMAS"
+   ],
+   "info": "Population aged 15 and over",
+   "definition": "Population aged 15 and over.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "adultPopulation",
+   "original_name": "P_18YMAS",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "P_18YMAS"
+   ],
+   "info": "Adult population",
+   "definition": "Adult population (18 and over). Matches global_schema.json's adultPopulation exactly.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "under18Population",
+   "original_name": "P_0A2 + P_3A5 + P_6A11 + P_12A14 + P_15A17",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "P_0A2",
+    "P_3A5",
+    "P_6A11",
+    "P_12A14",
+    "P_15A17"
+   ],
+   "info": "Population under 18",
+   "definition": "Population under 18 (0-2 + 3-5 + 6-11 + 12-14 + 15-17 age groups). Global schema under18Population.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "over65Population",
+   "original_name": "POB65_MAS",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "POB65_MAS"
+   ],
+   "info": "Population aged 65 and over",
+   "definition": "Population aged 65 and over. Global schema over65Population.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "population0to14",
+   "original_name": "POB0_14",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "POB0_14"
+   ],
+   "info": "Population aged 0-14",
+   "definition": "Population aged 0-14.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "population15to64",
+   "original_name": "POB15_64",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "POB15_64"
+   ],
+   "info": "Population aged 15-64",
+   "definition": "Population aged 15-64.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "population60plus",
+   "original_name": "P_60YMAS",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "P_60YMAS"
+   ],
+   "info": "Population aged 60 and over",
+   "definition": "Population aged 60 and over.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "population0to2",
+   "original_name": "P_0A2",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "P_0A2"
+   ],
+   "info": "Population aged 0-2",
+   "definition": "Population aged 0-2.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "population18to24",
+   "original_name": "P_18A24",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "P_18A24"
+   ],
+   "info": "Population aged 18-24",
+   "definition": "Population aged 18-24.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ]
+  },
+  {
+   "category": "migration",
+   "feature_name": "residentAbroad2015Population",
+   "original_name": "PRESOE15",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "PRESOE15"
+   ],
+   "info": "Population aged 5+ who lived in another country in March",
+   "definition": "Population aged 5+ who lived in another country in March 2015.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ]
+  }
+ ]
+}

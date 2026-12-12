@@ -1,0 +1,313 @@
+{
+ "level": "group",
+ "columns": {
+  "hhIncome100000AndOver": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $100,000 and over.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhIncome100000AndOver"
+   }
+  },
+  "hhIncome100000To124999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $100,000 to $124,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhIncome100000To124999"
+   }
+  },
+  "hhIncome10000To14999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $10,000 to $14,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhIncome10000To14999"
+   }
+  },
+  "hhIncome125000To149999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $125,000 to $149,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhIncome125000To149999"
+   }
+  },
+  "hhIncome150000To199999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $150,000 to $199,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhIncome150000To199999"
+   }
+  },
+  "hhIncome15000To19999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $15,000 to $19,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhIncome15000To19999"
+   }
+  },
+  "hhIncome200000AndOver": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $200,000 and over.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhIncome200000AndOver"
+   }
+  },
+  "hhIncome20000To24999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $20,000 to $24,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhIncome20000To24999"
+   }
+  },
+  "hhIncome25000To29999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $25,000 to $29,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhIncome25000To29999"
+   }
+  },
+  "hhIncome30000To34999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $30,000 to $34,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhIncome30000To34999"
+   }
+  },
+  "hhIncome35000To39999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $35,000 to $39,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhIncome35000To39999"
+   }
+  },
+  "hhIncome40000To44999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $40,000 to $44,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhIncome40000To44999"
+   }
+  },
+  "hhIncome45000To49999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $45,000 to $49,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhIncome45000To49999"
+   }
+  },
+  "hhIncome50000To59999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $50,000 to $59,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhIncome50000To59999"
+   }
+  },
+  "hhIncome5000To9999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $5,000 to $9,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhIncome5000To9999"
+   }
+  },
+  "hhIncome60000To69999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $60,000 to $69,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhIncome60000To69999"
+   }
+  },
+  "hhIncome70000To79999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $70,000 to $79,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhIncome70000To79999"
+   }
+  },
+  "hhIncome80000To89999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $80,000 to $89,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhIncome80000To89999"
+   }
+  },
+  "hhIncome90000To99999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $90,000 to $99,999.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhIncome90000To99999"
+   }
+  },
+  "hhIncomeTotal": {
+   "info": "Total",
+   "definition": "Total - Household total income groups in 2020 for private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhIncomeTotal"
+   }
+  },
+  "hhIncomeUnder5000": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: Under $5,000.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "hhIncomeUnder5000"
+   }
+  },
+  "housingIndicatorTotalHouseholdsSpending30OrMoreOfIncomeOnShelterCostsOrNotSuitab": {
+   "info": "Occupied private dwellings by housing indicators",
+   "definition": "Occupied private dwellings by housing indicators: Total - Households 'spending 30% or more of income on shelter costs' or 'not suitable' or 'major repairs needed'.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "housingIndicatorTotalHouseholdsSpending30OrMoreOfIncomeOnShelterCostsOrNotSuitab"
+   }
+  },
+  "incomeAftertaxAverageRecipients": {
+   "info": "Average after-tax income in 2020 among recipients",
+   "definition": "Average after-tax income in 2020 among recipients ($) (2021 Census).",
+   "type": "mean",
+   "unit": "CAD",
+   "children": {
+    "toronto": "incomeAftertaxAverageRecipients"
+   }
+  },
+  "incomeAftertaxMedianRecipients": {
+   "info": "Median after-tax income in 2020 among recipients",
+   "definition": "Median after-tax income in 2020 among recipients ($) (2021 Census).",
+   "type": "median",
+   "unit": "CAD",
+   "children": {
+    "toronto": "incomeAftertaxMedianRecipients"
+   }
+  },
+  "incomeEmploymentAverageRecipients": {
+   "info": "Average employment income in 2020 among recipients",
+   "definition": "Average employment income in 2020 among recipients ($) (2021 Census).",
+   "type": "mean",
+   "unit": "CAD",
+   "children": {
+    "toronto": "incomeEmploymentAverageRecipients"
+   }
+  },
+  "incomeEmploymentMedianRecipients": {
+   "info": "Median employment income in 2020 among recipients",
+   "definition": "Median employment income in 2020 among recipients ($) (2021 Census).",
+   "type": "median",
+   "unit": "CAD",
+   "children": {
+    "toronto": "incomeEmploymentMedianRecipients"
+   }
+  },
+  "incomeMarketAverageRecipients": {
+   "info": "Average market income in 2020 among recipients",
+   "definition": "Average market income in 2020 among recipients ($) (2021 Census).",
+   "type": "mean",
+   "unit": "CAD",
+   "children": {
+    "toronto": "incomeMarketAverageRecipients"
+   }
+  },
+  "incomeMarketMedianRecipients": {
+   "info": "Median market income in 2020 among recipients",
+   "definition": "Median market income in 2020  among recipients ($) (2021 Census).",
+   "type": "median",
+   "unit": "CAD",
+   "children": {
+    "toronto": "incomeMarketMedianRecipients"
+   }
+  },
+  "incomeTotalAverageRecipients": {
+   "info": "Average total income in 2020 among recipients",
+   "definition": "Average total income in 2020 among recipients ($) (2021 Census).",
+   "type": "mean",
+   "unit": "CAD",
+   "children": {
+    "toronto": "incomeTotalAverageRecipients"
+   }
+  },
+  "incomeTotalMedianRecipients": {
+   "info": "Median total income in 2020 among recipients",
+   "definition": "Median total income in 2020  among recipients ($) (2021 Census).",
+   "type": "median",
+   "unit": "CAD",
+   "children": {
+    "toronto": "incomeTotalMedianRecipients"
+   }
+  },
+  "meanHouseholdIncome": {
+   "info": "Average total household income in 2020, 2021 Census",
+   "definition": "Average (mean) total household income in 2020, 2021 Census (25% sample data), Canadian dollars. Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = $48,800, DA 35203712 = $108,000, DA 35204196 = $89,000, DA 35201868 = $106,000.",
+   "type": "mean",
+   "unit": "$/year",
+   "children": {
+    "statcan": "meanHouseholdIncome",
+    "toronto": "meanHouseholdIncome"
+   }
+  },
+  "medianHouseholdIncome": {
+   "info": "Median total household income in 2020, 2021 Census",
+   "definition": "Median total household income in 2020, 2021 Census (25% sample data), Canadian dollars. Dissemination-area only, Ontario only (98-401-X2021006). Live-verified against 4 real Toronto DAs: DA 35204609 = $44,800, DA 35203712 = $98,000, DA 35204196 = $65,000, DA 35201868 = $89,000 -- DA 35204609's value exactly matches this same field spot-checked in a prior session.",
+   "type": "median",
+   "unit": "$/year",
+   "children": {
+    "statcan": "medianHouseholdIncome",
+    "toronto": "medianHouseholdIncome"
+   }
+  },
+  "ownerOfOwnerHouseholdsSpending30OrMoreOfItsIncomeOnShelterCosts": {
+   "info": "Owner households in non-farm, non-reserve private dwellings",
+   "definition": "Owner households in non-farm, non-reserve private dwellings: % of owner households spending 30% or more of its income on shelter costs.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "ownerOfOwnerHouseholdsSpending30OrMoreOfItsIncomeOnShelterCosts"
+   }
+  },
+  "tenantOfTenantHouseholdsSpending30OrMoreOfItsIncomeOnShelterCosts": {
+   "info": "Tenant households in non-farm, non-reserve private dwellings",
+   "definition": "Tenant households in non-farm, non-reserve private dwellings: % of tenant households spending 30% or more of its income on shelter costs.",
+   "type": "count",
+   "unit": "",
+   "children": {
+    "toronto": "tenantOfTenantHouseholdsSpending30OrMoreOfItsIncomeOnShelterCosts"
+   }
+  }
+ }
+}
