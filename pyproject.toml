@@ -8,7 +8,7 @@ authors = [
     { name = "Miguel Ureña Pliego" }
 ]
 dependencies = [
-    "geohierarchy @ git+https://github.com/CityScope/geohierarchy.git@v1.0.0",
+    "geohierarchy @ git+https://github.com/CityScope/geohierarchy.git@535b81a42075f4f6f5b00ce1cfa9c0c5889a292f",
     "polars>=1.0.0",
     "geopandas>=0.14.0",
     "pandas>=2.3.3",
@@ -61,7 +61,36 @@ stats-boosting = ["pycensus[stats]", "lightgbm>=4.0", "shap>=0.45"]
 
 # Street-network centrality per H3 cell (pycensus.transport.centrality): computed by UrbanAccessAnalyzer, imported only when the function is called.
 # UrbanAccessAnalyzer itself depends on pycensus, so this extra is the one place the layers meet upwards: it is optional and never needed to load census data.
-centrality = ["UrbanAccessAnalyzer[centrality] @ git+https://github.com/CityScope/UrbanAccessAnalyzer.git"]
+centrality = ["UrbanAccessAnalyzer @ git+https://github.com/CityScope/UrbanAccessAnalyzer.git@f744f11b3c00a6297f6098ce2be2381317b54673 ; python_version >= '3.11'"]
 
 [tool.hatch.metadata]
 allow-direct-references = true   # the sibling packages are git dependencies (github.com/CityScope)
+
+# UrbanAccessAnalyzer depends on this project and geohierarchy via Git.
+# Resolve those names from this workspace and the pinned geohierarchy source above.
+# Keep these requirements in sync with the exact centrality revision.
+[[tool.uv.dependency-metadata]]
+name = "urbanaccessanalyzer"
+version = "1.0.0"
+requires-python = ">=3.11"
+requires-dist = [
+    "geohierarchy",
+    "pycensus",
+    "duckdb>=1.1.0",
+    "geopandas>=1.0.0",
+    "geopy>=2.4.1",
+    "h3>=4.3.1",
+    "numpy>=1.22",
+    "osm2geojson>=0.2.6",
+    "pandas>=2.2.0",
+    "polars>=1.25.0",
+    "pyogrio>=0.9.0",
+    "pyproj>=3.6.0",
+    "rapidfuzz>=3.13.0",
+    "rasterio>=1.4.3",
+    "requests>=2.0.0",
+    "scikit-image>=0.25.2",
+    "scipy>=1.13.0",
+    "shapely>=2.1.1",
+    "tqdm>=4.0.0"
+]
