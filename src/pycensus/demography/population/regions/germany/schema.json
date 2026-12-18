@@ -1,0 +1,75 @@
+{
+ "level": "group",
+ "columns": {
+  "adultPopulation": {
+   "info": "Population aged 18 and over",
+   "definition": "Population aged 18 and over. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "global": "adultPopulation"
+  },
+  "ageMean": {
+   "info": "Average age of the population in the cell",
+   "definition": "Average age of the population in the cell. (Zensus 2022 100 m grid.)",
+   "type": "mean",
+   "unit": "years",
+   "global": "ageMean"
+  },
+  "femalePopulation": {
+   "info": "Female population, statistic 12411, tables",
+   "definition": "Female population (Bevoelkerungsstand nach Geschlecht: weiblich), statistic 12411, tables 12411-0003/0011/0016 (nation/state/district). Not available for municipality (GISCO LAU has no sex breakdown). Live-verified 2026-08-22.",
+   "type": "count",
+   "unit": "",
+   "global": "femalePopulation"
+  },
+  "malePopulation": {
+   "info": "Male population, statistic 12411, tables",
+   "definition": "Male population (Bevoelkerungsstand nach Geschlecht: maennlich), statistic 12411, tables 12411-0003/0011/0016 (nation/state/district). Not available for municipality (GISCO LAU has no sex breakdown). Live-verified 2026-08-22.",
+   "type": "count",
+   "unit": "",
+   "global": "malePopulation"
+  },
+  "over65Population": {
+   "info": "Population aged 65 and over",
+   "definition": "Population aged 65 and over. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "global": "over65Population"
+  },
+  "population": {
+   "info": "Number of people residing in the geographic area",
+   "definition": "Number of people residing in the geographic area (Bevoelkerungsstand, Fortschreibung des Bevoelkerungsstandes, statistic 12411).",
+   "type": "count",
+   "unit": "",
+   "global": "population"
+  },
+  "population18to29": {
+   "info": "Population aged 18-29",
+   "definition": "Population aged 18-29. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "population30to49": {
+   "info": "Population aged 30-49",
+   "definition": "Population aged 30-49. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "population50to64": {
+   "info": "Population aged 50-64",
+   "definition": "Population aged 50-64. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "under18Population": {
+   "info": "Population under 18",
+   "definition": "Population under 18. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "global": "under18Population"
+  }
+ }
+}

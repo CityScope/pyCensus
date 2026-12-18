@@ -1,0 +1,236 @@
+{
+ "level": "group",
+ "columns": {
+  "edu15ApprenticeshipOrTradesCertificateOrDiploma": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: Apprenticeship or trades certificate or diploma.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu15BachelorSDegree": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: Bachelor's degree.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu15BachelorSDegreeOrHigher": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: Bachelor’s degree or higher.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu15CollegeCEGEPOrOtherNonUniversityCertificateOrDiploma": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: College, CEGEP or other non-university certificate or diploma.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu15DegreeInMedicineDentistryVeterinaryMedicineOrOptometry": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: Degree in medicine, dentistry, veterinary medicine or optometry.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu15EarnedDoctorate": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: Earned doctorate.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu15HighSecondarySchoolDiplomaOrEquivalencyCertificate": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: High (secondary) school diploma or equivalency certificate.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu15MasterSDegree": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: Master's degree.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu15NoCertificateDiplomaOrDegree": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: No certificate, diploma or degree.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu15PostsecondaryCertificateDiplomaOrDegree": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: Postsecondary certificate, diploma or degree.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu15PostsecondaryCertificateOrDiplomaBelowBachelorLevel": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: Postsecondary certificate or diploma below bachelor level.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu15_universe": {
+   "info": "Total",
+   "definition": "Total - Highest certificate, diploma or degree for the population aged 15 years and over in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu15UniversityCertificateOrDiplomaAboveBachelorLevel": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: University certificate or diploma above bachelor level.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu15UniversityCertificateOrDiplomaBelowBachelorLevel": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 15 years and over in private households: University certificate or diploma below bachelor level.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu25to64ApprenticeshipOrTradesCertificateOrDiploma": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: Apprenticeship or trades certificate or diploma.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu25to64BachelorSDegree": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: Bachelor's degree.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu25to64BachelorSDegreeOrHigher": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: Bachelor’s degree or higher.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu25to64CollegeCEGEPOrOtherNonUniversityCertificateOrDiploma": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: College, CEGEP or other non-university certificate or diploma.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu25to64DegreeInMedicineDentistryVeterinaryMedicineOrOptometry": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: Degree in medicine, dentistry, veterinary medicine or optometry.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu25to64EarnedDoctorate": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: Earned doctorate.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu25to64HighSecondarySchoolDiplomaOrEquivalencyCertificate": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: High (secondary) school diploma or equivalency certificate.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu25to64MasterSDegree": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: Master's degree.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu25to64NoCertificateDiplomaOrDegree": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: No certificate, diploma or degree.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu25to64PostsecondaryCertificateDiplomaOrDegree": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: Postsecondary certificate, diploma or degree.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu25to64PostsecondaryCertificateOrDiplomaBelowBachelorLevel": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: Postsecondary certificate or diploma below bachelor level.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu25to64_universe": {
+   "info": "Total",
+   "definition": "Total - Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu25to64UniversityCertificateOrDiplomaAboveBachelorLevel": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: University certificate or diploma above bachelor level.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "edu25to64UniversityCertificateOrDiplomaBelowBachelorLevel": {
+   "info": "Highest certificate, diploma or degree for the population",
+   "definition": "Highest certificate, diploma or degree for the population aged 25 to 64 years in private households: University certificate or diploma below bachelor level.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "educationOtherTertiaryPopulation": {
+   "info": "Population aged 15+ in private households whose highest",
+   "definition": "Population aged 15+ in private households whose highest credential is a postsecondary certificate or diploma below bachelor level (trades, apprenticeship, college/CEGEP, or university certificate below bachelor), 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = 70, DA 35203712 = 125, DA 35204196 = 60, DA 35201868 = 155.",
+   "type": "count",
+   "unit": "",
+   "global": "educationOtherTertiaryPopulation"
+  },
+  "educationPrimaryOrLessPopulation": {
+   "info": "Population aged 15+ in private households with no",
+   "definition": "Population aged 15+ in private households with no certificate, diploma or degree, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = 25, DA 35203712 = 75, DA 35204196 = 65, DA 35201868 = 160.",
+   "type": "count",
+   "unit": "",
+   "global": "educationPrimaryOrLessPopulation"
+  },
+  "educationSecondaryPopulation": {
+   "info": "Population aged 15+ in private households whose highest",
+   "definition": "Population aged 15+ in private households whose highest credential is a high school diploma or equivalency certificate, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = 130, DA 35203712 = 70, DA 35204196 = 35, DA 35201868 = 245.",
+   "type": "count",
+   "unit": "",
+   "global": "educationSecondaryPopulation"
+  },
+  "educationTotalPopulation": {
+   "info": "Denominator for the educationXPopulation fields",
+   "definition": "Denominator for the educationXPopulation fields: population aged 15+ in private households with a highest-certificate-attained response, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "educationUniversityPopulation": {
+   "info": "Population aged 15+ in private households whose highest",
+   "definition": "Population aged 15+ in private households whose highest credential is a bachelor's degree or higher, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = 90, DA 35203712 = 85, DA 35204196 = 225, DA 35201868 = 195.",
+   "type": "count",
+   "unit": "",
+   "global": "educationUniversityPopulation"
+  }
+ }
+}

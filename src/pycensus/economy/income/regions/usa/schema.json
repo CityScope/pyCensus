@@ -1,0 +1,82 @@
+{
+ "level": "group",
+ "columns": {
+  "earningsMedianWorkers": {
+   "info": "Median earnings in the past 12 months of workers 16+",
+   "definition": "Median earnings in the past 12 months of workers 16+ (USD).",
+   "type": "median",
+   "unit": "",
+   "global": null
+  },
+  "familyIncomeMedian": {
+   "info": "Median family income",
+   "definition": "Median family income (USD).",
+   "type": "median",
+   "unit": "",
+   "global": null
+  },
+  "incomeGini": {
+   "info": "Gini index of income inequality",
+   "definition": "Gini index of income inequality (0 = perfect equality, 1 = perfect inequality).",
+   "type": "median",
+   "unit": "",
+   "global": null
+  },
+  "incomeHouseholds100kTo200k": {
+   "info": "Households with annual income $100,000 to $199,999",
+   "definition": "Households with annual income $100,000 to $199,999.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "incomeHouseholds10kTo25k": {
+   "info": "Households with annual income $10,000 to $24,999",
+   "definition": "Households with annual income $10,000 to $24,999.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "incomeHouseholds200kPlus": {
+   "info": "Households with annual income $200,000 or more",
+   "definition": "Households with annual income $200,000 or more.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "incomeHouseholds25kTo50k": {
+   "info": "Households with annual income $25,000 to $49,999",
+   "definition": "Households with annual income $25,000 to $49,999.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "incomeHouseholds50kTo100k": {
+   "info": "Households with annual income $50,000 to $99,999",
+   "definition": "Households with annual income $50,000 to $99,999.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "incomeHouseholdsUnder10k": {
+   "info": "Households with annual income under $10,000",
+   "definition": "Households with annual income under $10,000.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "incomeMeanCapita": {
+   "info": "Mean annual per-capita income",
+   "definition": "Mean annual per-capita income.",
+   "type": "mean",
+   "unit": "",
+   "global": null
+  },
+  "medianHouseholdIncome": {
+   "info": "Median annual household income",
+   "definition": "Median annual household income. Matches global_schema.json's medianHouseholdIncome exactly.",
+   "type": "median",
+   "unit": "",
+   "global": "medianHouseholdIncome"
+  }
+ }
+}

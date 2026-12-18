@@ -29,7 +29,7 @@ NOT_PART_OF = {"dwellings", "cars", "households", "povertyPopulation"}   # pover
 # A part is compared with the total of ITS OWN source when the file carries one: the ACS commuting-mode counts belong to the workers of table B08301 (not to the employed residents
 # of B23025), the foreign born to the ACS population of the nativity table (not to the 2020 census population: another year and another count).
 OWN_TOTAL = {"carCommuters": "acs5_workers", "walkCommuters": "acs5_workers", "publicTransportCommuters": "acs5_workers", "bikeCommuters": "acs5_workers",
-             "motorcycleCommuters": "acs5_workers", "foreignBornPopulation": "acs5_nativityUniverse"}
+             "motorcycleCommuters": "acs5_workers", "foreignBornPopulation": "acs5_nativity_universe"}
 
 
 def load_schema() -> dict:

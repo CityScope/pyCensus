@@ -1,0 +1,100 @@
+{
+ "country": "canada",
+ "source": "statcan",
+ "full_name": "Statistics Canada 2021 Census of Population -- Population and dwelling counts (PID 98-10-0002)",
+ "years": [
+  2021
+ ],
+ "levels": [
+  "province",
+  "municipality",
+  "dissemination-area",
+  "dissemination-block"
+ ],
+ "client": "pycensus.clients.statcan.statcan",
+ "function": "load",
+ "source_features": [
+  "population",
+  "households",
+  "dwellings",
+  "householdSizeMean",
+  "medianHouseholdIncome",
+  "meanHouseholdIncome",
+  "ownerHouseholds",
+  "renterHouseholds",
+  "educationTotalPopulation",
+  "educationPrimaryOrLessPopulation",
+  "educationSecondaryPopulation",
+  "educationOtherTertiaryPopulation",
+  "educationUniversityPopulation",
+  "commuteTotalPopulation",
+  "carCommuters",
+  "publicTransportCommuters",
+  "walkCommuters",
+  "bikeCommuters",
+  "foreignBornPopulation",
+  "jobsTotal",
+  "ethnoculturalMinority"
+ ],
+ "features": [
+  {
+   "category": "population",
+   "feature_name": "foreignBornPopulation",
+   "original_name": "Immigrants",
+   "country": "canada",
+   "source": "statcan",
+   "codes": [
+    "Immigrants"
+   ],
+   "info": "Immigrant population, 2021 Census",
+   "definition": "Immigrant population (persons who are, or have ever been, a landed immigrant/permanent resident of Canada), 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified 2026-08-23: Canada total 8,361,505 (23.0% of population) matches StatCan's own widely-published 2021 Census headline immigrant count/share exactly; downtown-Toronto DA 35204609 = 160 (45.1%).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "population",
+   "relative_to": "population",
+   "constant_total": true,
+   "subtopic": "nativity",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "native_levels": [
+    "dissemination-block",
+    "dissemination-area",
+    "municipality",
+    "province"
+   ],
+   "partitions": [
+    "birthplace_foreign_born"
+   ],
+   "country_column": "foreignBornPopulation"
+  },
+  {
+   "category": "population",
+   "feature_name": "ethnoculturalMinority",
+   "original_name": "Total visible minority population",
+   "country": "canada",
+   "source": "statcan",
+   "codes": [
+    "Total visible minority population"
+   ],
+   "info": "Visible minority population, 2021 Census",
+   "definition": "Visible minority population (persons, other than Aboriginal peoples, who are non-Caucasian in race or non-white in colour), 2021 Census (25% sample data). Dissemination-area level from the Census Profile (98-401-X2021006); only provinces whose file is wired in CENSUS_PROFILE_GEONO_BY_PROVINCE are available (Ontario).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "population",
+   "relative_to": "population",
+   "constant_total": true,
+   "count": true,
+   "native_levels": [
+    "dissemination-area"
+   ],
+   "measurement": "estimate",
+   "country_column": "ethnoculturalMinority",
+   "data_type": "survey"
+  }
+ ]
+}

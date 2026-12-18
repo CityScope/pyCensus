@@ -1,0 +1,160 @@
+{
+ "country": "taiwan",
+ "source": "moi",
+ "full_name": "MOI RIS resident population by sex (現住人口數按性別、身分分), ODRP013",
+ "years": [
+  2025
+ ],
+ "levels": [
+  "village",
+  "district",
+  "county_city",
+  "nation"
+ ],
+ "client": "pycensus.clients.moi.moi",
+ "function": "load",
+ "source_features": [
+  "population",
+  "malePopulation",
+  "femalePopulation",
+  "households",
+  "ethnoculturalMinority",
+  "under18Population",
+  "adultPopulation",
+  "over65Population",
+  "medianAge",
+  "population15plus",
+  "educationPrimaryOrLessPopulation",
+  "educationSecondaryPopulation",
+  "educationUniversityPopulation",
+  "educationOtherTertiaryPopulation",
+  "householdsOrdinary",
+  "householdsBusiness",
+  "householdsSinglePerson",
+  "births",
+  "deaths",
+  "marriages",
+  "taxpayerUnits",
+  "meanHouseholdIncome",
+  "medianHouseholdIncome",
+  "incomeFirstQuartile",
+  "incomeThirdQuartile",
+  "templesRate",
+  "buddhistTemplesRate",
+  "taoistTemplesRate",
+  "yiguandaoTemplesRate"
+ ],
+ "features": [
+  {
+   "category": "population",
+   "feature_name": "households",
+   "original_name": "household_no",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "household_no"
+   ],
+   "info": "Number of registered households, MOI RIS ODRP014, village",
+   "definition": "Number of registered households (戶數), MOI RIS ODRP014 (村里戶數、單一年齡人口), village granularity, merged onto ODRP013 rows by district_code. Matches global_schema.json's households exactly.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ],
+   "country_column": "households"
+  },
+  {
+   "category": "housing",
+   "feature_name": "householdsOrdinary",
+   "original_name": "household_ordinary_total",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "household_ordinary_total"
+   ],
+   "info": "Ordinary households",
+   "definition": "Ordinary (family) households (ODRP019).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "households",
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ],
+   "country_column": "householdsOrdinary"
+  },
+  {
+   "category": "housing",
+   "feature_name": "householdsBusiness",
+   "original_name": "household_business_total",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "household_business_total"
+   ],
+   "info": "Business households",
+   "definition": "Business households (ODRP019).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "households",
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ],
+   "country_column": "householdsBusiness"
+  },
+  {
+   "category": "housing",
+   "feature_name": "householdsSinglePerson",
+   "original_name": "household_single_total",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "household_single_total"
+   ],
+   "info": "Single-person households",
+   "definition": "Single-person households (ODRP019).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "households",
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ],
+   "country_column": "householdsSinglePerson"
+  }
+ ]
+}

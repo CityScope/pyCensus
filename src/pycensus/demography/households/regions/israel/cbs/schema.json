@@ -1,0 +1,213 @@
+{
+ "country": "israel",
+ "source": "cbs",
+ "full_name": "CBS Census 2022 (locality-level, 2021 boundary vintage)",
+ "description": "Real field codes verified against a live query of CBS's own ArcGIS-hosted 'census_2022_setl_all_2021' layer (see pycensus.israel.constants.CENSUS_SETL_2022_URL) on 2026-08-19, e.g. SETL_CODE=9000 (Be'er Sheva) returning pop_approx=217580.0 -- consistent with Be'er Sheva's well-documented population of roughly 210,000+.",
+ "source_url": "https://services8.arcgis.com/JcXY3lLZni6BK4El/arcgis/rest/services/%D7%A9%D7%9B%D7%91%D7%AA_%D7%99%D7%99%D7%A9%D7%95%D7%91%D7%99%D7%9D_2021_%D7%A0%D7%AA%D7%95%D7%A0%D7%99_%D7%9E%D7%A4%D7%A7%D7%93_2022/FeatureServer/1",
+ "years": [
+  2022
+ ],
+ "levels": [
+  "locality",
+  "statistical_area"
+ ],
+ "client": "pycensus.clients.cbs.cbs",
+ "function": "load",
+ "source_features": [
+  "population",
+  "households",
+  "populationDensity",
+  "populationChangeSince2008",
+  "sexRatio",
+  "ageMedian",
+  "populationShare019",
+  "populationShare2064",
+  "populationShare65plus",
+  "dependencyRatio",
+  "householdSizeMean",
+  "employmentRate",
+  "selfEmployedRate",
+  "employeesMedianAnnualWage",
+  "workOutsideLocalityRate",
+  "academicDegreeRate",
+  "householdsOwnerRate",
+  "householdsRenterRate",
+  "householdsNoVehicleRate",
+  "households2plusVehicleRate",
+  "foreignResidentRate",
+  "institutionalizedResidentRate",
+  "ageMedianMale",
+  "ageMedianFemale",
+  "laborForceParticipationRate",
+  "workHoursMeanWeekly",
+  "selfEmployedMedianAnnualWage",
+  "topWageDecileEmployeesRate",
+  "householdsWithYoungChildrenRate",
+  "householdsWithYoungAdultsRate",
+  "childrenBornMean",
+  "foreignBornPopulation",
+  "householdsWithParkingRate",
+  "religionCode",
+  "jewishPopulation",
+  "muslimPopulation",
+  "christianPopulation",
+  "druzePopulation",
+  "otherReligionPopulation",
+  "religiosityCode",
+  "secularPopulation",
+  "traditionalReligiosityPopulation",
+  "religiousObservantPopulation",
+  "haredimPopulation",
+  "otherReligiosityPopulation",
+  "over65Population",
+  "malePopulation",
+  "femalePopulation"
+ ],
+ "features": [
+  {
+   "category": "population",
+   "feature_name": "households",
+   "original_name": "hh_total_approx",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [
+    "hh_total_approx"
+   ],
+   "info": "Approximate number of households in the locality",
+   "definition": "Approximate number of households in the locality.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "divide_area_weighted",
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "locality"
+   ],
+   "country_column": "households"
+  },
+  {
+   "feature_name": "householdSizeMean",
+   "original_name": "size_avg",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [
+    "size_avg"
+   ],
+   "info": "Average persons per household",
+   "definition": "Average persons per household.",
+   "type": "rate",
+   "unit": "persons",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "households",
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "locality"
+   ],
+   "country_column": "householdSizeMean"
+  },
+  {
+   "feature_name": "householdsOwnerRate",
+   "original_name": "own_pcnt",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [
+    "own_pcnt"
+   ],
+   "info": "Share of households that own their dwelling",
+   "definition": "Share of households that own their dwelling.",
+   "type": "rate",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "households",
+   "subtopic": "tenure",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "locality"
+   ],
+   "country_column": "householdsOwnerRate"
+  },
+  {
+   "feature_name": "householdsWithYoungChildrenRate",
+   "original_name": "hh0_5_pcnt",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [
+    "hh0_5_pcnt"
+   ],
+   "info": "Share of households with a child aged 0-5",
+   "definition": "Share of households with a child aged 0-5. Verified live 2026-08-22: Beersheba (SETL_CODE=9000) hh0_5_pcnt=16.5.",
+   "type": "rate",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "households",
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "locality"
+   ],
+   "country_column": "householdsWithYoungChildrenRate"
+  },
+  {
+   "feature_name": "householdsWithYoungAdultsRate",
+   "original_name": "hh18_24_pcnt",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [
+    "hh18_24_pcnt"
+   ],
+   "info": "Share of households with a resident aged 18-24",
+   "definition": "Share of households with a resident aged 18-24. Verified live 2026-08-22: Beersheba (SETL_CODE=9000) hh18_24_pcnt=21.",
+   "type": "rate",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "households",
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "locality"
+   ],
+   "country_column": "householdsWithYoungAdultsRate"
+  },
+  {
+   "feature_name": "householdsWithParkingRate",
+   "original_name": "Parking_pcnt",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [
+    "Parking_pcnt"
+   ],
+   "info": "Share of households with a parking space",
+   "definition": "Share of households with a parking space. Verified live 2026-08-22: Beersheba (SETL_CODE=9000) Parking_pcnt=62.9.",
+   "type": "rate",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "households",
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "locality"
+   ],
+   "country_column": "householdsWithParkingRate"
+  }
+ ]
+}

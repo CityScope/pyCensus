@@ -1,0 +1,35 @@
+{
+  "level": "group",
+  "country": "israel",
+  "info": "Geometry levels of Israel.",
+  "levels": {
+    "nation": {
+      "global": "nation",
+      "info": "Whole country.",
+      "geometry": "cbs"
+    },
+    "district": {
+      "global": "region",
+      "info": "6 districts (mehozot).",
+      "geometry": "cbs"
+    },
+    "locality": {
+      "global": "municipality",
+      "info": "Localities (municipalities, local councils).",
+      "geometry": "cbs"
+    },
+    "statistical_area": {
+      "global": [
+        "district",
+        "section"
+      ],
+      "info": "Statistical areas.",
+      "geometry": "cbs"
+    },
+    "subdistrict": {
+      "global": "subregion",
+      "info": "Sub-districts (nafot), 15. No boundary source wired yet.",
+      "geometry": null
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+ "country": "israel",
+ "source": "cbs",
+ "full_name": "CBS Census 2022 (locality-level, 2021 boundary vintage)",
+ "description": "Real field codes verified against a live query of CBS's own ArcGIS-hosted 'census_2022_setl_all_2021' layer (see pycensus.israel.constants.CENSUS_SETL_2022_URL) on 2026-08-19, e.g. SETL_CODE=9000 (Be'er Sheva) returning pop_approx=217580.0 -- consistent with Be'er Sheva's well-documented population of roughly 210,000+.",
+ "source_url": "https://services8.arcgis.com/JcXY3lLZni6BK4El/arcgis/rest/services/%D7%A9%D7%9B%D7%91%D7%AA_%D7%99%D7%99%D7%A9%D7%95%D7%91%D7%99%D7%9D_2021_%D7%A0%D7%AA%D7%95%D7%A0%D7%99_%D7%9E%D7%A4%D7%A7%D7%93_2022/FeatureServer/1",
+ "years": [
+  2022
+ ],
+ "levels": [
+  "locality",
+  "statistical_area"
+ ],
+ "client": "pycensus.clients.cbs.cbs",
+ "function": "load",
+ "source_features": [
+  "population",
+  "households",
+  "populationDensity",
+  "populationChangeSince2008",
+  "sexRatio",
+  "ageMedian",
+  "populationShare019",
+  "populationShare2064",
+  "populationShare65plus",
+  "dependencyRatio",
+  "householdSizeMean",
+  "employmentRate",
+  "selfEmployedRate",
+  "employeesMedianAnnualWage",
+  "workOutsideLocalityRate",
+  "academicDegreeRate",
+  "householdsOwnerRate",
+  "householdsRenterRate",
+  "householdsNoVehicleRate",
+  "households2plusVehicleRate",
+  "foreignResidentRate",
+  "institutionalizedResidentRate",
+  "ageMedianMale",
+  "ageMedianFemale",
+  "laborForceParticipationRate",
+  "workHoursMeanWeekly",
+  "selfEmployedMedianAnnualWage",
+  "topWageDecileEmployeesRate",
+  "householdsWithYoungChildrenRate",
+  "householdsWithYoungAdultsRate",
+  "childrenBornMean",
+  "foreignBornPopulation",
+  "householdsWithParkingRate",
+  "religionCode",
+  "jewishPopulation",
+  "muslimPopulation",
+  "christianPopulation",
+  "druzePopulation",
+  "otherReligionPopulation",
+  "religiosityCode",
+  "secularPopulation",
+  "traditionalReligiosityPopulation",
+  "religiousObservantPopulation",
+  "haredimPopulation",
+  "otherReligiosityPopulation",
+  "over65Population",
+  "malePopulation",
+  "femalePopulation"
+ ],
+ "features": [
+  {
+   "feature_name": "householdsNoVehicleRate",
+   "original_name": "Vehicle0_pcnt",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [
+    "Vehicle0_pcnt"
+   ],
+   "info": "Share of households owning no vehicle",
+   "definition": "Share of households owning no vehicle.",
+   "type": "rate",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "households",
+   "subtopic": "car_ownership",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "locality"
+   ],
+   "country_column": "householdsNoVehicleRate"
+  },
+  {
+   "feature_name": "households2plusVehicleRate",
+   "original_name": "Vehicle2up_pcnt",
+   "country": "israel",
+   "source": "cbs",
+   "codes": [
+    "Vehicle2up_pcnt"
+   ],
+   "info": "Share of households owning 2 or more vehicles",
+   "definition": "Share of households owning 2 or more vehicles.",
+   "type": "rate",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "households",
+   "subtopic": "car_ownership",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "locality"
+   ],
+   "country_column": "households2plusVehicleRate"
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "country": "usa",
+ "source": "dhc",
+ "full_name": "US Census DHC 2020",
+ "years": [
+  2020
+ ],
+ "levels": [
+  "nation",
+  "region",
+  "division",
+  "state",
+  "county",
+  "county_subdivision",
+  "place",
+  "census_tract",
+  "block_group",
+  "block",
+  "congressional_district",
+  "public_use_microdata_area",
+  "zcta",
+  "school_district",
+  "american_indian_alaska_native_area",
+  "alaska_native_regional_corporation",
+  "hawaiian_home_land"
+ ],
+ "native_levels": [
+  "state",
+  "county",
+  "tract",
+  "blockgroup",
+  "block",
+  "county_subdivision",
+  "place",
+  "congressional_district",
+  "public_use_microdata_area",
+  "zcta",
+  "school_district"
+ ],
+ "client": "pycensus.clients.us_census.dhc",
+ "function": "load",
+ "source_features": [
+  "population",
+  "housingUnits",
+  "malePopulation",
+  "femalePopulation",
+  "under18Population",
+  "age18to64Population",
+  "over65Population",
+  "urbanPopulation",
+  "whitePopulation",
+  "blackPopulation",
+  "nativePopulation",
+  "asianPopulation",
+  "otherRacePopulation",
+  "hispanicPopulation",
+  "nonwhitePopulation"
+ ],
+ "features": [
+  {
+   "category": "population",
+   "feature_name": "whitePopulation",
+   "original_name": "P3_002N",
+   "country": "usa",
+   "source": "dhc",
+   "codes": [
+    "P3_002N"
+   ],
+   "info": "Number of residents identifying as White alone",
+   "definition": "Number of residents identifying as White alone (not Hispanic or Latino origin questions notwithstanding).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "absolute_field": "",
+   "subtopic": "ethnicity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "block",
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ],
+   "partitions": [
+    "us_race_alone"
+   ],
+   "country_column": "whitePopulation"
+  },
+  {
+   "category": "population",
+   "feature_name": "blackPopulation",
+   "original_name": "P3_003N",
+   "country": "usa",
+   "source": "dhc",
+   "codes": [
+    "P3_003N"
+   ],
+   "info": "Number of residents identifying as Black or African",
+   "definition": "Number of residents identifying as Black or African American alone.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "absolute_field": "",
+   "subtopic": "ethnicity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "block",
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ],
+   "partitions": [
+    "us_race_alone"
+   ],
+   "country_column": "blackPopulation"
+  },
+  {
+   "category": "population",
+   "feature_name": "nativePopulation",
+   "original_name": "P3_004N",
+   "country": "usa",
+   "source": "dhc",
+   "codes": [
+    "P3_004N"
+   ],
+   "info": "Number of residents identifying as American Indian or",
+   "definition": "Number of residents identifying as American Indian or Alaska Native alone.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "absolute_field": "",
+   "subtopic": "ethnicity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "block",
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ],
+   "partitions": [
+    "us_race_alone"
+   ],
+   "country_column": "nativePopulation"
+  },
+  {
+   "category": "population",
+   "feature_name": "asianPopulation",
+   "original_name": "P3_005N",
+   "country": "usa",
+   "source": "dhc",
+   "codes": [
+    "P3_005N"
+   ],
+   "info": "Number of residents identifying as Asian alone",
+   "definition": "Number of residents identifying as Asian alone.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "absolute_field": "",
+   "subtopic": "ethnicity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "block",
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ],
+   "partitions": [
+    "us_race_alone"
+   ],
+   "country_column": "asianPopulation"
+  },
+  {
+   "category": "population",
+   "feature_name": "otherRacePopulation",
+   "original_name": "P3_006N, P3_007N, P3_008N",
+   "country": "usa",
+   "source": "dhc",
+   "codes": [
+    "P3_006N",
+    "P3_007N",
+    "P3_008N"
+   ],
+   "info": "Number of residents identifying as Native Hawaiian/Other",
+   "definition": "Number of residents identifying as Native Hawaiian/Other Pacific Islander alone, some other race alone, or two or more races.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "absolute_field": "",
+   "subtopic": "ethnicity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "block",
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ],
+   "partitions": [
+    "us_race_alone"
+   ],
+   "country_column": "otherRacePopulation"
+  },
+  {
+   "category": "population",
+   "feature_name": "hispanicPopulation",
+   "original_name": "P5_010N",
+   "country": "usa",
+   "source": "dhc",
+   "codes": [
+    "P5_010N"
+   ],
+   "info": "Number of residents of Hispanic or Latino origin",
+   "definition": "Number of residents of Hispanic or Latino origin (of any race).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "absolute_field": "",
+   "subtopic": "ethnicity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "block",
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ],
+   "partitions": [
+    "us_hispanic_origin_any_race"
+   ],
+   "country_column": "hispanicPopulation"
+  },
+  {
+   "category": "raceEthnicity",
+   "feature_name": "nonwhitePopulation",
+   "original_name": "computed from population, whitePopulation",
+   "country": "usa",
+   "source": "dhc",
+   "codes": [],
+   "info": "Total population minus white population",
+   "definition": "Total population minus white population (non-white population).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "",
+   "absolute_field": "",
+   "computed_from": [
+    "population",
+    "whitePopulation"
+   ],
+   "subtopic": "ethnicity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "block",
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ],
+   "partitions": [
+    "us_race_alone"
+   ],
+   "country_column": "nonwhitePopulation"
+  }
+ ]
+}

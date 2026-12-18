@@ -1,0 +1,3890 @@
+{
+ "country": "usa",
+ "source": "acs5",
+ "full_name": "US Census ACS 5-year",
+ "features": [
+  {
+   "category": "population",
+   "feature_name": "population",
+   "original_name": "B01003_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B01003_001"
+   ],
+   "info": "Number of people residing in the geographic area",
+   "definition": "Number of people residing in the geographic area.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "built_area",
+   "count": true,
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "households",
+   "original_name": "B25044_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25044_001"
+   ],
+   "info": "Number of residential or private households in the",
+   "definition": "Number of residential or private households in the geographic area.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "householdsOwner",
+   "original_name": "B25003_002",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25003_002"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "households",
+   "unit": "",
+   "info": "Number of households occupied by their owner",
+   "definition": "Number of households occupied by their owner.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "householdsRenter",
+   "original_name": "B25003_003",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25003_003"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "households",
+   "unit": "",
+   "info": "Number of households occupied by a renter",
+   "definition": "Number of households occupied by a renter.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "householdSizeMean",
+   "original_name": "B25010_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25010_001"
+   ],
+   "type": "mean",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "unit": "",
+   "resampling_weight": "households",
+   "info": "Average number of people per household",
+   "definition": "Average number of people per household.",
+   "count": false,
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "population16plus",
+   "original_name": "B23025_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B23025_001"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "population",
+   "unit": "",
+   "info": "Number of residents aged 16 years or older",
+   "definition": "Number of residents aged 16 years or older.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "migration",
+   "feature_name": "foreignBornPopulation",
+   "original_name": "B05002_013",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B05002_013"
+   ],
+   "info": "Number of people born outside the United States",
+   "definition": "Number of people born outside the United States.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "built_area",
+   "count": true,
+   "native_levels": [
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "medianHouseholdIncome",
+   "original_name": "B19013_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B19013_001"
+   ],
+   "type": "median",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "unit": "",
+   "resampling_weight": "households",
+   "info": "Median annual household income",
+   "definition": "Median annual household income. Matches global_schema.json's medianHouseholdIncome exactly.",
+   "count": false,
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "incomeMeanCapita",
+   "original_name": "B19301_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B19301_001"
+   ],
+   "type": "mean",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "unit": "",
+   "resampling_weight": "population",
+   "info": "Mean annual per-capita income",
+   "definition": "Mean annual per-capita income.",
+   "count": false,
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "income",
+   "feature_name": "povertyPopulation",
+   "original_name": "C17002_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C17002_001"
+   ],
+   "info": "Number of people whose income or economic resources are",
+   "definition": "Number of people whose income or economic resources are below the applicable official poverty threshold.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "built_area",
+   "count": true,
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "povertyBelow100",
+   "original_name": "C17002_002, C17002_003",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C17002_002",
+    "C17002_003"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "povertyPopulation",
+   "unit": "",
+   "info": "Number of people with income below 100% of the poverty",
+   "definition": "Number of people with income below 100% of the poverty threshold.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "laborForce",
+   "original_name": "B23025_003",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B23025_003"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "population16plus",
+   "unit": "",
+   "info": "Number of residents aged 16+ who are in the civilian labor",
+   "definition": "Number of residents aged 16+ who are in the civilian labor force (employed or unemployed and seeking work).",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "unemployedResidents",
+   "original_name": "B23025_005",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B23025_005"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "laborForce",
+   "unit": "",
+   "info": "Number of residents in the labor force who are unemployed",
+   "definition": "Number of residents in the labor force who are unemployed. Matches global_schema.json's unemployedResidents exactly.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "workers",
+   "original_name": "B08301_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B08301_001"
+   ],
+   "type": "count",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "unit": "",
+   "resampling_weight": "built_area",
+   "info": "Number of employed residents aged 16+ who commute to work",
+   "definition": "Number of employed residents aged 16+ who commute to work (workers who did not work from home).",
+   "count": true,
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "carCommuters",
+   "original_name": "B08301_002",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B08301_002"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "workers",
+   "unit": "",
+   "info": "Number of workers whose primary commute mode is car, truck",
+   "definition": "Number of workers whose primary commute mode is car, truck, or van. Matches global_schema.json's carCommuters exactly.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "publicTransportCommuters",
+   "original_name": "B08301_010",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B08301_010"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "workers",
+   "unit": "",
+   "info": "Number of workers whose primary commute mode is public",
+   "definition": "Number of workers whose primary commute mode is public transportation. Matches global_schema.json's publicTransportCommuters exactly.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "walkCommuters",
+   "original_name": "B08301_019",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B08301_019"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "workers",
+   "unit": "",
+   "info": "Number of workers who walk to work",
+   "definition": "Number of workers who walk to work. Matches global_schema.json's walkCommuters exactly.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "bikeCommuters",
+   "original_name": "B08301_018",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B08301_018"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "workers",
+   "unit": "",
+   "info": "Number of workers who commute by bicycle",
+   "definition": "Number of workers who commute by bicycle. Matches global_schema.json's bikeCommuters exactly.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "commutersNotWorkingFromHome",
+   "original_name": "B08303_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B08303_001"
+   ],
+   "type": "count",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "unit": "persons",
+   "info": "Workers 16+ who do not work from home",
+   "definition": "Workers 16+ who do not work from home (the total of the ACS travel-time-to-work table B08303; the table has no mean).",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "vehiclesHouseholds0",
+   "original_name": "B25044_003, B25044_010",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25044_003",
+    "B25044_010"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "households",
+   "unit": "",
+   "info": "Number of households with no vehicles available",
+   "definition": "Number of households with no vehicles available.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "rentBurdenPopulation",
+   "original_name": "B25070_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25070_001"
+   ],
+   "type": "count",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "unit": "",
+   "resampling_weight": "built_area",
+   "info": "Number of renter-occupied housing units for which gross",
+   "definition": "Number of renter-occupied housing units for which gross rent as a percentage of household income is computed.",
+   "count": true,
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "rentBurdened",
+   "original_name": "B25070_007, B25070_008, B25070_009, B25070_010",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25070_007",
+    "B25070_008",
+    "B25070_009",
+    "B25070_010"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "rentBurdenPopulation",
+   "unit": "",
+   "info": "Number of renter households paying 35% or more of household",
+   "definition": "Number of renter households paying 35% or more of household income toward gross rent.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "rentMedianGross",
+   "original_name": "B25064_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25064_001"
+   ],
+   "type": "median",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "unit": "",
+   "resampling_weight": "households",
+   "info": "Median gross rent of renter-occupied housing units",
+   "definition": "Median gross rent (contract rent plus utilities) of renter-occupied housing units.",
+   "count": false,
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "population25plus",
+   "original_name": "B15003_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B15003_001"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "population",
+   "unit": "",
+   "info": "Population aged 25 years or older",
+   "definition": "Population aged 25 years or older (denominator for educational attainment breakdowns).",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "medianAge",
+   "original_name": "B01002_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B01002_001"
+   ],
+   "info": "Median age of the population",
+   "definition": "Median age of the population.",
+   "type": "median",
+   "unit": "years",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "count": false,
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "educationLessThanHs",
+   "original_name": "B15003_002, B15003_003, B15003_004, B15003_005, B15003_006, B15003_007, B15003_008, B15003_009, B15003_010, B15003_011, B15003_012, B15003_013, B15003_014, B15003_015, B15003_016",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B15003_002",
+    "B15003_003",
+    "B15003_004",
+    "B15003_005",
+    "B15003_006",
+    "B15003_007",
+    "B15003_008",
+    "B15003_009",
+    "B15003_010",
+    "B15003_011",
+    "B15003_012",
+    "B15003_013",
+    "B15003_014",
+    "B15003_015",
+    "B15003_016"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "population25plus",
+   "unit": "",
+   "info": "Number of adults 25+ whose highest completed education is",
+   "definition": "Number of adults 25+ whose highest completed education is below a high school diploma.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "educationBachelorsPlus",
+   "original_name": "B15003_022, B15003_023, B15003_024, B15003_025",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B15003_022",
+    "B15003_023",
+    "B15003_024",
+    "B15003_025"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "population25plus",
+   "unit": "",
+   "info": "Number of adults 25+ whose highest completed education is a",
+   "definition": "Number of adults 25+ whose highest completed education is a bachelor's degree or higher.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "educationHighSchool",
+   "original_name": "B15003_017, B15003_018",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B15003_017",
+    "B15003_018"
+   ],
+   "info": "Population 25+ with high school diploma or equivalent",
+   "definition": "Population 25+ with high school diploma or equivalent (no college).",
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "population25plus",
+   "unit": "",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "educationSomeCollege",
+   "original_name": "B15003_019, B15003_020, B15003_021",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B15003_019",
+    "B15003_020",
+    "B15003_021"
+   ],
+   "info": "Population 25+ with some college or associate degree",
+   "definition": "Population 25+ with some college or associate degree.",
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "population25plus",
+   "unit": "",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "vehiclesHouseholds1",
+   "original_name": "B25044_004, B25044_011",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25044_004",
+    "B25044_011"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "households",
+   "unit": "",
+   "info": "Number of households with exactly 1 vehicle available",
+   "definition": "Number of households with exactly 1 vehicle available.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "vehiclesHouseholds2",
+   "original_name": "B25044_005, B25044_012",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25044_005",
+    "B25044_012"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "households",
+   "unit": "",
+   "info": "Number of households with exactly 2 vehicles available",
+   "definition": "Number of households with exactly 2 vehicles available.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "vehiclesHouseholds3Plus",
+   "original_name": "B25044_006, B25044_007, B25044_008, B25044_013, B25044_014, B25044_015",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25044_006",
+    "B25044_007",
+    "B25044_008",
+    "B25044_013",
+    "B25044_014",
+    "B25044_015"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "households",
+   "unit": "",
+   "info": "Number of households with 3 or more vehicles available",
+   "definition": "Number of households with 3 or more vehicles available.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "householdsWithChildren",
+   "original_name": "B11005_002",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B11005_002"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "households",
+   "unit": "",
+   "info": "Number of households with one or more people under 18 years",
+   "definition": "Number of households with one or more people under 18 years.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "womenAge15to50",
+   "original_name": "B13016_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B13016_001"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "population",
+   "unit": "",
+   "info": "Number of women aged 15 to 50 years",
+   "definition": "Number of women aged 15 to 50 years (denominator for recent-fertility breakdowns).",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "womenWithBirthPast12Months",
+   "original_name": "B13016_002",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B13016_002"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "womenAge15to50",
+   "unit": "",
+   "info": "Number of women aged 15 to 50 who had a birth in the past",
+   "definition": "Number of women aged 15 to 50 who had a birth in the past 12 months.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "income",
+   "feature_name": "incomeGini",
+   "original_name": "B19083_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B19083_001"
+   ],
+   "type": "median",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "households",
+   "unit": "",
+   "info": "Gini index of income inequality",
+   "definition": "Gini index of income inequality (0 = perfect equality, 1 = perfect inequality).",
+   "count": false,
+   "native_levels": [
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "income",
+   "feature_name": "incomeHouseholdsUnder10k",
+   "original_name": "B19001_002",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B19001_002"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "households",
+   "unit": "",
+   "info": "Households with annual income under $10,000",
+   "definition": "Households with annual income under $10,000.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "income",
+   "feature_name": "incomeHouseholds10kTo25k",
+   "original_name": "B19001_003, B19001_004, B19001_005",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B19001_003",
+    "B19001_004",
+    "B19001_005"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "households",
+   "unit": "",
+   "info": "Households with annual income $10,000 to $24,999",
+   "definition": "Households with annual income $10,000 to $24,999.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "income",
+   "feature_name": "incomeHouseholds25kTo50k",
+   "original_name": "B19001_006, B19001_007, B19001_008, B19001_009, B19001_010",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B19001_006",
+    "B19001_007",
+    "B19001_008",
+    "B19001_009",
+    "B19001_010"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "households",
+   "unit": "",
+   "info": "Households with annual income $25,000 to $49,999",
+   "definition": "Households with annual income $25,000 to $49,999.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "income",
+   "feature_name": "incomeHouseholds50kTo100k",
+   "original_name": "B19001_011, B19001_012, B19001_013",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B19001_011",
+    "B19001_012",
+    "B19001_013"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "households",
+   "unit": "",
+   "info": "Households with annual income $50,000 to $99,999",
+   "definition": "Households with annual income $50,000 to $99,999.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "income",
+   "feature_name": "incomeHouseholds100kTo200k",
+   "original_name": "B19001_014, B19001_015, B19001_016",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B19001_014",
+    "B19001_015",
+    "B19001_016"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "households",
+   "unit": "",
+   "info": "Households with annual income $100,000 to $199,999",
+   "definition": "Households with annual income $100,000 to $199,999.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "income",
+   "feature_name": "incomeHouseholds200kPlus",
+   "original_name": "B19001_017",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B19001_017"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "households",
+   "unit": "",
+   "info": "Households with annual income $200,000 or more",
+   "definition": "Households with annual income $200,000 or more.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "education",
+   "feature_name": "educationBachelorsDegree",
+   "original_name": "B15003_022",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B15003_022"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "population25plus",
+   "unit": "",
+   "info": "Number of adults 25+ whose highest completed education is a",
+   "definition": "Number of adults 25+ whose highest completed education is a bachelor's degree (no higher degree).",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "education",
+   "feature_name": "educationMastersDegree",
+   "original_name": "B15003_023",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B15003_023"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "population25plus",
+   "unit": "",
+   "info": "Number of adults 25+ whose highest completed education is a",
+   "definition": "Number of adults 25+ whose highest completed education is a master's degree.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "education",
+   "feature_name": "educationProfessionalDegree",
+   "original_name": "B15003_024",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B15003_024"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "population25plus",
+   "unit": "",
+   "info": "Number of adults 25+ whose highest completed education is a",
+   "definition": "Number of adults 25+ whose highest completed education is a professional school degree (e.g. JD, MD).",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "education",
+   "feature_name": "educationDoctorateDegree",
+   "original_name": "B15003_025",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B15003_025"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "population25plus",
+   "unit": "",
+   "info": "Number of adults 25+ whose highest completed education is a",
+   "definition": "Number of adults 25+ whose highest completed education is a doctorate degree.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "employment",
+   "feature_name": "employedPopulation16plus",
+   "original_name": "C24010_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24010_001"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "population16plus",
+   "unit": "",
+   "info": "Civilian employed population aged 16+",
+   "definition": "Civilian employed population aged 16+ (denominator for occupation-category breakdowns).",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "employment",
+   "feature_name": "jobsManagementBusinessScienceArts",
+   "original_name": "C24010_003, C24010_039",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24010_003",
+    "C24010_039"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedPopulation16plus",
+   "unit": "",
+   "info": "Employed residents 16+ in management, business, science",
+   "definition": "Employed residents 16+ in management, business, science, and arts occupations.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "employment",
+   "feature_name": "jobsService",
+   "original_name": "C24010_019, C24010_055",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24010_019",
+    "C24010_055"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedPopulation16plus",
+   "unit": "",
+   "info": "Employed residents 16+ in service occupations",
+   "definition": "Employed residents 16+ in service occupations.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "employment",
+   "feature_name": "jobsSalesOffice",
+   "original_name": "C24010_027, C24010_063",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24010_027",
+    "C24010_063"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedPopulation16plus",
+   "unit": "",
+   "info": "Employed residents 16+ in sales and office occupations",
+   "definition": "Employed residents 16+ in sales and office occupations.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "employment",
+   "feature_name": "jobsNaturalResourcesConstructionMaintenance",
+   "original_name": "C24010_030, C24010_066",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24010_030",
+    "C24010_066"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedPopulation16plus",
+   "unit": "",
+   "info": "Employed residents 16+ in natural resources, construction",
+   "definition": "Employed residents 16+ in natural resources, construction, and maintenance occupations.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "employment",
+   "feature_name": "jobsProductionTransportationMaterialMoving",
+   "original_name": "C24010_034, C24010_070",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24010_034",
+    "C24010_070"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedPopulation16plus",
+   "unit": "",
+   "info": "Employed residents 16+ in production, transportation, and",
+   "definition": "Employed residents 16+ in production, transportation, and material moving occupations.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "employment",
+   "feature_name": "employedMalePopulation16plus",
+   "original_name": "C24010_002",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24010_002"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedPopulation16plus",
+   "unit": "",
+   "info": "Civilian employed male population aged 16+",
+   "definition": "Civilian employed male population aged 16+ (denominator for sex-disaggregated occupation breakdowns).",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "employment",
+   "feature_name": "employedFemalePopulation16plus",
+   "original_name": "C24010_038",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24010_038"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedPopulation16plus",
+   "unit": "",
+   "info": "Civilian employed female population aged 16+",
+   "definition": "Civilian employed female population aged 16+ (denominator for sex-disaggregated occupation breakdowns).",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "employment",
+   "feature_name": "jobsManagementBusinessScienceArtsMale",
+   "original_name": "C24010_003",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24010_003"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedMalePopulation16plus",
+   "unit": "",
+   "info": "Employed male residents 16+ in management, business",
+   "definition": "Employed male residents 16+ in management, business, science, and arts occupations.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "employment",
+   "feature_name": "jobsManagementBusinessScienceArtsFemale",
+   "original_name": "C24010_039",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24010_039"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedFemalePopulation16plus",
+   "unit": "",
+   "info": "Employed female residents 16+ in management, business",
+   "definition": "Employed female residents 16+ in management, business, science, and arts occupations.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "employment",
+   "feature_name": "jobsServiceMale",
+   "original_name": "C24010_019",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24010_019"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedMalePopulation16plus",
+   "unit": "",
+   "info": "Employed male residents 16+ in service occupations",
+   "definition": "Employed male residents 16+ in service occupations.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "employment",
+   "feature_name": "jobsServiceFemale",
+   "original_name": "C24010_055",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24010_055"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedFemalePopulation16plus",
+   "unit": "",
+   "info": "Employed female residents 16+ in service occupations",
+   "definition": "Employed female residents 16+ in service occupations.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "employment",
+   "feature_name": "jobsSalesOfficeMale",
+   "original_name": "C24010_027",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24010_027"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedMalePopulation16plus",
+   "unit": "",
+   "info": "Employed male residents 16+ in sales and office occupations",
+   "definition": "Employed male residents 16+ in sales and office occupations.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "employment",
+   "feature_name": "jobsSalesOfficeFemale",
+   "original_name": "C24010_063",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24010_063"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedFemalePopulation16plus",
+   "unit": "",
+   "info": "Employed female residents 16+ in sales and office",
+   "definition": "Employed female residents 16+ in sales and office occupations.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "employment",
+   "feature_name": "jobsNaturalResourcesConstructionMaintenanceMale",
+   "original_name": "C24010_030",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24010_030"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedMalePopulation16plus",
+   "unit": "",
+   "info": "Employed male residents 16+ in natural resources",
+   "definition": "Employed male residents 16+ in natural resources, construction, and maintenance occupations.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "employment",
+   "feature_name": "jobsNaturalResourcesConstructionMaintenanceFemale",
+   "original_name": "C24010_066",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24010_066"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedFemalePopulation16plus",
+   "unit": "",
+   "info": "Employed female residents 16+ in natural resources",
+   "definition": "Employed female residents 16+ in natural resources, construction, and maintenance occupations.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "employment",
+   "feature_name": "jobsProductionTransportationMaterialMovingMale",
+   "original_name": "C24010_034",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24010_034"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedMalePopulation16plus",
+   "unit": "",
+   "info": "Employed male residents 16+ in production, transportation",
+   "definition": "Employed male residents 16+ in production, transportation, and material moving occupations.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "employment",
+   "feature_name": "jobsProductionTransportationMaterialMovingFemale",
+   "original_name": "C24010_070",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24010_070"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedFemalePopulation16plus",
+   "unit": "",
+   "info": "Employed female residents 16+ in production",
+   "definition": "Employed female residents 16+ in production, transportation, and material moving occupations.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "carHouseholds",
+   "original_name": "B25044_004, B25044_005, B25044_006, B25044_007, B25044_008, B25044_011, B25044_012, B25044_013, B25044_014, B25044_015",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25044_004",
+    "B25044_005",
+    "B25044_006",
+    "B25044_007",
+    "B25044_008",
+    "B25044_011",
+    "B25044_012",
+    "B25044_013",
+    "B25044_014",
+    "B25044_015"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "households",
+   "unit": "",
+   "info": "Households with at least one vehicle available",
+   "definition": "Households with at least one vehicle available. Global schema carHouseholds.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "twoCarHouseholds",
+   "original_name": "B25044_005, B25044_006, B25044_007, B25044_008, B25044_012, B25044_013, B25044_014, B25044_015",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25044_005",
+    "B25044_006",
+    "B25044_007",
+    "B25044_008",
+    "B25044_012",
+    "B25044_013",
+    "B25044_014",
+    "B25044_015"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "households",
+   "unit": "",
+   "info": "Households with two or more vehicles available",
+   "definition": "Households with two or more vehicles available. Global schema twoCarHouseholds.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "cars",
+   "original_name": "B25046_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25046_001"
+   ],
+   "type": "count",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "unit": "",
+   "info": "Aggregate number of vehicles available to occupied housing",
+   "definition": "Aggregate number of vehicles available to occupied housing units. Global schema cars.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "employedResidents",
+   "original_name": "B23025_004",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B23025_004"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "population16plus",
+   "unit": "",
+   "info": "Employed civilians aged 16+ living in the area",
+   "definition": "Employed civilians aged 16+ living in the area. Global schema employedResidents.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "housingUnits",
+   "original_name": "B25002_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25002_001"
+   ],
+   "type": "count",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "unit": "",
+   "info": "Total housing units",
+   "definition": "Total housing units.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "vacantHousingUnits",
+   "original_name": "B25002_003",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25002_003"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "housingUnits",
+   "unit": "",
+   "info": "Vacant housing units",
+   "definition": "Vacant housing units.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "unitsDetached1",
+   "original_name": "B25024_002",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25024_002"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "housingUnits",
+   "unit": "",
+   "info": "Housing units in 1-unit detached structures",
+   "definition": "Housing units in 1-unit detached structures.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "unitsAttached1",
+   "original_name": "B25024_003",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25024_003"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "housingUnits",
+   "unit": "",
+   "info": "Housing units in 1-unit attached structures",
+   "definition": "Housing units in 1-unit attached structures.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "unitsSmallMulti2to9",
+   "original_name": "B25024_004, B25024_005, B25024_006",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25024_004",
+    "B25024_005",
+    "B25024_006"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "housingUnits",
+   "unit": "",
+   "info": "Housing units in structures with 2-9 units",
+   "definition": "Housing units in structures with 2-9 units.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "unitsMulti10to19",
+   "original_name": "B25024_007",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25024_007"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "housingUnits",
+   "unit": "",
+   "info": "Housing units in structures with 10-19 units",
+   "definition": "Housing units in structures with 10-19 units.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "unitsMulti20Plus",
+   "original_name": "B25024_008, B25024_009",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25024_008",
+    "B25024_009"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "housingUnits",
+   "unit": "",
+   "info": "Housing units in structures with 20 or more units",
+   "definition": "Housing units in structures with 20 or more units.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "unitsMobileHome",
+   "original_name": "B25024_010",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25024_010"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "housingUnits",
+   "unit": "",
+   "info": "Housing units that are mobile homes",
+   "definition": "Housing units that are mobile homes.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "homeValueMedian",
+   "original_name": "B25077_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25077_001"
+   ],
+   "type": "median",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "unit": "",
+   "resampling_weight": "householdsOwner",
+   "info": "Median value of owner-occupied housing units",
+   "definition": "Median value of owner-occupied housing units (USD).",
+   "count": false,
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "contractRentMedian",
+   "original_name": "B25058_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25058_001"
+   ],
+   "type": "median",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "unit": "",
+   "resampling_weight": "householdsRenter",
+   "info": "Median contract rent",
+   "definition": "Median contract rent (USD).",
+   "count": false,
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "rentBurdenMedian",
+   "original_name": "B25071_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25071_001"
+   ],
+   "type": "median",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "unit": "%",
+   "resampling_weight": "householdsRenter",
+   "info": "Median gross rent as a percentage of household income",
+   "definition": "Median gross rent as a percentage of household income.",
+   "count": false,
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "yearBuiltMedian",
+   "original_name": "B25035_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25035_001"
+   ],
+   "type": "median",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "unit": "",
+   "resampling_weight": "housingUnits",
+   "info": "Median year the housing structure was built",
+   "definition": "Median year the housing structure was built.",
+   "count": false,
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "roomsMedian",
+   "original_name": "B25018_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25018_001"
+   ],
+   "type": "median",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "unit": "",
+   "resampling_weight": "housingUnits",
+   "info": "Median number of rooms per housing unit",
+   "definition": "Median number of rooms per housing unit.",
+   "count": false,
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "familyHouseholds",
+   "original_name": "B11001_002",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B11001_002"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "households",
+   "unit": "",
+   "info": "Family households",
+   "definition": "Family households.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "livingAloneHouseholds",
+   "original_name": "B11001_008",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B11001_008"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "households",
+   "unit": "",
+   "info": "One-person non-family households",
+   "definition": "One-person (living alone) non-family households.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "snapHouseholds",
+   "original_name": "B22010_002",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B22010_002"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "households",
+   "unit": "",
+   "info": "Households that received Food Stamps/SNAP in the past 12",
+   "definition": "Households that received Food Stamps/SNAP in the past 12 months.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "broadbandHouseholds",
+   "original_name": "B28002_004",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B28002_004"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "households",
+   "unit": "",
+   "info": "Households with a broadband internet subscription",
+   "definition": "Households with a broadband internet subscription.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "noInternetHouseholds",
+   "original_name": "B28002_013",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B28002_013"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "households",
+   "unit": "",
+   "info": "Households with no internet access",
+   "definition": "Households with no internet access.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "noComputerHouseholds",
+   "original_name": "B28001_011",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B28001_011"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "households",
+   "unit": "",
+   "info": "Households with no computer",
+   "definition": "Households with no computer.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "limitedEnglishHouseholds",
+   "original_name": "C16002_004, C16002_007, C16002_010, C16002_013",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C16002_004",
+    "C16002_007",
+    "C16002_010",
+    "C16002_013"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "households",
+   "unit": "",
+   "info": "Households where all members 14+ speak a non-English",
+   "definition": "Households where all members 14+ speak a non-English language and speak English less than very well (limited English).",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "civilianPopulation18plusVeterans",
+   "original_name": "B21001_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B21001_001"
+   ],
+   "type": "count",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "unit": "",
+   "info": "Civilian population aged 18+",
+   "definition": "Civilian population aged 18+ (universe of the veteran status table).",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "veteranPopulation",
+   "original_name": "B21001_002",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B21001_002"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "civilianPopulation18plusVeterans",
+   "unit": "",
+   "info": "Civilian veterans aged 18+",
+   "definition": "Civilian veterans aged 18+.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "disability_universe",
+   "original_name": "B18101_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B18101_001"
+   ],
+   "type": "count",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "unit": "",
+   "info": "Civilian noninstitutionalized population",
+   "definition": "Civilian noninstitutionalized population (universe of the disability table).",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "disabilityPopulation",
+   "original_name": "B18101_004, B18101_007, B18101_010, B18101_013, B18101_016, B18101_019, B18101_023, B18101_026, B18101_029, B18101_032, B18101_035, B18101_038",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B18101_004",
+    "B18101_007",
+    "B18101_010",
+    "B18101_013",
+    "B18101_016",
+    "B18101_019",
+    "B18101_023",
+    "B18101_026",
+    "B18101_029",
+    "B18101_032",
+    "B18101_035",
+    "B18101_038"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "disability_universe",
+   "unit": "",
+   "info": "People with a disability",
+   "definition": "People with a disability.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "health_insurance_universe",
+   "original_name": "B27001_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B27001_001"
+   ],
+   "type": "count",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "unit": "",
+   "info": "Civilian noninstitutionalized population",
+   "definition": "Civilian noninstitutionalized population (universe of the health-insurance table).",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "uninsuredPopulation",
+   "original_name": "B27001_005, B27001_008, B27001_011, B27001_014, B27001_017, B27001_020, B27001_023, B27001_026, B27001_029, B27001_033, B27001_036, B27001_039, B27001_042, B27001_045, B27001_048, B27001_051, B27001_054, B27001_057",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B27001_005",
+    "B27001_008",
+    "B27001_011",
+    "B27001_014",
+    "B27001_017",
+    "B27001_020",
+    "B27001_023",
+    "B27001_026",
+    "B27001_029",
+    "B27001_033",
+    "B27001_036",
+    "B27001_039",
+    "B27001_042",
+    "B27001_045",
+    "B27001_048",
+    "B27001_051",
+    "B27001_054",
+    "B27001_057"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "health_insurance_universe",
+   "unit": "",
+   "info": "People with no health insurance coverage",
+   "definition": "People with no health insurance coverage.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "nativity_universe",
+   "original_name": "B05001_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B05001_001"
+   ],
+   "type": "count",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "unit": "",
+   "info": "Total population",
+   "definition": "Total population (universe of the citizenship table).",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "nonCitizenPopulation",
+   "original_name": "B05001_006",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B05001_006"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "nativity_universe",
+   "unit": "",
+   "info": "Residents who are not US citizens",
+   "definition": "Residents who are not US citizens.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "naturalizedCitizenPopulation",
+   "original_name": "B05001_005",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B05001_005"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "nativity_universe",
+   "unit": "",
+   "info": "Naturalized US citizens",
+   "definition": "Naturalized US citizens.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "driveAloneCommuters",
+   "original_name": "B08301_003",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B08301_003"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "workers",
+   "unit": "",
+   "info": "Workers who drive alone to work",
+   "definition": "Workers who drive alone to work.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "carpoolCommuters",
+   "original_name": "B08301_004",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B08301_004"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "workers",
+   "unit": "",
+   "info": "Workers who carpool to work",
+   "definition": "Workers who carpool to work.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "motorcycleCommuters",
+   "original_name": "B08301_017",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B08301_017"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "workers",
+   "unit": "",
+   "info": "Workers who commute by motorcycle",
+   "definition": "Workers who commute by motorcycle.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "workFromHome",
+   "original_name": "B08301_021",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B08301_021"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "workers",
+   "unit": "",
+   "info": "Workers who work from home",
+   "definition": "Workers who work from home.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "commuteUnder15Minutes",
+   "original_name": "B08303_002, B08303_003, B08303_004",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B08303_002",
+    "B08303_003",
+    "B08303_004"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "commuteTimeMean",
+   "unit": "",
+   "info": "Commuters with a travel time under 15 minutes",
+   "definition": "Commuters with a travel time under 15 minutes.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "commute60PlusMinutes",
+   "original_name": "B08303_012, B08303_013",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B08303_012",
+    "B08303_013"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "commuteTimeMean",
+   "unit": "",
+   "info": "Commuters with a travel time of 60 minutes or more",
+   "definition": "Commuters with a travel time of 60 minutes or more.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "earningsMedianWorkers",
+   "original_name": "B20002_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B20002_001"
+   ],
+   "type": "median",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "unit": "",
+   "resampling_weight": "population16plus",
+   "info": "Median earnings in the past 12 months of workers 16+",
+   "definition": "Median earnings in the past 12 months of workers 16+ (USD).",
+   "count": false,
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "familyIncomeMedian",
+   "original_name": "B19113_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B19113_001"
+   ],
+   "type": "median",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "unit": "",
+   "resampling_weight": "households",
+   "info": "Median family income",
+   "definition": "Median family income (USD).",
+   "count": false,
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "industryAgriculture",
+   "original_name": "C24050_002",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24050_002"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedPopulation16plus",
+   "unit": "",
+   "info": "Employed civilians 16+ working in agriculture, forestry",
+   "definition": "Employed civilians 16+ working in agriculture, forestry, fishing, hunting and mining.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "industryConstruction",
+   "original_name": "C24050_003",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24050_003"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedPopulation16plus",
+   "unit": "",
+   "info": "Employed civilians 16+ working in construction",
+   "definition": "Employed civilians 16+ working in construction.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "industryManufacturing",
+   "original_name": "C24050_004",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24050_004"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedPopulation16plus",
+   "unit": "",
+   "info": "Employed civilians 16+ working in manufacturing",
+   "definition": "Employed civilians 16+ working in manufacturing.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "industryWholesale",
+   "original_name": "C24050_005",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24050_005"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedPopulation16plus",
+   "unit": "",
+   "info": "Employed civilians 16+ working in wholesale trade",
+   "definition": "Employed civilians 16+ working in wholesale trade.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "industryRetail",
+   "original_name": "C24050_006",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24050_006"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedPopulation16plus",
+   "unit": "",
+   "info": "Employed civilians 16+ working in retail trade",
+   "definition": "Employed civilians 16+ working in retail trade.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "industryTransportUtilities",
+   "original_name": "C24050_007",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24050_007"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedPopulation16plus",
+   "unit": "",
+   "info": "Employed civilians 16+ working in transportation",
+   "definition": "Employed civilians 16+ working in transportation, warehousing and utilities.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "industryInformation",
+   "original_name": "C24050_008",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24050_008"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedPopulation16plus",
+   "unit": "",
+   "info": "Employed civilians 16+ working in information",
+   "definition": "Employed civilians 16+ working in information.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "industryFinanceRealEstate",
+   "original_name": "C24050_009",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24050_009"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedPopulation16plus",
+   "unit": "",
+   "info": "Employed civilians 16+ working in finance, insurance and",
+   "definition": "Employed civilians 16+ working in finance, insurance and real estate.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "industryProfessionalServices",
+   "original_name": "C24050_010",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24050_010"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedPopulation16plus",
+   "unit": "",
+   "info": "Employed civilians 16+ working in professional, scientific",
+   "definition": "Employed civilians 16+ working in professional, scientific, management and administrative services.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "industryEducationHealth",
+   "original_name": "C24050_011",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24050_011"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedPopulation16plus",
+   "unit": "",
+   "info": "Employed civilians 16+ working in educational, health care",
+   "definition": "Employed civilians 16+ working in educational, health care and social services.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "industryArtsFood",
+   "original_name": "C24050_012",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24050_012"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedPopulation16plus",
+   "unit": "",
+   "info": "Employed civilians 16+ working in arts, entertainment",
+   "definition": "Employed civilians 16+ working in arts, entertainment, recreation, accommodation and food services.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "industryOtherServices",
+   "original_name": "C24050_013",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24050_013"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedPopulation16plus",
+   "unit": "",
+   "info": "Employed civilians 16+ working in other services",
+   "definition": "Employed civilians 16+ working in other services.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "feature_name": "industryPublicAdmin",
+   "original_name": "C24050_014",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "C24050_014"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "employedPopulation16plus",
+   "unit": "",
+   "info": "Employed civilians 16+ working in public administration",
+   "definition": "Employed civilians 16+ working in public administration.",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellings_built_universe",
+   "original_name": "B25034_001",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25034_001"
+   ],
+   "type": "count",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "unit": "",
+   "info": "Total housing units",
+   "definition": "Total housing units (universe of the year-structure-built table) (ACS B25034, year structure built).",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsBuilt2020OrLater",
+   "original_name": "B25034_002",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25034_002"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "unit": "",
+   "info": "Housing units built 2020 or later",
+   "definition": "Housing units built 2020 or later (2014 or later in ACS vintages up to 2019; always after 2000) (ACS B25034, year structure built).",
+   "relative_to": "dwellings_built_universe",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsBuilt2010To2019",
+   "original_name": "B25034_003",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25034_003"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "unit": "",
+   "info": "Housing units built 2010 to 2019",
+   "definition": "Housing units built 2010 to 2019 (2010 to 2013 in vintages up to 2019) (ACS B25034, year structure built).",
+   "relative_to": "dwellings_built_universe",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsBuilt2000To2009",
+   "original_name": "B25034_004",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25034_004"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "unit": "",
+   "info": "Housing units built 2000 to 2009",
+   "definition": "Housing units built 2000 to 2009 (ACS B25034, year structure built).",
+   "relative_to": "dwellings_built_universe",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsBuilt1990To1999",
+   "original_name": "B25034_005",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25034_005"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "unit": "",
+   "info": "Housing units built 1990 to 1999",
+   "definition": "Housing units built 1990 to 1999 (ACS B25034, year structure built).",
+   "relative_to": "dwellings_built_universe",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsBuilt1980To1989",
+   "original_name": "B25034_006",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25034_006"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "unit": "",
+   "info": "Housing units built 1980 to 1989",
+   "definition": "Housing units built 1980 to 1989 (ACS B25034, year structure built).",
+   "relative_to": "dwellings_built_universe",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsBuilt1970To1979",
+   "original_name": "B25034_007",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25034_007"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "unit": "",
+   "info": "Housing units built 1970 to 1979",
+   "definition": "Housing units built 1970 to 1979 (ACS B25034, year structure built).",
+   "relative_to": "dwellings_built_universe",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsBuilt1960To1969",
+   "original_name": "B25034_008",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25034_008"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "unit": "",
+   "info": "Housing units built 1960 to 1969",
+   "definition": "Housing units built 1960 to 1969 (ACS B25034, year structure built).",
+   "relative_to": "dwellings_built_universe",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsBuilt1950To1959",
+   "original_name": "B25034_009",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25034_009"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "unit": "",
+   "info": "Housing units built 1950 to 1959",
+   "definition": "Housing units built 1950 to 1959 (ACS B25034, year structure built).",
+   "relative_to": "dwellings_built_universe",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsBuilt1940To1949",
+   "original_name": "B25034_010",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25034_010"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "unit": "",
+   "info": "Housing units built 1940 to 1949",
+   "definition": "Housing units built 1940 to 1949 (ACS B25034, year structure built).",
+   "relative_to": "dwellings_built_universe",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsBuilt1939OrEarlier",
+   "original_name": "B25034_011",
+   "country": "usa",
+   "source": "acs5",
+   "codes": [
+    "B25034_011"
+   ],
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "unit": "",
+   "info": "Housing units built 1939 or earlier",
+   "definition": "Housing units built 1939 or earlier (ACS B25034, year structure built).",
+   "relative_to": "dwellings_built_universe",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "blockgroup",
+    "tract",
+    "place",
+    "county_subdivision",
+    "county",
+    "region",
+    "division",
+    "state",
+    "nation"
+   ]
+  }
+ ],
+ "years": [
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023
+ ],
+ "levels": [
+  "nation",
+  "region",
+  "division",
+  "state",
+  "county",
+  "county_subdivision",
+  "place",
+  "alaska_native_regional_corporation",
+  "american_indian_alaska_native_area",
+  "metropolitan_statistical_area",
+  "metropolitan_division",
+  "combined_statistical_area",
+  "urban_area",
+  "congressional_district",
+  "public_use_microdata_area",
+  "school_district_elementary",
+  "school_district_secondary",
+  "school_district_unified",
+  "tract",
+  "blockgroup"
+ ],
+ "native_levels": [
+  "state",
+  "county",
+  "tract",
+  "blockgroup",
+  "congressional_district",
+  "school_district_elementary",
+  "school_district_secondary",
+  "school_district_unified",
+  "place",
+  "county_subdivision",
+  "public_use_microdata_area"
+ ]
+}

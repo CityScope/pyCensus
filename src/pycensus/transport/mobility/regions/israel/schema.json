@@ -1,0 +1,61 @@
+{
+ "level": "group",
+ "columns": {
+  "commuters_bike": {
+   "info": "Workers commuting mainly by bicycle",
+   "definition": "Workers commuting mainly by bicycle.",
+   "type": "count",
+   "unit": "people",
+   "global": null
+  },
+  "commuters_car": {
+   "info": "Workers commuting mainly by car",
+   "definition": "Workers commuting mainly by car.",
+   "type": "count",
+   "unit": "people",
+   "global": null
+  },
+  "commuters_public_transport": {
+   "info": "Workers commuting mainly by public transport",
+   "definition": "Workers commuting mainly by public transport.",
+   "type": "count",
+   "unit": "people",
+   "global": null
+  },
+  "commuters_total": {
+   "info": "Workers with a reported main means of transport to work",
+   "definition": "Workers with a reported main means of transport to work.",
+   "type": "count",
+   "unit": "people",
+   "global": null
+  },
+  "commuters_walk": {
+   "info": "Workers commuting mainly on foot",
+   "definition": "Workers commuting mainly on foot.",
+   "type": "count",
+   "unit": "people",
+   "global": null
+  },
+  "employerShuttleCommuters": {
+   "info": "Workers going to work in transport organised by the employer",
+   "definition": "Workers going to work in transport organised by the employer.",
+   "type": "count",
+   "unit": "persons",
+   "global": "employerShuttleCommuters"
+  },
+  "motorcycleCommuters": {
+   "info": "Workers going to work by motorcycle or scooter",
+   "definition": "Workers going to work by motorcycle or scooter.",
+   "type": "count",
+   "unit": "persons",
+   "global": "motorcycleCommuters"
+  },
+  "otherModeCommuters": {
+   "info": "Workers going to work by special taxi, truck or another",
+   "definition": "Workers going to work by special taxi, truck or another means.",
+   "type": "count",
+   "unit": "persons",
+   "global": "otherModeCommuters"
+  }
+ }
+}

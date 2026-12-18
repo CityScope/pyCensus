@@ -1,0 +1,21 @@
+{
+  "level": "group",
+  "country": "andorra",
+  "info": "Geometry levels of Andorra.",
+  "levels": {
+    "nation": {
+      "global": "nation",
+      "info": "Whole country.",
+      "geometry": "estadisticaad"
+    },
+    "parish": {
+      "global": [
+        "region",
+        "subregion",
+        "municipality"
+      ],
+      "info": "The 7 parishes, the only subdivision with a census source, so they stand for the rungs from region to municipality.",
+      "geometry": "estadisticaad"
+    }
+  }
+}

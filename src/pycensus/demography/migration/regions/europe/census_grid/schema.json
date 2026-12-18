@@ -1,0 +1,117 @@
+{
+ "country": "eu",
+ "source": "census_grid",
+ "full_name": "Eurostat Census 2021 population grid, 1 km (GEOSTAT / Census hub, V3)",
+ "url": "https://gisco-services.ec.europa.eu/census/2021/Eurostat_Census-GRID_2021_V3.zip",
+ "years": [
+  2021
+ ],
+ "levels": [
+  "grid_1km"
+ ],
+ "client": "pycensus.clients.eurostat.census_grid",
+ "function": "load",
+ "source_features": [
+  "population",
+  "malePopulation",
+  "femalePopulation",
+  "under15Population",
+  "population15to64",
+  "over65Population",
+  "employedResidents",
+  "nativeBornPopulation",
+  "bornOtherEUPopulation",
+  "bornOutsideEUPopulation",
+  "sameResidenceLastYear",
+  "movedWithinCountryLastYear",
+  "movedFromAbroadLastYear",
+  "foreignBornPopulation",
+  "landAreaKm2"
+ ],
+ "features": [
+  {
+   "category": "migration",
+   "feature_name": "sameResidenceLastYear",
+   "original_name": "SAME",
+   "country": "eu",
+   "source": "census_grid",
+   "codes": [
+    "SAME"
+   ],
+   "info": "Usual residents whose place of usual residence one year",
+   "definition": "Usual residents whose place of usual residence one year before the census was unchanged. Eurostat Census 2021 population grid (1 km, EU regulation 1799/2018), value SAME; -8888 (confidential) and -9999 (not available) are read as missing.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "population",
+   "constant_total": true,
+   "constant_density": false,
+   "relative_to": "population",
+   "subtopic": "residential_mobility",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "native_levels": [
+    "grid_1km"
+   ],
+   "country_column": "census_grid_sameResidenceLastYear"
+  },
+  {
+   "category": "migration",
+   "feature_name": "movedWithinCountryLastYear",
+   "original_name": "CHG_IN",
+   "country": "eu",
+   "source": "census_grid",
+   "codes": [
+    "CHG_IN"
+   ],
+   "info": "Usual residents who moved within the reporting country in",
+   "definition": "Usual residents who moved within the reporting country in the year before the census. Eurostat Census 2021 population grid (1 km, EU regulation 1799/2018), value CHG_IN; -8888 (confidential) and -9999 (not available) are read as missing.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "population",
+   "constant_total": true,
+   "constant_density": false,
+   "relative_to": "population",
+   "subtopic": "residential_mobility",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "native_levels": [
+    "grid_1km"
+   ],
+   "country_column": "census_grid_movedWithinCountryLastYear"
+  },
+  {
+   "category": "migration",
+   "feature_name": "movedFromAbroadLastYear",
+   "original_name": "CHG_OUT",
+   "country": "eu",
+   "source": "census_grid",
+   "codes": [
+    "CHG_OUT"
+   ],
+   "info": "Usual residents who moved from outside the reporting",
+   "definition": "Usual residents who moved from outside the reporting country in the year before the census. Eurostat Census 2021 population grid (1 km, EU regulation 1799/2018), value CHG_OUT; -8888 (confidential) and -9999 (not available) are read as missing.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "population",
+   "constant_total": true,
+   "constant_density": false,
+   "relative_to": "population",
+   "subtopic": "residential_mobility",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "native_levels": [
+    "grid_1km"
+   ],
+   "country_column": "census_grid_movedFromAbroadLastYear"
+  }
+ ]
+}

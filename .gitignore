@@ -147,3 +147,6 @@ api_keys.json
 # coding-agent session files
 .claude/
 CLAUDE.local.md
+
+# generated documentation site
+site/

@@ -1,0 +1,99 @@
+{
+ "country": "eu",
+ "source": "eurostat",
+ "full_name": "Eurostat regional statistics (dissemination API, NUTS 2 / NUTS 3)",
+ "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data",
+ "levels": [
+  "nuts2",
+  "nuts3"
+ ],
+ "client": "pycensus.clients.eurostat.eurostat",
+ "function": "load",
+ "source_features": [
+  "population",
+  "populationDensityKm2",
+  "gdpPerCapitaPps",
+  "householdDisposableIncomePerCapitaPps",
+  "unemploymentRate",
+  "employmentRate20to64",
+  "atRiskOfPovertyRate",
+  "tertiaryEducationShare25to64",
+  "carsPerThousandInhabitants"
+ ],
+ "features": [
+  {
+   "category": "income",
+   "feature_name": "gdpPerCapitaPps",
+   "original_name": "nama_10r_3gdp",
+   "country": "eu",
+   "source": "eurostat",
+   "codes": [
+    "nama_10r_3gdp"
+   ],
+   "info": "Gross domestic product at current market prices per",
+   "definition": "Gross domestic product at current market prices per inhabitant in purchasing power standards (EU27 from 2020), by place of production (Eurostat nama_10r_3gdp, NUTS 3).",
+   "type": "mean",
+   "unit": "PPS (EU27 2020)/person/year",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "constant_total": false,
+   "constant_density": false,
+   "eurostat": {
+    "dataset": "nama_10r_3gdp",
+    "filters": {
+     "unit": "PPS_EU27_2020_HAB"
+    },
+    "nuts_level": 3,
+    "scale": 1
+   },
+   "subtopic": "income",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "nuts3",
+    "nuts2"
+   ],
+   "country_column": "eurostat_gdpPerCapitaPps"
+  },
+  {
+   "category": "income",
+   "feature_name": "householdDisposableIncomePerCapitaPps",
+   "original_name": "nama_10r_2hhinc",
+   "country": "eu",
+   "source": "eurostat",
+   "codes": [
+    "nama_10r_2hhinc"
+   ],
+   "info": "Net disposable income of private households per inhabitant",
+   "definition": "Net disposable income of private households per inhabitant, purchasing power standards based on final consumption (Eurostat nama_10r_2hhinc, B6N, NUTS 2).",
+   "type": "mean",
+   "unit": "PPS (EU27 2020)/person/year",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "constant_total": false,
+   "constant_density": false,
+   "eurostat": {
+    "dataset": "nama_10r_2hhinc",
+    "filters": {
+     "unit": "PPS_EU27_2020_HAB",
+     "na_item": "B6N",
+     "direct": "BAL"
+    },
+    "nuts_level": 2,
+    "scale": 1
+   },
+   "subtopic": "income",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "nuts3",
+    "nuts2"
+   ],
+   "country_column": "eurostat_householdDisposableIncomePerCapitaPps"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "level": "group",
+ "columns": {
+  "carCommuters": {
+   "info": "Number of employed residents whose usual journey to work is",
+   "definition": "Number of employed residents whose usual journey to work is primarily by private car or automobile. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "global": "carCommuters"
+  }
+ }
+}

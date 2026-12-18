@@ -230,11 +230,11 @@ def filter_map_inputs(inputs: dict, protect: Sequence[str] = (), report_path=Non
         add_globals: Add the global columns first.
     """
     if add_globals:
-        from pycensus.global_equivalents import add_global_equivalents
+        from pycensus.global_names import add_global_names
 
         for name in MAP_INPUT_FRAME_DICTS:
             for k, v in list((inputs.get(name) or {}).items()):
                 if hasattr(v, "columns"):
-                    inputs[name][k] = add_global_equivalents(v)
+                    inputs[name][k] = add_global_names(v)
     groups = {n: inputs[n] for n in MAP_INPUT_FRAME_DICTS if isinstance(inputs.get(n), dict)}
     return filter_map_frames(groups, protect, report_path)

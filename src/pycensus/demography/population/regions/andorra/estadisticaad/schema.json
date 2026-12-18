@@ -1,0 +1,82 @@
+{
+ "country": "andorra",
+ "source": "estadisticaad",
+ "full_name": "Departament d'Estadistica - Poblacio 2010-2025 (population by locality/year)",
+ "years": [
+  2003,
+  2010,
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "levels": [
+  "nation",
+  "parish"
+ ],
+ "client": "pycensus.clients.estadisticaad.estadisticaad",
+ "function": "load",
+ "source_features": [
+  "population",
+  "buildingCount",
+  "activeBusinessCount",
+  "foreignBornPopulation"
+ ],
+ "features": [
+  {
+   "category": "population",
+   "feature_name": "population",
+   "original_name": "pob_2003, pob_2010, pob_2011, pob_2012, pob_2013, pob_2014, pob_2015, pob_2016, pob_2017, pob_2018, pob_2019, pob_2020, pob_2021, pob_2022, pob_2023, pob_2024, pob_2025",
+   "country": "andorra",
+   "source": "estadisticaad",
+   "codes": [
+    "pob_2003",
+    "pob_2010",
+    "pob_2011",
+    "pob_2012",
+    "pob_2013",
+    "pob_2014",
+    "pob_2015",
+    "pob_2016",
+    "pob_2017",
+    "pob_2018",
+    "pob_2019",
+    "pob_2020",
+    "pob_2021",
+    "pob_2022",
+    "pob_2023",
+    "pob_2024",
+    "pob_2025"
+   ],
+   "info": "Total population residing in the parish, summed from",
+   "definition": "Total population residing in the parish, summed from per-locality ('poble') counts published in the Departament d'Estadistica's 'Poblacio 2010-2025' table (sig.govern.ad ArcGIS FeatureServer, layer 'Poblacio_2010_25'). One raw code per year -- the loader selects the single code matching the requested year. Verified 2026-08-20: nationwide pob_2023 sums to 85,101, matching the Departament d'Estadistica's own published 31-Dec-2023 total as reported by Diari d'Andorra.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "population",
+   "constant_total": true,
+   "constant_density": false,
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "native_levels": [
+    "parish",
+    "nation"
+   ],
+   "country_column": "population"
+  }
+ ]
+}

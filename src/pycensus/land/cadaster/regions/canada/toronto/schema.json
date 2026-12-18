@@ -1,0 +1,47 @@
+{
+ "level": "group",
+ "columns": {
+  "building_id": {
+   "info": "Source identifier of the building",
+   "definition": "Source identifier of the building (unique within source).",
+   "type": "string",
+   "unit": "",
+   "country_column": "building_id"
+  },
+  "built_area_m2": {
+   "info": "Gross floor area above ground",
+   "definition": "Gross floor area above ground: the source's official floor area when it has one, else sum over parts of part footprint x floors, else footprint x height / floor_height_m (see built_area_method).",
+   "type": "float",
+   "unit": "",
+   "country_column": "built_area_m2"
+  },
+  "footprint_m2": {
+   "info": "Ground footprint area",
+   "definition": "Ground footprint area (true area, not projected).",
+   "type": "float",
+   "unit": "",
+   "country_column": "footprint_m2"
+  },
+  "height_m": {
+   "info": "Height above ground",
+   "definition": "Height above ground.",
+   "type": "float",
+   "unit": "",
+   "country_column": "height_m"
+  },
+  "use_class": {
+   "info": "Unified main use",
+   "definition": "Unified main use (see each source schema's use_map).",
+   "type": "category",
+   "unit": "",
+   "country_column": "use_class"
+  },
+  "use_original": {
+   "info": "The source's own use / occupancy code",
+   "definition": "The source's own use / occupancy code.",
+   "type": "string",
+   "unit": "",
+   "country_column": "use_original"
+  }
+ }
+}

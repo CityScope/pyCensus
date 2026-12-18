@@ -1,0 +1,126 @@
+{
+ "level": "group",
+ "columns": {
+  "distance_km_per_capita": {
+   "info": "Daily trip-kilometres per resident",
+   "definition": "Daily trip-kilometres per resident Per day-average of the chosen dates, attributed to the home district of the traveller, given to every census section of the district.",
+   "type": "mean",
+   "unit": "km/person",
+   "global": null
+  },
+  "long_distance_km_share": {
+   "info": "Share of trip-kilometres in trips of more than 50 km",
+   "definition": "Share of trip-kilometres in trips of more than 50 km Per day-average of the chosen dates, attributed to the home district of the traveller, given to every census section of the district.",
+   "type": "share",
+   "unit": "",
+   "global": null
+  },
+  "long_distance_trip_share": {
+   "info": "Share of trips of more than 50 km",
+   "definition": "Share of trips of more than 50 km Per day-average of the chosen dates, attributed to the home district of the traveller, given to every census section of the district.",
+   "type": "share",
+   "unit": "",
+   "global": null
+  },
+  "motorcycleTrips": {
+   "info": "Trips by motorcycle",
+   "definition": "Trips by motorcycle.",
+   "type": "count",
+   "unit": "trips",
+   "global": null
+  },
+  "multimodalTrips": {
+   "info": "Trips combining modes",
+   "definition": "Trips combining modes.",
+   "type": "count",
+   "unit": "trips",
+   "global": null
+  },
+  "otherTrips": {
+   "info": "Other modes",
+   "definition": "Other modes.",
+   "type": "count",
+   "unit": "trips",
+   "global": null
+  },
+  "transit_share": {
+   "info": "Share of the trips made by public transport",
+   "definition": "Share of the trips (or commuting trips) made by public transport, in the source's own universe.",
+   "type": "share",
+   "unit": "",
+   "measurement": "estimate",
+   "count": false,
+   "global": null
+  },
+  "trip_share_0.5-2": {
+   "info": "Share of trips in the distance band 0.5-2 km",
+   "definition": "Share of trips in the distance band 0.5-2 km Per day-average of the chosen dates, attributed to the home district of the traveller, given to every census section of the district.",
+   "type": "share",
+   "unit": "",
+   "global": null
+  },
+  "trip_share_10-50": {
+   "info": "Share of trips in the distance band 10-50 km",
+   "definition": "Share of trips in the distance band 10-50 km Per day-average of the chosen dates, attributed to the home district of the traveller, given to every census section of the district.",
+   "type": "share",
+   "unit": "",
+   "global": null
+  },
+  "trip_share_2-10": {
+   "info": "Share of trips in the distance band 2-10 km",
+   "definition": "Share of trips in the distance band 2-10 km Per day-average of the chosen dates, attributed to the home district of the traveller, given to every census section of the district.",
+   "type": "share",
+   "unit": "",
+   "global": null
+  },
+  "trip_share_>50": {
+   "info": "Share of trips in the distance band >50 km",
+   "definition": "Share of trips in the distance band >50 km Per day-average of the chosen dates, attributed to the home district of the traveller, given to every census section of the district.",
+   "type": "share",
+   "unit": "",
+   "global": null
+  },
+  "trips_bike": {
+   "info": "Weekday trips by bicycle",
+   "definition": "Weekday trips by bicycle.",
+   "type": "count",
+   "unit": "trips",
+   "global": null
+  },
+  "trips_car": {
+   "info": "Weekday trips by car",
+   "definition": "Weekday trips by car.",
+   "type": "count",
+   "unit": "trips",
+   "global": null
+  },
+  "trips_per_capita": {
+   "info": "Daily trips per resident",
+   "definition": "Daily trips per resident Per day-average of the chosen dates, attributed to the home district of the traveller, given to every census section of the district.",
+   "type": "mean",
+   "unit": "trips/person",
+   "global": null
+  },
+  "trips_public_transport": {
+   "info": "Weekday trips by public transport",
+   "definition": "Weekday trips by public transport.",
+   "type": "count",
+   "unit": "trips",
+   "global": null
+  },
+  "trips_total": {
+   "info": "Weekday trips starting in the zone",
+   "definition": "Weekday trips starting in the zone.",
+   "type": "count",
+   "unit": "trips",
+   "global": null
+  },
+  "trips_walk": {
+   "info": "Weekday trips on foot",
+   "definition": "Weekday trips on foot.",
+   "type": "count",
+   "unit": "trips",
+   "global": null
+  }
+ }
+}

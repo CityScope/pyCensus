@@ -1,0 +1,12 @@
+{
+ "level": "group",
+ "columns": {
+  "population": {
+   "info": "Total population residing in the parish, summed from",
+   "definition": "Total population residing in the parish, summed from per-locality ('poble') counts published in the Departament d'Estadistica's 'Poblacio 2010-2025' table (sig.govern.ad ArcGIS FeatureServer, layer 'Poblacio_2010_25'). One raw code per year -- the loader selects the single code matching the requested year. Verified 2026-08-20: nationwide pob_2023 sums to 85,101, matching the Departament d'Estadistica's own published 31-Dec-2023 total as reported by Diari d'Andorra.",
+   "type": "count",
+   "unit": "",
+   "global": "population"
+  }
+ }
+}

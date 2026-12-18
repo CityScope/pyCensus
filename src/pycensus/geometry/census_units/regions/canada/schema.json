@@ -1,0 +1,42 @@
+{
+  "level": "group",
+  "country": "canada",
+  "info": "Geometry levels of Canada.",
+  "levels": {
+    "nation": {
+      "global": "nation",
+      "info": "Whole country.",
+      "geometry": "statcan"
+    },
+    "province": {
+      "global": "region",
+      "info": "10 provinces and 3 territories.",
+      "geometry": "statcan"
+    },
+    "census_division": {
+      "global": "subregion",
+      "info": "Census divisions.",
+      "geometry": "statcan"
+    },
+    "municipality": {
+      "global": "municipality",
+      "info": "Census subdivisions (CSD).",
+      "geometry": "statcan"
+    },
+    "census_tract": {
+      "global": "district",
+      "info": "Census tracts (CT), 2,500 to 8,000 people; only in census metropolitan areas and tracted agglomerations.",
+      "geometry": "statcan"
+    },
+    "dissemination-area": {
+      "global": "section",
+      "info": "Dissemination areas, 400 to 700 people.",
+      "geometry": "statcan"
+    },
+    "dissemination-block": {
+      "global": "block",
+      "info": "Dissemination blocks.",
+      "geometry": "statcan"
+    }
+  }
+}

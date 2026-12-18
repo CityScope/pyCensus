@@ -2126,7 +2126,7 @@ http = [
 [[package]]
 name = "geohierarchy"
 version = "1.0.0"
-source = { git = "https://github.com/CityScope/geohierarchy.git#3929f4c564a188a4721089236ace52591cf093bb" }
+source = { git = "https://github.com/CityScope/geohierarchy.git?rev=v1.0.0#105684a797be260a319f40fd3c04162af1ed347e" }
 dependencies = [
     { name = "branca" },
     { name = "fiona" },
@@ -5535,7 +5535,7 @@ requires-dist = [
     { name = "cudf-cu12", marker = "extra == 'rapids'" },
     { name = "cugraph-cu12", marker = "extra == 'rapids'" },
     { name = "cupy-cuda12x", marker = "extra == 'gpu'", specifier = ">=13.0" },
-    { name = "geohierarchy", git = "https://github.com/CityScope/geohierarchy.git" },
+    { name = "geohierarchy", git = "https://github.com/CityScope/geohierarchy.git?rev=v1.0.0" },
     { name = "geopandas", specifier = ">=0.14.0" },
     { name = "h3", specifier = ">=4.0.0" },
     { name = "numpy", specifier = ">=1.26.0" },

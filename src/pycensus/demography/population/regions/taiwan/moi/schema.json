@@ -1,0 +1,355 @@
+{
+ "country": "taiwan",
+ "source": "moi",
+ "full_name": "MOI RIS resident population by sex (現住人口數按性別、身分分), ODRP013",
+ "years": [
+  2025
+ ],
+ "levels": [
+  "village",
+  "district",
+  "county_city",
+  "nation"
+ ],
+ "client": "pycensus.clients.moi.moi",
+ "function": "load",
+ "source_features": [
+  "population",
+  "malePopulation",
+  "femalePopulation",
+  "households",
+  "ethnoculturalMinority",
+  "under18Population",
+  "adultPopulation",
+  "over65Population",
+  "medianAge",
+  "population15plus",
+  "educationPrimaryOrLessPopulation",
+  "educationSecondaryPopulation",
+  "educationUniversityPopulation",
+  "educationOtherTertiaryPopulation",
+  "householdsOrdinary",
+  "householdsBusiness",
+  "householdsSinglePerson",
+  "births",
+  "deaths",
+  "marriages",
+  "taxpayerUnits",
+  "meanHouseholdIncome",
+  "medianHouseholdIncome",
+  "incomeFirstQuartile",
+  "incomeThirdQuartile",
+  "templesRate",
+  "buddhistTemplesRate",
+  "taoistTemplesRate",
+  "yiguandaoTemplesRate"
+ ],
+ "features": [
+  {
+   "category": "population",
+   "feature_name": "population",
+   "original_name": "people_total",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "people_total"
+   ],
+   "info": "Total resident population, MOI RIS ODRP013, village",
+   "definition": "Total resident population (現住人口數 總計), MOI RIS ODRP013, village granularity.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "subtopic": "total",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ],
+   "country_column": "population"
+  },
+  {
+   "category": "population",
+   "feature_name": "malePopulation",
+   "original_name": "people_total_m",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "people_total_m"
+   ],
+   "info": "Male resident population, MOI RIS ODRP013",
+   "definition": "Male resident population (現住人口數 總計_男), MOI RIS ODRP013. Matches global_schema.json's malePopulation exactly.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ],
+   "country_column": "malePopulation"
+  },
+  {
+   "category": "population",
+   "feature_name": "femalePopulation",
+   "original_name": "people_total_f",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "people_total_f"
+   ],
+   "info": "Female resident population, MOI RIS ODRP013",
+   "definition": "Female resident population (現住人口數 總計_女), MOI RIS ODRP013. Matches global_schema.json's femalePopulation exactly.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ],
+   "country_column": "femalePopulation"
+  },
+  {
+   "category": "population",
+   "feature_name": "under18Population",
+   "original_name": "under18_total",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "under18_total"
+   ],
+   "info": "Resident population younger than 18, MOI RIS ODRP014 -- sum",
+   "definition": "Resident population younger than 18, MOI RIS ODRP014 (村里戶數、單一年齡人口) -- sum of the real single-year age buckets people_age_000..people_age_017 (m+f), computed in pycensus.clients.moi.moi.loader._add_derived_age_columns. Matches global_schema.json's under18Population exactly.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ],
+   "country_column": "under18Population"
+  },
+  {
+   "category": "population",
+   "feature_name": "adultPopulation",
+   "original_name": "adult_total",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "adult_total"
+   ],
+   "info": "Resident population aged 18 or older, MOI RIS ODRP014",
+   "definition": "Resident population aged 18 or older, MOI RIS ODRP014 -- sum of the real single-year age buckets people_age_018..people_age_100up (m+f), computed in pycensus.clients.moi.moi.loader._add_derived_age_columns. Matches global_schema.json's adultPopulation exactly.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ],
+   "country_column": "adultPopulation"
+  },
+  {
+   "category": "population",
+   "feature_name": "over65Population",
+   "original_name": "over65_total",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "over65_total"
+   ],
+   "info": "Resident population aged 65 or older, MOI RIS ODRP014",
+   "definition": "Resident population aged 65 or older, MOI RIS ODRP014 -- sum of the real single-year age buckets people_age_065..people_age_100up (m+f), computed in pycensus.clients.moi.moi.loader._add_derived_age_columns. Matches global_schema.json's over65Population exactly. Live-verified for Taipei City 2026-08-22: 580,555 / 2,451,007 = 23.7% over-65 share, plausible against Taipei's well-documented, unusually old age structure.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ],
+   "country_column": "over65Population"
+  },
+  {
+   "category": "population",
+   "feature_name": "medianAge",
+   "original_name": "median_age",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "median_age"
+   ],
+   "info": "Median age of the resident population, MOI RIS ODRP014",
+   "definition": "Median age of the resident population, MOI RIS ODRP014 -- discrete weighted median computed directly from the real single-year age buckets people_age_000..people_age_100up (m+f) summed to the requested level (village/district/county_city/nation), in pycensus.clients.moi.moi.loader._weighted_median_age. Not simply averaged from lower-level medians (that would misweight small villages). The people_age_100up bucket is MOI's own top-coding (ages 100+), not an approximation. Matches global_schema.json's medianAge.",
+   "type": "median",
+   "unit": "years",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ],
+   "country_column": "medianAge"
+  },
+  {
+   "category": "population",
+   "feature_name": "population15plus",
+   "original_name": "edu_age_15up_total",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "edu_age_15up_total"
+   ],
+   "info": "Residents aged 15 and over",
+   "definition": "Residents aged 15 and over (ODRP020 education table).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ],
+   "country_column": "population15plus"
+  },
+  {
+   "category": "population",
+   "feature_name": "births",
+   "original_name": "births_year",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "births_year"
+   ],
+   "info": "Live births registered in the last complete calendar year",
+   "definition": "Live births registered in the last complete calendar year (sum of 12 monthly ODRP012 tables). Global schema births.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ],
+   "country_column": "births"
+  },
+  {
+   "category": "population",
+   "feature_name": "deaths",
+   "original_name": "deaths_year",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "deaths_year"
+   ],
+   "info": "Deaths registered in the last complete calendar year",
+   "definition": "Deaths registered in the last complete calendar year (ODRP012).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "total",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ],
+   "country_column": "deaths"
+  },
+  {
+   "category": "population",
+   "feature_name": "marriages",
+   "original_name": "marriages_year",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "marriages_year"
+   ],
+   "info": "Marriages registered in the last complete calendar year",
+   "definition": "Marriages registered in the last complete calendar year (ODRP012).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "households",
+   "subtopic": "total",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ],
+   "country_column": "marriages"
+  }
+ ]
+}

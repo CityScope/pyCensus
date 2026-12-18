@@ -1,0 +1,31 @@
+{
+ "country": "spain",
+ "source": "edm2018",
+ "full_name": "Madrid EDM 2018 (CRTM): mode of the trips of the residents of each of 1,259 zones",
+ "url": "https://datos.crtm.es",
+ "levels": [
+  "zt1259"
+ ],
+ "features": [
+  {
+   "category": "commuting",
+   "feature_name": "share_transit",
+   "original_name": "share_transit",
+   "info": "Share of residents' trips by bus, metro or rail",
+   "definition": "Share of the weighted trips of the residents of a ZT1259 zone made by bus, metro or rail.",
+   "type": "share",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "copy",
+   "native_levels": [
+    "zt1259"
+   ],
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": false,
+   "country_column": "transit_share",
+   "universe_note": "trips of the residents of the zone"
+  }
+ ]
+}

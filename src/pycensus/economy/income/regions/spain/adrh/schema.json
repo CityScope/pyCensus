@@ -1,0 +1,916 @@
+{
+ "country": "spain",
+ "source": "adrh",
+ "full_name": "INE Atlas de Distribución de Renta de los Hogares",
+ "years": [
+  2024
+ ],
+ "levels": [
+  "section",
+  "district",
+  "municipality"
+ ],
+ "features": [
+  {
+   "category": "income",
+   "feature_name": "incomeNetPersonMean",
+   "original_name": "incomeNetPersonMean",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "incomeNetPersonMean"
+   ],
+   "info": "Renta neta media por persona",
+   "definition": "Renta neta media por persona (EUR/year). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "EUR",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "households",
+   "measurement": "derived",
+   "subtopic": "income",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "income_per_capita_mean"
+  },
+  {
+   "category": "income",
+   "feature_name": "meanHouseholdIncome",
+   "original_name": "meanHouseholdIncome",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "meanHouseholdIncome"
+   ],
+   "info": "Renta neta media por hogar",
+   "definition": "Renta neta media por hogar (EUR/year). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "EUR",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "households",
+   "measurement": "derived",
+   "subtopic": "income",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "income_per_household_mean"
+  },
+  {
+   "category": "income",
+   "feature_name": "incomePerConsumptionUnitMean",
+   "original_name": "incomePerConsumptionUnitMean",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "incomePerConsumptionUnitMean"
+   ],
+   "info": "Media de la renta por unidad de consumo",
+   "definition": "Media de la renta por unidad de consumo (EUR/year). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "EUR",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "households",
+   "measurement": "derived",
+   "subtopic": "income",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "incomePerConsumptionUnitMean"
+  },
+  {
+   "category": "income",
+   "feature_name": "incomePerConsumptionUnitMedian",
+   "original_name": "incomePerConsumptionUnitMedian",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "incomePerConsumptionUnitMedian"
+   ],
+   "info": "Mediana de la renta por unidad de consumo",
+   "definition": "Mediana de la renta por unidad de consumo (EUR/year). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "EUR",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "households",
+   "measurement": "derived",
+   "subtopic": "income",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "incomePerConsumptionUnitMedian"
+  },
+  {
+   "category": "income",
+   "feature_name": "incomeGrossPersonMean",
+   "original_name": "incomeGrossPersonMean",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "incomeGrossPersonMean"
+   ],
+   "info": "Renta bruta media por persona",
+   "definition": "Renta bruta media por persona (EUR/year). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "EUR",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "households",
+   "measurement": "derived",
+   "subtopic": "income",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "incomeGrossPersonMean"
+  },
+  {
+   "category": "income",
+   "feature_name": "incomeGrossHouseholdMean",
+   "original_name": "incomeGrossHouseholdMean",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "incomeGrossHouseholdMean"
+   ],
+   "info": "Renta bruta media por hogar",
+   "definition": "Renta bruta media por hogar (EUR/year). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "EUR",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "households",
+   "measurement": "derived",
+   "subtopic": "income",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "incomeGrossHouseholdMean"
+  },
+  {
+   "category": "income",
+   "feature_name": "incomeSourceSalaryShare",
+   "original_name": "incomeSourceSalaryShare",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "incomeSourceSalaryShare"
+   ],
+   "info": "Fuente de ingreso",
+   "definition": "Fuente de ingreso: salario (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "measurement": "derived",
+   "subtopic": "income",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "incomeSourceSalaryShare"
+  },
+  {
+   "category": "income",
+   "feature_name": "incomeSourcePensionsShare",
+   "original_name": "incomeSourcePensionsShare",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "incomeSourcePensionsShare"
+   ],
+   "info": "Fuente de ingreso",
+   "definition": "Fuente de ingreso: pensiones (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "measurement": "derived",
+   "subtopic": "income",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "incomeSourcePensionsShare"
+  },
+  {
+   "category": "income",
+   "feature_name": "incomeSourceUnemploymentBenefitsShare",
+   "original_name": "incomeSourceUnemploymentBenefitsShare",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "incomeSourceUnemploymentBenefitsShare"
+   ],
+   "info": "Fuente de ingreso",
+   "definition": "Fuente de ingreso: prestaciones por desempleo (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "measurement": "derived",
+   "subtopic": "income",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "incomeSourceUnemploymentBenefitsShare"
+  },
+  {
+   "category": "income",
+   "feature_name": "incomeSourceOtherBenefitsShare",
+   "original_name": "incomeSourceOtherBenefitsShare",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "incomeSourceOtherBenefitsShare"
+   ],
+   "info": "Fuente de ingreso",
+   "definition": "Fuente de ingreso: otras prestaciones (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "measurement": "derived",
+   "subtopic": "income",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "incomeSourceOtherBenefitsShare"
+  },
+  {
+   "category": "income",
+   "feature_name": "incomeSourceOtherShare",
+   "original_name": "incomeSourceOtherShare",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "incomeSourceOtherShare"
+   ],
+   "info": "Fuente de ingreso",
+   "definition": "Fuente de ingreso: otros ingresos (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "measurement": "derived",
+   "subtopic": "income",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "incomeSourceOtherShare"
+  },
+  {
+   "category": "income",
+   "feature_name": "giniIndex",
+   "original_name": "giniIndex",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "giniIndex"
+   ],
+   "info": "Índice de Gini",
+   "definition": "Índice de Gini. (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "measurement": "derived",
+   "subtopic": "inequality",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "income_gini"
+  },
+  {
+   "category": "income",
+   "feature_name": "incomeP80P20Ratio",
+   "original_name": "incomeP80P20Ratio",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "incomeP80P20Ratio"
+   ],
+   "info": "Distribución de la renta P80/P20",
+   "definition": "Distribución de la renta P80/P20. (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "measurement": "derived",
+   "subtopic": "income",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "income_p80_p20_ratio"
+  },
+  {
+   "category": "income",
+   "feature_name": "belowHalfMedianShare40",
+   "original_name": "belowHalfMedianShare40",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "belowHalfMedianShare40"
+   ],
+   "info": "Población con ingresos por unidad de consumo por debajo 40%",
+   "definition": "Población con ingresos por unidad de consumo por debajo 40% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "measurement": "derived",
+   "subtopic": "low_income",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "belowHalfMedianShare40"
+  },
+  {
+   "category": "income",
+   "feature_name": "belowMedianShare50",
+   "original_name": "belowMedianShare50",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "belowMedianShare50"
+   ],
+   "info": "Población con ingresos por unidad de consumo por debajo 50%",
+   "definition": "Población con ingresos por unidad de consumo por debajo 50% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "measurement": "derived",
+   "subtopic": "low_income",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "belowMedianShare50"
+  },
+  {
+   "category": "income",
+   "feature_name": "belowMedianShare60",
+   "original_name": "belowMedianShare60",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "belowMedianShare60"
+   ],
+   "info": "Población con ingresos por unidad de consumo por debajo 60%",
+   "definition": "Población con ingresos por unidad de consumo por debajo 60% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "measurement": "derived",
+   "subtopic": "low_income",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "belowMedianShare60"
+  },
+  {
+   "category": "income",
+   "feature_name": "aboveMedianShare140",
+   "original_name": "aboveMedianShare140",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "aboveMedianShare140"
+   ],
+   "info": "Población con ingresos por unidad de consumo por encima",
+   "definition": "Población con ingresos por unidad de consumo por encima 140% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "measurement": "derived",
+   "subtopic": "low_income",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "aboveMedianShare140"
+  },
+  {
+   "category": "income",
+   "feature_name": "aboveMedianShare160",
+   "original_name": "aboveMedianShare160",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "aboveMedianShare160"
+   ],
+   "info": "Población con ingresos por unidad de consumo por encima",
+   "definition": "Población con ingresos por unidad de consumo por encima 160% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "measurement": "derived",
+   "subtopic": "low_income",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "aboveMedianShare160"
+  },
+  {
+   "category": "income",
+   "feature_name": "aboveMedianShare200",
+   "original_name": "aboveMedianShare200",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "aboveMedianShare200"
+   ],
+   "info": "Población con ingresos por unidad de consumo por encima",
+   "definition": "Población con ingresos por unidad de consumo por encima 200% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "measurement": "derived",
+   "subtopic": "low_income",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "aboveMedianShare200"
+  },
+  {
+   "category": "population",
+   "feature_name": "ageMean",
+   "original_name": "ageMean",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "ageMean"
+   ],
+   "info": "Mean age of the population",
+   "definition": "Mean age of the population. (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "years",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "measurement": "derived",
+   "subtopic": "population_profile",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "ageMean"
+  },
+  {
+   "category": "population",
+   "feature_name": "householdSizeMean",
+   "original_name": "householdSizeMean",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "householdSizeMean"
+   ],
+   "info": "Mean household size",
+   "definition": "Mean household size. (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "households",
+   "measurement": "derived",
+   "subtopic": "population_profile",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "householdSizeMean"
+  },
+  {
+   "category": "population",
+   "feature_name": "singlePersonHouseholdsShare",
+   "original_name": "singlePersonHouseholdsShare",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "singlePersonHouseholdsShare"
+   ],
+   "info": "Share of single-person households",
+   "definition": "Share of single-person households (%). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "households",
+   "measurement": "derived",
+   "subtopic": "population_profile",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "singlePersonHouseholdsShare"
+  },
+  {
+   "category": "population",
+   "feature_name": "under18Population",
+   "original_name": "under18Population",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "under18Population"
+   ],
+   "info": "Residents under 18",
+   "definition": "Residents under 18 (share of the section's registered population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "measurement": "count",
+   "subtopic": "population_profile",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "under18Population"
+  },
+  {
+   "category": "population",
+   "feature_name": "over65Population",
+   "original_name": "over65Population",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "over65Population"
+   ],
+   "info": "Residents aged 65 and over",
+   "definition": "Residents aged 65 and over. (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "measurement": "count",
+   "subtopic": "population_profile",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "over65Population"
+  },
+  {
+   "category": "population",
+   "feature_name": "foreignNationalPopulation",
+   "original_name": "foreignNationalPopulation",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "foreignNationalPopulation"
+   ],
+   "info": "Residents without Spanish nationality",
+   "definition": "Residents without Spanish nationality. (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "measurement": "count",
+   "subtopic": "population_profile",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "foreignNationalPopulation"
+  },
+  {
+   "category": "population",
+   "feature_name": "households",
+   "original_name": "households",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "households"
+   ],
+   "info": "Households",
+   "definition": "Households (population / mean household size). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "measurement": "derived",
+   "subtopic": "population_profile",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "households"
+  },
+  {
+   "category": "population",
+   "feature_name": "povertyPopulation",
+   "original_name": "povertyPopulation",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "povertyPopulation"
+   ],
+   "info": "Residents below 60% of the median income per consumption",
+   "definition": "Residents below 60% of the median income per consumption unit (relative poverty). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "measurement": "derived",
+   "subtopic": "low_income",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "low_income_population"
+  },
+  {
+   "category": "population",
+   "feature_name": "malePopulation",
+   "original_name": "malePopulation",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "malePopulation"
+   ],
+   "info": "Men",
+   "definition": "Men (Eustat, census section, 2025-01-01).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "measurement": "count",
+   "subtopic": "population_profile",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "malePopulation"
+  },
+  {
+   "category": "population",
+   "feature_name": "femalePopulation",
+   "original_name": "femalePopulation",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "femalePopulation"
+   ],
+   "info": "Women",
+   "definition": "Women.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "measurement": "count",
+   "subtopic": "population_profile",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "femalePopulation"
+  },
+  {
+   "category": "population",
+   "feature_name": "population0to19",
+   "original_name": "population0to19",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "population0to19"
+   ],
+   "info": "Residents aged 0-19",
+   "definition": "Residents aged 0-19.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "measurement": "count",
+   "subtopic": "population_profile",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "population0to19"
+  },
+  {
+   "category": "population",
+   "feature_name": "population20to64",
+   "original_name": "population20to64",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "population20to64"
+   ],
+   "info": "Residents aged 20-64",
+   "definition": "Residents aged 20-64.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "measurement": "count",
+   "subtopic": "population_profile",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "population20to64"
+  },
+  {
+   "category": "population",
+   "feature_name": "foreignEU27Population",
+   "original_name": "foreignEU27Population",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "foreignEU27Population"
+   ],
+   "info": "Residents with another EU27 nationality",
+   "definition": "Residents with another EU27 nationality.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "measurement": "count",
+   "subtopic": "population_profile",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "foreignEU27Population"
+  },
+  {
+   "category": "population",
+   "feature_name": "foreignOtherPopulation",
+   "original_name": "foreignOtherPopulation",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "foreignOtherPopulation"
+   ],
+   "info": "Residents with a non-EU27 foreign nationality",
+   "definition": "Residents with a non-EU27 foreign nationality.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "measurement": "count",
+   "subtopic": "population_profile",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "foreignOtherPopulation"
+  }
+ ]
+}

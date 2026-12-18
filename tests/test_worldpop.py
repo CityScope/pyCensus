@@ -1,4 +1,4 @@
-"""Tests for pycensus.census.worldwide.worldpop -- offline (mocked network/rasters) + one live network check."""
+"""Tests for pycensus.demography.population.worldwide.worldpop -- offline (mocked network/rasters) + one live network check."""
 
 from __future__ import annotations
 
@@ -12,7 +12,7 @@ import rasterio
 from rasterio.transform import from_origin
 from shapely.geometry import Point
 
-from pycensus.census.worldwide.worldpop import loader
+from pycensus.demography.population.worldwide.worldpop import loader
 
 
 def _write_fake_raster(path: str, value: float, nodata: float = -99999.0, shape=(2, 2)) -> None:
@@ -36,7 +36,7 @@ class TestGlobalSchemaFeatures:
         assert set(loader.GLOBAL_SCHEMA_FEATURES) == expected
 
     def test_schema_json_features_match(self):
-        schema_path = os.path.join(os.path.dirname(loader.__file__), "..", "schema", "worldpop_schema.json")
+        schema_path = os.path.join(os.path.dirname(loader.__file__), "schema.json")
         data = json.load(open(schema_path))
         names = {f["feature_name"] for f in data["features"]}
         assert names == set(loader.GLOBAL_SCHEMA_FEATURES)

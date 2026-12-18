@@ -1,0 +1,137 @@
+{
+ "country": "chile",
+ "source": "ine_manzana",
+ "full_name": "INE Chile Censo 2024 block-level base (manzana-entidad)",
+ "years": [
+  2024
+ ],
+ "levels": [
+  "manzana"
+ ],
+ "client": "pycensus.clients.ine_chile.ine.manzana",
+ "function": "load",
+ "source_features": [
+  "population",
+  "malePopulation",
+  "femalePopulation",
+  "population0to5",
+  "population6to13",
+  "population14to17",
+  "population18to24",
+  "population25to44",
+  "population45to59",
+  "population60plus",
+  "foreignBornPopulation",
+  "ethnoculturalMinority",
+  "religiousPopulation",
+  "disabledPopulation",
+  "employedResidents",
+  "unemployedResidents",
+  "selfEmployedResidents",
+  "carCommuters",
+  "publicTransportCommuters",
+  "walkCommuters",
+  "bikeCommuters",
+  "motorcycleCommuters",
+  "dwellings",
+  "households",
+  "singlePersonHouseholds",
+  "dwellingsHouse",
+  "dwellingsApartment",
+  "dwellingsTenement",
+  "dwellingsMediagua",
+  "dwellingsMobile",
+  "dwellingsIndigenous",
+  "dwellingsOtherType",
+  "meanSchoolingYears",
+  "under18Population",
+  "educationPrimaryOrLessPopulation",
+  "educationSecondaryPopulation",
+  "educationUniversityPopulation",
+  "laborForce",
+  "ownerHouseholds",
+  "renterHouseholds",
+  "motorizedCommuters",
+  "adultPopulation"
+ ],
+ "features": [
+  {
+   "category": "population",
+   "feature_name": "households",
+   "info": "Number of residential or private households in the",
+   "definition": "Number of residential or private households in the geographic area. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "original_name": "n_hog",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_hog"
+   ],
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ],
+   "country_column": "households"
+  },
+  {
+   "category": "housing",
+   "feature_name": "singlePersonHouseholds",
+   "info": "Households with a single resident",
+   "definition": "Households with a single resident. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "households",
+   "original_name": "n_hog_unipersonales",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_hog_unipersonales"
+   ],
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ],
+   "country_column": "singlePersonHouseholds"
+  },
+  {
+   "category": "housing",
+   "feature_name": "ownerHouseholds",
+   "info": "Households that own their dwelling",
+   "definition": "Households that own their dwelling. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "households",
+   "original_name": "n_tenencia_propia_pagada+n_tenencia_propia_pagandose",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_tenencia_propia_pagada",
+    "n_tenencia_propia_pagandose"
+   ],
+   "subtopic": "tenure",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ],
+   "country_column": "ownerHouseholds"
+  }
+ ]
+}

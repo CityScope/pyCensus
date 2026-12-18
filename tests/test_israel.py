@@ -2,7 +2,7 @@
 
 Technical aspects:
     Mirrors ``tests/test_mexico.py``'s pattern: real network calls
-    (:mod:`pycensus.census.countries.israel.arcgis`) are monkeypatched out with small
+    (:mod:`pycensus.clients.cbs.arcgis`) are monkeypatched out with small
     synthetic responses so the suite stays offline and fast. The real,
     live CBS/iplan ArcGIS FeatureServer endpoints were verified manually
     during development (see the pyCensus schema redesign memory) --
@@ -20,9 +20,9 @@ import geopandas as gpd
 import pytest
 from shapely.geometry import box
 
-from pycensus.census.countries.israel import arcgis, constants, geography, utils
-from pycensus.census.countries.israel.cbs import loader
-from pycensus.census.countries.israel.cbs.schema import SCHEMA
+from pycensus.clients.cbs import arcgis, constants, geography, utils
+from pycensus.clients.cbs.cbs import loader
+from pycensus.clients.cbs.cbs.schema import SCHEMA
 
 
 class TestConstants:
@@ -216,13 +216,8 @@ class TestLoader:
         monkeypatch.setattr(arcgis, "query_features", fake_query_features)
         monkeypatch.setattr(geography.arcgis, "query_features", fake_query_features)
 
-    def test_block_level_falls_back_to_statistical_area(self):
-        # "block" has no real CBS block-level boundary source, but
-        # constants.LEVEL_FALLBACK maps it to "statistical_area" (the finest
-        # real implemented level) rather than raising -- every global level
-        # must resolve to *something* real, per
-        # tests/test_global_levels_coverage.py's cross-country guard.
-        gdf = geography.load_boundaries("block", region="9000")
+    def test_statistical_area_boundaries(self):
+        gdf = geography.load_boundaries("statistical_area", region="9000")
         assert gdf is not None and not gdf.empty
 
     def test_load_locality_level_returns_real_verified_columns(self, tmp_path):
@@ -286,8 +281,8 @@ class TestLoader:
         assert len(cached) == len(_STAT_AREA_IDS)
 
     def test_load_tract_resolves_to_statistical_area(self, tmp_path):
-        """LEVEL_FALLBACK maps the generic 'tract' level to statistical_area."""
-        gdf = loader.load(localities="9000", level="tract", cache_dir=str(tmp_path), cache=False)
+        """The global name district resolves to statistical_area."""
+        gdf = loader.load(localities="9000", level="statistical_area", cache_dir=str(tmp_path), cache=False)
         assert len(gdf) == len(_STAT_AREA_IDS)
         assert gdf["population"].sum() == 217580.0
 

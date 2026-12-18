@@ -1,0 +1,61 @@
+{
+ "level": "group",
+ "columns": {
+  "educationBachelorsDegree": {
+   "info": "Number of adults 25+ whose highest completed education is a",
+   "definition": "Number of adults 25+ whose highest completed education is a bachelor's degree (no higher degree).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "educationBachelorsPlus": {
+   "info": "Number of adults 25+ whose highest completed education is a",
+   "definition": "Number of adults 25+ whose highest completed education is a bachelor's degree or higher.",
+   "type": "count",
+   "unit": "",
+   "global": "educationUniversityPopulation"
+  },
+  "educationDoctorateDegree": {
+   "info": "Number of adults 25+ whose highest completed education is a",
+   "definition": "Number of adults 25+ whose highest completed education is a doctorate degree.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "educationHighSchool": {
+   "info": "Population 25+ with high school diploma or equivalent",
+   "definition": "Population 25+ with high school diploma or equivalent (no college).",
+   "type": "count",
+   "unit": "",
+   "global": "educationSecondaryPopulation"
+  },
+  "educationLessThanHs": {
+   "info": "Number of adults 25+ whose highest completed education is",
+   "definition": "Number of adults 25+ whose highest completed education is below a high school diploma.",
+   "type": "count",
+   "unit": "",
+   "global": "educationPrimaryOrLessPopulation"
+  },
+  "educationMastersDegree": {
+   "info": "Number of adults 25+ whose highest completed education is a",
+   "definition": "Number of adults 25+ whose highest completed education is a master's degree.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "educationProfessionalDegree": {
+   "info": "Number of adults 25+ whose highest completed education is a",
+   "definition": "Number of adults 25+ whose highest completed education is a professional school degree (e.g. JD, MD).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "educationSomeCollege": {
+   "info": "Population 25+ with some college or associate degree",
+   "definition": "Population 25+ with some college or associate degree.",
+   "type": "count",
+   "unit": "",
+   "global": "educationOtherTertiaryPopulation"
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "level": "group",
+ "columns": {
+  "healthInsuranceIMSSPopulation": {
+   "info": "Population entitled to IMSS health services",
+   "definition": "Population entitled to IMSS (private-sector social security) health services.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "healthInsuranceISSSTEPopulation": {
+   "info": "Population entitled to ISSSTE health services",
+   "definition": "Population entitled to ISSSTE (public-servants) health services.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "populationDisability": {
+   "info": "Population with a disability",
+   "definition": "Population with a disability.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "populationLimitation": {
+   "info": "Population with a limitation in daily activity",
+   "definition": "Population with a limitation in daily activity.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "populationWithHealthcare": {
+   "info": "Population affiliated to a health service",
+   "definition": "Population affiliated to a health service.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "populationWithoutHealthcare": {
+   "info": "Population not affiliated to any health service",
+   "definition": "Population not affiliated to any health service.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  }
+ }
+}

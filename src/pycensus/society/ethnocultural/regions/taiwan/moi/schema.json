@@ -1,0 +1,185 @@
+{
+ "country": "taiwan",
+ "source": "moi",
+ "full_name": "MOI RIS resident population by sex (現住人口數按性別、身分分), ODRP013",
+ "years": [
+  2025
+ ],
+ "levels": [
+  "village",
+  "district",
+  "county_city",
+  "nation"
+ ],
+ "client": "pycensus.clients.moi.moi",
+ "function": "load",
+ "source_features": [
+  "population",
+  "malePopulation",
+  "femalePopulation",
+  "households",
+  "ethnoculturalMinority",
+  "under18Population",
+  "adultPopulation",
+  "over65Population",
+  "medianAge",
+  "population15plus",
+  "educationPrimaryOrLessPopulation",
+  "educationSecondaryPopulation",
+  "educationUniversityPopulation",
+  "educationOtherTertiaryPopulation",
+  "householdsOrdinary",
+  "householdsBusiness",
+  "householdsSinglePerson",
+  "births",
+  "deaths",
+  "marriages",
+  "taxpayerUnits",
+  "meanHouseholdIncome",
+  "medianHouseholdIncome",
+  "incomeFirstQuartile",
+  "incomeThirdQuartile",
+  "templesRate",
+  "buddhistTemplesRate",
+  "taoistTemplesRate",
+  "yiguandaoTemplesRate"
+ ],
+ "features": [
+  {
+   "category": "raceEthinicity",
+   "feature_name": "ethnoculturalMinority",
+   "original_name": "indigenous_total",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "indigenous_total"
+   ],
+   "info": "Indigenous/aboriginal resident population, MOI RIS ODRP013",
+   "definition": "Indigenous/aboriginal resident population (原住民人口, 平地原住民+山地原住民), MOI RIS ODRP013 -- sum of aborigine_plain_total_m/f and aborigine_mountain_total_m/f, computed in pycensus.clients.moi.moi.loader._fetch_all_villages. Matches global_schema.json's ethnoculturalMinority.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "ethnicity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ],
+   "country_column": "ethnoculturalMinority"
+  },
+  {
+   "category": "religion",
+   "feature_name": "templesRate",
+   "original_name": "temples_total_per10k",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "temples_total_per10k"
+   ],
+   "info": "Registered temples per 10,000 residents of the county",
+   "definition": "Registered temples per 10,000 residents of the county (MOI temple registration statistics; published by county only).",
+   "type": "mean",
+   "unit": "per 10k",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "religion",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ],
+   "country_column": "templesRate"
+  },
+  {
+   "category": "religion",
+   "feature_name": "buddhistTemplesRate",
+   "original_name": "temples_buddhist_per10k",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "temples_buddhist_per10k"
+   ],
+   "info": "Registered Buddhist temples per 10,000 residents of the",
+   "definition": "Registered Buddhist temples per 10,000 residents of the county (MOI temple registration statistics; published by county only).",
+   "type": "mean",
+   "unit": "per 10k",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "religion",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ],
+   "country_column": "buddhistTemplesRate"
+  },
+  {
+   "category": "religion",
+   "feature_name": "taoistTemplesRate",
+   "original_name": "temples_taoist_per10k",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "temples_taoist_per10k"
+   ],
+   "info": "Registered Taoist temples per 10,000 residents of the county",
+   "definition": "Registered Taoist temples per 10,000 residents of the county (MOI temple registration statistics; published by county only).",
+   "type": "mean",
+   "unit": "per 10k",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "religion",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ],
+   "country_column": "taoistTemplesRate"
+  },
+  {
+   "category": "religion",
+   "feature_name": "yiguandaoTemplesRate",
+   "original_name": "temples_yiguandao_per10k",
+   "country": "taiwan",
+   "source": "moi",
+   "codes": [
+    "temples_yiguandao_per10k"
+   ],
+   "info": "Registered Yiguandao temples per 10,000 residents of the",
+   "definition": "Registered Yiguandao temples per 10,000 residents of the county (MOI temple registration statistics; published by county only).",
+   "type": "mean",
+   "unit": "per 10k",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "religion",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "village",
+    "district",
+    "nation"
+   ],
+   "country_column": "yiguandaoTemplesRate"
+  }
+ ]
+}

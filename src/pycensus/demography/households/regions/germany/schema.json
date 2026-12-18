@@ -1,0 +1,61 @@
+{
+ "level": "group",
+ "columns": {
+  "homeownerRate": {
+   "info": "Share of dwellings occupied by their owners",
+   "definition": "Share (%) of dwellings occupied by their owners. (Zensus 2022 100 m grid.)",
+   "type": "mean",
+   "unit": "%",
+   "global": null
+  },
+  "households": {
+   "info": "Private households",
+   "definition": "Private households. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "global": "households"
+  },
+  "households1Person": {
+   "info": "One-person households",
+   "definition": "One-person households. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "global": "singlePersonHouseholds"
+  },
+  "households2Persons": {
+   "info": "Two-person households",
+   "definition": "Two-person households. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "global": "households2Persons"
+  },
+  "households3Persons": {
+   "info": "Three-person households",
+   "definition": "Three-person households. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "households4Persons": {
+   "info": "Four-person households",
+   "definition": "Four-person households. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "households5Persons": {
+   "info": "Five-person households",
+   "definition": "Five-person households. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "households6PlusPersons": {
+   "info": "Households with six or more persons",
+   "definition": "Households with six or more persons. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "global": "households6PlusPersons"
+  }
+ }
+}

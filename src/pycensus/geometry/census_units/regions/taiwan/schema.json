@@ -1,0 +1,30 @@
+{
+  "level": "group",
+  "country": "taiwan",
+  "info": "Geometry levels of Taiwan.",
+  "levels": {
+    "nation": {
+      "global": "nation",
+      "info": "Whole country.",
+      "geometry": "moi"
+    },
+    "county_city": {
+      "global": [
+        "region",
+        "subregion"
+      ],
+      "info": "22 counties and cities.",
+      "geometry": "moi"
+    },
+    "district": {
+      "global": "municipality",
+      "info": "Townships and districts.",
+      "geometry": "moi"
+    },
+    "village": {
+      "global": "district",
+      "info": "Villages and neighbourhoods (cun/li).",
+      "geometry": "moi"
+    }
+  }
+}

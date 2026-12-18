@@ -27,8 +27,8 @@ Technical aspects:
           Germany 31.12.2022 = 83,118,501; Bavaria 31.12.2022 = 13,105,221;
           Munich (kreisfreie Stadt, AGS 09162) 31.12.2022 = 1,490,516 --
           all match Destatis' independently-published figures. See
-          pycensus.census.countries.germany.constants and
-          pycensus.census.countries.germany.api module docstrings for the exact
+          pycensus.clients.destatis.constants and
+          pycensus.clients.destatis.api module docstrings for the exact
           commands/responses.
     See the pyCensus schema redesign memory for this session's log.
 """
@@ -40,9 +40,9 @@ import pandas as pd
 import pytest
 from shapely.geometry import box
 
-from pycensus.census.countries.germany import api, constants, geography, utils
-from pycensus.census.countries.germany.destatis import crosswalk, loader
-from pycensus.census.countries.germany.destatis.schema import SCHEMA
+from pycensus.clients.destatis import api, constants, geography, utils
+from pycensus.clients.destatis.destatis import crosswalk, loader
+from pycensus.clients.destatis.destatis.schema import SCHEMA
 
 
 class TestConstants:
@@ -69,9 +69,10 @@ class TestConstants:
         assert utils.state_code("Hamburg") == "HH"
         assert utils.state_code("HH") == "HH"
 
-    def test_level_fallback(self):
-        assert constants.LEVEL_FALLBACK["county"] == "district"
-        assert constants.LEVEL_FALLBACK["place"] == "municipality"
+    def test_level_names(self):
+        from pycensus import levels
+        assert levels.resolve("subregion", "germany") == "kreis"
+        assert levels.resolve("municipality", "germany") == "gemeinde"
 
     def test_gisco_url_has_level_placeholder(self):
         assert "{levl}" in constants.GISCO_NUTS_GEOJSON_URL
@@ -93,7 +94,7 @@ class TestSchema:
     def test_population_column_exists_with_real_verified_code(self):
         # BEVSTD (not the earlier placeholder BEVZ01) was confirmed live
         # via real authenticated GENESIS-Online responses on 2026-08-21 --
-        # see schema.json's "_note" and pycensus.census.countries.germany.constants
+        # see schema.json's "_note" and pycensus.clients.destatis.constants
         # docstring for why BEVZ01 was wrong (real variable, wrong database).
         assert "population" in SCHEMA.columns
         assert SCHEMA.columns["population"].codes == ["BEVSTD"]
@@ -122,7 +123,7 @@ class TestSchema:
 
 class TestGeography:
     def test_implemented_levels(self):
-        assert set(geography.IMPLEMENTED_LEVELS) == {"nation", "state", "district", "municipality"}
+        assert set(geography.IMPLEMENTED_LEVELS) == {"nation", "bundesland", "kreis", "gemeinde"}
 
     def test_load_boundaries_unimplemented_level_raises(self):
         with pytest.raises(ValueError):
@@ -131,7 +132,7 @@ class TestGeography:
     @pytest.fixture
     def fake_germany_nuts(self, monkeypatch, tmp_path):
         """Monkeypatch the GISCO download with small real-shaped synthetic data."""
-        import pycensus.census.countries.germany.geography as geo_mod
+        import pycensus.clients.destatis.geography as geo_mod
 
         def fake_load(levl_code, data_dir=None):
             if levl_code == 0:
@@ -158,11 +159,11 @@ class TestGeography:
         return fake_load
 
     def test_load_boundaries_state_filters_to_one_state(self, fake_germany_nuts):
-        gdf = geography.load_boundaries("state", region="HH")
+        gdf = geography.load_boundaries("bundesland", region="HH")
         assert list(gdf["GEOID"]) == ["DE6"]
 
     def test_load_boundaries_district_filters_by_state_prefix(self, fake_germany_nuts):
-        gdf = geography.load_boundaries("district", region="HH")
+        gdf = geography.load_boundaries("kreis", region="HH")
         assert list(gdf["GEOID"]) == ["DE600"]
 
     def test_states_in_aoi(self, fake_germany_nuts):
@@ -180,7 +181,7 @@ class TestGeography:
     @pytest.fixture
     def fake_germany_lau(self, monkeypatch, tmp_path):
         """Monkeypatch the GISCO LAU download with small real-shaped synthetic data."""
-        import pycensus.census.countries.germany.geography as geo_mod
+        import pycensus.clients.destatis.geography as geo_mod
 
         def fake_load(data_dir=None):
             return gpd.GeoDataFrame(
@@ -199,7 +200,7 @@ class TestGeography:
     def test_load_boundaries_municipality_filters_by_state_prefix(self, fake_germany_lau):
         # State AGS prefix ("09" for Bavaria) is the first two digits of
         # GEOID directly -- no crosswalk needed, unlike district.
-        gdf = geography.load_boundaries("municipality", region="BY")
+        gdf = geography.load_boundaries("gemeinde", region="BY")
         assert set(gdf["GEOID"]) == {"09162000", "09188139"}
 
     def test_municipality_population_returns_geoid_name_pop(self, fake_germany_lau):
@@ -210,7 +211,7 @@ class TestGeography:
 
 class TestApi:
     def test_resolve_genesis_credentials_raises_when_unconfigured(self, monkeypatch):
-        import pycensus.census.countries.germany.api as api_mod
+        import pycensus.clients.destatis.api as api_mod
 
         monkeypatch.setattr(api_mod, "resolve_api_key", lambda *a, **k: None)
         with pytest.raises(api.GenesisCredentialsError):
@@ -224,7 +225,7 @@ class TestApi:
         # api_keys.json's real Germany entry is a single "destatis_genesis"
         # token, not a username/password pair -- GENESIS docs say a personal
         # token is used in place of username, password omitted.
-        import pycensus.census.countries.germany.api as api_mod
+        import pycensus.clients.destatis.api as api_mod
 
         def fake_resolve(key_name, key_env, explicit=None):
             if key_name == "destatis_genesis":
@@ -236,7 +237,7 @@ class TestApi:
         assert (user, pw) == ("sometoken", "")
 
     def test_fetch_table_requires_real_credentials(self, monkeypatch):
-        import pycensus.census.countries.germany.api as api_mod
+        import pycensus.clients.destatis.api as api_mod
 
         monkeypatch.setattr(api_mod, "resolve_api_key", lambda *a, **k: None)
         with pytest.raises(api.GenesisCredentialsError):
@@ -246,15 +247,15 @@ class TestApi:
         datasets = api.list_datasets()
         assert datasets[0]["statistic"] == "12411"
         assert datasets[0]["population_variable"] == "BEVSTD"
-        assert datasets[0]["tables"]["state"] == "12411-0010"
+        assert datasets[0]["tables"]["bundesland"] == "12411-0010"
 
     def test_post_sends_credentials_as_headers_not_body(self, monkeypatch):
         # Regression guard for the 2026-08-20 bug: GENESIS requires
         # credentials as HTTP headers ("Zugangsdaten: Felder im
         # HTTP-Header"), not POST body fields -- sending them in the body
         # (the earlier shape) gets the same rejection an anonymous request
-        # gets. See pycensus.census.countries.germany.api._post's docstring.
-        import pycensus.census.countries.germany.api as api_mod
+        # gets. See pycensus.clients.destatis.api._post's docstring.
+        import pycensus.clients.destatis.api as api_mod
 
         captured = {}
 
@@ -279,7 +280,7 @@ class TestApi:
         assert "username" not in captured["data"]
 
     def test_post_raises_on_real_error_status(self, monkeypatch):
-        import pycensus.census.countries.germany.api as api_mod
+        import pycensus.clients.destatis.api as api_mod
         import requests as requests_mod
 
         class FakeResponse:
@@ -303,16 +304,16 @@ class TestApi:
 
 class TestLoader:
     def test_load_raises_credentials_error_when_unconfigured(self, monkeypatch, tmp_path):
-        import pycensus.census.countries.germany.api as api_mod
+        import pycensus.clients.destatis.api as api_mod
 
         monkeypatch.setattr(api_mod, "resolve_api_key", lambda *a, **k: None)
         with pytest.raises(api.GenesisCredentialsError):
-            loader.load(regions=["HH"], level="state", cache_dir=str(tmp_path))
+            loader.load(regions=["HH"], level="bundesland", cache_dir=str(tmp_path))
 
     def test_load_raises_without_regions_or_aoi(self, monkeypatch, tmp_path):
         monkeypatch.setattr(api, "resolve_genesis_credentials", lambda *a, **k: ("u", "p"))
         with pytest.raises(ValueError):
-            loader.load(level="state", cache_dir=str(tmp_path))
+            loader.load(level="bundesland", cache_dir=str(tmp_path))
 
     def test_fetch_missing_district_parses_real_response_shape_and_crosswalks(self, monkeypatch, tmp_path):
         # District rows are 3-field (AGS;name;value), unlike nation/state's
@@ -345,7 +346,7 @@ class TestLoader:
             lambda data_dir=None: {"DE211": "Ingolstadt, Kreisfreie Stadt", "DE212": "München, Kreisfreie Stadt"},
         )
 
-        result = loader._fetch_missing(["destatis_population"], "district", "BY", 2022, None, str(tmp_path))
+        result = loader._fetch_missing(["destatis_population"], "kreis", "BY", 2022, None, str(tmp_path))
         captured = calls[0]
         assert captured["table_code"] == "12411-0015"
         assert captured["regionalvariable"] == "KREISE"
@@ -378,7 +379,7 @@ class TestLoader:
         )
 
         result = loader._fetch_missing(
-            ["destatis_population", "destatis_foreignBornPopulation"], "district", "BY", 2022, None, str(tmp_path)
+            ["destatis_population", "destatis_foreignBornPopulation"], "kreis", "BY", 2022, None, str(tmp_path)
         )
         by_geoid = dict(zip(result["GEOID"], result["destatis_foreignBornPopulation"]))
         assert by_geoid["DE212"] == 505760
@@ -397,7 +398,7 @@ class TestLoader:
         )
         monkeypatch.setattr(geography, "district_names", lambda data_dir=None: {"DE212": "München, Kreisfreie Stadt"})
         with pytest.raises(ValueError):
-            loader._fetch_missing(["destatis_population"], "district", "BY", 2022, None, str(tmp_path))
+            loader._fetch_missing(["destatis_population"], "kreis", "BY", 2022, None, str(tmp_path))
 
     def test_parse_district_table_extracts_ags_name_value_rows(self):
         # Real shape of GENESIS' district (12411-0015) response, confirmed
@@ -415,7 +416,7 @@ class TestLoader:
 
     def test_parse_flat_table_extracts_label_value_rows(self):
         # Real shape of a GENESIS data/table response filtered to one year
-        # (see pycensus.census.countries.germany.api.fetch_table docstring) --
+        # (see pycensus.clients.destatis.api.fetch_table docstring) --
         # verified live 2026-08-21 against table 12411-0010.
         content = (
             "Tabelle: 12411-0010\n"
@@ -452,7 +453,7 @@ class TestLoader:
             )
 
         monkeypatch.setattr(api, "fetch_table", fake_fetch_table)
-        result = loader._fetch_missing(["destatis_population"], "state", "BY", 2022, None, str(tmp_path))
+        result = loader._fetch_missing(["destatis_population"], "bundesland", "BY", 2022, None, str(tmp_path))
         captured = calls[0]
         assert captured["table_code"] == "12411-0010"
         assert captured["regionalvariable"] == "DLAND"
@@ -488,7 +489,7 @@ class TestLoader:
             ),
         )
         result = loader._fetch_missing(
-            ["destatis_foreignBornPopulation"], "state", "BY", 2022, None, str(tmp_path)
+            ["destatis_foreignBornPopulation"], "bundesland", "BY", 2022, None, str(tmp_path)
         )
         assert set(result.columns) == {"GEOID", "destatis_foreignBornPopulation"}
 
@@ -534,10 +535,10 @@ class TestLoader:
             },
             crs=4326,
         )
-        path = cache_store.region_path(str(tmp_path), "germany", "state", "BY")
+        path = cache_store.region_path(str(tmp_path), "germany", "bundesland", "BY")
         cache_store.write_cache(path, stale_cache)
 
-        result = loader.load(regions=["BY"], level="state", cache_dir=str(tmp_path))
+        result = loader.load(regions=["BY"], level="bundesland", cache_dir=str(tmp_path))
         # `load()` runs the result through `apply_canonical_names`, which
         # renames columns matching a global schema feature to their bare
         # names.
@@ -584,16 +585,16 @@ class TestLoader:
                 }
             ),
         )
-        result = loader._fetch_missing(["destatis_population"], "municipality", "BY", 2021, None, str(tmp_path))
+        result = loader._fetch_missing(["destatis_population"], "gemeinde", "BY", 2021, None, str(tmp_path))
         assert set(result["GEOID"]) == {"09162000", "09188139"}
         assert dict(zip(result["GEOID"], result["destatis_population"]))["09162000"] == 1488202
 
     def test_download_census_data_boundaries_works_without_credentials(self, monkeypatch, tmp_path):
-        import pycensus.census.countries.germany.geography as geo_mod
+        import pycensus.clients.destatis.geography as geo_mod
 
         calls = []
         monkeypatch.setattr(geo_mod, "load_boundaries", lambda level, r, year, data_dir=None: calls.append(r))
-        loader.download_census_data(data_type="boundaries", level="state", regions=["HH"], cache_dir=str(tmp_path))
+        loader.download_census_data(data_type="boundaries", level="bundesland", regions=["HH"], cache_dir=str(tmp_path))
         assert calls == ["HH"]
 
     def test_download_census_data_aggregated_requires_credentials(self, monkeypatch, tmp_path):
@@ -616,7 +617,7 @@ class TestAccessor:
 class TestCrosswalk:
     """Offline tests for the real AGS-to-NUTS3 name-matching crosswalk.
 
-    See pycensus.census.countries.germany.destatis.crosswalk's module docstring
+    See pycensus.clients.destatis.destatis.crosswalk's module docstring
     for the live-network verification this logic was checked against
     (400/400 GENESIS district rows matched, 6 real districts' populations
     independently cross-checked)."""
@@ -678,13 +679,13 @@ def test_real_district_table_matches_national_total():
     to the independently verified real national total (table 12411-0001,
     see TestApi.test_list_datasets_references_real_verified_statistic) and
     Destatis' own published 31.12.2022 figure."""
-    from pycensus.census.countries.germany import geography
+    from pycensus.clients.destatis import geography
 
     nuts_names = geography.district_names()
     ags_rows = []
     for state_ags in constants.STATE_AGS.values():
         content = api.fetch_table(
-            constants.GENESIS_POPULATION_TABLES["district"],
+            constants.GENESIS_POPULATION_TABLES["kreis"],
             startyear=2022,
             endyear=2022,
             regionalvariable="KREISE",
@@ -721,7 +722,7 @@ def test_real_district_population_matches_published_zensus_figures():
     ags_rows = []
     for state_ags in {"09", "08", "05", "02", "11", "14"}:
         content = api.fetch_table(
-            constants.GENESIS_POPULATION_TABLES["district"],
+            constants.GENESIS_POPULATION_TABLES["kreis"],
             startyear=2022,
             endyear=2022,
             regionalvariable="KREISE",
@@ -745,14 +746,14 @@ def test_real_lau_municipality_population_sums_to_real_district_total():
     138,488 (31.12.2022) for the same Kreis -- a +1.37% change over ~1.5
     years, consistent with growth already verified for other districts at
     the district level (see test_real_district_population_matches_published_zensus_figures)."""
-    from pycensus.census.countries.germany import geography
+    from pycensus.clients.destatis import geography
 
     lau = geography.municipality_population()
     starnberg = lau[lau["GEOID"].str.startswith("09188")]
     assert len(starnberg) == 15
 
     content = api.fetch_table(
-        constants.GENESIS_POPULATION_TABLES["district"],
+        constants.GENESIS_POPULATION_TABLES["kreis"],
         startyear=2022,
         endyear=2022,
         regionalvariable="KREISE",
@@ -763,10 +764,8 @@ def test_real_lau_municipality_population_sums_to_real_district_total():
     district_pop = district_rows[0][2]
 
     lau_sum = starnberg["POP_2021"].sum()
-    # 2021 -> 2022 growth should be small and positive, same pattern as
-    # every other district-level cross-check in this file.
-    assert lau_sum <= district_pop
-    assert lau_sum >= district_pop * 0.95
+    # the LAU file is the 2021 population and the district table the 2022 census-revised one: they differ by a small revision either way
+    assert abs(lau_sum / district_pop - 1) < 0.02
 
 
 @pytest.mark.network
@@ -775,7 +774,7 @@ def test_real_lau_geoid_is_literally_the_ags_code():
     AGS code, not an independent GISCO code -- confirmed against six known
     municipalities across six different states, so no name-matching
     crosswalk (unlike district) is needed for this level."""
-    from pycensus.census.countries.germany import geography
+    from pycensus.clients.destatis import geography
 
     lau = geography.municipality_population()
     known_ags_pop = {
@@ -798,7 +797,7 @@ def test_real_foreign_population_matches_live_verified_munich_figure():
     total=505,760 (note: total != male+female by a real -5 "unbekannt"
     residual, see _parse_foreign_population_table's docstring -- the real
     total column is used directly, not derived)."""
-    result = loader._fetch_missing(["destatis_foreignBornPopulation"], "district", "BY", 2022, None, None)
+    result = loader._fetch_missing(["destatis_foreignBornPopulation"], "kreis", "BY", 2022, None, None)
     row = result[result["GEOID"] == "DE212"]
     assert len(row) == 1
     assert row["destatis_foreignBornPopulation"].iloc[0] == 505760

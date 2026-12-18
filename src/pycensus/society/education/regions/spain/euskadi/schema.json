@@ -1,0 +1,33 @@
+{
+ "level": "group",
+ "columns": {
+  "educationOtherTertiaryPopulation": {
+   "info": "Eustat municipal statistic",
+   "definition": "Eustat municipal statistic 'educationOtherTertiaryPopulation' (BDE table PX_040606_ceme_ni03b.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "country_column": "educationOtherTertiaryPopulation"
+  },
+  "educationPrimaryOrLessPopulation": {
+   "info": "Eustat municipal statistic",
+   "definition": "Eustat municipal statistic 'educationPrimaryOrLessPopulation' (BDE table PX_040606_ceme_ni03b.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "country_column": "educationPrimaryOrLessPopulation"
+  },
+  "educationSecondaryPopulation": {
+   "info": "Eustat municipal statistic 'educationSecondaryPopulation'",
+   "definition": "Eustat municipal statistic 'educationSecondaryPopulation' (BDE table PX_040606_ceme_ni03b.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "country_column": "educationSecondaryPopulation"
+  },
+  "educationUniversityPopulation": {
+   "info": "Eustat municipal statistic 'educationUniversityPopulation'",
+   "definition": "Eustat municipal statistic 'educationUniversityPopulation' (BDE table PX_040606_ceme_ni03b.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "country_column": "educationUniversityPopulation"
+  }
+ }
+}

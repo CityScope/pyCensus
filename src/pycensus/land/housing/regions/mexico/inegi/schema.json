@@ -1,0 +1,611 @@
+{
+ "country": "mexico",
+ "source": "inegi",
+ "full_name": "INEGI Censo de Poblacion y Vivienda 2020",
+ "years": [
+  2020
+ ],
+ "levels": [
+  "state",
+  "municipality",
+  "ageb"
+ ],
+ "client": "pycensus.clients.inegi.inegi",
+ "function": "load",
+ "source_features": [
+  "population",
+  "malePopulation",
+  "femalePopulation",
+  "population15plus",
+  "adultPopulation",
+  "ethnoculturalMinority",
+  "populationCatholic",
+  "populationEvangelicalProtestant",
+  "populationOtherReligion",
+  "populationNoReligion",
+  "religiousPopulation",
+  "laborForce",
+  "employedResidents",
+  "unemployedResidents",
+  "populationWithHealthcare",
+  "populationWithoutHealthcare",
+  "populationDisability",
+  "educationMeanGrade",
+  "households",
+  "dwellings",
+  "occupiedDwellings",
+  "dwellingsInternet",
+  "dwellingsComputer",
+  "dwellingsCellphone",
+  "carHouseholds",
+  "under18Population",
+  "over65Population",
+  "population0to14",
+  "population15to64",
+  "population60plus",
+  "population0to2",
+  "population18to24",
+  "bornInEntityPopulation",
+  "bornInOtherEntityPopulation",
+  "residentAbroad2015Population",
+  "indigenousHouseholdPopulation",
+  "afroMexicanPopulation",
+  "populationLimitation",
+  "illiteratePopulation15plus",
+  "noSchoolingPopulation15plus",
+  "educationPrimaryOrLessPopulation",
+  "educationSecondaryPopulation",
+  "educationPostBasicPopulation",
+  "economicallyInactivePopulation",
+  "healthInsuranceIMSSPopulation",
+  "healthInsuranceISSSTEPopulation",
+  "femaleHeadedHouseholds",
+  "particularDwellings",
+  "vacantDwellings",
+  "temporaryUseDwellings",
+  "occupantsPerDwellingMean",
+  "motorcycleHouseholds",
+  "bicycleHouseholds",
+  "dwellingsNoElectricity",
+  "dwellingsPipedWater",
+  "dwellingsDrainage",
+  "dwellingsDirtFloor",
+  "dwellingsOneRoom",
+  "dwellingsRefrigerator",
+  "dwellingsWashingMachine",
+  "dwellingsTelevision",
+  "dwellingsLandline",
+  "dwellingsNoICT"
+ ],
+ "features": [
+  {
+   "category": "housing",
+   "feature_name": "dwellings",
+   "original_name": "VIVTOT",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "VIVTOT"
+   ],
+   "info": "Total private dwellings",
+   "definition": "Total private dwellings.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ],
+   "country_column": "dwellings"
+  },
+  {
+   "category": "housing",
+   "feature_name": "occupiedDwellings",
+   "original_name": "TVIVHAB",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "TVIVHAB"
+   ],
+   "info": "Occupied private dwellings",
+   "definition": "Occupied private dwellings.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "dwellings",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ],
+   "country_column": "occupiedDwellings"
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsInternet",
+   "original_name": "VPH_INTER",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "VPH_INTER"
+   ],
+   "info": "Dwellings with internet access",
+   "definition": "Dwellings with internet access.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "occupiedDwellings",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ],
+   "country_column": "dwellingsInternet"
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsComputer",
+   "original_name": "VPH_PC",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "VPH_PC"
+   ],
+   "info": "Dwellings with a computer",
+   "definition": "Dwellings with a computer.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "occupiedDwellings",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ],
+   "country_column": "dwellingsComputer"
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsCellphone",
+   "original_name": "VPH_CEL",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "VPH_CEL"
+   ],
+   "info": "Dwellings with a cellphone",
+   "definition": "Dwellings with a cellphone.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "occupiedDwellings",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ],
+   "country_column": "dwellingsCellphone"
+  },
+  {
+   "category": "housing",
+   "feature_name": "particularDwellings",
+   "original_name": "TVIVPAR",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "TVIVPAR"
+   ],
+   "info": "Total private dwellings",
+   "definition": "Total private dwellings.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ],
+   "country_column": "particularDwellings"
+  },
+  {
+   "category": "housing",
+   "feature_name": "vacantDwellings",
+   "original_name": "VIVPAR_DES",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "VIVPAR_DES"
+   ],
+   "info": "Uninhabited private dwellings",
+   "definition": "Uninhabited private dwellings.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "particularDwellings",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ],
+   "country_column": "vacantDwellings"
+  },
+  {
+   "category": "housing",
+   "feature_name": "temporaryUseDwellings",
+   "original_name": "VIVPAR_UT",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "VIVPAR_UT"
+   ],
+   "info": "Private dwellings for temporary use",
+   "definition": "Private dwellings for temporary use.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "particularDwellings",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ],
+   "country_column": "temporaryUseDwellings"
+  },
+  {
+   "category": "housing",
+   "feature_name": "occupantsPerDwellingMean",
+   "original_name": "PROM_OCUP",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "PROM_OCUP"
+   ],
+   "info": "Average occupants per occupied dwelling",
+   "definition": "Average occupants per occupied dwelling.",
+   "type": "mean",
+   "unit": "people",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "occupiedDwellings",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ],
+   "country_column": "occupantsPerDwellingMean"
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsNoElectricity",
+   "original_name": "VPH_S_ELEC",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "VPH_S_ELEC"
+   ],
+   "info": "Dwellings without electricity",
+   "definition": "Dwellings without electricity.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "occupiedDwellings",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ],
+   "country_column": "dwellingsNoElectricity"
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsPipedWater",
+   "original_name": "VPH_AGUADV",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "VPH_AGUADV"
+   ],
+   "info": "Dwellings with piped water inside the dwelling",
+   "definition": "Dwellings with piped water inside the dwelling.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "occupiedDwellings",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ],
+   "country_column": "dwellingsPipedWater"
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsDrainage",
+   "original_name": "VPH_DRENAJ",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "VPH_DRENAJ"
+   ],
+   "info": "Dwellings connected to a drainage / sewer system",
+   "definition": "Dwellings connected to a drainage / sewer system.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "occupiedDwellings",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ],
+   "country_column": "dwellingsDrainage"
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsDirtFloor",
+   "original_name": "VPH_PISODT",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "VPH_PISODT"
+   ],
+   "info": "Dwellings with an earth floor",
+   "definition": "Dwellings with an earth floor.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "occupiedDwellings",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ],
+   "country_column": "dwellingsDirtFloor"
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsOneRoom",
+   "original_name": "VPH_1CUART",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "VPH_1CUART"
+   ],
+   "info": "Dwellings with a single room",
+   "definition": "Dwellings with a single room.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "occupiedDwellings",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ],
+   "country_column": "dwellingsOneRoom"
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsRefrigerator",
+   "original_name": "VPH_REFRI",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "VPH_REFRI"
+   ],
+   "info": "Dwellings with a refrigerator",
+   "definition": "Dwellings with a refrigerator.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "occupiedDwellings",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ],
+   "country_column": "dwellingsRefrigerator"
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsWashingMachine",
+   "original_name": "VPH_LAVAD",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "VPH_LAVAD"
+   ],
+   "info": "Dwellings with a washing machine",
+   "definition": "Dwellings with a washing machine.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "occupiedDwellings",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ],
+   "country_column": "dwellingsWashingMachine"
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsTelevision",
+   "original_name": "VPH_TV",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "VPH_TV"
+   ],
+   "info": "Dwellings with a television",
+   "definition": "Dwellings with a television.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "occupiedDwellings",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ],
+   "country_column": "dwellingsTelevision"
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsLandline",
+   "original_name": "VPH_TELEF",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "VPH_TELEF"
+   ],
+   "info": "Dwellings with a landline telephone",
+   "definition": "Dwellings with a landline telephone.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "occupiedDwellings",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ],
+   "country_column": "dwellingsLandline"
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsNoICT",
+   "original_name": "VPH_SINTIC",
+   "country": "mexico",
+   "source": "inegi",
+   "codes": [
+    "VPH_SINTIC"
+   ],
+   "info": "Dwellings with none of the listed ICT goods",
+   "definition": "Dwellings with none of the listed ICT goods (radio, TV, computer, phone, internet...).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "occupiedDwellings",
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "ageb",
+    "municipality",
+    "state"
+   ],
+   "country_column": "dwellingsNoICT"
+  }
+ ]
+}

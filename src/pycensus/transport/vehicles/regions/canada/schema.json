@@ -1,0 +1,33 @@
+{
+ "level": "group",
+ "columns": {
+  "carCommuters": {
+   "info": "Employed labour force whose main mode of commuting is car",
+   "definition": "Employed labour force whose main mode of commuting is car, truck or van (as driver or passenger), 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = 20, DA 35203712 = 85, DA 35204196 = 60, DA 35201868 = 200.",
+   "type": "count",
+   "unit": "",
+   "global": "carCommuters"
+  },
+  "commuteModeCarTruckOrVan": {
+   "info": "Main mode of commuting for the employed labour force aged",
+   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Car, truck or van.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "commuteModeCarTruckOrVanAsADriver": {
+   "info": "Main mode of commuting for the employed labour force aged",
+   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Car, truck or van - as a driver.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "commuteModeCarTruckOrVanAsAPassenger": {
+   "info": "Main mode of commuting for the employed labour force aged",
+   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Car, truck or van - as a passenger.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  }
+ }
+}

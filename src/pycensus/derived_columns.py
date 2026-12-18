@@ -11,7 +11,7 @@ first, then any `<source>_<name>` twin (non-WorldPop sources before WorldPop):
 from __future__ import annotations
 
 import re
-from typing import List, Optional
+from typing import Sequence, List, Optional
 
 import numpy as np
 import pandas as pd
@@ -36,7 +36,7 @@ def _num(df, col):
     return pd.to_numeric(df[col], errors="coerce").to_numpy(float)
 
 
-def _share(num, den):
+def _share(num: int, den):
     with np.errstate(all="ignore"):
         return np.clip(np.where(den > 0, num / den, np.nan), 0.0, 1.0) * SHARE_SCALE
 
@@ -65,22 +65,28 @@ def area_km2(df) -> Optional[np.ndarray]:
     return None
 
 
-def add_derived_columns(df):
+def add_derived_columns(df, country: Optional[str] = None, region: Optional[str] = None):
     """Add the missing canonical derived columns to `df` in place and return it.
 
     Args:
         df: Table with global columns.
+        country: Country folder of the place (``usa``, ``israel`` ...): its ethnocultural-minority preset (``pycensus.ethnocultural``) defines ``ethnoculturalMinority``.
+        region: Optional region folder below the country.
 
     Returns:
         The same table.
     """
+    if country:
+        from pycensus import ethnocultural
+
+        ethnocultural.add_ethnocultural_minority(df, country, region)
     cols = df.columns
     pop_c = "population" if "population" in cols else None
     if pop_c is None:
         return df
     pop = _num(df, pop_c)
 
-    def put(name, values):
+    def put(name: str, values) -> None:
         if name not in df.columns:
             df[name] = values
 
@@ -90,13 +96,18 @@ def add_derived_columns(df):
         c = _find(df, base)
         if c:
             den = _num(df, "worldpop_population") if c.startswith("worldpop_") and "worldpop_population" in cols else pop
-            if name == "foreign_born_share" and _find(df, "nativityUniverse"):   # the nativity table's own universe: a sample count over another source's population can exceed 1
-                den = _num(df, _find(df, "nativityUniverse"))
+            if name == "foreign_born_share" and _find(df, "nativity_universe"):   # the nativity table's own universe: a sample count over another source's population can exceed 1
+                den = _num(df, _find(df, "nativity_universe"))
             put(name, _share(_num(df, c), den))
+    for name, base in (("disabled_share", "disabledPopulation"), ("urban_population_share", "urbanPopulation")):   # shares of the population (simplified census: counts and shares)
+        c = _find(df, base)
+        if c and name not in df.columns and not c.startswith("worldpop_"):
+            put(name, _share(_num(df, c), pop))
     edu_cols = [c for c in (_find(df, e) for e in EDU) if c and not c.startswith("worldpop_")]
     if edu_cols:
         tot = np.nansum(np.column_stack([_num(df, c) for c in edu_cols]), axis=1) if len(edu_cols) >= 3 else pop
-        for name, base in (("university_share", "educationUniversityPopulation"), ("education_basic_or_less_share", "educationPrimaryOrLessPopulation")):
+        for name, base in (("university_share", "educationUniversityPopulation"), ("education_basic_or_less_share", "educationPrimaryOrLessPopulation"),
+                           ("education_secondary_share", "educationSecondaryPopulation"), ("education_other_tertiary_share", "educationOtherTertiaryPopulation")):
             c = _find(df, base)
             if c and name not in df.columns and not c.startswith("worldpop_"):
                 put(name, _share(_num(df, c), tot))
@@ -112,6 +123,10 @@ def add_derived_columns(df):
             a = np.where(area > 0, area, np.nan)
             put("jobs_density", jobs / a)
             put("pop_jobs_density", np.nansum(np.column_stack([pop, jobs]), axis=1) / a)
+    if "cars" in cols and "cars_per_capita" not in df.columns:
+        put("cars_per_capita", np.where(pop > 0, _num(df, "cars") / np.where(pop > 0, pop, np.nan), np.nan))
+    elif "carsPerThousandInhabitants" in cols and "cars_per_capita" not in df.columns:
+        put("cars_per_capita", _num(df, "carsPerThousandInhabitants") / 1000.0)
     hh = _find(df, "households")
     cars = "cars" if "cars" in cols else None
     if hh and cars:
@@ -143,18 +158,18 @@ def add_derived_columns(df):
     emp = _find(df, "employedResidents")
     lf = _find(df, "laborForce")
     ad = _find(df, "adultPopulation")
-    for name, num, den in (("minority_ethnicity_share", "minorityEthnicityPopulation", pop_c), ("poverty_share", "povertyPopulation", pop_c),
+    for name, num, den in (("ethnoculturalMinority_share", "ethnoculturalMinority", pop_c), ("poverty_share", "povertyPopulation", pop_c),
                            ("religious_share", "religiousPopulation", pop_c), ("minority_religion_share", "minorityReligionPopulation", pop_c),
                            ("renter_households_share", "renterHouseholds", hh), ("owner_households_share", "ownerHouseholds", hh)):
         c = _find(df, num)
         d = den if den in cols else (_find(df, den) if den else None)
         if c and d and name not in df.columns and not c.startswith("worldpop_"):
             put(name, _share(_num(df, c), _num(df, d)))
-    def usable(num, den):   # numerator with data that does not exceed its whole (2026-11-15: mixed-source labor force / working-age pairs)
+    def usable(num: int, den):   # numerator with data that does not exceed its whole (2026-11-15: mixed-source labor force / working-age pairs)
         n, d = np.nansum(_num(df, num)), np.nansum(_num(df, den))
         return n > 0 and d > 0 and n <= 1.05 * d
 
-    def same_source_pairs(num_name, den_names):   # (prefix_num, prefix_den) of one source first, then the canonical / found columns
+    def same_source_pairs(num_name: str, den_names: Sequence[str]):   # (prefix_num, prefix_den) of one source first, then the canonical / found columns
         out = []
         for c in df.columns:
             if isinstance(c, str) and c.endswith("_" + num_name) and not c.startswith("worldpop_"):
@@ -181,6 +196,9 @@ def add_derived_columns(df):
         for name, base in (("car_commute_share", "carCommuters"), ("walk_commute_share", "walkCommuters"), ("bike_commute_share", "bikeCommuters")):
             if base in cols and name not in df.columns:
                 put(name, _share(_num(df, base), tot_m))
+        act = [c for c in ("walkCommuters", "bikeCommuters") if c in cols]
+        if act and "active_commute_share" not in df.columns:   # active = walking + cycling
+            put("active_commute_share", _share(np.nansum(np.column_stack([_num(df, c) for c in act]), axis=1), tot_m))
     # US-template names (US cities): the template looks for these exact names on `us=True` maps.
     if any(isinstance(c, str) and c.startswith("acs5_") for c in cols):
         for scope in ("national", "state", "municipal"):
@@ -215,7 +233,7 @@ _COPY_RULES = (   # global name <- first present local column (the same meaning;
     ("noReligionPopulation", ("statcan_religionNoReligionAndSecularPerspectives", "inegi_populationNoReligion")),
     ("selfEmployedResidents", ("statcan_classWorkerSelfEmployed",)),
     ("residentsForMoreThan5Years", ("statcan_mobility5yNonMovers",)),   # non-movers over the last 5 years (same address)
-    ("majorityEthnicityPopulation", ("statcan_visMinNotAVisibleMinority", "dhc_whitePopulation")),   # not a visible minority (Canada); white alone (US, includes Hispanic whites)
+    ("ethnoculturalMajority", ("statcan_visMinNotAVisibleMinority", "dhc_whitePopulation")),   # not a visible minority (Canada); white alone (US, includes Hispanic whites)
     ("rent_per_home_mean", ("statcan_tenantAverageMonthlyShelterCostsForRentedDwellings",)),   # average monthly shelter cost of tenants (includes utilities)
     ("employedResidents", ("ba_pendler_residentWorkers",)),   # employees subject to social insurance by place of residence (Germany)
 )
@@ -247,7 +265,7 @@ def add_gap_columns(df):
     """
     cols = df.columns
 
-    def have(c):
+    def have(c) -> bool:
         return c in df.columns
 
     for glob, cands in _COPY_RULES:

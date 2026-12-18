@@ -1,0 +1,12 @@
+{
+ "level": "group",
+ "columns": {
+  "disabledPopulation": {
+   "info": "Residents with a disability or long-term limitation",
+   "definition": "Residents with a disability or long-term limitation. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "global": "disabledPopulation"
+  }
+ }
+}

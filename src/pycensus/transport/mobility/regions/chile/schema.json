@@ -1,0 +1,40 @@
+{
+ "level": "group",
+ "columns": {
+  "bikeCommuters": {
+   "info": "Number of employed residents whose usual journey to work is",
+   "definition": "Number of employed residents whose usual journey to work is primarily by bicycle. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "global": "bikeCommuters"
+  },
+  "motorcycleCommuters": {
+   "info": "Employed residents commuting mainly by motorcycle",
+   "definition": "Employed residents commuting mainly by motorcycle. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "global": "motorcycleCommuters"
+  },
+  "motorizedCommuters": {
+   "info": "Workers commuting by car or motorcycle",
+   "definition": "Workers commuting by car or motorcycle (all private motorized modes). (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "global": "motorizedCommuters"
+  },
+  "publicTransportCommuters": {
+   "info": "Number of employed residents whose usual journey to work is",
+   "definition": "Number of employed residents whose usual journey to work is primarily by public transportation. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "global": "publicTransportCommuters"
+  },
+  "walkCommuters": {
+   "info": "Number of employed residents whose usual journey to work is",
+   "definition": "Number of employed residents whose usual journey to work is primarily on foot. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "global": "walkCommuters"
+  }
+ }
+}

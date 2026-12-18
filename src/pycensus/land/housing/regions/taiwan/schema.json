@@ -1,0 +1,61 @@
+{
+ "level": "group",
+ "columns": {
+  "realPricePresaleCount": {
+   "info": "Number of usable pre-sale records in the year",
+   "definition": "Number of usable pre-sale records in the year.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "realPricePresaleM2": {
+   "info": "Median pre-sale price, NTD per m2, terminated contracts",
+   "definition": "Median pre-sale (預售屋) price, NTD per m2, terminated contracts excluded.",
+   "type": "median",
+   "unit": "NTD/m2",
+   "global": null
+  },
+  "realPriceSaleCount": {
+   "info": "Number of usable residential sale records in the year",
+   "definition": "Number of usable residential sale records in the year.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "realPriceSalePing": {
+   "info": "RealPriceSaleM2 converted to NTD per ping",
+   "definition": "realPriceSaleM2 converted to NTD per ping (1 ping = 3.3058 m2).",
+   "type": "median",
+   "unit": "NTD/ping",
+   "global": null
+  },
+  "realRentCount": {
+   "info": "Number of usable residential rental records in the year",
+   "definition": "Number of usable residential rental records in the year.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "rent_per_m2_median": {
+   "info": "Median monthly rent per m2",
+   "definition": "Median monthly rent per m2.",
+   "type": "median",
+   "unit": "currency/m2/month",
+   "global": null
+  },
+  "sale_price_per_m2_median": {
+   "info": "Median transaction price per m2 of residential floor area",
+   "definition": "Median transaction price per m2 of residential floor area.",
+   "type": "median",
+   "unit": "currency/m2",
+   "global": null
+  },
+  "taxpayerUnits": {
+   "info": "Taxpayer units",
+   "definition": "Taxpayer units (households filing income tax). (Ministry of Finance income tax statistics by village.)",
+   "type": "count",
+   "unit": "",
+   "global": null
+  }
+ }
+}

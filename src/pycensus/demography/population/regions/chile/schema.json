@@ -1,0 +1,103 @@
+{
+ "level": "group",
+ "columns": {
+  "adultPopulation": {
+   "info": "Number of residents aged 18 years or older",
+   "definition": "Number of residents aged 18 years or older. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "global": "adultPopulation"
+  },
+  "femalePopulation": {
+   "info": "Total female population, Total Mujeres across urban+rural",
+   "definition": "Total female population (Censo 2017), Total Mujeres across urban+rural.",
+   "type": "count",
+   "unit": "",
+   "global": "femalePopulation"
+  },
+  "malePopulation": {
+   "info": "Total male population, Total Hombres across urban+rural",
+   "definition": "Total male population (Censo 2017), Total Hombres across urban+rural.",
+   "type": "count",
+   "unit": "",
+   "global": "malePopulation"
+  },
+  "population": {
+   "info": "Total population, Total Personas across urban+rural",
+   "definition": "Total population (Censo 2017), Total Personas across urban+rural.",
+   "type": "count",
+   "unit": "",
+   "global": "population"
+  },
+  "population0to5": {
+   "info": "People aged 0-5",
+   "definition": "People aged 0-5. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "population14to17": {
+   "info": "People aged 14-17",
+   "definition": "People aged 14-17. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "population18to24": {
+   "info": "People aged 18-24",
+   "definition": "People aged 18-24. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "global": "population18to24"
+  },
+  "population25to44": {
+   "info": "People aged 25-44",
+   "definition": "People aged 25-44. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "population45to59": {
+   "info": "People aged 45-59",
+   "definition": "People aged 45-59. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "population60plus": {
+   "info": "People aged 60+",
+   "definition": "People aged 60+. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "global": "population60plus"
+  },
+  "population6to13": {
+   "info": "People aged 6-13",
+   "definition": "People aged 6-13. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "ruralPopulation": {
+   "info": "Population residing in rural zones, Total Personas Rural",
+   "definition": "Population residing in rural zones (Censo 2017), Total Personas Rural.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "under18Population": {
+   "info": "Number of residents younger than 18 years old",
+   "definition": "Number of residents younger than 18 years old. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "global": "under18Population"
+  },
+  "urbanPopulation": {
+   "info": "Population residing in urban zones, Total Personas Urbano",
+   "definition": "Population residing in urban zones (Censo 2017), Total Personas Urbano.",
+   "type": "count",
+   "unit": "",
+   "global": "urbanPopulation"
+  }
+ }
+}

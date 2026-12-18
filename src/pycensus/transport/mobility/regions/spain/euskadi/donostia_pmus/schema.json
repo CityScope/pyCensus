@@ -1,0 +1,199 @@
+{
+ "country": "spain",
+ "source": "donostia_pmus",
+ "full_name": "Donostia / San Sebastian PMUS 2024-2029 neighbourhood sheets -- weekday trips starting in each neighbourhood by mode (EM CAPV 2021 + 2022 oversample)",
+ "description": "Trips of every purpose that start in the neighbourhood (residents and visitors), weekday, by mode, as tabulated in the neighbourhood sheets of the city's sustainable mobility plan. 15 neighbourhoods (Igeldo, Zubieta, Landarbaso and Oarain have no sheet).",
+ "source_url": "https://www.euskadi.eus/contenidos/informacion/eaes_649inet_pmus_dss/es_def/adjuntos/PMUS-SS-2024-2029.pdf",
+ "years": [
+  2021
+ ],
+ "levels": [
+  "auzoa"
+ ],
+ "features": [
+  {
+   "category": "commuting",
+   "feature_name": "tripsTotal",
+   "original_name": "Total",
+   "codes": [
+    "Total"
+   ],
+   "info": "Weekday trips starting in the neighbourhood",
+   "definition": "Weekday trips starting in the neighbourhood.",
+   "type": "count",
+   "unit": "trips",
+   "resampling_up": "sum",
+   "resampling_down": "divide_population_weighted",
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "auzoa"
+   ],
+   "country_column": "trips_total"
+  },
+  {
+   "category": "commuting",
+   "feature_name": "publicTransportTrips",
+   "original_name": "colectivos",
+   "codes": [
+    "colectivos"
+   ],
+   "info": "Trips by public transport",
+   "definition": "Trips by public transport.",
+   "type": "count",
+   "unit": "trips",
+   "resampling_up": "sum",
+   "resampling_down": "divide_population_weighted",
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "auzoa"
+   ],
+   "country_column": "trips_public_transport"
+  },
+  {
+   "category": "commuting",
+   "feature_name": "walkTrips",
+   "original_name": "andando",
+   "codes": [
+    "andando"
+   ],
+   "info": "Trips on foot",
+   "definition": "Trips on foot.",
+   "type": "count",
+   "unit": "trips",
+   "resampling_up": "sum",
+   "resampling_down": "divide_population_weighted",
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "auzoa"
+   ],
+   "country_column": "trips_walk"
+  },
+  {
+   "category": "commuting",
+   "feature_name": "bikeTrips",
+   "original_name": "bicicleta",
+   "codes": [
+    "bicicleta"
+   ],
+   "info": "Trips by bicycle",
+   "definition": "Trips by bicycle.",
+   "type": "count",
+   "unit": "trips",
+   "resampling_up": "sum",
+   "resampling_down": "divide_population_weighted",
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "auzoa"
+   ],
+   "country_column": "trips_bike"
+  },
+  {
+   "category": "commuting",
+   "feature_name": "carTrips",
+   "original_name": "automovil",
+   "codes": [
+    "automovil"
+   ],
+   "info": "Trips by car",
+   "definition": "Trips by car.",
+   "type": "count",
+   "unit": "trips",
+   "resampling_up": "sum",
+   "resampling_down": "divide_population_weighted",
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "auzoa"
+   ],
+   "country_column": "trips_car"
+  },
+  {
+   "category": "commuting",
+   "feature_name": "motorcycleTrips",
+   "original_name": "moto",
+   "codes": [
+    "moto"
+   ],
+   "info": "Trips by motorcycle",
+   "definition": "Trips by motorcycle.",
+   "type": "count",
+   "unit": "trips",
+   "resampling_up": "sum",
+   "resampling_down": "divide_population_weighted",
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "auzoa"
+   ],
+   "country_column": "motorcycleTrips"
+  },
+  {
+   "category": "commuting",
+   "feature_name": "multimodalTrips",
+   "original_name": "multimodal",
+   "codes": [
+    "multimodal"
+   ],
+   "info": "Trips combining modes",
+   "definition": "Trips combining modes.",
+   "type": "count",
+   "unit": "trips",
+   "resampling_up": "sum",
+   "resampling_down": "divide_population_weighted",
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "auzoa"
+   ],
+   "country_column": "multimodalTrips"
+  },
+  {
+   "category": "commuting",
+   "feature_name": "share_transit",
+   "original_name": "share_transit",
+   "info": "Share of displacements by public transport",
+   "definition": "Share of the weekday trips of the residents of a neighbourhood made by public transport (trips by public transport / all trips).",
+   "type": "share",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "copy",
+   "native_levels": [
+    "neighbourhood"
+   ],
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": false,
+   "derived_from": [
+    "publicTransportTrips",
+    "tripsTotal"
+   ],
+   "universe_note": "trips"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "country": "spain",
+ "source": "emef_districts",
+ "full_name": "Barcelona EMEF 2022: displacements of the residents by mode, per district",
+ "url": "https://www.omc.cat/en/w/enquesta-emef",
+ "levels": [
+  "district"
+ ],
+ "features": [
+  {
+   "category": "commuting",
+   "feature_name": "share_transit",
+   "original_name": "share_transit",
+   "info": "Share of displacements by public transport",
+   "definition": "Share of the displacements of the residents of a district made by public transport.",
+   "type": "share",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "copy",
+   "native_levels": [
+    "district"
+   ],
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": false,
+   "country_column": "transit_share",
+   "universe_note": "displacements of the residents"
+  }
+ ]
+}

@@ -2,7 +2,7 @@
 
 Technical aspects:
     Mirrors ``tests/test_mexico.py``'s pattern: the real network call
-    (:func:`pycensus.census.countries.chile.api.fetch_features`, against the live Esri
+    (:func:`pycensus.clients.ine_chile.api.fetch_features`, against the live Esri
     Chile "Division Politico Administrativa y Censal" FeatureServer that
     republishes INE's real Censo 2017 data) is monkeypatched out with a
     small synthetic GeoJSON payload here, to keep the suite offline and
@@ -23,9 +23,9 @@ import pandas as pd
 import pytest
 from shapely.geometry import box, mapping
 
-from pycensus.census.countries.chile import constants, geography, utils
-from pycensus.census.countries.chile.ine import loader
-from pycensus.census.countries.chile.ine.schema import SCHEMA
+from pycensus.clients.ine_chile import constants, geography, utils
+from pycensus.clients.ine_chile.ine import loader
+from pycensus.clients.ine_chile.ine.schema import SCHEMA
 
 
 class TestConstants:
@@ -49,11 +49,13 @@ class TestConstants:
         with pytest.raises(ValueError):
             utils.region_code("Not A Real Region")
 
-    def test_level_fallback(self):
-        assert constants.LEVEL_FALLBACK["state"] == "region"
-        assert constants.LEVEL_FALLBACK["province"] == "region"
-        assert constants.LEVEL_FALLBACK["municipality"] == "comuna"
-        assert constants.LEVEL_FALLBACK["county"] == "comuna"
+    def test_level_names(self):
+        from pycensus import levels
+
+        assert levels.resolve("region", "chile") == "region"
+        assert levels.resolve("subregion", "chile") == "provincia"
+        assert levels.resolve("municipality", "chile") == "comuna"
+        assert levels.resolve("district", "chile") == "distrito"
 
     def test_latest_year(self):
         assert isinstance(constants.LATEST_YEAR["census"], int)
@@ -144,7 +146,7 @@ def _fake_geojson(region_value: str) -> dict:
 
 
 def _fake_fetch_features(level, region, data_dir=None):
-    from pycensus.census.countries.chile import utils as utils_mod
+    from pycensus.clients.ine_chile import utils as utils_mod
 
     return _fake_geojson(utils_mod.region_api_code(region))
 
@@ -155,8 +157,8 @@ class TestLoader:
 
     @pytest.fixture(autouse=True)
     def patch_network(self, monkeypatch):
-        import pycensus.census.countries.chile.api as api_mod
-        import pycensus.census.countries.chile.ine.loader as loader_mod
+        import pycensus.clients.ine_chile.api as api_mod
+        import pycensus.clients.ine_chile.ine.loader as loader_mod
 
         monkeypatch.setattr(api_mod, "fetch_features", _fake_fetch_features)
         monkeypatch.setattr(loader_mod.api, "fetch_features", _fake_fetch_features)
@@ -198,7 +200,7 @@ class TestLoader:
             calls["n"] += 1
             return _fake_fetch_features(level, region, data_dir)
 
-        import pycensus.census.countries.chile.ine.loader as loader_mod
+        import pycensus.clients.ine_chile.ine.loader as loader_mod
 
         monkeypatch.setattr(loader_mod.api, "fetch_features", counting_fetch)
 

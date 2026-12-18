@@ -1,0 +1,44 @@
+{
+ "level": "group",
+ "columns": {
+  "census_grid_nativeBornPopulation": {
+   "info": "Usual residents born in the reporting country",
+   "definition": "Usual residents born in the reporting country. Eurostat Census 2021 population grid (1 km, EU regulation 1799/2018), value NAT; -8888 (confidential) and -9999 (not available) are read as missing.",
+   "type": "count",
+   "unit": "",
+   "global": "census_grid_nativeBornPopulation"
+  },
+  "census_grid_bornOtherEUPopulation": {
+   "info": "Usual residents born in another EU Member State",
+   "definition": "Usual residents born in another EU Member State. Eurostat Census 2021 population grid (1 km, EU regulation 1799/2018), value EU_OTH; -8888 (confidential) and -9999 (not available) are read as missing.",
+   "type": "count",
+   "unit": "",
+   "global": "census_grid_bornOtherEUPopulation"
+  },
+  "census_grid_bornOutsideEUPopulation": {
+   "info": "Usual residents born outside the EU. Eurostat Census 2021",
+   "definition": "Usual residents born outside the EU (elsewhere). Eurostat Census 2021 population grid (1 km, EU regulation 1799/2018), value OTH; -8888 (confidential) and -9999 (not available) are read as missing.",
+   "type": "count",
+   "unit": "",
+   "global": "census_grid_bornOutsideEUPopulation"
+  },
+  "census_grid_foreignBornPopulation": {
+   "info": "Usual residents born outside the reporting country",
+   "definition": "Usual residents born outside the reporting country: sum of EU_OTH (another EU Member State) and OTH (outside the EU) of the Eurostat Census 2021 grid; missing if either part is missing.",
+   "type": "count",
+   "unit": "",
+   "global": "census_grid_foreignBornPopulation"
+  }
+ },
+ "ethnoculturalMinority": {
+  "criterion": "origin outside the EU (a proxy for origin in a country that is not rich)",
+  "info": "People born outside the EU",
+  "partition": "eu_birthplace",
+  "components": [
+   "bornOutsideEUPopulation"
+  ],
+  "universe": "population",
+  "approximation": "People born in rich non-EU countries (UK, Switzerland, the US) are counted; the 2021 grid gives only EU / non-EU.",
+  "why": "The census grid of the EU has no country of birth; born outside the EU is the best exclusive group."
+ }
+}

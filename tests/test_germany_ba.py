@@ -1,4 +1,4 @@
-"""Tests for pycensus.census.countries.germany.ba: BA (Bundesagentur fuer Arbeit) jobs-by-workplace.
+"""Tests for pycensus.economy.employment.regions.germany.ba: BA (Bundesagentur fuer Arbeit) jobs-by-workplace.
 
 Technical aspects:
     Real network calls (the BA AMK zip download, GISCO LAU/NUTS geometry)
@@ -30,9 +30,9 @@ import pandas as pd
 import pytest
 from shapely.geometry import Point, box
 
-from pycensus.census.countries.germany import constants, geography, utils
-from pycensus.census.countries.germany.ba import loader
-from pycensus.census.countries.germany.ba.schema import SCHEMA
+from pycensus.clients.destatis import constants, geography, utils
+from pycensus.economy.employment.regions.germany.ba import loader
+from pycensus.economy.employment.regions.germany.ba.schema import SCHEMA
 
 
 def _make_amk_workbook_bytes(ags8: str, name: str, jobs_by_year: dict) -> bytes:
@@ -146,7 +146,7 @@ class TestFetchMissing:
                 ("10042112", "Losheim am See", 4_409),
             ],
         )
-        result = loader._fetch_missing([], "municipality", "SL", "latest", None, str(tmp_path))
+        result = loader._fetch_missing([], "gemeinde", "SL", "latest", None, str(tmp_path))
         assert list(result["GEOID"]) == ["10042111", "10042112"]
         assert list(result[SCHEMA.column_label("jobsTotal")]) == [1_883, 4_409]
 
@@ -176,22 +176,22 @@ class TestFetchMissing:
         )
 
         def _fake_load_boundaries(level, region=None, data_dir=None, **kw):
-            return district_gdf.copy() if level == "district" else muni_gdf.copy()
+            return district_gdf.copy() if level == "kreis" else muni_gdf.copy()
 
         monkeypatch.setattr(geography, "load_boundaries", _fake_load_boundaries)
-        result = loader._fetch_missing([], "district", "SL", "latest", None, str(tmp_path))
+        result = loader._fetch_missing([], "kreis", "SL", "latest", None, str(tmp_path))
         assert list(result["GEOID"]) == ["DEC02"]
         assert result[SCHEMA.column_label("jobsTotal")].iloc[0] == 3_000
 
     def test_unimplemented_level_raises(self, tmp_path):
         with pytest.raises(NotImplementedError):
-            loader._fetch_missing([], "state", "SL", "latest", None, str(tmp_path))
+            loader._fetch_missing([], "bundesland", "SL", "latest", None, str(tmp_path))
 
     def test_no_rows_raises(self, monkeypatch, tmp_path):
         monkeypatch.setattr(loader, "kreis_ags_in_state", lambda state, data_dir=None: ["99999"])
         monkeypatch.setattr(loader, "_fetch_all_municipality_jobs", lambda *a, **kw: [])
         with pytest.raises(ValueError):
-            loader._fetch_missing([], "municipality", "SL", "latest", None, str(tmp_path))
+            loader._fetch_missing([], "gemeinde", "SL", "latest", None, str(tmp_path))
 
 
 class TestSchema:
@@ -217,7 +217,7 @@ def test_real_hamburg_workplace_jobs_matches_live_verified_series():
     """Hits the live BA AMK download. Verified 2026-08-23: Hamburg (single-
     Gemeinde Kreis, AGS 02000000) 2025 workplace jobs = 1,084,974, part of a
     real, monotonically-growing 2021-2025 series -- see module docstring."""
-    gdf = loader.load(regions=["HH"], level="municipality")
+    gdf = loader.load(regions=["HH"], level="gemeinde")
     row = gdf[gdf["GEOID"] == "02000000"]
     assert len(row) == 1
     assert row["ba_jobsTotal"].iloc[0] == 1_084_974
@@ -229,6 +229,6 @@ def test_real_district_totals_equal_sum_of_real_municipality_totals():
     Verified 2026-08-23: the 6 real district-level totals sum to exactly
     the same 387,400 as all 52 real Gemeinde-level rows -- confirms the
     district-level spatial aggregation drops/double-counts nothing real."""
-    muni = loader.load(regions=["SL"], level="municipality")
-    district = loader.load(regions=["SL"], level="district")
+    muni = loader.load(regions=["SL"], level="gemeinde")
+    district = loader.load(regions=["SL"], level="kreis")
     assert muni["ba_jobsTotal"].sum() == district["ba_jobsTotal"].sum()

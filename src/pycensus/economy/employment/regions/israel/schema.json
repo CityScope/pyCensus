@@ -1,0 +1,40 @@
+{
+ "level": "group",
+ "columns": {
+  "employmentRate": {
+   "info": "Share of the labour force that is employed",
+   "definition": "Share of the labour force (age 15+) that is employed.",
+   "type": "rate",
+   "unit": "%",
+   "global": "employmentRate"
+  },
+  "laborForceParticipationRate": {
+   "info": "Share of residents age 15+ who are in the labour force",
+   "definition": "Share of residents age 15+ who are in the labour force (working). Verified live 2026-08-22: Beersheba (SETL_CODE=9000) WrkY_pcnt=67.2; statistical area 90000111 WrkY_pcnt=55.2.",
+   "type": "rate",
+   "unit": "%",
+   "global": null
+  },
+  "selfEmployedRate": {
+   "info": "Share of employed residents who are self-employed",
+   "definition": "Share of employed residents who are self-employed.",
+   "type": "rate",
+   "unit": "%",
+   "global": null
+  },
+  "workHoursMeanWeekly": {
+   "info": "Average weekly work hours among employed residents",
+   "definition": "Average weekly work hours among employed residents. Verified live 2026-08-22: Beersheba (SETL_CODE=9000) HrsWrkWk_avg=38.2.",
+   "type": "mean",
+   "unit": "hours/week",
+   "global": null
+  },
+  "workOutsideLocalityRate": {
+   "info": "Share of employed residents who work outside their locality",
+   "definition": "Share of employed residents who work outside their locality of residence.",
+   "type": "rate",
+   "unit": "%",
+   "global": null
+  }
+ }
+}

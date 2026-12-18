@@ -1,0 +1,479 @@
+{
+ "country": "euskadi",
+ "source": "eustat_housing",
+ "full_name": "Eustat/EMAL housing & income tables (pycensus.clients.eustat.eustat.housing_income)",
+ "years": [
+  2016,
+  2019,
+  2024,
+  2025
+ ],
+ "levels": [
+  "section",
+  "municipality",
+  "territory"
+ ],
+ "features": [
+  {
+   "category": "income",
+   "feature_name": "incomeTotal",
+   "original_name": "incomeTotal",
+   "country": "euskadi",
+   "source": "eustat_housing",
+   "codes": [
+    "incomeTotal"
+   ],
+   "info": "Eustat mean personal income 18+, total, EUR/person/year",
+   "definition": "Eustat mean personal income 18+, total, EUR/person/year, 2019. Native: census section (Araba/Bizkaia/Gipuzkoa; section 00 = municipal total dropped).",
+   "type": "mean",
+   "unit": "EUR",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_divide",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "territory"
+   ]
+  },
+  {
+   "category": "income",
+   "feature_name": "incomeWork",
+   "original_name": "incomeWork",
+   "country": "euskadi",
+   "source": "eustat_housing",
+   "codes": [
+    "incomeWork"
+   ],
+   "info": "Eustat mean personal income 18+, work income",
+   "definition": "Eustat mean personal income 18+, work income, EUR/person/year, 2019. Native: census section (Araba/Bizkaia/Gipuzkoa; section 00 = municipal total dropped).",
+   "type": "mean",
+   "unit": "EUR",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_divide",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "territory"
+   ]
+  },
+  {
+   "category": "income",
+   "feature_name": "incomeMovableCapital",
+   "original_name": "incomeMovableCapital",
+   "country": "euskadi",
+   "source": "eustat_housing",
+   "codes": [
+    "incomeMovableCapital"
+   ],
+   "info": "Eustat mean personal income 18+, movable capital income",
+   "definition": "Eustat mean personal income 18+, movable capital income, EUR/person/year, 2019. Native: census section (Araba/Bizkaia/Gipuzkoa; section 00 = municipal total dropped).",
+   "type": "mean",
+   "unit": "EUR",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_divide",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "territory"
+   ]
+  },
+  {
+   "category": "income",
+   "feature_name": "incomeRealEstateCapital",
+   "original_name": "incomeRealEstateCapital",
+   "country": "euskadi",
+   "source": "eustat_housing",
+   "codes": [
+    "incomeRealEstateCapital"
+   ],
+   "info": "Eustat mean personal income 18+, real-estate capital",
+   "definition": "Eustat mean personal income 18+, real-estate capital income, EUR/person/year, 2019. Native: census section (Araba/Bizkaia/Gipuzkoa; section 00 = municipal total dropped).",
+   "type": "mean",
+   "unit": "EUR",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_divide",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "territory"
+   ]
+  },
+  {
+   "category": "income",
+   "feature_name": "incomeActivity",
+   "original_name": "incomeActivity",
+   "country": "euskadi",
+   "source": "eustat_housing",
+   "codes": [
+    "incomeActivity"
+   ],
+   "info": "Eustat mean personal income 18+, self-employment/activity",
+   "definition": "Eustat mean personal income 18+, self-employment/activity income, EUR/person/year, 2019. Native: census section (Araba/Bizkaia/Gipuzkoa; section 00 = municipal total dropped).",
+   "type": "mean",
+   "unit": "EUR",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_divide",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "territory"
+   ]
+  },
+  {
+   "category": "income",
+   "feature_name": "incomeTransfers",
+   "original_name": "incomeTransfers",
+   "country": "euskadi",
+   "source": "eustat_housing",
+   "codes": [
+    "incomeTransfers"
+   ],
+   "info": "Eustat mean personal income 18+, transfers",
+   "definition": "Eustat mean personal income 18+, transfers (pensions, benefits), EUR/person/year, 2019. Native: census section (Araba/Bizkaia/Gipuzkoa; section 00 = municipal total dropped).",
+   "type": "mean",
+   "unit": "EUR",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_divide",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "territory"
+   ]
+  },
+  {
+   "category": "income",
+   "feature_name": "incomeDisposable",
+   "original_name": "incomeDisposable",
+   "country": "euskadi",
+   "source": "eustat_housing",
+   "codes": [
+    "incomeDisposable"
+   ],
+   "info": "Eustat mean personal income 18+, disposable income",
+   "definition": "Eustat mean personal income 18+, disposable income, EUR/person/year, 2019. Native: census section (Araba/Bizkaia/Gipuzkoa; section 00 = municipal total dropped).",
+   "type": "mean",
+   "unit": "EUR",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_divide",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "territory"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "emalRentM2",
+   "original_name": "emalRentM2",
+   "country": "euskadi",
+   "source": "eustat_housing",
+   "codes": [
+    "emalRentM2"
+   ],
+   "info": "EMAL average monthly rent of free-market habitual-residence",
+   "definition": "EMAL average monthly rent of free-market habitual-residence contracts, EUR per built m2, by contract start year 2016-2025. Native: municipality >5,000 inh. (34 in Gipuzkoa); Donostia also zones/districts/barrios (load_emal_donostia). Province/size-class context in load_emal_size_context.",
+   "type": "mean",
+   "unit": "EUR/m2/month",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_divide",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "territory"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "emalRentMonthly",
+   "original_name": "emalRentMonthly",
+   "country": "euskadi",
+   "source": "eustat_housing",
+   "codes": [
+    "emalRentMonthly"
+   ],
+   "info": "EMAL average monthly rent per contract, EUR/month",
+   "definition": "EMAL average monthly rent per contract, EUR/month (municipality, 2016-2025).",
+   "type": "mean",
+   "unit": "EUR/month",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_divide",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "territory"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "emalDeposits",
+   "original_name": "emalDeposits",
+   "country": "euskadi",
+   "source": "eustat_housing",
+   "codes": [
+    "emalDeposits"
+   ],
+   "info": "Number of rental deposits behind the EMAL figure",
+   "definition": "Number of rental deposits (fianzas) behind the EMAL figure; weight for aggregation.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "territory"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsTotal",
+   "original_name": "dwellingsTotal",
+   "country": "euskadi",
+   "source": "eustat_housing",
+   "codes": [
+    "dwellingsTotal"
+   ],
+   "info": "Eustat dwellings, total, per census section, 01/01/2024",
+   "definition": "Eustat dwellings, total, per census section, 01/01/2024 (Gipuzkoa).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "territory"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsFamily",
+   "original_name": "dwellingsFamily",
+   "country": "euskadi",
+   "source": "eustat_housing",
+   "codes": [
+    "dwellingsFamily"
+   ],
+   "info": "Family dwellings",
+   "definition": "Family dwellings.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "territory"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsMain",
+   "original_name": "dwellingsMain",
+   "country": "euskadi",
+   "source": "eustat_housing",
+   "codes": [
+    "dwellingsMain"
+   ],
+   "info": "Main family dwellings",
+   "definition": "Main (occupied) family dwellings.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "territory"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsOther",
+   "original_name": "dwellingsOther",
+   "country": "euskadi",
+   "source": "eustat_housing",
+   "codes": [
+    "dwellingsOther"
+   ],
+   "info": "Family dwellings other than main",
+   "definition": "Family dwellings other than main (secondary/empty).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "territory"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingAvgAge",
+   "original_name": "dwellingAvgAge",
+   "country": "euskadi",
+   "source": "eustat_housing",
+   "codes": [
+    "dwellingAvgAge"
+   ],
+   "info": "Mean age of main family dwellings",
+   "definition": "Mean age of main family dwellings (years).",
+   "type": "mean",
+   "unit": "years",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_divide",
+   "relative_to": "dwellingsMain",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "territory"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingAvgUsefulArea",
+   "original_name": "dwellingAvgUsefulArea",
+   "country": "euskadi",
+   "source": "eustat_housing",
+   "codes": [
+    "dwellingAvgUsefulArea"
+   ],
+   "info": "Mean useful floor area of main dwellings",
+   "definition": "Mean useful floor area of main dwellings (m2).",
+   "type": "mean",
+   "unit": "m2",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_divide",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "territory"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsOwnedPct",
+   "original_name": "dwellingsOwnedPct",
+   "country": "euskadi",
+   "source": "eustat_housing",
+   "codes": [
+    "dwellingsOwnedPct"
+   ],
+   "info": "Tenure",
+   "definition": "Tenure: share of main dwellings owned (%). Eustat 2024, Gipuzkoa sections.",
+   "type": "percentage",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_divide",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "territory"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsRentedPct",
+   "original_name": "dwellingsRentedPct",
+   "country": "euskadi",
+   "source": "eustat_housing",
+   "codes": [
+    "dwellingsRentedPct"
+   ],
+   "info": "Tenure",
+   "definition": "Tenure: share rented (%).",
+   "type": "percentage",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_divide",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "territory"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "dwellingsOtherTenurePct",
+   "original_name": "dwellingsOtherTenurePct",
+   "country": "euskadi",
+   "source": "eustat_housing",
+   "codes": [
+    "dwellingsOtherTenurePct"
+   ],
+   "info": "Tenure",
+   "definition": "Tenure: other forms (free/ceded etc.) (%).",
+   "type": "percentage",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_divide",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "territory"
+   ]
+  },
+  {
+   "category": "housing",
+   "feature_name": "salePriceM2",
+   "original_name": "salePriceM2",
+   "country": "euskadi",
+   "source": "eustat_housing",
+   "codes": [
+    "salePriceM2"
+   ],
+   "info": "Eustat/Registradores mean sale price per built m2 of free",
+   "definition": "Eustat/Registradores mean sale price per built m2 of free housing, EUR/m2, quarterly 2007+; PROVINCE-level context only (load_sale_price_province; types total/new/used).",
+   "type": "mean",
+   "unit": "EUR/m2",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_divide",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "section",
+    "municipality",
+    "territory"
+   ]
+  }
+ ]
+}

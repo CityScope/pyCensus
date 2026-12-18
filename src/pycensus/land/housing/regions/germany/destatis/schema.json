@@ -1,0 +1,402 @@
+{
+ "country": "germany",
+ "source": "destatis",
+ "full_name": "Destatis GENESIS-Online (Fortschreibung des Bevoelkerungsstandes)",
+ "_note": "Only 'population' is included. Live-verified 2026-08-21 against real authenticated GENESIS-Online responses (not the GAST guest account): the real value variable for statistic 12411 is 'BEVSTD' ('Bevoelkerungsstand'), not the earlier placeholder 'BEVZ01' -- BEVZ01 ('Bevoelkerung (Zensus)') is a real GENESIS variable name (found via find/find on 2026-08-19) but belongs to the separate Zensus2022 database, not GENESIS-Online's public statistic 12411 (catalogue/tables2variable?name=BEVZ01 returns 'no objects' here). See pycensus.germany.constants.GENESIS_POPULATION_TABLES and pycensus.germany.destatis.README for the exact live-verified numbers (Germany 31.12.2022 = 83,118,501; Bavaria 31.12.2022 = 13,105,221). Nation/state levels are wired in loader.py; district (Kreise) has a real, live-verified table (12411-0015) but no AGS-to-NUTS3 crosswalk yet -- see the TODO in loader.py._fetch_missing. Other fields from an earlier version of this file (POP_MALE, HH_TOTAL, INC_MED_HH, etc.) were fabricated placeholder codes never verified against any real Destatis source and have been removed rather than kept as guesses.",
+ "years": [
+  2022
+ ],
+ "levels": [
+  "nation",
+  "bundesland",
+  "kreis"
+ ],
+ "client": "pycensus.clients.destatis.destatis",
+ "function": "load",
+ "source_features": [
+  "population",
+  "malePopulation",
+  "femalePopulation",
+  "foreignBornPopulation",
+  "under18Population",
+  "population18to29",
+  "population30to49",
+  "population50to64",
+  "over65Population",
+  "adultPopulation",
+  "bornAbroadPopulation",
+  "bornEU27Population",
+  "bornOtherEuropePopulation",
+  "bornOtherWorldPopulation",
+  "households",
+  "households1Person",
+  "households2Persons",
+  "households3Persons",
+  "households4Persons",
+  "households5Persons",
+  "households6PlusPersons",
+  "populationRomanCatholic",
+  "populationProtestant",
+  "populationOtherOrNoReligion",
+  "rentPerM2Mean",
+  "homeownerRate",
+  "vacancyRate",
+  "ageMean",
+  "buildings_built_universe",
+  "buildingsBuiltBefore1919",
+  "buildingsBuilt1919To1948",
+  "buildingsBuilt1949To1978",
+  "buildingsBuilt1979To1990",
+  "buildingsBuilt1991To2000",
+  "buildingsBuilt2001To2010",
+  "buildingsBuilt2011To2019",
+  "buildingsBuilt2020OrLater",
+  "homeSizeM2Mean"
+ ],
+ "features": [
+  {
+   "category": "housing",
+   "feature_name": "rentPerM2Mean",
+   "original_name": "durchschnMieteQM",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "durchschnMieteQM"
+   ],
+   "info": "Average net cold rent per m2 of rented dwellings in the 100",
+   "definition": "Average net cold rent per m2 (EUR) of rented dwellings in the 100 m cell. (Zensus 2022; suppressed for small cells.)",
+   "type": "mean",
+   "unit": "EUR/m2",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "grid": true,
+   "subtopic": "rent_and_value",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "kreis",
+    "bundesland",
+    "nation"
+   ],
+   "country_column": "rentPerM2Mean"
+  },
+  {
+   "category": "housing",
+   "feature_name": "vacancyRate",
+   "original_name": "Leerstandsquote",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "Leerstandsquote"
+   ],
+   "info": "Share of dwellings that are vacant",
+   "definition": "Share (%) of dwellings that are vacant. (Zensus 2022 100 m grid.)",
+   "type": "mean",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "grid": true,
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "kreis",
+    "bundesland",
+    "nation"
+   ],
+   "country_column": "vacancyRate"
+  },
+  {
+   "category": "housing",
+   "feature_name": "buildings_built_universe",
+   "original_name": "Insgesamt_Gebaeude",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "Insgesamt_Gebaeude"
+   ],
+   "info": "Total buildings with residential space",
+   "definition": "Total buildings with residential space (denominator of the year-built bands). (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "grid": true,
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "kreis",
+    "bundesland",
+    "nation"
+   ],
+   "country_column": "buildings_built_universe"
+  },
+  {
+   "category": "housing",
+   "feature_name": "buildingsBuiltBefore1919",
+   "original_name": "Vor1919",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "Vor1919"
+   ],
+   "info": "Buildings built before 1919",
+   "definition": "Buildings built before 1919. (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "buildings_built_universe",
+   "grid": true,
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "kreis",
+    "bundesland",
+    "nation"
+   ],
+   "country_column": "buildingsBuiltBefore1919"
+  },
+  {
+   "category": "housing",
+   "feature_name": "buildingsBuilt1919To1948",
+   "original_name": "a1919bis1948",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "a1919bis1948"
+   ],
+   "info": "Buildings built 1919 to 1948",
+   "definition": "Buildings built 1919 to 1948. (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "buildings_built_universe",
+   "grid": true,
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "kreis",
+    "bundesland",
+    "nation"
+   ],
+   "country_column": "buildingsBuilt1919To1948"
+  },
+  {
+   "category": "housing",
+   "feature_name": "buildingsBuilt1949To1978",
+   "original_name": "a1949bis1978",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "a1949bis1978"
+   ],
+   "info": "Buildings built 1949 to 1978",
+   "definition": "Buildings built 1949 to 1978. (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "buildings_built_universe",
+   "grid": true,
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "kreis",
+    "bundesland",
+    "nation"
+   ],
+   "country_column": "buildingsBuilt1949To1978"
+  },
+  {
+   "category": "housing",
+   "feature_name": "buildingsBuilt1979To1990",
+   "original_name": "a1979bis1990",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "a1979bis1990"
+   ],
+   "info": "Buildings built 1979 to 1990",
+   "definition": "Buildings built 1979 to 1990. (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "buildings_built_universe",
+   "grid": true,
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "kreis",
+    "bundesland",
+    "nation"
+   ],
+   "country_column": "buildingsBuilt1979To1990"
+  },
+  {
+   "category": "housing",
+   "feature_name": "buildingsBuilt1991To2000",
+   "original_name": "a1991bis2000",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "a1991bis2000"
+   ],
+   "info": "Buildings built 1991 to 2000",
+   "definition": "Buildings built 1991 to 2000. (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "buildings_built_universe",
+   "grid": true,
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "kreis",
+    "bundesland",
+    "nation"
+   ],
+   "country_column": "buildingsBuilt1991To2000"
+  },
+  {
+   "category": "housing",
+   "feature_name": "buildingsBuilt2001To2010",
+   "original_name": "a2001bis2010",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "a2001bis2010"
+   ],
+   "info": "Buildings built 2001 to 2010",
+   "definition": "Buildings built 2001 to 2010. (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "buildings_built_universe",
+   "grid": true,
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "kreis",
+    "bundesland",
+    "nation"
+   ],
+   "country_column": "buildingsBuilt2001To2010"
+  },
+  {
+   "category": "housing",
+   "feature_name": "buildingsBuilt2011To2019",
+   "original_name": "a2011bis2019",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "a2011bis2019"
+   ],
+   "info": "Buildings built 2011 to 2019",
+   "definition": "Buildings built 2011 to 2019. (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "buildings_built_universe",
+   "grid": true,
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "kreis",
+    "bundesland",
+    "nation"
+   ],
+   "country_column": "buildingsBuilt2011To2019"
+  },
+  {
+   "category": "housing",
+   "feature_name": "buildingsBuilt2020OrLater",
+   "original_name": "a2020undspaeter",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "a2020undspaeter"
+   ],
+   "info": "Buildings built 2020 or later",
+   "definition": "Buildings built 2020 or later. (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "buildings_built_universe",
+   "grid": true,
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "kreis",
+    "bundesland",
+    "nation"
+   ],
+   "country_column": "buildingsBuilt2020OrLater"
+  },
+  {
+   "category": "housing",
+   "feature_name": "homeSizeM2Mean",
+   "original_name": "durchschnFlaechejeWohn",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "durchschnFlaechejeWohn"
+   ],
+   "info": "Average floor area per dwelling in square metres",
+   "definition": "Average floor area per dwelling in square metres (Zensus 2022, 100 m grid).",
+   "type": "mean",
+   "unit": "m2",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "grid": true,
+   "subtopic": "stock",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "kreis",
+    "bundesland",
+    "nation"
+   ],
+   "country_column": "homeSizeM2Mean"
+  }
+ ]
+}

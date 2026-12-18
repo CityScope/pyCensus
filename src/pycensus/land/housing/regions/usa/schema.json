@@ -1,0 +1,467 @@
+{
+ "level": "group",
+ "columns": {
+  "contractRentMedian": {
+   "info": "Median contract rent",
+   "definition": "Median contract rent (USD).",
+   "type": "median",
+   "unit": "",
+   "global": null
+  },
+  "dwellingsBuilt1939OrEarlier": {
+   "info": "Housing units built 1939 or earlier",
+   "definition": "Housing units built 1939 or earlier (ACS B25034, year structure built).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "dwellingsBuilt1940To1949": {
+   "info": "Housing units built 1940 to 1949",
+   "definition": "Housing units built 1940 to 1949 (ACS B25034, year structure built).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "dwellingsBuilt1950To1959": {
+   "info": "Housing units built 1950 to 1959",
+   "definition": "Housing units built 1950 to 1959 (ACS B25034, year structure built).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "dwellingsBuilt1960To1969": {
+   "info": "Housing units built 1960 to 1969",
+   "definition": "Housing units built 1960 to 1969 (ACS B25034, year structure built).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "dwellingsBuilt1970To1979": {
+   "info": "Housing units built 1970 to 1979",
+   "definition": "Housing units built 1970 to 1979 (ACS B25034, year structure built).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "dwellingsBuilt1980To1989": {
+   "info": "Housing units built 1980 to 1989",
+   "definition": "Housing units built 1980 to 1989 (ACS B25034, year structure built).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "dwellingsBuilt1990To1999": {
+   "info": "Housing units built 1990 to 1999",
+   "definition": "Housing units built 1990 to 1999 (ACS B25034, year structure built).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "dwellingsBuilt2000To2009": {
+   "info": "Housing units built 2000 to 2009",
+   "definition": "Housing units built 2000 to 2009 (ACS B25034, year structure built).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "dwellingsBuilt2010To2019": {
+   "info": "Housing units built 2010 to 2019",
+   "definition": "Housing units built 2010 to 2019 (2010 to 2013 in vintages up to 2019) (ACS B25034, year structure built).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "dwellingsBuilt2020OrLater": {
+   "info": "Housing units built 2020 or later",
+   "definition": "Housing units built 2020 or later (2014 or later in ACS vintages up to 2019; always after 2000) (ACS B25034, year structure built).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "dwellings_built_universe": {
+   "info": "Total housing units",
+   "definition": "Total housing units (universe of the year-structure-built table) (ACS B25034, year structure built).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "homeValueMedian": {
+   "info": "Median value of owner-occupied housing units",
+   "definition": "Median value of owner-occupied housing units (USD).",
+   "type": "median",
+   "unit": "",
+   "global": "price_per_home_mean"
+  },
+  "home_value_median": {
+   "info": "Median value of owner-occupied units",
+   "definition": "Median value of owner-occupied units.",
+   "type": "median",
+   "unit": "currency",
+   "global": null
+  },
+  "home_value_median_2000": {
+   "info": "Median value of owner-occupied units, USD",
+   "definition": "Median value of owner-occupied units, USD (Census 2000 SF3 re-tabulated to 2020 tracts)",
+   "type": "median",
+   "unit": "USD",
+   "global": null
+  },
+  "home_value_median_2016": {
+   "info": "Median value of owner-occupied units, USD",
+   "definition": "Median value of owner-occupied units, USD (ACS 2012-16)",
+   "type": "median",
+   "unit": "USD",
+   "global": null
+  },
+  "house_price_cagr_2016_2025_rate": {
+   "info": "Annualised FHFA tract house price growth 2016-2025",
+   "definition": "Annualised FHFA tract house price growth 2016-2025, fraction (0-1)/yr",
+   "type": "rate",
+   "unit": "",
+   "global": null
+  },
+  "house_price_index": {
+   "info": "House price index of the small area",
+   "definition": "House price index of the small area.",
+   "type": "index",
+   "unit": "index",
+   "global": null
+  },
+  "house_price_index_fhfa_2006": {
+   "info": "FHFA all-transactions house price index, 2000=100, tract",
+   "definition": "FHFA all-transactions house price index, 2000=100, tract (year 2006)",
+   "type": "index",
+   "unit": "index",
+   "global": null
+  },
+  "house_price_index_fhfa_2016": {
+   "info": "FHFA all-transactions house price index, 2000=100, tract",
+   "definition": "FHFA all-transactions house price index, 2000=100, tract (year 2016)",
+   "type": "index",
+   "unit": "index",
+   "global": null
+  },
+  "house_price_index_fhfa_zip": {
+   "info": "FHFA ZIP5 house price index, 2000=100, mapped to tracts via",
+   "definition": "FHFA ZIP5 house price index, 2000=100, mapped to tracts via ZCTA (year 2025)",
+   "type": "index",
+   "unit": "index",
+   "global": null
+  },
+  "house_price_index_fhfa_zip_2006": {
+   "info": "FHFA ZIP5 house price index, 2000=100, mapped to tracts via",
+   "definition": "FHFA ZIP5 house price index, 2000=100, mapped to tracts via ZCTA (year 2006)",
+   "type": "index",
+   "unit": "index",
+   "global": null
+  },
+  "house_price_index_fhfa_zip_2016": {
+   "info": "FHFA ZIP5 house price index, 2000=100, mapped to tracts via",
+   "definition": "FHFA ZIP5 house price index, 2000=100, mapped to tracts via ZCTA (year 2016)",
+   "type": "index",
+   "unit": "index",
+   "global": null
+  },
+  "householdsRenter": {
+   "info": "Number of households occupied by a renter",
+   "definition": "Number of households occupied by a renter.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "housingUnits": {
+   "info": "Total housing units",
+   "definition": "Total housing units.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "hud_fmr_2br_county_rent_mean_FY2019": {
+   "info": "HUD Fair Market Rent, 2-bedroom, USD/month, county",
+   "definition": "HUD Fair Market Rent, 2-bedroom, USD/month (FY2019), county",
+   "type": "mean",
+   "unit": "USD",
+   "global": null
+  },
+  "hud_fmr_2br_county_rent_mean_FY2022": {
+   "info": "HUD Fair Market Rent, 2-bedroom, USD/month, county",
+   "definition": "HUD Fair Market Rent, 2-bedroom, USD/month (FY2022), county",
+   "type": "mean",
+   "unit": "USD",
+   "global": null
+  },
+  "hud_fmr_2br_county_rent_mean_FY2026": {
+   "info": "HUD Fair Market Rent, 2-bedroom, USD/month, county",
+   "definition": "HUD Fair Market Rent, 2-bedroom, USD/month (FY2026), county",
+   "type": "mean",
+   "unit": "USD",
+   "global": null
+  },
+  "hud_safmr_2br_rent_mean_FY2019": {
+   "info": "HUD Small Area FMR, 2-bedroom, USD/month, ZIP mapped to",
+   "definition": "HUD Small Area FMR, 2-bedroom, USD/month (FY2019), ZIP mapped to tracts",
+   "type": "mean",
+   "unit": "USD",
+   "global": null
+  },
+  "hud_safmr_2br_rent_mean_FY2022": {
+   "info": "HUD Small Area FMR, 2-bedroom, USD/month, ZIP mapped to",
+   "definition": "HUD Small Area FMR, 2-bedroom, USD/month (FY2022), ZIP mapped to tracts",
+   "type": "mean",
+   "unit": "USD",
+   "global": null
+  },
+  "hud_safmr_2br_rent_mean_FY2026": {
+   "info": "HUD Small Area FMR, 2-bedroom, USD/month, ZIP mapped to",
+   "definition": "HUD Small Area FMR, 2-bedroom, USD/month (FY2026), ZIP mapped to tracts",
+   "type": "mean",
+   "unit": "USD",
+   "global": null
+  },
+  "listing_median_area_m2": {
+   "info": "Median floor area of home listings, last 12 months, m2",
+   "definition": "Median floor area of home listings, last 12 months (Realtor.com Research, by ZIP), m2",
+   "type": "mean",
+   "unit": "m2",
+   "global": null
+  },
+  "listing_price_per_m2": {
+   "info": "Median asking price per m2 of home listings, last 12",
+   "definition": "Median asking price per m2 of home listings, last 12 months (Realtor.com Research, by ZIP), USD/m2",
+   "type": "mean",
+   "unit": "USD",
+   "global": null
+  },
+  "owner_share": {
+   "info": "Owner-occupied share of occupied units",
+   "definition": "Owner-occupied share of occupied units.",
+   "type": "rate",
+   "unit": "0-1",
+   "global": null
+  },
+  "owner_share_2000": {
+   "info": "Owner-occupied share of occupied units, %",
+   "definition": "Owner-occupied share of occupied units, % (Census 2000 SF3 re-tabulated to 2020 tracts)",
+   "type": "rate",
+   "unit": "%",
+   "global": null
+  },
+  "owner_share_2016": {
+   "info": "Owner-occupied share of occupied units, %",
+   "definition": "Owner-occupied share of occupied units, % (ACS 2012-16)",
+   "type": "rate",
+   "unit": "%",
+   "global": null
+  },
+  "rentBurdenMedian": {
+   "info": "Median gross rent as a percentage of household income",
+   "definition": "Median gross rent as a percentage of household income.",
+   "type": "median",
+   "unit": "%",
+   "global": null
+  },
+  "rentBurdenPopulation": {
+   "info": "Number of renter-occupied housing units for which gross",
+   "definition": "Number of renter-occupied housing units for which gross rent as a percentage of household income is computed.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "rentBurdened": {
+   "info": "Number of renter households paying 35% or more of household",
+   "definition": "Number of renter households paying 35% or more of household income toward gross rent.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "rentMedianGross": {
+   "info": "Median gross rent of renter-occupied housing units",
+   "definition": "Median gross rent (contract rent plus utilities) of renter-occupied housing units.",
+   "type": "median",
+   "unit": "",
+   "global": "rent_per_home_mean"
+  },
+  "rent_burden_median": {
+   "info": "Median gross rent as % of household income",
+   "definition": "Median gross rent as % of household income (ACS 2020-24)",
+   "type": "median",
+   "unit": "%",
+   "global": null
+  },
+  "rent_burden_median_2000": {
+   "info": "Median gross rent as % of household income",
+   "definition": "Median gross rent as % of household income (Census 2000 SF3 re-tabulated to 2020 tracts)",
+   "type": "median",
+   "unit": "%",
+   "global": null
+  },
+  "rent_burden_median_2016": {
+   "info": "Median gross rent as % of household income",
+   "definition": "Median gross rent as % of household income (ACS 2012-16)",
+   "type": "median",
+   "unit": "%",
+   "global": null
+  },
+  "rent_burdened_share": {
+   "info": "Renter households paying >=30fraction of income on rent",
+   "definition": "Renter households paying >=30fraction (0-1) of income on rent, fraction (0-1) (ACS 2020-24)",
+   "type": "rate",
+   "unit": "",
+   "global": null
+  },
+  "rent_burdened_share_2016": {
+   "info": "Renter households paying >=30% of income on rent, %",
+   "definition": "Renter households paying >=30% of income on rent, % (ACS 2012-16)",
+   "type": "rate",
+   "unit": "%",
+   "global": null
+  },
+  "rent_median": {
+   "info": "Median monthly gross rent",
+   "definition": "Median monthly gross rent.",
+   "type": "median",
+   "unit": "currency/month",
+   "global": null
+  },
+  "rent_median_2000": {
+   "info": "Median gross rent, USD/month",
+   "definition": "Median gross rent, USD/month (Census 2000 SF3 re-tabulated to 2020 tracts)",
+   "type": "median",
+   "unit": "USD",
+   "global": null
+  },
+  "rent_median_2016": {
+   "info": "Median gross rent, USD/month",
+   "definition": "Median gross rent, USD/month (ACS 2012-16)",
+   "type": "median",
+   "unit": "USD",
+   "global": null
+  },
+  "rent_per_room_mean": {
+   "info": "Median gross rent divided by median rooms, USD/room/month",
+   "definition": "Median gross rent divided by median rooms, USD/room/month (ACS 2020-24)",
+   "type": "mean",
+   "unit": "USD",
+   "global": null
+  },
+  "rent_per_room_mean_2000": {
+   "info": "Median gross rent divided by median rooms, USD/room/month",
+   "definition": "Median gross rent divided by median rooms, USD/room/month (Census 2000 SF3 re-tabulated to 2020 tracts)",
+   "type": "mean",
+   "unit": "USD",
+   "global": null
+  },
+  "rent_per_room_mean_2016": {
+   "info": "Median gross rent divided by median rooms, USD/room/month",
+   "definition": "Median gross rent divided by median rooms, USD/room/month (ACS 2012-16)",
+   "type": "mean",
+   "unit": "USD",
+   "global": null
+  },
+  "renter_share": {
+   "info": "Renter-occupied share of occupied units",
+   "definition": "Renter-occupied share of occupied units.",
+   "type": "rate",
+   "unit": "0-1",
+   "global": null
+  },
+  "renter_share_2000": {
+   "info": "Renter-occupied share of occupied units, %",
+   "definition": "Renter-occupied share of occupied units, % (Census 2000 SF3 re-tabulated to 2020 tracts)",
+   "type": "rate",
+   "unit": "%",
+   "global": null
+  },
+  "renter_share_2016": {
+   "info": "Renter-occupied share of occupied units, %",
+   "definition": "Renter-occupied share of occupied units, % (ACS 2012-16)",
+   "type": "rate",
+   "unit": "%",
+   "global": null
+  },
+  "roomsMedian": {
+   "info": "Median number of rooms per housing unit",
+   "definition": "Median number of rooms per housing unit.",
+   "type": "median",
+   "unit": "",
+   "global": null
+  },
+  "rooms_median": {
+   "info": "Median rooms per housing unit",
+   "definition": "Median rooms per housing unit (ACS 2020-24)",
+   "type": "median",
+   "unit": "rooms",
+   "global": null
+  },
+  "rooms_median_2000": {
+   "info": "Median rooms per housing unit",
+   "definition": "Median rooms per housing unit (Census 2000 SF3 re-tabulated to 2020 tracts)",
+   "type": "median",
+   "unit": "rooms",
+   "global": null
+  },
+  "rooms_median_2016": {
+   "info": "Median rooms per housing unit",
+   "definition": "Median rooms per housing unit (ACS 2012-16)",
+   "type": "median",
+   "unit": "rooms",
+   "global": null
+  },
+  "unitsAttached1": {
+   "info": "Housing units in 1-unit attached structures",
+   "definition": "Housing units in 1-unit attached structures.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "unitsDetached1": {
+   "info": "Housing units in 1-unit detached structures",
+   "definition": "Housing units in 1-unit detached structures.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "unitsMobileHome": {
+   "info": "Housing units that are mobile homes",
+   "definition": "Housing units that are mobile homes.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "unitsMulti10to19": {
+   "info": "Housing units in structures with 10-19 units",
+   "definition": "Housing units in structures with 10-19 units.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "unitsMulti20Plus": {
+   "info": "Housing units in structures with 20 or more units",
+   "definition": "Housing units in structures with 20 or more units.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "unitsSmallMulti2to9": {
+   "info": "Housing units in structures with 2-9 units",
+   "definition": "Housing units in structures with 2-9 units.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "vacantHousingUnits": {
+   "info": "Vacant housing units",
+   "definition": "Vacant housing units.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "yearBuiltMedian": {
+   "info": "Median year the housing structure was built",
+   "definition": "Median year the housing structure was built.",
+   "type": "median",
+   "unit": "",
+   "global": "yearBuiltMedian"
+  }
+ }
+}

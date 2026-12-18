@@ -26,53 +26,40 @@ from pathlib import Path
 from typing import TYPE_CHECKING, Callable, List, Optional, Union
 
 import geopandas as gpd
-import platformdirs
+from geohierarchy.cache import package_cache_dir, set_cache_root
 
 if TYPE_CHECKING:
     import pandas as pd
 
 
-CACHE_ENV_VAR = "PYCENSUS_CACHE_DIR"
-
-
-def get_cache_dir(
-    namespace: str = "",
-    cache_dir: "Optional[Union[str, Path]]" = None,
-    create: bool = True,
-) -> Path:
-    """Resolve a cache folder without ever touching the current working directory.
-
-    Resolution order:
-
-    1. ``cache_dir`` if given -- returned exactly as passed (no namespace added).
-    2. Environment variable ``PYCENSUS_CACHE_DIR`` -> ``<env>/<namespace>``.
-    3. A temporary folder: ``<tempdir>/pycensus-cache/<namespace>``.
+def set_cache_dir(path: Union[str, Path]) -> Path:
+    """Use ``path`` as the whole cache folder of pycensus in this process and the processes it starts (beats the environment variables and the shared root).
 
     Args:
-        namespace: Sub-folder name (may contain ``/``), e.g. ``"elections"`` or
-            ``"data/spain"``. Ignored when ``cache_dir`` is explicit.
+        path: The folder (created when it is first written to).
+
+    Returns:
+        The resolved folder.
+    """
+    return set_cache_root(path, package="pycensus")
+
+
+def get_cache_dir(namespace: str = "", cache_dir: "Optional[Union[str, Path]]" = None, create: bool = True) -> Path:
+    """A pycensus cache folder: ``cache_dir`` as given, else ``<cache root>/pycensus/<namespace>``.
+
+    The cache root is the one of all the packages (:mod:`geohierarchy.cache`: ``set_cache_dir`` / ``set_cache_root``, else ``$PYCENSUS_CACHE_DIR``, else ``$PTLOS_CACHE_DIR``, else a temporary folder).
+
+    Args:
+        namespace: Sub-folder (may contain ``/``), e.g. ``"elections"`` or ``"spain"``. Ignored when ``cache_dir`` is given.
         cache_dir: Explicit folder (highest priority).
         create: Create the folder (and parents) if missing.
     """
-    import os
-    import tempfile
-
-    if cache_dir:
-        path = Path(cache_dir)
-    else:
-        env = os.environ.get(CACHE_ENV_VAR)
-        root = Path(env).expanduser() if env else Path(tempfile.gettempdir()) / "pycensus-cache"
-        path = root / namespace if namespace else root
-    if create:
-        path.mkdir(parents=True, exist_ok=True)
-    return path
+    return package_cache_dir("pycensus", "PYCENSUS_CACHE_DIR", namespace, cache_dir, create)
 
 
 def get_data_dir(country: str, data_dir: "Optional[Union[str, Path]]" = None) -> Path:
-    """Base folder for a country's raw downloads (``<base>/raw/<source>`` is added by loaders).
+    """Base folder for a country's raw downloads and parquet cache (loaders add ``raw/<source>``): ``data_dir`` as given, else ``<cache root>/pycensus/<country>``.
 
-    Explicit ``data_dir`` is returned unchanged; otherwise
-    ``PYCENSUS_CACHE_DIR/data/<country>`` or ``<tempdir>/pycensus-cache/data/<country>``.
     The folder is not created here; loaders create sub-folders when they write.
 
     Args:
@@ -82,14 +69,11 @@ def get_data_dir(country: str, data_dir: "Optional[Union[str, Path]]" = None) ->
     Returns:
         The folder (not created).
     """
-    return get_cache_dir(f"data/{country}", data_dir, create=False)
-
-
-WORLDPOP_ENV_VAR = "PYCENSUS_WORLDPOP_DIR"
+    return get_cache_dir(country, data_dir, create=False)
 
 
 def get_worldpop_dir(folder: "Optional[Union[str, Path]]" = None, create: bool = True) -> Path:
-    """Folder for WorldPop rasters: explicit ``folder``, else ``$PYCENSUS_WORLDPOP_DIR``, else the ``worldpop`` cache namespace.
+    """Folder for WorldPop rasters: ``folder`` as given, else ``<cache root>/worldpop`` (shared with the other packages).
 
     Args:
         folder: Explicit folder.
@@ -98,15 +82,12 @@ def get_worldpop_dir(folder: "Optional[Union[str, Path]]" = None, create: bool =
     Returns:
         The folder.
     """
-    import os
-
-    env = os.environ.get(WORLDPOP_ENV_VAR)
-    return get_cache_dir("worldpop", folder or env, create)
+    return package_cache_dir("", "PYCENSUS_CACHE_DIR", "worldpop", folder, create)
 
 
 def default_cache_dir() -> str:
-    """Default root of the parquet cache (env var or temp folder; see :func:`get_cache_dir`)."""
-    return str(get_cache_dir("parquet", create=False))
+    """Default root of the pycensus parquet cache: ``<cache root>/pycensus`` (see :func:`get_cache_dir`)."""
+    return str(get_cache_dir(create=False))
 
 
 def region_path(cache_dir: Optional[str], country: str, level: str, region: str) -> Path:

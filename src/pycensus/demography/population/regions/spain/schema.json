@@ -1,0 +1,61 @@
+{
+ "level": "group",
+ "columns": {
+  "areaKm2": {
+   "info": "Municipality land area in square kilometers",
+   "definition": "Municipality land area in square kilometers (Eurostat/GISCO LAU 2021).",
+   "type": "area",
+   "unit": "km2",
+   "global": null
+  },
+  "femalePopulation": {
+   "info": "Female population",
+   "definition": "Female population (Padron municipal, INE table 29005, sex = Mujeres). Matches global_schema.json's femalePopulation exactly.",
+   "type": "count",
+   "unit": "",
+   "global": "femalePopulation"
+  },
+  "malePopulation": {
+   "info": "Male population",
+   "definition": "Male population (Padron municipal, INE table 29005, sex = Hombres). Matches global_schema.json's malePopulation exactly.",
+   "type": "count",
+   "unit": "",
+   "global": "malePopulation"
+  },
+  "over65Population": {
+   "info": "Eustat municipal statistic 'over65Population'",
+   "definition": "Eustat municipal statistic 'over65Population' (BDE table PX_010154_cepv1_ep06b.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "global": "over65Population"
+  },
+  "population": {
+   "info": "Number of people residing in the municipality",
+   "definition": "Number of people residing in the municipality (Eurostat/GISCO LAU 2021 vintage).",
+   "type": "count",
+   "unit": "",
+   "global": "population"
+  },
+  "population10plus": {
+   "info": "Eustat municipal statistic 'population10plus'",
+   "definition": "Eustat municipal statistic 'population10plus' (BDE table PX_040606_ceme_ni03b.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "population16plus": {
+   "info": "Eustat municipal statistic 'population16plus'",
+   "definition": "Eustat municipal statistic 'population16plus' (BDE table PX_050407_cempa_empa_pa12.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "global": "population16plus"
+  },
+  "populationDensity": {
+   "info": "Population per square kilometer, computed as population /",
+   "definition": "Population per square kilometer, computed as population / areaKm2 (Eurostat/GISCO LAU 2021 does not publish a density column directly; there is no raw 'POP_DENS_2021' code -- this is computed in loader.py from the two real codes listed here).",
+   "type": "density",
+   "unit": "people/km2",
+   "global": null
+  }
+ }
+}
