@@ -1,0 +1,175 @@
+{
+ "country": "chile",
+ "source": "ine",
+ "full_name": "INE Chile Censo 2017 - Division Politico Administrativa y Censal",
+ "years": [
+  2017
+ ],
+ "levels": [
+  "region",
+  "provincia",
+  "comuna",
+  "distrito"
+ ],
+ "client": "pycensus.clients.ine_chile.ine",
+ "function": "load",
+ "source_features": [
+  "population",
+  "malePopulation",
+  "femalePopulation",
+  "urbanPopulation",
+  "ruralPopulation",
+  "households"
+ ],
+ "features": [
+  {
+   "category": "population",
+   "feature_name": "population",
+   "original_name": "T_POB",
+   "country": "chile",
+   "source": "ine",
+   "codes": [
+    "T_POB"
+   ],
+   "info": "Total population, Total Personas across urban+rural",
+   "definition": "Total population (Censo 2017), Total Personas across urban+rural.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "population",
+   "constant_total": true,
+   "constant_density": false,
+   "subtopic": "total",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "native_levels": [
+    "comuna",
+    "provincia",
+    "region"
+   ],
+   "country_column": "population"
+  },
+  {
+   "category": "population",
+   "feature_name": "malePopulation",
+   "original_name": "T_HOM",
+   "country": "chile",
+   "source": "ine",
+   "codes": [
+    "T_HOM"
+   ],
+   "info": "Total male population, Total Hombres across urban+rural",
+   "definition": "Total male population (Censo 2017), Total Hombres across urban+rural.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "population",
+   "relative_to": "population",
+   "constant_total": true,
+   "constant_density": false,
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "native_levels": [
+    "comuna",
+    "provincia",
+    "region"
+   ],
+   "country_column": "malePopulation"
+  },
+  {
+   "category": "population",
+   "feature_name": "femalePopulation",
+   "original_name": "T_MUJ",
+   "country": "chile",
+   "source": "ine",
+   "codes": [
+    "T_MUJ"
+   ],
+   "info": "Total female population, Total Mujeres across urban+rural",
+   "definition": "Total female population (Censo 2017), Total Mujeres across urban+rural.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "population",
+   "relative_to": "population",
+   "constant_total": true,
+   "constant_density": false,
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "native_levels": [
+    "comuna",
+    "provincia",
+    "region"
+   ],
+   "country_column": "femalePopulation"
+  },
+  {
+   "category": "population",
+   "feature_name": "urbanPopulation",
+   "original_name": "T_POB_U",
+   "country": "chile",
+   "source": "ine",
+   "codes": [
+    "T_POB_U"
+   ],
+   "info": "Population residing in urban zones, Total Personas Urbano",
+   "definition": "Population residing in urban zones (Censo 2017), Total Personas Urbano.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "population",
+   "relative_to": "population",
+   "constant_total": true,
+   "constant_density": false,
+   "subtopic": "total",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "native_levels": [
+    "comuna",
+    "provincia",
+    "region"
+   ],
+   "country_column": "urbanPopulation"
+  },
+  {
+   "category": "population",
+   "feature_name": "ruralPopulation",
+   "original_name": "T_POB_R",
+   "country": "chile",
+   "source": "ine",
+   "codes": [
+    "T_POB_R"
+   ],
+   "info": "Population residing in rural zones, Total Personas Rural",
+   "definition": "Population residing in rural zones (Censo 2017), Total Personas Rural.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "population",
+   "relative_to": "population",
+   "constant_total": true,
+   "constant_density": false,
+   "subtopic": "total",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "native_levels": [
+    "comuna",
+    "provincia",
+    "region"
+   ],
+   "country_column": "ruralPopulation"
+  }
+ ]
+}

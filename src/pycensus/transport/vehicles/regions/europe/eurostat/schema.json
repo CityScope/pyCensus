@@ -1,0 +1,62 @@
+{
+ "country": "eu",
+ "source": "eurostat",
+ "full_name": "Eurostat regional statistics (dissemination API, NUTS 2 / NUTS 3)",
+ "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data",
+ "levels": [
+  "nuts2",
+  "nuts3"
+ ],
+ "client": "pycensus.clients.eurostat.eurostat",
+ "function": "load",
+ "source_features": [
+  "population",
+  "populationDensityKm2",
+  "gdpPerCapitaPps",
+  "householdDisposableIncomePerCapitaPps",
+  "unemploymentRate",
+  "employmentRate20to64",
+  "atRiskOfPovertyRate",
+  "tertiaryEducationShare25to64",
+  "carsPerThousandInhabitants"
+ ],
+ "features": [
+  {
+   "category": "transport",
+   "feature_name": "carsPerThousandInhabitants",
+   "original_name": "tran_r_vehst",
+   "country": "eu",
+   "source": "eurostat",
+   "codes": [
+    "tran_r_vehst"
+   ],
+   "info": "Registered passenger cars per thousand inhabitants",
+   "definition": "Registered passenger cars per thousand inhabitants (Eurostat tran_r_vehst, NUTS 2).",
+   "type": "mean",
+   "unit": "cars/1000 residents",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "constant_total": false,
+   "constant_density": false,
+   "eurostat": {
+    "dataset": "tran_r_vehst",
+    "filters": {
+     "vehicle": "CAR",
+     "unit": "P_THAB"
+    },
+    "nuts_level": 2,
+    "scale": 1
+   },
+   "subtopic": "car_ownership",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "nuts3",
+    "nuts2"
+   ],
+   "country_column": "eurostat_carsPerThousandInhabitants"
+  }
+ ]
+}

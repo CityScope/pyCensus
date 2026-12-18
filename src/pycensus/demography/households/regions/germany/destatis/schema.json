@@ -1,0 +1,289 @@
+{
+ "country": "germany",
+ "source": "destatis",
+ "full_name": "Destatis GENESIS-Online (Fortschreibung des Bevoelkerungsstandes)",
+ "_note": "Only 'population' is included. Live-verified 2026-08-21 against real authenticated GENESIS-Online responses (not the GAST guest account): the real value variable for statistic 12411 is 'BEVSTD' ('Bevoelkerungsstand'), not the earlier placeholder 'BEVZ01' -- BEVZ01 ('Bevoelkerung (Zensus)') is a real GENESIS variable name (found via find/find on 2026-08-19) but belongs to the separate Zensus2022 database, not GENESIS-Online's public statistic 12411 (catalogue/tables2variable?name=BEVZ01 returns 'no objects' here). See pycensus.germany.constants.GENESIS_POPULATION_TABLES and pycensus.germany.destatis.README for the exact live-verified numbers (Germany 31.12.2022 = 83,118,501; Bavaria 31.12.2022 = 13,105,221). Nation/state levels are wired in loader.py; district (Kreise) has a real, live-verified table (12411-0015) but no AGS-to-NUTS3 crosswalk yet -- see the TODO in loader.py._fetch_missing. Other fields from an earlier version of this file (POP_MALE, HH_TOTAL, INC_MED_HH, etc.) were fabricated placeholder codes never verified against any real Destatis source and have been removed rather than kept as guesses.",
+ "years": [
+  2022
+ ],
+ "levels": [
+  "nation",
+  "bundesland",
+  "kreis"
+ ],
+ "client": "pycensus.clients.destatis.destatis",
+ "function": "load",
+ "source_features": [
+  "population",
+  "malePopulation",
+  "femalePopulation",
+  "foreignBornPopulation",
+  "under18Population",
+  "population18to29",
+  "population30to49",
+  "population50to64",
+  "over65Population",
+  "adultPopulation",
+  "bornAbroadPopulation",
+  "bornEU27Population",
+  "bornOtherEuropePopulation",
+  "bornOtherWorldPopulation",
+  "households",
+  "households1Person",
+  "households2Persons",
+  "households3Persons",
+  "households4Persons",
+  "households5Persons",
+  "households6PlusPersons",
+  "populationRomanCatholic",
+  "populationProtestant",
+  "populationOtherOrNoReligion",
+  "rentPerM2Mean",
+  "homeownerRate",
+  "vacancyRate",
+  "ageMean",
+  "buildings_built_universe",
+  "buildingsBuiltBefore1919",
+  "buildingsBuilt1919To1948",
+  "buildingsBuilt1949To1978",
+  "buildingsBuilt1979To1990",
+  "buildingsBuilt1991To2000",
+  "buildingsBuilt2001To2010",
+  "buildingsBuilt2011To2019",
+  "buildingsBuilt2020OrLater",
+  "homeSizeM2Mean"
+ ],
+ "features": [
+  {
+   "category": "housing",
+   "feature_name": "households",
+   "original_name": "Insgesamt_Haushalte",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "Insgesamt_Haushalte"
+   ],
+   "info": "Private households",
+   "definition": "Private households. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": null,
+   "grid": true,
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "kreis",
+    "bundesland",
+    "nation"
+   ],
+   "country_column": "households"
+  },
+  {
+   "category": "housing",
+   "feature_name": "households1Person",
+   "original_name": "1_Person",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "1_Person"
+   ],
+   "info": "One-person households",
+   "definition": "One-person households. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "households",
+   "grid": true,
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "kreis",
+    "bundesland",
+    "nation"
+   ],
+   "country_column": "households1Person"
+  },
+  {
+   "category": "housing",
+   "feature_name": "households2Persons",
+   "original_name": "2_Personen",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "2_Personen"
+   ],
+   "info": "Two-person households",
+   "definition": "Two-person households. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "households",
+   "grid": true,
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "kreis",
+    "bundesland",
+    "nation"
+   ],
+   "country_column": "households2Persons"
+  },
+  {
+   "category": "housing",
+   "feature_name": "households3Persons",
+   "original_name": "3_Personen",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "3_Personen"
+   ],
+   "info": "Three-person households",
+   "definition": "Three-person households. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "households",
+   "grid": true,
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "kreis",
+    "bundesland",
+    "nation"
+   ],
+   "country_column": "households3Persons"
+  },
+  {
+   "category": "housing",
+   "feature_name": "households4Persons",
+   "original_name": "4_Personen",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "4_Personen"
+   ],
+   "info": "Four-person households",
+   "definition": "Four-person households. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "households",
+   "grid": true,
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "kreis",
+    "bundesland",
+    "nation"
+   ],
+   "country_column": "households4Persons"
+  },
+  {
+   "category": "housing",
+   "feature_name": "households5Persons",
+   "original_name": "5_Personen",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "5_Personen"
+   ],
+   "info": "Five-person households",
+   "definition": "Five-person households. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "households",
+   "grid": true,
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "kreis",
+    "bundesland",
+    "nation"
+   ],
+   "country_column": "households5Persons"
+  },
+  {
+   "category": "housing",
+   "feature_name": "households6PlusPersons",
+   "original_name": "6_Personen_und_mehr",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "6_Personen_und_mehr"
+   ],
+   "info": "Households with six or more persons",
+   "definition": "Households with six or more persons. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "households",
+   "grid": true,
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "kreis",
+    "bundesland",
+    "nation"
+   ],
+   "country_column": "households6PlusPersons"
+  },
+  {
+   "category": "housing",
+   "feature_name": "homeownerRate",
+   "original_name": "Eigentuemerquote",
+   "country": "germany",
+   "source": "destatis",
+   "codes": [
+    "Eigentuemerquote"
+   ],
+   "info": "Share of dwellings occupied by their owners",
+   "definition": "Share (%) of dwellings occupied by their owners. (Zensus 2022 100 m grid.)",
+   "type": "mean",
+   "unit": "%",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "grid": true,
+   "subtopic": "tenure",
+   "measurement": "count",
+   "data_type": "real",
+   "count": false,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "kreis",
+    "bundesland",
+    "nation"
+   ],
+   "country_column": "homeownerRate"
+  }
+ ]
+}

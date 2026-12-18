@@ -1,0 +1,75 @@
+{
+ "level": "group",
+ "columns": {
+  "bikeCommuters": {
+   "info": "Number of workers who commute by bicycle",
+   "definition": "Number of workers who commute by bicycle. Matches global_schema.json's bikeCommuters exactly.",
+   "type": "count",
+   "unit": "",
+   "global": "bikeCommuters"
+  },
+  "carpoolCommuters": {
+   "info": "Workers who carpool to work",
+   "definition": "Workers who carpool to work.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "commute60PlusMinutes": {
+   "info": "Commuters with a travel time of 60 minutes or more",
+   "definition": "Commuters with a travel time of 60 minutes or more.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "commuteUnder15Minutes": {
+   "info": "Commuters with a travel time under 15 minutes",
+   "definition": "Commuters with a travel time under 15 minutes.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "commutersNotWorkingFromHome": {
+   "info": "Workers 16+ who do not work from home",
+   "definition": "Workers 16+ who do not work from home (the total of the ACS travel-time-to-work table B08303; the table has no mean).",
+   "type": "count",
+   "unit": "persons",
+   "global": null
+  },
+  "driveAloneCommuters": {
+   "info": "Workers who drive alone to work",
+   "definition": "Workers who drive alone to work.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "motorcycleCommuters": {
+   "info": "Workers who commute by motorcycle",
+   "definition": "Workers who commute by motorcycle.",
+   "type": "count",
+   "unit": "",
+   "global": "motorcycleCommuters"
+  },
+  "publicTransportCommuters": {
+   "info": "Number of workers whose primary commute mode is public",
+   "definition": "Number of workers whose primary commute mode is public transportation. Matches global_schema.json's publicTransportCommuters exactly.",
+   "type": "count",
+   "unit": "",
+   "global": "publicTransportCommuters"
+  },
+  "walkCommuters": {
+   "info": "Number of workers who walk to work",
+   "definition": "Number of workers who walk to work. Matches global_schema.json's walkCommuters exactly.",
+   "type": "count",
+   "unit": "",
+   "global": "walkCommuters"
+  },
+  "workFromHome": {
+   "info": "Workers who work from home",
+   "definition": "Workers who work from home.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  }
+ }
+}

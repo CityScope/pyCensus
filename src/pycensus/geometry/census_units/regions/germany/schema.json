@@ -1,0 +1,37 @@
+{
+  "level": "group",
+  "country": "germany",
+  "info": "Geometry levels of Germany.",
+  "levels": {
+    "nation": {
+      "global": "nation",
+      "info": "Whole country (NUTS 0).",
+      "geometry": "destatis"
+    },
+    "bundesland": {
+      "global": "region",
+      "info": "16 federal states (NUTS 1).",
+      "geometry": "destatis"
+    },
+    "kreis": {
+      "global": "subregion",
+      "info": "401 Landkreise and kreisfreie Staedte (NUTS 3).",
+      "geometry": "destatis"
+    },
+    "gemeinde": {
+      "global": "municipality",
+      "info": "Gemeinden (LAU).",
+      "geometry": "destatis"
+    },
+    "grid_1km": {
+      "global": "section",
+      "info": "Zensus 2022 1 km grid; the closest census unit below the Gemeinde.",
+      "geometry": null
+    },
+    "grid_100m": {
+      "global": "block",
+      "info": "Zensus 2022 100 m grid.",
+      "geometry": null
+    }
+  }
+}

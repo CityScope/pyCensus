@@ -1,0 +1,82 @@
+{
+ "level": "group",
+ "columns": {
+  "census_grid_population": {
+   "info": "Total usual resident population on census day 2021",
+   "definition": "Total usual resident population on census day 2021 (reference date 1 January 2021 in most countries). Eurostat Census 2021 population grid (1 km, EU regulation 1799/2018), value T; -8888 (confidential) and -9999 (not available) are read as missing.",
+   "type": "count",
+   "unit": "",
+   "global": "census_grid_population"
+  },
+  "census_grid_malePopulation": {
+   "info": "Male usual residents",
+   "definition": "Male usual residents. Eurostat Census 2021 population grid (1 km, EU regulation 1799/2018), value M; -8888 (confidential) and -9999 (not available) are read as missing.",
+   "type": "count",
+   "unit": "",
+   "global": "census_grid_malePopulation"
+  },
+  "census_grid_femalePopulation": {
+   "info": "Female usual residents",
+   "definition": "Female usual residents. Eurostat Census 2021 population grid (1 km, EU regulation 1799/2018), value F; -8888 (confidential) and -9999 (not available) are read as missing.",
+   "type": "count",
+   "unit": "",
+   "global": "census_grid_femalePopulation"
+  },
+  "census_grid_under15Population": {
+   "info": "Usual residents younger than 15 years",
+   "definition": "Usual residents younger than 15 years. Eurostat Census 2021 population grid (1 km, EU regulation 1799/2018), value Y_LT15; -8888 (confidential) and -9999 (not available) are read as missing.",
+   "type": "count",
+   "unit": "",
+   "global": "census_grid_under15Population"
+  },
+  "census_grid_population15to64": {
+   "info": "Usual residents aged 15 to 64 years",
+   "definition": "Usual residents aged 15 to 64 years. Eurostat Census 2021 population grid (1 km, EU regulation 1799/2018), value Y_1564; -8888 (confidential) and -9999 (not available) are read as missing.",
+   "type": "count",
+   "unit": "",
+   "global": "census_grid_population15to64"
+  },
+  "census_grid_over65Population": {
+   "info": "Usual residents aged 65 years or more",
+   "definition": "Usual residents aged 65 years or more. Eurostat Census 2021 population grid (1 km, EU regulation 1799/2018), value Y_GE65; -8888 (confidential) and -9999 (not available) are read as missing.",
+   "type": "count",
+   "unit": "",
+   "global": "census_grid_over65Population"
+  },
+  "census_grid_landAreaKm2": {
+   "info": "Land surface of the 1 km grid cell in km2, Eurostat Census",
+   "definition": "Land surface of the 1 km grid cell in km2 (0 to 1; less than 1 on coasts, lakes and borders), Eurostat Census 2021 grid.",
+   "type": "area",
+   "unit": "km2",
+   "global": "census_grid_landAreaKm2"
+  },
+  "eurostat_population": {
+   "info": "Total usual resident population on census day 2021",
+   "definition": "Total usual resident population on census day 2021 (reference date 1 January 2021 in most countries). Eurostat Census 2021 population grid (1 km, EU regulation 1799/2018), value T; -8888 (confidential) and -9999 (not available) are read as missing.",
+   "type": "count",
+   "unit": "",
+   "global": "eurostat_population"
+  },
+  "eurostat_populationDensityKm2": {
+   "info": "Population density, residents per km2 of land",
+   "definition": "Population density, residents per km2 of land (Eurostat demo_r_d3dens, NUTS 3).",
+   "type": "mean",
+   "unit": "residents/km2",
+   "global": "eurostat_populationDensityKm2"
+  },
+  "lau_population": {
+   "info": "Total usual resident population on census day 2021",
+   "definition": "Total usual resident population on census day 2021 (reference date 1 January 2021 in most countries). Eurostat Census 2021 population grid (1 km, EU regulation 1799/2018), value T; -8888 (confidential) and -9999 (not available) are read as missing.",
+   "type": "count",
+   "unit": "",
+   "global": "lau_population"
+  },
+  "lau_landAreaKm2": {
+   "info": "Land surface of the 1 km grid cell in km2, Eurostat Census",
+   "definition": "Land surface of the 1 km grid cell in km2 (0 to 1; less than 1 on coasts, lakes and borders), Eurostat Census 2021 grid.",
+   "type": "area",
+   "unit": "km2",
+   "global": "lau_landAreaKm2"
+  }
+ }
+}

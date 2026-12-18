@@ -9,7 +9,7 @@ Read first: `GLOBAL_CENSUS_COLUMNS.md` (every global column, what it means, whic
 2. **Check the source with a known total.** Sum the population (or households) of what you loaded and compare with an independent figure (the agency's published total, Wikipedia). A 200 response that is an HTML error page is not data.
 3. **Sub-municipal data only** where it exists: the finest published unit (block, enumeration area, grid cell, statistical area, census tract). Municipality-only data is a last resort and must be flagged. Exceptions the study accepts: Andorra parishes, travel-survey zones, small municipalities, a district level when nothing finer exists.
 4. **Elections are sub-county**: precinct / polling place / station / mesa results with the **official electoral districts as the native geometry**, then resampled to the census levels (see `elections_common.py`). County- or municipality-only election data is not accepted when polling-unit data exist.
-5. **Keep original column names.** A source column keeps its own prefixed name (`acs5_povertyBelow100`); the global column repeats the value under the shared name. If a global column's name is unlike its source column, **both** exist (the global one and the original). See `reference/global_equivalents.json`.
+5. **Keep original column names.** A source column keeps its own prefixed name (`acs5_povertyBelow100`); the global column repeats the value under the shared name. If a global column's name is unlike its source column, **both** exist (the global one and the original). See the `children` of the global schema.
 6. **Shared cache**: raw downloads go to the shared cache (`TransitLOSStudies/cache/...`, reachable as `cache/pycensus`), never into the package or the repo. Large files: the pre-commit hook (`tools/check_large_files.py`) refuses a file over 10 MB once and never commits one over 50 MB; raw data belongs in the cache, not in git.
 7. API keys: `pycensus.api_keys.resolve_api_key` (argument -> env var -> `api_keys.json`, gitignored). If a source needs a key you do not have, leave the module honestly blocked (section 7) and document how to get one.
 8. Never `git commit` / `git push` for the user.
@@ -20,18 +20,16 @@ The schema files (where each one lives and what it must contain): [SCHEMAS.md](S
 
 ```
 src/pycensus/
-  census/global_schema.json        the global columns (category, feature_name, definition, type, unit, relative_to, resampling_up/down, resampling_weight)
-  reference/global_equivalents.json   local->global renames ("equivalents"), local twins that keep the original meaning ("originals"), period patterns ("latest_patterns")
-  reference/global_levels.json        geometry levels: nation, state, province, municipality, ... down to the finest, with resampling rules between them
+  census/global_schema.json        the global names (feature_name, info, category, definition, type, unit, resampling), `originals`, `latest_patterns`; nothing below is listed
+  geometry/census_units/regions/<country>/schema.json    the country's own levels -> global rungs, and their geometry downloaders
+  <domain>/<topic>/regions/<country>/schema.json         the country's columns: own name -> `global` (a global name or null)
+  <domain>/<topic>/regions/<country>/[<part>/]<source>/  `__init__.py` (load), `schema.json` (columns with `country_column`)
+  clients/<provider>/               shared API, geography and constants of one provider (``naming.CLIENT_FOLDER`` maps a country to it)
+  levels.py, naming.py, resolve.py, compose.py, universe.py    levels of a country, the schema tree, one column per name, the plain-name rule, universe columns
   reference/year_built_bands.json     construction-year bands -> dwellings_built_* shares
   derived_columns.py                add_derived_columns + add_gap_columns: global columns computed from local ones (copy / sum / rate x base / commute bins / area)
   elections_common.py, electoral.py shared election machinery (units -> WorldPop pixels -> H3 -> census geometry)
-  census/countries/<country>/       geography, constants, levels.json, schema/*_schema.json, <source>/loader.py
-  census/worldwide/                 WorldPop and GBA population, UN metropolitan areas (worldwide fallback); schema/*_schema.json
-  cadaster/global_schema.json       the unified building fields
-  cadaster/countries/<country>/     cadaster (building) sources of a country, <source>/schema.json + loader.py
-  cadaster/worldwide/               GlobalBuildingAtlas buildings (worldwide fallback)
-  census/countries/eu/              EU-wide Eurostat / GISCO: census_grid (Census 2021 1 km grid, high), lau (municipal population, low), eurostat (NUTS 2/3 indicators, low)
+  land/cadaster/                    building sources (global schema `global_schema.json`, `regions/<country>/<source>`, `worldwide/`)
   resolution.py                     resolution class of a dataset (low / normal / high) and the rules of use
 tools/generate_column_docs.py       regenerate GLOBAL_CENSUS_COLUMNS.md
 tools/census_coverage.py            report which global columns a result table fills (the gap monitor)
@@ -44,20 +42,18 @@ python tools/census_coverage.py ../TransitLOSStudies/city_science_network/<city>
 python tools/generate_column_docs.py        # after any schema change
 ```
 
-## 1b. Resolution class (every new source must declare it)
+## 1b. Resolution of the native polygons
 
-Every source and level carries `resolution` = `low` / `normal` / `high` (`pycensus/resolution.py`), computed with
-`resolution.classify(units, municipalities)` on real data, never typed by hand:
+The resolution belongs to each native polygon, not to a source (`geohierarchy.resolution`, data from `pycensus.land.urbanization`): the 1 km cells of the
+degree-of-urbanisation grid whose centre lies in the polygon count 1 (rural), 2 (suburban), 3 (urban cluster) or 4 (urban centre) rural-equivalent cells.
 
-* **low**: finest unit is the municipality or larger.
-* **normal**: sub-municipal in every municipality (or county) of 10,000 residents or more; small municipalities may stay whole.
-* **high**: normal, and **no unit with more than 5,000 residents is larger than 1 km2**.
+* **high**: at most 4 rural-equivalent cells, or at most 2 cells of any type.
+* **medium**: at most 16. **low**: at most 64. **very low**: more. No polygon is better than its area allows (high at most 5 km2, medium 20 km2, low 100 km2).
 
-Rules of use: regressions never use `low`; the census tab uses only `high` (`resolution.usable_for`). Put the class in
-the source's schema JSON (`"resolution"`) and as `RESOLUTION` in its loader, and record the classifier's failures in
-the country README.
+Loaders and pipelines add the label only when asked (`resolution=True`), and then write it per cell and column group. Transit fits use `high` only;
+census-variable statistics need `high` too, except in municipalities under 10,000 inhabitants. List the native levels of each column in the source's schema.
 
-In an EU country, start from `census/countries/eu` (keyless, all member states): the Census 2021 1 km grid is `high`, so it
+In an EU country, start from `clients/eurostat` (keyless, all member states): the Census 2021 1 km grid is `high`, so it
 already satisfies the census tab for population, sex, broad age, employment, place of birth and recent moves; look
 for national sub-municipal sources only for the other topics.
 
@@ -71,9 +67,9 @@ for national sub-municipal sources only for the other topics.
    * Asia/Middle East: national statistics bureau open data (Taiwan MOI/DGBAS statistical areas, Israel CBS statistical areas), municipal open-data portals; China publishes almost nothing below district: use WorldPop and say so.
    * Always also check: national open-data portal, the agency's FTP/bucket, GitHub mirrors, Wayback Machine, academic repositories (Zenodo, Figshare), and Humanitarian Data Exchange (HDX).
 2. **Fetch for real and inspect** (`curl -I`, then open the file): field list, row count, CRS, a population total. Keep the raw download in the shared cache with its URL and date in the country README.
-3. **Boundaries.** Fill `geography.py`: real boundary download, EPSG:4326 output, `IMPLEMENTED_LEVELS` only for levels backed by a verified source, `levels.json` mapping the country's native levels to the global levels (`reference/global_levels.json`). Prefer many levels (municipality -> census tract -> block): the study resamples between them.
-4. **Schema** `schema/<source>_schema.json`: one feature per column you take, with `feature_name` (use the **global name** when the concept is the same), `category`, `definition`, `type`, `unit`, `resampling_up/down`, `original_name` (the source's own column code), `country`, `source`, `codes`. Copy the shape of `census/countries/chile/schema/ine_manzana_schema.json`. Fields the source documents but you did not verify are not added.
-5. **Loader** `<source>/loader.py`: download (cached), assemble into a GeoDataFrame with a `GEOID` and the schema's columns, sums for counts, weighted means for averages. Mirror `census/countries/chile/ine/manzana.py` (bulk file) or `census/countries/spain/ine/` (API).
+3. **Boundaries.** Fill `geography.py`: real boundary download, EPSG:4326 output, `IMPLEMENTED_LEVELS` only for levels backed by a verified source, `geometry/census_units/regions/<country>/schema.json` mapping the country's own levels to the global levels (`reference/global_levels.json`). Prefer many levels (municipality -> census tract -> block): the study resamples between them.
+4. **Schema** `<source>/schema.json`: one feature per column you take, with `feature_name` (use the **global name** when the concept is the same), `category`, `definition`, `type`, `unit`, `resampling_up/down`, `original_name` (the source's own column code), `country`, `source`, `codes`. Copy the shape of `census/countries/chile/schema/ine_manzana_schema.json`. Fields the source documents but you did not verify are not added.
+5. **Loader** `<source>/loader.py`: download (cached), assemble into a GeoDataFrame with a `GEOID` and the schema's columns, sums for counts, weighted means for averages. Mirror `clients/ine_chile/ine/manzana.py` (bulk file) or `census/countries/spain/ine/` (API).
 6. **Tests with mocked network** (`tests/test_<country>.py`, pattern of `tests/test_andorra.py`): schema loads, a tiny fixture produces the expected columns and totals, no network in CI.
 7. **Wire the city** (city-science only): ISO3 -> module in `city_config.py::_ISO3_TO_PYCENSUS_MODULE`, a `<country>_census_loader` in `pipeline.py`, its `*_LEVELS` and `KEEP_COLUMNS`. Not before the loader is verified end to end for one real area.
 8. Run `tools/generate_column_docs.py` and `tools/census_coverage.py` on a rebuilt city and record the result in the country README.
@@ -84,7 +80,7 @@ Take the list of `missing`/`empty`/`partial` columns from `census_coverage.py` a
 
 | Step | When | How |
 |---|---|---|
-| a. rename | the source has the concept under another name | add `local -> global` to `global_equivalents.json["equivalents"]` (the pipeline then writes both columns) |
+| a. rename | the source has the concept under another name | set the column's `country_column` and the country group's `global` (the pipeline then writes both columns) |
 | b. derive | the concept is a sum / rate / combination of source columns | add a rule to `derived_columns.py` (`_COPY_RULES` first present column, `_SUM_RULES` sum of all, `_RATE_RULES` rate x base column, `_COMMUTE_BINS` mean commute from bin mid-points; the file shows the form). State the approximation in a comment (e.g. births = women who gave birth in the last 12 months). |
 | c. second table of the same source | the agency publishes it in another table | extend the loader's extra tables (e.g. Zensus 2022 `EXTRA_TABLES` "home_size" -> `homeSizeM2Mean`) and add the feature to the schema |
 | d. other agency | tax, social security, labour, transport, health, housing registries | a new `<source>` subpackage for the same country (Chile: `ine`, `casen`, `sii`; Germany: `destatis`, `ba`, `ba_pendler`; Canada: `statcan`, `toronto`) |
@@ -108,7 +104,7 @@ Only when a concept recurs or is clearly useful across countries and is not alre
 ## 4. Elections
 
 * Find the **finest result unit** (precinct / polling place / station / mesa / circuit) and the polygons of the **official electoral districts**; where polygons do not exist (Chile voting locals), build a Voronoi of the locals clipped to the commune and weight by WorldPop (`chile/elections/loader.py`).
-* Counts are resampled, shares recomputed (`elections_common.finalize`). Output names `elec_<scope>_<year><type>_<measure>` with scopes `national`, `state`, `municipal`; the global column (`elec_national_left_share`...) holds the **latest** election of that scope (patterns in `global_equivalents.json["latest_patterns"]`).
+* Counts are resampled, shares recomputed (`elections_common.finalize`). Output names `elec_<scope>_<year><type>_<measure>` with scopes `national`, `state`, `municipal`; the global column (`elec_national_left_share`...) holds the **latest** election of that scope (patterns in the `latest_patterns` of the global schema).
 * Party -> left / right / other mapping lives in the country's election constants; cite the source of the classification.
 * If the official site blocks scripted download (403), cache the files by hand in `cache/pycensus/<country>/raw/elections` and make the loader read the cache first (Spain `*_MESA.zip` pattern). Browser-only exports (Servel per-mesa, INE Mexico portals) are listed as "needs manual export" in the country README.
 
@@ -153,7 +149,7 @@ use codes in `use_original`; say in the schema's `fields` how floors and areas w
 * **Travel surveys and published mode shares**: only figures the agency published for the territory, fetched with
   `published_shares.fetch` (each figure carries its URL and a pattern that must appear in the document, so a changed
   publication fails loudly). Never estimate a share yourself.
-* **EU-wide indicators** (`census/countries/eu`): Eurostat tables at NUTS 2 / 3 are `low` resolution: context only, never in
+* **EU-wide indicators** (`clients/eurostat`): Eurostat tables at NUTS 2 / 3 are `low` resolution: context only, never in
   regressions.
 
 ## 5. Documentation to leave behind
@@ -182,7 +178,7 @@ Keys in use today:
 | `us_census` | `US_CENSUS_API_KEY` | US Census Bureau API (ACS, Decennial) | https://api.census.gov/data/key_signup.html |
 | `destatis_genesis` (token) or `destatis_genesis_username` + `destatis_genesis_password` | `DESTATIS_GENESIS_TOKEN` (or `DESTATIS_GENESIS_USERNAME` + password key) | Destatis GENESIS-Online (German census tables) | https://www-genesis.destatis.de (register an account) |
 
-Every other source in pyCensus is keyless, including all cadastre sources and `census/countries/eu`.
+Every other source in pyCensus is keyless, including all cadastre sources and `clients/eurostat`.
 
 **Key-required sources (Germany GENESIS pattern).** Give each key a specific name (`destatis_genesis_username`, not `api_key`) and add it to `api_keys.example.json`; raise a small specific exception (`GenesisCredentialsError(RuntimeError)`) from a `resolve_<x>_credentials()` that uses `resolve_api_key` and names the missing keys and where to register; call it **before** any expensive download; state in the module docstring exactly which endpoints a guest account was verified to work for; if the authenticated parse cannot be tested yet, leave `NotImplementedError` with the exact next calls instead of guessing. Fall back to WorldPop for population meanwhile.
 
@@ -220,7 +216,7 @@ request. Then continue. Meanwhile do what needs no key and leave the module rais
 Some sources block every script (bot challenge, browser-only pages). Do not work around the block: give the user the page, the
 file to pick and the exact path to save it under (the loaders use a file already on disk and skip the download). Today:
 
-| Source | Page | Save as (in the pycensus cache, `PYCENSUS_CACHE_DIR`) |
+| Source | Page | Save as (in the pycensus cache, `<cache root>/pycensus`) |
 |---|---|---|
 | StatCan Census Profile 2021, Ontario (DA income, education, commute ...) | https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/download-telecharger.cfm?Lang=E -> Comprehensive download files -> Ontario (CSV) | `canada/raw/census_profile/98-401-X2021006_Ontario_eng_CSV.zip` |
 | StatCan Geographic Attribute File 2021 (people per dissemination block) | https://www12.statcan.gc.ca/census-recensement/2021/geo/aip-pia/attribute-attribs/index-eng.cfm | `canada/raw/full_table/2021_92-151_X.zip` |

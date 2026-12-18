@@ -1,0 +1,100 @@
+{
+ "country": "eu",
+ "source": "eurostat",
+ "full_name": "Eurostat regional statistics (dissemination API, NUTS 2 / NUTS 3)",
+ "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data",
+ "levels": [
+  "nuts2",
+  "nuts3"
+ ],
+ "client": "pycensus.clients.eurostat.eurostat",
+ "function": "load",
+ "source_features": [
+  "population",
+  "populationDensityKm2",
+  "gdpPerCapitaPps",
+  "householdDisposableIncomePerCapitaPps",
+  "unemploymentRate",
+  "employmentRate20to64",
+  "atRiskOfPovertyRate",
+  "tertiaryEducationShare25to64",
+  "carsPerThousandInhabitants"
+ ],
+ "features": [
+  {
+   "category": "employment",
+   "feature_name": "unemploymentRate",
+   "original_name": "lfst_r_lfu3rt",
+   "country": "eu",
+   "source": "eurostat",
+   "codes": [
+    "lfst_r_lfu3rt"
+   ],
+   "info": "Unemployed persons as a share of the labour force aged 15-74",
+   "definition": "Unemployed persons as a share of the labour force aged 15-74 (Eurostat lfst_r_lfu3rt, Labour Force Survey, NUTS 2; published in % and stored as a 0-1 share).",
+   "type": "mean",
+   "unit": "share (0-1, shown as %)",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "constant_total": false,
+   "constant_density": false,
+   "eurostat": {
+    "dataset": "lfst_r_lfu3rt",
+    "filters": {
+     "sex": "T",
+     "age": "Y15-74",
+     "isced11": "TOTAL"
+    },
+    "nuts_level": 2,
+    "scale": 0.01
+   },
+   "subtopic": "employment",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "nuts3",
+    "nuts2"
+   ],
+   "country_column": "eurostat_unemploymentRate"
+  },
+  {
+   "category": "employment",
+   "feature_name": "employmentRate20to64",
+   "original_name": "lfst_r_lfe2emprt",
+   "country": "eu",
+   "source": "eurostat",
+   "codes": [
+    "lfst_r_lfe2emprt"
+   ],
+   "info": "Employed persons aged 20-64 as a share of the population",
+   "definition": "Employed persons aged 20-64 as a share of the population aged 20-64 (Eurostat lfst_r_lfe2emprt, Labour Force Survey, NUTS 2; stored as a 0-1 share).",
+   "type": "mean",
+   "unit": "share (0-1, shown as %)",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "constant_total": false,
+   "constant_density": false,
+   "eurostat": {
+    "dataset": "lfst_r_lfe2emprt",
+    "filters": {
+     "sex": "T",
+     "age": "Y20-64"
+    },
+    "nuts_level": 2,
+    "scale": 0.01
+   },
+   "subtopic": "employment",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "nuts3",
+    "nuts2"
+   ],
+   "country_column": "eurostat_employmentRate20to64"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "country": "chile",
+ "source": "ine",
+ "full_name": "INE Chile Censo 2017 - Division Politico Administrativa y Censal",
+ "years": [
+  2017
+ ],
+ "levels": [
+  "region",
+  "provincia",
+  "comuna",
+  "distrito"
+ ],
+ "client": "pycensus.clients.ine_chile.ine",
+ "function": "load",
+ "source_features": [
+  "population",
+  "malePopulation",
+  "femalePopulation",
+  "urbanPopulation",
+  "ruralPopulation",
+  "households"
+ ],
+ "features": [
+  {
+   "category": "housing",
+   "feature_name": "households",
+   "original_name": "T_VIV",
+   "country": "chile",
+   "source": "ine",
+   "codes": [
+    "T_VIV"
+   ],
+   "info": "Total dwellings, Total Viviendas across urban+rural",
+   "definition": "Total dwellings (Censo 2017), Total Viviendas across urban+rural.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "population",
+   "constant_total": true,
+   "constant_density": false,
+   "subtopic": "household_size",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "native_levels": [
+    "comuna",
+    "provincia",
+    "region"
+   ],
+   "country_column": "households"
+  }
+ ]
+}

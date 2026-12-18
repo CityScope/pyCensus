@@ -1,0 +1,117 @@
+{
+ "level": "group",
+ "columns": {
+  "adultPopulation": {
+   "info": "Population aged 18 and older",
+   "definition": "Population aged 18 and older. Derived as the sum of all WorldPop age-structure bins minus under18Population -- inherits under18Population's bin-15 linear-interpolation approximation.",
+   "type": "count",
+   "unit": "",
+   "global": "worldpop_adultPopulation"
+  },
+  "buildingCount": {
+   "info": "Number of buildings",
+   "definition": "Number of buildings (cadaster where available, else GlobalBuildingAtlas). Building stock: never rescaled.",
+   "type": "count",
+   "unit": "",
+   "global": "gba_buildingCount"
+  },
+  "buildingFootprintArea": {
+   "info": "Total ground footprint area of the buildings",
+   "definition": "Total ground footprint area of the buildings (m2). Never rescaled.",
+   "type": "count",
+   "unit": "m2",
+   "global": "gba_buildingFootprintArea"
+  },
+  "buildingHeightMedian": {
+   "info": "Median building height",
+   "definition": "Median building height (m).",
+   "type": "median",
+   "unit": "m",
+   "global": "gba_buildingHeightMedian"
+  },
+  "builtFloorArea": {
+   "info": "Total gross floor area above ground",
+   "definition": "Total gross floor area above ground (m2): official floor area, else footprint x floors, else footprint x height / 3. Never rescaled.",
+   "type": "count",
+   "unit": "m2",
+   "global": "gba_builtFloorArea"
+  },
+  "builtSurfacePopulation": {
+   "info": "Residents estimated from built floor area",
+   "definition": "Residents estimated from built floor area (GlobalBuildingAtlas footprint x height / 3): census residents per built m2 of each census unit times each active H3 cell's built area, scaled to the census total by one factor.",
+   "type": "count",
+   "unit": "",
+   "global": "gba_builtAreaPopulationEstimate"
+  },
+  "femalePopulation": {
+   "info": "Total female population",
+   "definition": "Total female population (WorldPop 'age_structures' dataset, pre-aggregated T_F band -- exact, not derived from summing age bins).",
+   "type": "count",
+   "unit": "",
+   "global": "worldpop_femalePopulation"
+  },
+  "malePopulation": {
+   "info": "Total male population",
+   "definition": "Total male population (WorldPop 'age_structures' dataset, pre-aggregated T_M band -- exact, not derived from summing age bins).",
+   "type": "count",
+   "unit": "",
+   "global": "worldpop_malePopulation"
+  },
+  "over65Population": {
+   "info": "Population aged 65 and older",
+   "definition": "Population aged 65 and older. Exact sum of WorldPop age-structure bins 65-90+ (65 is a real bin boundary, no interpolation needed).",
+   "type": "count",
+   "unit": "",
+   "global": "worldpop_over65Population"
+  },
+  "overestimation_share": {
+   "info": "Built-area overestimation / built-area estimate",
+   "definition": "Built-area overestimation / built-area estimate.",
+   "type": "ratio",
+   "unit": "",
+   "global": "gba_builtAreaOverestimationShare"
+  },
+  "population": {
+   "info": "Total gridded population count",
+   "definition": "Total gridded population count (WorldPop 'pop'/Global2 dataset, G2_CN_POP_R25A).",
+   "type": "count",
+   "unit": "",
+   "global": "worldpop_population"
+  },
+  "population_overestimation_vs_census": {
+   "info": "Max",
+   "definition": "max(0, built-area estimate - census residents).",
+   "type": "count",
+   "unit": "",
+   "global": "gba_builtAreaOverestimation"
+  },
+  "population_underestimation_vs_census": {
+   "info": "Max",
+   "definition": "max(0, census residents - built-area estimate).",
+   "type": "count",
+   "unit": "",
+   "global": "gba_builtAreaUnderestimation"
+  },
+  "under18Population": {
+   "info": "Population under 18",
+   "definition": "Population under 18. Derived by summing WorldPop age-structure 5-year age bins 0-14 plus 0.6x of the 15-19 bin (linear-within-bin approximation for ages 15-17, since WorldPop's per-year age-structure product has no exact 18-year cutoff -- see pycensus.demography.population.worldwide.worldpop.loader module docstring).",
+   "type": "count",
+   "unit": "",
+   "global": "worldpop_under18Population"
+  },
+  "underestimation_share": {
+   "info": "Built-area underestimation / census residents",
+   "definition": "Built-area underestimation / census residents.",
+   "type": "ratio",
+   "unit": "",
+   "global": "gba_builtAreaUnderestimationShare"
+  },
+  "urbanPopulation": {
+   "info": "Residents of the grid cells that WorldPop's Degree of",
+   "definition": "Residents of the grid cells that WorldPop's Degree of Urbanisation (DUG, Level 1) classes as urban cluster or urban centre: the population raster masked by the DUG L1 grid of the same year.",
+   "type": "count",
+   "unit": "",
+   "global": "worldpop_urbanPopulation"
+  }
+ }
+}

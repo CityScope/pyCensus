@@ -1,0 +1,42 @@
+{
+  "level": "group",
+  "country": "spain",
+  "info": "Geometry levels of Spain.",
+  "levels": {
+    "nation": {
+      "global": "nation",
+      "info": "Whole country.",
+      "geometry": "ine"
+    },
+    "autonomous_community": {
+      "global": "region",
+      "info": "17 autonomous communities and 2 autonomous cities.",
+      "geometry": "ine"
+    },
+    "province": {
+      "global": "subregion",
+      "info": "50 provinces and Ceuta, Melilla.",
+      "geometry": "ine"
+    },
+    "municipality": {
+      "global": "municipality",
+      "info": "Municipios.",
+      "geometry": "ine"
+    },
+    "district": {
+      "global": "district",
+      "info": "Distritos within municipalities.",
+      "geometry": "ine"
+    },
+    "section": {
+      "global": "section",
+      "info": "Secciones censales.",
+      "geometry": "ine"
+    },
+    "block": {
+      "global": "block",
+      "info": "Manzanas.",
+      "geometry": null
+    }
+  }
+}

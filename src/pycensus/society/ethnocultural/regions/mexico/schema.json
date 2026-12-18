@@ -1,0 +1,75 @@
+{
+ "level": "group",
+ "columns": {
+  "afroMexicanPopulation": {
+   "info": "Population that self-identifies as Afro-Mexican /",
+   "definition": "Population that self-identifies as Afro-Mexican / Afro-descendant.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "bornInEntityPopulation": {
+   "info": "Population born in the state where they live",
+   "definition": "Population born in the state (entity) where they live.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "bornInOtherEntityPopulation": {
+   "info": "Population born in another state of Mexico",
+   "definition": "Population born in another state (entity) of Mexico.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "indigenousHouseholdPopulation": {
+   "info": "Population living in households whose head or spouse speaks",
+   "definition": "Population living in households whose head or spouse speaks an indigenous language.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "ethnoculturalMinority": {
+   "info": "Population aged 5+ who speak an indigenous language",
+   "definition": "Population aged 5+ who speak an indigenous language -- INEGI's and Mexico's own census classification's standard proxy for Indigenous population identification, matching global_schema.json's ethnoculturalMinority ('ethnic, racial, Indigenous, or other officially defined minority population category according to the country's census classification').",
+   "type": "count",
+   "unit": "",
+   "global": "ethnoculturalMinority"
+  },
+  "populationCatholic": {
+   "info": "Catholic population",
+   "definition": "Catholic population.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "populationEvangelicalProtestant": {
+   "info": "Evangelical/Protestant population",
+   "definition": "Evangelical/Protestant population.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "populationNoReligion": {
+   "info": "Population with no religion",
+   "definition": "Population with no religion.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "populationOtherReligion": {
+   "info": "Population of other/non-Catholic religions",
+   "definition": "Population of other/non-Catholic religions.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religiousPopulation": {
+   "info": "Population reporting affiliation with any religion",
+   "definition": "Population reporting affiliation with any religion, computed as population minus populationNoReligion (PSIN_RELIG). Matches global_schema.json's religiousPopulation exactly.",
+   "type": "count",
+   "unit": "",
+   "global": "religiousPopulation"
+  }
+ }
+}

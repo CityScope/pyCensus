@@ -1,0 +1,306 @@
+{
+ "level": "group",
+ "columns": {
+  "bedrooms1Bedroom": {
+   "info": "Occupied private dwellings by number of bedrooms",
+   "definition": "Occupied private dwellings by number of bedrooms: 1 bedroom.",
+   "type": "count",
+   "unit": "",
+   "country_column": "bedrooms1Bedroom"
+  },
+  "bedrooms2Bedrooms": {
+   "info": "Occupied private dwellings by number of bedrooms",
+   "definition": "Occupied private dwellings by number of bedrooms: 2 bedrooms.",
+   "type": "count",
+   "unit": "",
+   "country_column": "bedrooms2Bedrooms"
+  },
+  "bedrooms3Bedrooms": {
+   "info": "Occupied private dwellings by number of bedrooms",
+   "definition": "Occupied private dwellings by number of bedrooms: 3 bedrooms.",
+   "type": "count",
+   "unit": "",
+   "country_column": "bedrooms3Bedrooms"
+  },
+  "bedrooms4OrMoreBedrooms": {
+   "info": "Occupied private dwellings by number of bedrooms",
+   "definition": "Occupied private dwellings by number of bedrooms: 4 or more bedrooms.",
+   "type": "count",
+   "unit": "",
+   "country_column": "bedrooms4OrMoreBedrooms"
+  },
+  "bedroomsNoBedrooms": {
+   "info": "Occupied private dwellings by number of bedrooms",
+   "definition": "Occupied private dwellings by number of bedrooms: No bedrooms.",
+   "type": "count",
+   "unit": "",
+   "country_column": "bedroomsNoBedrooms"
+  },
+  "bedrooms_universe": {
+   "info": "Total",
+   "definition": "Total - Occupied private dwellings by number of bedrooms: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "country_column": "bedrooms_universe"
+  },
+  "built1960OrBefore": {
+   "info": "Occupied private dwellings by period of construction",
+   "definition": "Occupied private dwellings by period of construction: 1960 or before.",
+   "type": "count",
+   "unit": "",
+   "country_column": "built1960OrBefore"
+  },
+  "built1961To1980": {
+   "info": "Occupied private dwellings by period of construction",
+   "definition": "Occupied private dwellings by period of construction: 1961 to 1980.",
+   "type": "count",
+   "unit": "",
+   "country_column": "built1961To1980"
+  },
+  "built1981To1990": {
+   "info": "Occupied private dwellings by period of construction",
+   "definition": "Occupied private dwellings by period of construction: 1981 to 1990.",
+   "type": "count",
+   "unit": "",
+   "country_column": "built1981To1990"
+  },
+  "built1991To2000": {
+   "info": "Occupied private dwellings by period of construction",
+   "definition": "Occupied private dwellings by period of construction: 1991 to 2000.",
+   "type": "count",
+   "unit": "",
+   "country_column": "built1991To2000"
+  },
+  "built2001To2005": {
+   "info": "Occupied private dwellings by period of construction",
+   "definition": "Occupied private dwellings by period of construction: 2001 to 2005.",
+   "type": "count",
+   "unit": "",
+   "country_column": "built2001To2005"
+  },
+  "built2006To2010": {
+   "info": "Occupied private dwellings by period of construction",
+   "definition": "Occupied private dwellings by period of construction: 2006 to 2010.",
+   "type": "count",
+   "unit": "",
+   "country_column": "built2006To2010"
+  },
+  "built2011To2015": {
+   "info": "Occupied private dwellings by period of construction",
+   "definition": "Occupied private dwellings by period of construction: 2011 to 2015.",
+   "type": "count",
+   "unit": "",
+   "country_column": "built2011To2015"
+  },
+  "built2016To2021": {
+   "info": "Occupied private dwellings by period of construction",
+   "definition": "Occupied private dwellings by period of construction: 2016 to 2021.",
+   "type": "count",
+   "unit": "",
+   "country_column": "built2016To2021"
+  },
+  "built_universe": {
+   "info": "Total",
+   "definition": "Total - Occupied private dwellings by period of construction: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "country_column": "built_universe"
+  },
+  "conditionMajorRepairsNeeded": {
+   "info": "Occupied private dwellings by dwelling condition",
+   "definition": "Occupied private dwellings by dwelling condition: Major repairs needed.",
+   "type": "count",
+   "unit": "",
+   "country_column": "conditionMajorRepairsNeeded"
+  },
+  "conditionOnlyRegularMaintenanceAndMinorRepairsNeeded": {
+   "info": "Occupied private dwellings by dwelling condition",
+   "definition": "Occupied private dwellings by dwelling condition: Only regular maintenance and minor repairs needed.",
+   "type": "count",
+   "unit": "",
+   "country_column": "conditionOnlyRegularMaintenanceAndMinorRepairsNeeded"
+  },
+  "condition_universe": {
+   "info": "Total",
+   "definition": "Total - Occupied private dwellings by dwelling condition: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "country_column": "condition_universe"
+  },
+  "condoCondominium": {
+   "info": "Occupied private dwellings by condominium status",
+   "definition": "Occupied private dwellings by condominium status: Condominium.",
+   "type": "count",
+   "unit": "",
+   "country_column": "condoCondominium"
+  },
+  "condoNotCondominium": {
+   "info": "Occupied private dwellings by condominium status",
+   "definition": "Occupied private dwellings by condominium status: Not condominium.",
+   "type": "count",
+   "unit": "",
+   "country_column": "condoNotCondominium"
+  },
+  "condo_universe": {
+   "info": "Total",
+   "definition": "Total - Occupied private dwellings by condominium status: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "country_column": "condo_universe"
+  },
+  "dwellingApartmentInABuildingThatHasFewerThanFiveStoreys": {
+   "info": "Occupied private dwellings by structural type of dwelling",
+   "definition": "Occupied private dwellings by structural type of dwelling: Apartment in a building that has fewer than five storeys.",
+   "type": "count",
+   "unit": "",
+   "country_column": "dwellingApartmentInABuildingThatHasFewerThanFiveStoreys"
+  },
+  "dwellingApartmentInABuildingThatHasFiveOrMoreStoreys": {
+   "info": "Occupied private dwellings by structural type of dwelling",
+   "definition": "Occupied private dwellings by structural type of dwelling: Apartment in a building that has five or more storeys.",
+   "type": "count",
+   "unit": "",
+   "country_column": "dwellingApartmentInABuildingThatHasFiveOrMoreStoreys"
+  },
+  "dwellingApartmentOrFlatInADuplex": {
+   "info": "Occupied private dwellings by structural type of dwelling",
+   "definition": "Occupied private dwellings by structural type of dwelling: Apartment or flat in a duplex.",
+   "type": "count",
+   "unit": "",
+   "country_column": "dwellingApartmentOrFlatInADuplex"
+  },
+  "dwellingMovableDwelling": {
+   "info": "Occupied private dwellings by structural type of dwelling",
+   "definition": "Occupied private dwellings by structural type of dwelling: Movable dwelling.",
+   "type": "count",
+   "unit": "",
+   "country_column": "dwellingMovableDwelling"
+  },
+  "dwellingOtherSingleAttachedHouse": {
+   "info": "Occupied private dwellings by structural type of dwelling",
+   "definition": "Occupied private dwellings by structural type of dwelling: Other single-attached house.",
+   "type": "count",
+   "unit": "",
+   "country_column": "dwellingOtherSingleAttachedHouse"
+  },
+  "dwellingRowHouse": {
+   "info": "Occupied private dwellings by structural type of dwelling",
+   "definition": "Occupied private dwellings by structural type of dwelling: Row house.",
+   "type": "count",
+   "unit": "",
+   "country_column": "dwellingRowHouse"
+  },
+  "dwellingSemiDetachedHouse": {
+   "info": "Occupied private dwellings by structural type of dwelling",
+   "definition": "Occupied private dwellings by structural type of dwelling: Semi-detached house.",
+   "type": "count",
+   "unit": "",
+   "country_column": "dwellingSemiDetachedHouse"
+  },
+  "dwellingSingleDetachedHouse": {
+   "info": "Occupied private dwellings by structural type of dwelling",
+   "definition": "Occupied private dwellings by structural type of dwelling: Single-detached house.",
+   "type": "count",
+   "unit": "",
+   "country_column": "dwellingSingleDetachedHouse"
+  },
+  "dwelling_universe": {
+   "info": "Total",
+   "definition": "Total - Occupied private dwellings by structural type of dwelling: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "country_column": "dwelling_universe"
+  },
+  "housingIndicatorAcceptableHousing": {
+   "info": "Occupied private dwellings by housing indicators",
+   "definition": "Occupied private dwellings by housing indicators: Acceptable housing.",
+   "type": "count",
+   "unit": "",
+   "country_column": "housingIndicatorAcceptableHousing"
+  },
+  "housing_indicator_universe": {
+   "info": "Total",
+   "definition": "Total - Occupied private dwellings by housing indicators: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "country_column": "housing_indicator_universe"
+  },
+  "ownerOfOwnerHouseholdsWithAMortgage": {
+   "info": "Owner households in non-farm, non-reserve private dwellings",
+   "definition": "Owner households in non-farm, non-reserve private dwellings: % of owner households with a mortgage.",
+   "type": "count",
+   "unit": "",
+   "country_column": "ownerOfOwnerHouseholdsWithAMortgage"
+  },
+  "roomsMean": {
+   "info": "Average number of rooms per dwelling",
+   "definition": "Average number of rooms per dwelling (2021 Census, City of Toronto neighbourhood profile).",
+   "type": "mean",
+   "unit": "",
+   "country_column": "roomsMean"
+  },
+  "suitabilityNotSuitable": {
+   "info": "Private households by housing suitability",
+   "definition": "Private households by housing suitability: Not suitable.",
+   "type": "count",
+   "unit": "",
+   "country_column": "suitabilityNotSuitable"
+  },
+  "suitabilitySuitable": {
+   "info": "Private households by housing suitability",
+   "definition": "Private households by housing suitability: Suitable.",
+   "type": "count",
+   "unit": "",
+   "country_column": "suitabilitySuitable"
+  },
+  "suitability_universe": {
+   "info": "Total",
+   "definition": "Total - Private households by housing suitability: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "country_column": "suitability_universe"
+  },
+  "tenantAverageMonthlyShelterCostsForRentedDwellings": {
+   "info": "Tenant households in non-farm, non-reserve private dwellings",
+   "definition": "Tenant households in non-farm, non-reserve private dwellings: Average monthly shelter costs for rented dwellings ($).",
+   "type": "count",
+   "unit": "",
+   "country_column": "tenantAverageMonthlyShelterCostsForRentedDwellings"
+  },
+  "tenantInCoreHousingNeed": {
+   "info": "Tenant households in non-farm, non-reserve private dwellings",
+   "definition": "Tenant households in non-farm, non-reserve private dwellings: % in core housing need.",
+   "type": "count",
+   "unit": "",
+   "country_column": "tenantInCoreHousingNeed"
+  },
+  "tenantMedianMonthlyShelterCostsForRentedDwellings": {
+   "info": "Tenant households in non-farm, non-reserve private dwellings",
+   "definition": "Tenant households in non-farm, non-reserve private dwellings: Median monthly shelter costs for rented dwellings ($).",
+   "type": "count",
+   "unit": "",
+   "country_column": "tenantMedianMonthlyShelterCostsForRentedDwellings"
+  },
+  "tenantOfTenantHouseholdsInSubsidizedHousing": {
+   "info": "Tenant households in non-farm, non-reserve private dwellings",
+   "definition": "Tenant households in non-farm, non-reserve private dwellings: % of tenant households in subsidized housing.",
+   "type": "count",
+   "unit": "",
+   "country_column": "tenantOfTenantHouseholdsInSubsidizedHousing"
+  },
+  "tenant_universe": {
+   "info": "Total",
+   "definition": "Total - Tenant households in non-farm, non-reserve private dwellings: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "country_column": "tenant_universe"
+  },
+  "tenureRenter": {
+   "info": "Private households by tenure",
+   "definition": "Private households by tenure: Renter.",
+   "type": "count",
+   "unit": "",
+   "country_column": "tenureRenter"
+  }
+ }
+}

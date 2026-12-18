@@ -1,0 +1,155 @@
+{
+ "country": "eu",
+ "source": "census_grid",
+ "full_name": "Eurostat Census 2021 population grid, 1 km (GEOSTAT / Census hub, V3)",
+ "url": "https://gisco-services.ec.europa.eu/census/2021/Eurostat_Census-GRID_2021_V3.zip",
+ "years": [
+  2021
+ ],
+ "levels": [
+  "grid_1km"
+ ],
+ "client": "pycensus.clients.eurostat.census_grid",
+ "function": "load",
+ "source_features": [
+  "population",
+  "malePopulation",
+  "femalePopulation",
+  "under15Population",
+  "population15to64",
+  "over65Population",
+  "employedResidents",
+  "nativeBornPopulation",
+  "bornOtherEUPopulation",
+  "bornOutsideEUPopulation",
+  "sameResidenceLastYear",
+  "movedWithinCountryLastYear",
+  "movedFromAbroadLastYear",
+  "foreignBornPopulation",
+  "landAreaKm2"
+ ],
+ "features": [
+  {
+   "category": "migration",
+   "feature_name": "nativeBornPopulation",
+   "original_name": "NAT",
+   "country": "eu",
+   "source": "census_grid",
+   "codes": [
+    "NAT"
+   ],
+   "info": "Usual residents born in the reporting country",
+   "definition": "Usual residents born in the reporting country. Eurostat Census 2021 population grid (1 km, EU regulation 1799/2018), value NAT; -8888 (confidential) and -9999 (not available) are read as missing.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "population",
+   "constant_total": true,
+   "constant_density": false,
+   "relative_to": "population",
+   "subtopic": "nativity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "native_levels": [
+    "grid_1km"
+   ],
+   "partitions": [
+    "eu_birthplace"
+   ],
+   "country_column": "census_grid_nativeBornPopulation"
+  },
+  {
+   "category": "migration",
+   "feature_name": "bornOtherEUPopulation",
+   "original_name": "EU_OTH",
+   "country": "eu",
+   "source": "census_grid",
+   "codes": [
+    "EU_OTH"
+   ],
+   "info": "Usual residents born in another EU Member State",
+   "definition": "Usual residents born in another EU Member State. Eurostat Census 2021 population grid (1 km, EU regulation 1799/2018), value EU_OTH; -8888 (confidential) and -9999 (not available) are read as missing.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "population",
+   "constant_total": true,
+   "constant_density": false,
+   "relative_to": "population",
+   "subtopic": "nativity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "native_levels": [
+    "grid_1km"
+   ],
+   "partitions": [
+    "eu_birthplace"
+   ],
+   "country_column": "census_grid_bornOtherEUPopulation"
+  },
+  {
+   "category": "migration",
+   "feature_name": "bornOutsideEUPopulation",
+   "original_name": "OTH",
+   "country": "eu",
+   "source": "census_grid",
+   "codes": [
+    "OTH"
+   ],
+   "info": "Usual residents born outside the EU. Eurostat Census 2021",
+   "definition": "Usual residents born outside the EU (elsewhere). Eurostat Census 2021 population grid (1 km, EU regulation 1799/2018), value OTH; -8888 (confidential) and -9999 (not available) are read as missing.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "population",
+   "constant_total": true,
+   "constant_density": false,
+   "relative_to": "population",
+   "subtopic": "nativity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "native_levels": [
+    "grid_1km"
+   ],
+   "partitions": [
+    "eu_birthplace"
+   ],
+   "country_column": "census_grid_bornOutsideEUPopulation"
+  },
+  {
+   "category": "population",
+   "feature_name": "foreignBornPopulation",
+   "original_name": "EU_OTH + OTH",
+   "country": "eu",
+   "source": "census_grid",
+   "codes": [
+    "EU_OTH",
+    "OTH"
+   ],
+   "info": "Usual residents born outside the reporting country",
+   "definition": "Usual residents born outside the reporting country: sum of EU_OTH (another EU Member State) and OTH (outside the EU) of the Eurostat Census 2021 grid; missing if either part is missing.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "resampling_weight": "population",
+   "relative_to": "population",
+   "constant_total": true,
+   "constant_density": false,
+   "subtopic": "nativity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "native_levels": [
+    "grid_1km"
+   ],
+   "country_column": "census_grid_foreignBornPopulation"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "level": "group",
+ "columns": {
+  "households2plusVehicleRate": {
+   "info": "Share of households owning 2 or more vehicles",
+   "definition": "Share of households owning 2 or more vehicles.",
+   "type": "rate",
+   "unit": "%",
+   "global": null
+  },
+  "householdsNoVehicleRate": {
+   "info": "Share of households owning no vehicle",
+   "definition": "Share of households owning no vehicle.",
+   "type": "rate",
+   "unit": "%",
+   "global": null
+  }
+ }
+}

@@ -1,0 +1,450 @@
+{
+ "level": "group",
+ "columns": {
+  "citizenshipCanadianCitizens": {
+   "info": "Citizenship for the population in private households",
+   "definition": "Citizenship for the population in private households: Canadian citizens.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "citizenshipCanadianCitizensAged18AndOver": {
+   "info": "Citizenship for the population in private households",
+   "definition": "Citizenship for the population in private households: Canadian citizens aged 18 and over.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "citizenshipCanadianCitizensAgedUnder18": {
+   "info": "Citizenship for the population in private households",
+   "definition": "Citizenship for the population in private households: Canadian citizens aged under 18.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "citizenshipNotCanadianCitizens": {
+   "info": "Citizenship for the population in private households",
+   "definition": "Citizenship for the population in private households: Not Canadian citizens.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "citizenship_universe": {
+   "info": "Total",
+   "definition": "Total - Citizenship for the population in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "firstOfficialLangEnglish": {
+   "info": "First official language spoken for the population in",
+   "definition": "First official language spoken for the population in private households: English.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "firstOfficialLangEnglishAndFrench": {
+   "info": "First official language spoken for the population in",
+   "definition": "First official language spoken for the population in private households: English and French.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "firstOfficialLangFrench": {
+   "info": "First official language spoken for the population in",
+   "definition": "First official language spoken for the population in private households: French.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "firstOfficialLangNeitherEnglishNorFrench": {
+   "info": "First official language spoken for the population in",
+   "definition": "First official language spoken for the population in private households: Neither English nor French.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "first_official_lang_universe": {
+   "info": "Total",
+   "definition": "Total - First official language spoken for the population in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "foreignBornPopulation": {
+   "info": "Immigrant population, 2021 Census",
+   "definition": "Immigrant population (persons who are, or have ever been, a landed immigrant/permanent resident of Canada), 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified 2026-08-23: Canada total 8,361,505 (23.0% of population) matches StatCan's own widely-published 2021 Census headline immigrant count/share exactly; downtown-Toronto DA 35204609 = 160 (45.1%).",
+   "type": "count",
+   "unit": "",
+   "global": "foreignBornPopulation"
+  },
+  "indigenousIndigenousIdentity": {
+   "info": "Indigenous identity for the population in private households",
+   "definition": "Indigenous identity for the population in private households: Indigenous identity.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "indigenousNonIndigenousIdentity": {
+   "info": "Indigenous identity for the population in private households",
+   "definition": "Indigenous identity for the population in private households: Non-Indigenous identity.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "indigenous_universe": {
+   "info": "Total",
+   "definition": "Total - Indigenous identity for the population in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "ethnoculturalMinority": {
+   "info": "Visible minority population",
+   "definition": "Visible minority population. (2021 Census, StatCan Census Profile by dissemination area and City of Toronto neighbourhood profile.)",
+   "type": "count",
+   "unit": "",
+   "global": "ethnoculturalMinority"
+  },
+  "minorityReligionPopulation": {
+   "info": "Population with a non-Christian religion",
+   "definition": "Population with a non-Christian religion. (2021 Census, City of Toronto neighbourhood profile.)",
+   "type": "count",
+   "unit": "",
+   "global": "minorityReligionPopulation"
+  },
+  "officialLangEnglishAndFrench": {
+   "info": "Knowledge of official languages for the population in",
+   "definition": "Knowledge of official languages for the population in private households: English and French.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "officialLangEnglishOnly": {
+   "info": "Knowledge of official languages for the population in",
+   "definition": "Knowledge of official languages for the population in private households: English only.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "officialLangFrenchOnly": {
+   "info": "Knowledge of official languages for the population in",
+   "definition": "Knowledge of official languages for the population in private households: French only.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "officialLangNeitherEnglishNorFrench": {
+   "info": "Knowledge of official languages for the population in",
+   "definition": "Knowledge of official languages for the population in private households: Neither English nor French.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "official_lang_universe": {
+   "info": "Total",
+   "definition": "Total - Knowledge of official languages for the population in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religionAnabaptist": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Anabaptist.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religionAnglican": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Anglican.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religionBaptist": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Baptist.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religionBuddhist": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Buddhist.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religionCatholic": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Catholic.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religionChristian": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Christian.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religionChristianNOS": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Christian, n.o.s..",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religionChristianOrthodox": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Christian Orthodox.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religionHindu": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Hindu.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religionJehovahSWitness": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Jehovah's Witness.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religionJewish": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Jewish.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religionLatterDaySaints": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Latter Day Saints.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religionLutheran": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Lutheran.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religionMethodistAndWesleyanHoliness": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Methodist and Wesleyan (Holiness).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religionMuslim": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Muslim.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religionNoReligionAndSecularPerspectives": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: No religion and secular perspectives.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religionOtherChristianAndChristianRelatedTraditions": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Other Christian and Christian-related traditions.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religionOtherReligionsAndSpiritualTraditions": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Other religions and spiritual traditions.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religionPentecostalAndOtherCharismatic": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Pentecostal and other Charismatic.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religionPresbyterian": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Presbyterian.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religionReformed": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Reformed.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religionSikh": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Sikh.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religion_universe": {
+   "info": "Total",
+   "definition": "Total - Religion for the population in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religionTraditionalNorthAmericanIndigenousSpirituality": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: Traditional (North American Indigenous) spirituality.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religionUnitedChurch": {
+   "info": "Religion for the population in private households",
+   "definition": "Religion for the population in private households: United Church.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "religiousPopulation": {
+   "info": "Population reporting a religion",
+   "definition": "Population reporting a religion (total minus no religion). (2021 Census, City of Toronto neighbourhood profile.)",
+   "type": "count",
+   "unit": "",
+   "global": "religiousPopulation"
+  },
+  "visMinArab": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: Arab.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "visMinBlack": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: Black.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "visMinChinese": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: Chinese.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "visMinFilipino": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: Filipino.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "visMinJapanese": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: Japanese.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "visMinKorean": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: Korean.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "visMinLatinAmerican": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: Latin American.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "visMinMultipleVisibleMinorities": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: Multiple visible minorities.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "visMinNotAVisibleMinority": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: Not a visible minority.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "visMinSouthAsian": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: South Asian.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "visMinSoutheastAsian": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: Southeast Asian.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "vis_min_universe": {
+   "info": "Total",
+   "definition": "Total - Visible minority for the population in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "visMinTotalVisibleMinorityPopulation": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: Total visible minority population.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "visMinVisibleMinorityNIE": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: Visible minority, n.i.e..",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "visMinWestAsian": {
+   "info": "Visible minority for the population in private households",
+   "definition": "Visible minority for the population in private households: West Asian.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  }
+ },
+ "ethnoculturalMinority": {
+  "criterion": "visible minority (race) where a dissemination-area or neighbourhood source provides it; otherwise people born abroad",
+  "info": "People born abroad",
+  "partition": "birthplace_foreign_born",
+  "components": [
+   "foreignBornPopulation"
+  ],
+  "universe": "population",
+  "approximation": "Visible minority is provided directly by the StatCan Census Profile (dissemination areas, Ontario wired so far) and the Toronto neighbourhood profile; elsewhere only coarse (census division / metro) tables exist, so the foreign-born count at municipality level is the fallback.",
+  "why": "Immigration and visible minority status are the divides in Canada."
+ }
+}

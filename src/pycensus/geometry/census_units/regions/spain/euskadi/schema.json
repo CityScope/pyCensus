@@ -1,0 +1,38 @@
+{
+  "level": "group",
+  "country": "spain",
+  "subregion": "euskadi",
+  "info": "Geometry levels of the Basque Country (Eustat). Euskadi is a part of Spain: each level says which Spain level it is, and the global names come from Spain's schema.",
+  "levels": {
+    "autonomous_community": {
+      "country_level": "autonomous_community",
+      "info": "The whole Basque Country.",
+      "geometry": "eustat"
+    },
+    "territory": {
+      "country_level": "province",
+      "info": "Araba, Bizkaia, Gipuzkoa.",
+      "geometry": "eustat"
+    },
+    "comarca": {
+      "country_level": null,
+      "info": "Statistical grouping of municipalities.",
+      "geometry": null
+    },
+    "municipality": {
+      "country_level": "municipality",
+      "info": "Udalerriak.",
+      "geometry": "eustat"
+    },
+    "district": {
+      "country_level": "district",
+      "info": "Districts or quarters within municipalities.",
+      "geometry": null
+    },
+    "statistical_area": {
+      "country_level": "section",
+      "info": "Statistical areas.",
+      "geometry": null
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+ "level": "group",
+ "columns": {
+  "motorcycleTrips": {
+   "info": "Trips by motorcycle",
+   "definition": "Trips by motorcycle.",
+   "type": "count",
+   "unit": "trips",
+   "country_column": "motorcycleTrips"
+  },
+  "multimodalTrips": {
+   "info": "Trips combining modes",
+   "definition": "Trips combining modes.",
+   "type": "count",
+   "unit": "trips",
+   "country_column": "multimodalTrips"
+  },
+  "otherTrips": {
+   "info": "Other modes",
+   "definition": "Other modes.",
+   "type": "count",
+   "unit": "trips",
+   "country_column": "otherTrips"
+  },
+  "trips_bike": {
+   "info": "Weekday trips by bicycle",
+   "definition": "Weekday trips by bicycle.",
+   "type": "count",
+   "unit": "trips",
+   "country_column": "trips_bike"
+  },
+  "trips_car": {
+   "info": "Weekday trips by car",
+   "definition": "Weekday trips by car.",
+   "type": "count",
+   "unit": "trips",
+   "country_column": "trips_car"
+  },
+  "trips_public_transport": {
+   "info": "Weekday trips by public transport",
+   "definition": "Weekday trips by public transport.",
+   "type": "count",
+   "unit": "trips",
+   "country_column": "trips_public_transport"
+  },
+  "trips_total": {
+   "info": "Weekday trips starting in the zone",
+   "definition": "Weekday trips starting in the zone.",
+   "type": "count",
+   "unit": "trips",
+   "country_column": "trips_total"
+  },
+  "trips_walk": {
+   "info": "Weekday trips on foot",
+   "definition": "Weekday trips on foot.",
+   "type": "count",
+   "unit": "trips",
+   "country_column": "trips_walk"
+  }
+ }
+}

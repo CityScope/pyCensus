@@ -1,0 +1,145 @@
+{
+ "level": "group",
+ "columns": {
+  "bikeCommuters": {
+   "info": "Employed residents commuting by bicycle",
+   "definition": "Employed residents commuting by bicycle. (2021 Census, City of Toronto neighbourhood profile.)",
+   "type": "count",
+   "unit": "",
+   "country_column": "bikeCommuters"
+  },
+  "commuteDestCommuteToADifferentCensusSubdivisionCSDAndCensusDivisionCDWithinProvi": {
+   "info": "Commuting destination for the employed labour force aged 15",
+   "definition": "Commuting destination for the employed labour force aged 15 years and over with a usual place of work: Commute to a different census subdivision (CSD) and census division (CD) within province or territory of residence.",
+   "type": "count",
+   "unit": "",
+   "country_column": "commuteDestCommuteToADifferentCensusSubdivisionCSDAndCensusDivisionCDWithinProvi"
+  },
+  "commuteDestCommuteToADifferentCensusSubdivisionCSDWithinCensusDivisionCDOfReside": {
+   "info": "Commuting destination for the employed labour force aged 15",
+   "definition": "Commuting destination for the employed labour force aged 15 years and over with a usual place of work: Commute to a different census subdivision (CSD) within census division (CD) of residence.",
+   "type": "count",
+   "unit": "",
+   "country_column": "commuteDestCommuteToADifferentCensusSubdivisionCSDWithinCensusDivisionCDOfReside"
+  },
+  "commuteDestCommuteToADifferentProvinceOrTerritory": {
+   "info": "Commuting destination for the employed labour force aged 15",
+   "definition": "Commuting destination for the employed labour force aged 15 years and over with a usual place of work: Commute to a different province or territory.",
+   "type": "count",
+   "unit": "",
+   "country_column": "commuteDestCommuteToADifferentProvinceOrTerritory"
+  },
+  "commuteDestCommuteWithinCensusSubdivisionCSDOfResidence": {
+   "info": "Commuting destination for the employed labour force aged 15",
+   "definition": "Commuting destination for the employed labour force aged 15 years and over with a usual place of work: Commute within census subdivision (CSD) of residence.",
+   "type": "count",
+   "unit": "",
+   "country_column": "commuteDestCommuteWithinCensusSubdivisionCSDOfResidence"
+  },
+  "commute_dest_universe": {
+   "info": "Total",
+   "definition": "Total - Commuting destination for the employed labour force aged 15 years and over with a usual place of work: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "country_column": "commute_dest_universe"
+  },
+  "commuteModeBicycle": {
+   "info": "Main mode of commuting for the employed labour force aged",
+   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Bicycle.",
+   "type": "count",
+   "unit": "",
+   "country_column": "commuteModeBicycle"
+  },
+  "commuteModeOtherMethod": {
+   "info": "Main mode of commuting for the employed labour force aged",
+   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Other method.",
+   "type": "count",
+   "unit": "",
+   "country_column": "commuteModeOtherMethod"
+  },
+  "commuteModePublicTransit": {
+   "info": "Main mode of commuting for the employed labour force aged",
+   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Public transit.",
+   "type": "count",
+   "unit": "",
+   "country_column": "commuteModePublicTransit"
+  },
+  "commute_mode_universe": {
+   "info": "Total",
+   "definition": "Total - Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "country_column": "commute_mode_universe"
+  },
+  "commuteModeWalked": {
+   "info": "Main mode of commuting for the employed labour force aged",
+   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Walked.",
+   "type": "count",
+   "unit": "",
+   "country_column": "commuteModeWalked"
+  },
+  "commuteTime15To29Minutes": {
+   "info": "Commuting duration for the employed labour force aged 15",
+   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: 15 to 29 minutes.",
+   "type": "count",
+   "unit": "",
+   "country_column": "commuteTime15To29Minutes"
+  },
+  "commuteTime30To44Minutes": {
+   "info": "Commuting duration for the employed labour force aged 15",
+   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: 30 to 44 minutes.",
+   "type": "count",
+   "unit": "",
+   "country_column": "commuteTime30To44Minutes"
+  },
+  "commuteTime45To59Minutes": {
+   "info": "Commuting duration for the employed labour force aged 15",
+   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: 45 to 59 minutes.",
+   "type": "count",
+   "unit": "",
+   "country_column": "commuteTime45To59Minutes"
+  },
+  "commuteTime60MinutesAndOver": {
+   "info": "Commuting duration for the employed labour force aged 15",
+   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: 60 minutes and over.",
+   "type": "count",
+   "unit": "",
+   "country_column": "commuteTime60MinutesAndOver"
+  },
+  "commuteTimeLessThan15Minutes": {
+   "info": "Commuting duration for the employed labour force aged 15",
+   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Less than 15 minutes.",
+   "type": "count",
+   "unit": "",
+   "country_column": "commuteTimeLessThan15Minutes"
+  },
+  "commute_time_universe": {
+   "info": "Total",
+   "definition": "Total - Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "country_column": "commute_time_universe"
+  },
+  "placeOfWorkWorkedAtHome": {
+   "info": "Place of work status for the employed labour force aged 15",
+   "definition": "Place of work status for the employed labour force aged 15 years and over: Worked at home.",
+   "type": "count",
+   "unit": "",
+   "country_column": "placeOfWorkWorkedAtHome"
+  },
+  "publicTransportCommuters": {
+   "info": "Employed residents commuting by public transit",
+   "definition": "Employed residents commuting by public transit. (2021 Census, City of Toronto neighbourhood profile.)",
+   "type": "count",
+   "unit": "",
+   "country_column": "publicTransportCommuters"
+  },
+  "walkCommuters": {
+   "info": "Employed residents commuting on foot",
+   "definition": "Employed residents commuting on foot. (2021 Census, City of Toronto neighbourhood profile.)",
+   "type": "count",
+   "unit": "",
+   "country_column": "walkCommuters"
+  }
+ }
+}

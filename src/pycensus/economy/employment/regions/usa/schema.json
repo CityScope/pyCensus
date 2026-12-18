@@ -1,0 +1,320 @@
+{
+ "level": "group",
+ "columns": {
+  "employedFemalePopulation16plus": {
+   "info": "Civilian employed female population aged 16+",
+   "definition": "Civilian employed female population aged 16+ (denominator for sex-disaggregated occupation breakdowns).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "employedMalePopulation16plus": {
+   "info": "Civilian employed male population aged 16+",
+   "definition": "Civilian employed male population aged 16+ (denominator for sex-disaggregated occupation breakdowns).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "employedPopulation16plus": {
+   "info": "Civilian employed population aged 16+",
+   "definition": "Civilian employed population aged 16+ (denominator for occupation-category breakdowns).",
+   "type": "count",
+   "unit": "",
+   "global": "employedResidents"
+  },
+  "employedResidents": {
+   "info": "Employed civilians aged 16+ living in the area",
+   "definition": "Employed civilians aged 16+ living in the area. Global schema employedResidents.",
+   "type": "count",
+   "unit": "",
+   "global": "employedResidents"
+  },
+  "industryAgriculture": {
+   "info": "Employed civilians 16+ working in agriculture, forestry",
+   "definition": "Employed civilians 16+ working in agriculture, forestry, fishing, hunting and mining.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "industryArtsFood": {
+   "info": "Employed civilians 16+ working in arts, entertainment",
+   "definition": "Employed civilians 16+ working in arts, entertainment, recreation, accommodation and food services.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "industryConstruction": {
+   "info": "Employed civilians 16+ working in construction",
+   "definition": "Employed civilians 16+ working in construction.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "industryEducationHealth": {
+   "info": "Employed civilians 16+ working in educational, health care",
+   "definition": "Employed civilians 16+ working in educational, health care and social services.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "industryFinanceRealEstate": {
+   "info": "Employed civilians 16+ working in finance, insurance and",
+   "definition": "Employed civilians 16+ working in finance, insurance and real estate.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "industryInformation": {
+   "info": "Employed civilians 16+ working in information",
+   "definition": "Employed civilians 16+ working in information.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "industryManufacturing": {
+   "info": "Employed civilians 16+ working in manufacturing",
+   "definition": "Employed civilians 16+ working in manufacturing.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "industryOtherServices": {
+   "info": "Employed civilians 16+ working in other services",
+   "definition": "Employed civilians 16+ working in other services.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "industryProfessionalServices": {
+   "info": "Employed civilians 16+ working in professional, scientific",
+   "definition": "Employed civilians 16+ working in professional, scientific, management and administrative services.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "industryPublicAdmin": {
+   "info": "Employed civilians 16+ working in public administration",
+   "definition": "Employed civilians 16+ working in public administration.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "industryRetail": {
+   "info": "Employed civilians 16+ working in retail trade",
+   "definition": "Employed civilians 16+ working in retail trade.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "industryTransportUtilities": {
+   "info": "Employed civilians 16+ working in transportation",
+   "definition": "Employed civilians 16+ working in transportation, warehousing and utilities.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "industryWholesale": {
+   "info": "Employed civilians 16+ working in wholesale trade",
+   "definition": "Employed civilians 16+ working in wholesale trade.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "jobsAgeOlder": {
+   "info": "Number of jobs held by workers aged 55 or older",
+   "definition": "Number of jobs held by workers aged 55 or older.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "jobsAgePrime": {
+   "info": "Number of jobs held by workers aged 30 to 54",
+   "definition": "Number of jobs held by workers aged 30 to 54.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "jobsAgeYoung": {
+   "info": "Number of jobs held by workers aged 29 or younger",
+   "definition": "Number of jobs held by workers aged 29 or younger.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "jobsIncomeMid": {
+   "info": "Number of jobs with earnings $1,251/month to $3,333/month",
+   "definition": "Number of jobs with earnings $1,251/month to $3,333/month.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "jobsManagementBusinessScienceArts": {
+   "info": "Employed residents 16+ in management, business, science",
+   "definition": "Employed residents 16+ in management, business, science, and arts occupations.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "jobsManagementBusinessScienceArtsFemale": {
+   "info": "Employed female residents 16+ in management, business",
+   "definition": "Employed female residents 16+ in management, business, science, and arts occupations.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "jobsManagementBusinessScienceArtsMale": {
+   "info": "Employed male residents 16+ in management, business",
+   "definition": "Employed male residents 16+ in management, business, science, and arts occupations.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "jobsNaturalResourcesConstructionMaintenance": {
+   "info": "Employed residents 16+ in natural resources, construction",
+   "definition": "Employed residents 16+ in natural resources, construction, and maintenance occupations.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "jobsNaturalResourcesConstructionMaintenanceFemale": {
+   "info": "Employed female residents 16+ in natural resources",
+   "definition": "Employed female residents 16+ in natural resources, construction, and maintenance occupations.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "jobsNaturalResourcesConstructionMaintenanceMale": {
+   "info": "Employed male residents 16+ in natural resources",
+   "definition": "Employed male residents 16+ in natural resources, construction, and maintenance occupations.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "jobsProductionTransportationMaterialMoving": {
+   "info": "Employed residents 16+ in production, transportation, and",
+   "definition": "Employed residents 16+ in production, transportation, and material moving occupations.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "jobsProductionTransportationMaterialMovingFemale": {
+   "info": "Employed female residents 16+ in production",
+   "definition": "Employed female residents 16+ in production, transportation, and material moving occupations.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "jobsProductionTransportationMaterialMovingMale": {
+   "info": "Employed male residents 16+ in production, transportation",
+   "definition": "Employed male residents 16+ in production, transportation, and material moving occupations.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "jobsSalesOffice": {
+   "info": "Employed residents 16+ in sales and office occupations",
+   "definition": "Employed residents 16+ in sales and office occupations.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "jobsSalesOfficeFemale": {
+   "info": "Employed female residents 16+ in sales and office",
+   "definition": "Employed female residents 16+ in sales and office occupations.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "jobsSalesOfficeMale": {
+   "info": "Employed male residents 16+ in sales and office occupations",
+   "definition": "Employed male residents 16+ in sales and office occupations.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "jobsService": {
+   "info": "Employed residents 16+ in service occupations",
+   "definition": "Employed residents 16+ in service occupations.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "jobsServiceFemale": {
+   "info": "Employed female residents 16+ in service occupations",
+   "definition": "Employed female residents 16+ in service occupations.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "jobsServiceMale": {
+   "info": "Employed male residents 16+ in service occupations",
+   "definition": "Employed male residents 16+ in service occupations.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "laborForce": {
+   "info": "Number of residents aged 16+ who are in the civilian labor",
+   "definition": "Number of residents aged 16+ who are in the civilian labor force (employed or unemployed and seeking work).",
+   "type": "count",
+   "unit": "",
+   "global": "laborForce"
+  },
+  "resident_jobs_high_earnings": {
+   "info": "Jobs of residents with the highest earnings band of the",
+   "definition": "Jobs of residents with the highest earnings band of the source.",
+   "type": "count",
+   "unit": "jobs",
+   "global": null
+  },
+  "resident_jobs_low_earnings": {
+   "info": "Jobs of residents with the lowest earnings band of the",
+   "definition": "Jobs of residents with the lowest earnings band of the source.",
+   "type": "count",
+   "unit": "jobs",
+   "global": null
+  },
+  "resident_jobs_total": {
+   "info": "Jobs held by the area's residents",
+   "definition": "Jobs held by the area's residents (by residence).",
+   "type": "count",
+   "unit": "jobs",
+   "global": null
+  },
+  "unemployedResidents": {
+   "info": "Number of residents in the labor force who are unemployed",
+   "definition": "Number of residents in the labor force who are unemployed. Matches global_schema.json's unemployedResidents exactly.",
+   "type": "count",
+   "unit": "",
+   "global": "unemployedResidents"
+  },
+  "workers": {
+   "info": "Number of employed residents aged 16+ who commute to work",
+   "definition": "Number of employed residents aged 16+ who commute to work (workers who did not work from home).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "workplace_jobs_high_earnings": {
+   "info": "Jobs by workplace with the highest earnings band of the",
+   "definition": "Jobs by workplace with the highest earnings band of the source.",
+   "type": "count",
+   "unit": "jobs",
+   "global": null
+  },
+  "workplace_jobs_low_earnings": {
+   "info": "Jobs by workplace with the lowest earnings band of the",
+   "definition": "Jobs by workplace with the lowest earnings band of the source.",
+   "type": "count",
+   "unit": "jobs",
+   "global": null
+  },
+  "workplace_jobs_total": {
+   "info": "Jobs located in the area",
+   "definition": "Jobs located in the area (by workplace).",
+   "type": "count",
+   "unit": "jobs",
+   "global": "workplace_jobs_total"
+  }
+ }
+}

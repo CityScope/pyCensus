@@ -1,0 +1,70 @@
+{
+  "level": "group",
+  "country": "usa",
+  "info": "Geometry levels of the United States. Levels are flat; how they connect is measured when a column is resampled.",
+  "levels": {
+    "nation": {
+      "global": "nation",
+      "info": "The whole United States.",
+      "geometry": "tiger"
+    },
+    "state": {
+      "global": "region",
+      "info": "50 states, DC and the territories.",
+      "geometry": "tiger"
+    },
+    "county": {
+      "global": [
+        "subregion",
+        "municipality"
+      ],
+      "info": "Counties and county equivalents (parishes, boroughs, independent cities). They cover the whole country, so they also stand for the municipality rung.",
+      "geometry": "tiger"
+    },
+    "county_subdivision": {
+      "global": null,
+      "info": "Minor civil divisions or census county divisions; cover every county.",
+      "geometry": "tiger"
+    },
+    "place": {
+      "global": null,
+      "info": "Incorporated places and census designated places. They leave gaps and can cross county lines.",
+      "geometry": "tiger"
+    },
+    "puma": {
+      "global": null,
+      "info": "Public use microdata areas, at least 100,000 people.",
+      "geometry": "tiger"
+    },
+    "tract": {
+      "global": "district",
+      "info": "Census tracts, 1,200 to 8,000 people.",
+      "geometry": "tiger"
+    },
+    "blockgroup": {
+      "global": "section",
+      "info": "Block groups, 600 to 3,000 people.",
+      "geometry": "tiger"
+    },
+    "block": {
+      "global": "block",
+      "info": "Census blocks, the smallest unit.",
+      "geometry": "tiger"
+    },
+    "core_based_statistical_area": {
+      "global": null,
+      "info": "Metropolitan and micropolitan areas; whole counties, with gaps.",
+      "geometry": "tiger"
+    },
+    "congressional_district": {
+      "global": null,
+      "info": "House districts; cover every state.",
+      "geometry": "tiger"
+    },
+    "school_district": {
+      "global": null,
+      "info": "School districts; elementary, secondary and unified layers overlap.",
+      "geometry": "tiger"
+    }
+  }
+}

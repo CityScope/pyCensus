@@ -1,0 +1,89 @@
+{
+ "level": "group",
+ "columns": {
+  "buildingsBuilt1919To1948": {
+   "info": "Buildings built 1919 to 1948",
+   "definition": "Buildings built 1919 to 1948. (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "buildingsBuilt1949To1978": {
+   "info": "Buildings built 1949 to 1978",
+   "definition": "Buildings built 1949 to 1978. (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "buildingsBuilt1979To1990": {
+   "info": "Buildings built 1979 to 1990",
+   "definition": "Buildings built 1979 to 1990. (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "buildingsBuilt1991To2000": {
+   "info": "Buildings built 1991 to 2000",
+   "definition": "Buildings built 1991 to 2000. (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "buildingsBuilt2001To2010": {
+   "info": "Buildings built 2001 to 2010",
+   "definition": "Buildings built 2001 to 2010. (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "buildingsBuilt2011To2019": {
+   "info": "Buildings built 2011 to 2019",
+   "definition": "Buildings built 2011 to 2019. (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "buildingsBuilt2020OrLater": {
+   "info": "Buildings built 2020 or later",
+   "definition": "Buildings built 2020 or later. (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "buildingsBuiltBefore1919": {
+   "info": "Buildings built before 1919",
+   "definition": "Buildings built before 1919. (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "buildings_built_universe": {
+   "info": "Total buildings with residential space",
+   "definition": "Total buildings with residential space (denominator of the year-built bands). (Zensus 2022 100 m grid \"Gebaeude nach Baujahr in Mikrozensus-Klassen\"; small cells are suppressed/perturbed by Destatis.)",
+   "type": "count",
+   "unit": "",
+   "global": "residentialBuildingCount"
+  },
+  "homeSizeM2Mean": {
+   "info": "Average floor area per dwelling in square metres",
+   "definition": "Average floor area per dwelling in square metres (Zensus 2022, 100 m grid).",
+   "type": "mean",
+   "unit": "m2",
+   "global": "home_size_m2_mean"
+  },
+  "rentPerM2Mean": {
+   "info": "Average net cold rent per m2 of rented dwellings in the 100",
+   "definition": "Average net cold rent per m2 (EUR) of rented dwellings in the 100 m cell. (Zensus 2022; suppressed for small cells.)",
+   "type": "mean",
+   "unit": "EUR/m2",
+   "global": "rent_per_m2_mean"
+  },
+  "vacancyRate": {
+   "info": "Share of dwellings that are vacant",
+   "definition": "Share (%) of dwellings that are vacant. (Zensus 2022 100 m grid.)",
+   "type": "mean",
+   "unit": "%",
+   "global": null
+  }
+ }
+}

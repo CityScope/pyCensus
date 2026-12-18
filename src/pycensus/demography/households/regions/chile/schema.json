@@ -1,0 +1,26 @@
+{
+ "level": "group",
+ "columns": {
+  "households": {
+   "info": "Total dwellings, Total Viviendas across urban+rural",
+   "definition": "Total dwellings (Censo 2017), Total Viviendas across urban+rural.",
+   "type": "count",
+   "unit": "",
+   "global": "households"
+  },
+  "ownerHouseholds": {
+   "info": "Households that own their dwelling",
+   "definition": "Households that own their dwelling. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "global": "ownerHouseholds"
+  },
+  "singlePersonHouseholds": {
+   "info": "Households with a single resident",
+   "definition": "Households with a single resident. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "global": "singlePersonHouseholds"
+  }
+ }
+}

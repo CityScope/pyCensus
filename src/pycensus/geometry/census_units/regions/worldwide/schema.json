@@ -1,0 +1,42 @@
+{
+  "level": "group",
+  "country": "worldwide",
+  "info": "Geometry levels of the worldwide sources (OSM boundaries, WorldPop grids).",
+  "levels": {
+    "nation": {
+      "global": "nation",
+      "info": "Countries (OSM admin 2).",
+      "geometry": "worldwide"
+    },
+    "state": {
+      "global": "region",
+      "info": "First subnational level (OSM admin 4).",
+      "geometry": "worldwide"
+    },
+    "province": {
+      "global": "subregion",
+      "info": "Second subnational level (OSM admin 5-6).",
+      "geometry": "worldwide"
+    },
+    "municipality": {
+      "global": "municipality",
+      "info": "Municipalities (OSM admin 8).",
+      "geometry": "worldwide"
+    },
+    "district": {
+      "global": "district",
+      "info": "Sub-municipal districts (OSM admin 9-10).",
+      "geometry": "worldwide"
+    },
+    "grid_1km": {
+      "global": "section",
+      "info": "WorldPop 1 km grid.",
+      "geometry": "worldwide"
+    },
+    "grid_100m": {
+      "global": "block",
+      "info": "WorldPop 100 m grid.",
+      "geometry": "worldwide"
+    }
+  }
+}

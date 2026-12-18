@@ -1,0 +1,585 @@
+{
+ "country": "usa",
+ "source": "religion",
+ "full_name": "2020 U.S. Religion Census (ASARB)",
+ "years": [
+  2020
+ ],
+ "levels": [
+  "county"
+ ],
+ "features": [
+  {
+   "category": "religion",
+   "feature_name": "congregations",
+   "original_name": "congregations",
+   "country": "usa",
+   "source": "religion",
+   "codes": [
+    "congregations"
+   ],
+   "info": "Religious congregations",
+   "definition": "Religious congregations",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "religion",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county"
+   ],
+   "country_column": "religious_congregations"
+  },
+  {
+   "category": "religion",
+   "feature_name": "adherents",
+   "original_name": "adherents",
+   "country": "usa",
+   "source": "religion",
+   "codes": [
+    "adherents"
+   ],
+   "info": "Religious adherents",
+   "definition": "Religious adherents (members counted by the congregations)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "religion",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county"
+   ],
+   "country_column": "religious_adherents"
+  },
+  {
+   "category": "religion",
+   "feature_name": "congregations_share",
+   "original_name": "congregations_share",
+   "country": "usa",
+   "source": "religion",
+   "codes": [
+    "congregations_share"
+   ],
+   "info": "Congregations per resident",
+   "definition": "Congregations per resident (usrc_congregations / county population; multiply by 100,000 for the per-100k rate)",
+   "type": "share",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "relative_to": "population",
+   "subtopic": "religion",
+   "measurement": "derived",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "county"
+   ],
+   "country_column": "congregations_share"
+  },
+  {
+   "category": "religion",
+   "feature_name": "adherents_share",
+   "original_name": "adherents_share",
+   "country": "usa",
+   "source": "religion",
+   "codes": [
+    "adherents_share"
+   ],
+   "info": "Adherents as a share of the population",
+   "definition": "Adherents as a share of the population",
+   "type": "mean",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "religion",
+   "measurement": "derived",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "county"
+   ],
+   "country_column": "adherents_share",
+   "relative_to": "population"
+  },
+  {
+   "category": "religion",
+   "feature_name": "catholicAdherents",
+   "original_name": "catholicAdherents",
+   "country": "usa",
+   "source": "religion",
+   "codes": [
+    "catholicAdherents"
+   ],
+   "info": "Catholic adherents",
+   "definition": "Catholic adherents (2020 U.S. Religion Census).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "religion",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county"
+   ],
+   "country_column": "catholic_adherents"
+  },
+  {
+   "category": "religion",
+   "feature_name": "catholic_share",
+   "original_name": "catholic_share",
+   "country": "usa",
+   "source": "religion",
+   "codes": [
+    "catholic_share"
+   ],
+   "info": "Catholic adherents as a share of the population",
+   "definition": "Catholic adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "religion",
+   "measurement": "derived",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "county"
+   ],
+   "country_column": "catholic_share",
+   "relative_to": "catholicAdherents"
+  },
+  {
+   "category": "religion",
+   "feature_name": "nondenominationalAdherents",
+   "original_name": "nondenominationalAdherents",
+   "country": "usa",
+   "source": "religion",
+   "codes": [
+    "nondenominationalAdherents"
+   ],
+   "info": "Non-denominational Christian adherents",
+   "definition": "Non-denominational Christian adherents (2020 U.S. Religion Census).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "religion",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county"
+   ],
+   "country_column": "nondenominationalAdherents"
+  },
+  {
+   "category": "religion",
+   "feature_name": "nondenominational_share",
+   "original_name": "nondenominational_share",
+   "country": "usa",
+   "source": "religion",
+   "codes": [
+    "nondenominational_share"
+   ],
+   "info": "Non-denominational Christian adherents as a share of the",
+   "definition": "Non-denominational Christian adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "religion",
+   "measurement": "derived",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "county"
+   ],
+   "country_column": "nondenominational_share",
+   "relative_to": "nondenominationalAdherents"
+  },
+  {
+   "category": "religion",
+   "feature_name": "southernBaptistAdherents",
+   "original_name": "southernBaptistAdherents",
+   "country": "usa",
+   "source": "religion",
+   "codes": [
+    "southernBaptistAdherents"
+   ],
+   "info": "Southern Baptist adherents",
+   "definition": "Southern Baptist adherents (2020 U.S. Religion Census).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "religion",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county"
+   ],
+   "country_column": "southernBaptistAdherents"
+  },
+  {
+   "category": "religion",
+   "feature_name": "southernBaptist_share",
+   "original_name": "southernBaptist_share",
+   "country": "usa",
+   "source": "religion",
+   "codes": [
+    "southernBaptist_share"
+   ],
+   "info": "Southern Baptist adherents as a share of the population",
+   "definition": "Southern Baptist adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "religion",
+   "measurement": "derived",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "county"
+   ],
+   "country_column": "southernBaptist_share",
+   "relative_to": "southernBaptistAdherents"
+  },
+  {
+   "category": "religion",
+   "feature_name": "ldsAdherents",
+   "original_name": "ldsAdherents",
+   "country": "usa",
+   "source": "religion",
+   "codes": [
+    "ldsAdherents"
+   ],
+   "info": "Latter-day Saints adherents",
+   "definition": "Latter-day Saints adherents (2020 U.S. Religion Census).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "religion",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county"
+   ],
+   "country_column": "ldsAdherents"
+  },
+  {
+   "category": "religion",
+   "feature_name": "lds_share",
+   "original_name": "lds_share",
+   "country": "usa",
+   "source": "religion",
+   "codes": [
+    "lds_share"
+   ],
+   "info": "Latter-day Saints adherents as a share of the population",
+   "definition": "Latter-day Saints adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "religion",
+   "measurement": "derived",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "county"
+   ],
+   "country_column": "lds_share",
+   "relative_to": "ldsAdherents"
+  },
+  {
+   "category": "religion",
+   "feature_name": "muslimAdherents",
+   "original_name": "muslimAdherents",
+   "country": "usa",
+   "source": "religion",
+   "codes": [
+    "muslimAdherents"
+   ],
+   "info": "Muslim adherents",
+   "definition": "Muslim adherents (2020 U.S. Religion Census).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "religion",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county"
+   ],
+   "country_column": "muslim_adherents"
+  },
+  {
+   "category": "religion",
+   "feature_name": "muslim_share",
+   "original_name": "muslim_share",
+   "country": "usa",
+   "source": "religion",
+   "codes": [
+    "muslim_share"
+   ],
+   "info": "Muslim adherents as a share of the population",
+   "definition": "Muslim adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "religion",
+   "measurement": "derived",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "county"
+   ],
+   "country_column": "muslim_share",
+   "relative_to": "muslimAdherents"
+  },
+  {
+   "category": "religion",
+   "feature_name": "jewishAdherents",
+   "original_name": "jewishAdherents",
+   "country": "usa",
+   "source": "religion",
+   "codes": [
+    "jewishAdherents"
+   ],
+   "info": "Jewish adherents",
+   "definition": "Jewish adherents (2020 U.S. Religion Census).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "religion",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county"
+   ],
+   "country_column": "jewish_adherents"
+  },
+  {
+   "category": "religion",
+   "feature_name": "jewish_share",
+   "original_name": "jewish_share",
+   "country": "usa",
+   "source": "religion",
+   "codes": [
+    "jewish_share"
+   ],
+   "info": "Jewish adherents as a share of the population",
+   "definition": "Jewish adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "religion",
+   "measurement": "derived",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "county"
+   ],
+   "country_column": "jewish_share",
+   "relative_to": "jewishAdherents"
+  },
+  {
+   "category": "religion",
+   "feature_name": "hinduAdherents",
+   "original_name": "hinduAdherents",
+   "country": "usa",
+   "source": "religion",
+   "codes": [
+    "hinduAdherents"
+   ],
+   "info": "Hindu adherents",
+   "definition": "Hindu adherents (2020 U.S. Religion Census).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "religion",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county"
+   ],
+   "country_column": "hindu_adherents"
+  },
+  {
+   "category": "religion",
+   "feature_name": "hindu_share",
+   "original_name": "hindu_share",
+   "country": "usa",
+   "source": "religion",
+   "codes": [
+    "hindu_share"
+   ],
+   "info": "Hindu adherents as a share of the population",
+   "definition": "Hindu adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "religion",
+   "measurement": "derived",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "county"
+   ],
+   "country_column": "hindu_share",
+   "relative_to": "hinduAdherents"
+  },
+  {
+   "category": "religion",
+   "feature_name": "buddhistAdherents",
+   "original_name": "buddhistAdherents",
+   "country": "usa",
+   "source": "religion",
+   "codes": [
+    "buddhistAdherents"
+   ],
+   "info": "Buddhist adherents",
+   "definition": "Buddhist adherents (2020 U.S. Religion Census).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "religion",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county"
+   ],
+   "country_column": "buddhist_adherents"
+  },
+  {
+   "category": "religion",
+   "feature_name": "buddhist_share",
+   "original_name": "buddhist_share",
+   "country": "usa",
+   "source": "religion",
+   "codes": [
+    "buddhist_share"
+   ],
+   "info": "Buddhist adherents as a share of the population",
+   "definition": "Buddhist adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "religion",
+   "measurement": "derived",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "county"
+   ],
+   "country_column": "buddhist_share",
+   "relative_to": "buddhistAdherents"
+  },
+  {
+   "category": "religion",
+   "feature_name": "orthodoxChristianAdherents",
+   "original_name": "orthodoxChristianAdherents",
+   "country": "usa",
+   "source": "religion",
+   "codes": [
+    "orthodoxChristianAdherents"
+   ],
+   "info": "Orthodox Christian adherents",
+   "definition": "Orthodox Christian adherents (2020 U.S. Religion Census).",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "subtopic": "religion",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county"
+   ],
+   "country_column": "orthodoxChristianAdherents"
+  },
+  {
+   "category": "religion",
+   "feature_name": "orthodoxChristian_share",
+   "original_name": "orthodoxChristian_share",
+   "country": "usa",
+   "source": "religion",
+   "codes": [
+    "orthodoxChristian_share"
+   ],
+   "info": "Orthodox Christian adherents as a share of the population",
+   "definition": "Orthodox Christian adherents as a share of the population.",
+   "type": "mean",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "subtopic": "religion",
+   "measurement": "derived",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "county"
+   ],
+   "country_column": "orthodoxChristian_share",
+   "relative_to": "orthodoxChristianAdherents"
+  }
+ ]
+}

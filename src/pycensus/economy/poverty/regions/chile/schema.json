@@ -1,0 +1,19 @@
+{
+ "level": "group",
+ "columns": {
+  "income_poverty_rate": {
+   "info": "Share of the population below the official income poverty",
+   "definition": "Share of the population below the official income poverty line.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null
+  },
+  "multidimensional_poverty_rate": {
+   "info": "Share of the population in multidimensional poverty",
+   "definition": "Share of the population in multidimensional poverty.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null
+  }
+ }
+}

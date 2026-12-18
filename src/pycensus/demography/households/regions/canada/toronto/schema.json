@@ -1,0 +1,376 @@
+{
+ "level": "group",
+ "columns": {
+  "adultPopulation": {
+   "info": "Population aged 18 and over in private households",
+   "definition": "Population aged 18 and over in private households. (2021 Census, City of Toronto neighbourhood profile.)",
+   "type": "count",
+   "unit": "",
+   "country_column": "adultPopulation"
+  },
+  "familySizeMean": {
+   "info": "Average size of census families",
+   "definition": "Average size of census families (2021 Census, City of Toronto neighbourhood profile).",
+   "type": "mean",
+   "unit": "",
+   "country_column": "familySizeMean"
+  },
+  "generationFirstGeneration": {
+   "info": "Generation status for the population in private households",
+   "definition": "Generation status for the population in private households: First generation.",
+   "type": "count",
+   "unit": "",
+   "country_column": "generationFirstGeneration"
+  },
+  "generationSecondGeneration": {
+   "info": "Generation status for the population in private households",
+   "definition": "Generation status for the population in private households: Second generation.",
+   "type": "count",
+   "unit": "",
+   "country_column": "generationSecondGeneration"
+  },
+  "generationThirdGenerationOrMore": {
+   "info": "Generation status for the population in private households",
+   "definition": "Generation status for the population in private households: Third generation or more.",
+   "type": "count",
+   "unit": "",
+   "country_column": "generationThirdGenerationOrMore"
+  },
+  "generation_universe": {
+   "info": "Total",
+   "definition": "Total - Generation status for the population in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "country_column": "generation_universe"
+  },
+  "hhSize1Person": {
+   "info": "Private households by household size",
+   "definition": "Private households by household size: 1 person.",
+   "type": "count",
+   "unit": "",
+   "country_column": "hhSize1Person"
+  },
+  "hhSize2Persons": {
+   "info": "Private households by household size",
+   "definition": "Private households by household size: 2 persons.",
+   "type": "count",
+   "unit": "",
+   "country_column": "hhSize2Persons"
+  },
+  "hhSize3Persons": {
+   "info": "Private households by household size",
+   "definition": "Private households by household size: 3 persons.",
+   "type": "count",
+   "unit": "",
+   "country_column": "hhSize3Persons"
+  },
+  "hhSize4Persons": {
+   "info": "Private households by household size",
+   "definition": "Private households by household size: 4 persons.",
+   "type": "count",
+   "unit": "",
+   "country_column": "hhSize4Persons"
+  },
+  "hhSize5OrMorePersons": {
+   "info": "Private households by household size",
+   "definition": "Private households by household size: 5 or more persons.",
+   "type": "count",
+   "unit": "",
+   "country_column": "hhSize5OrMorePersons"
+  },
+  "hhSizeMean": {
+   "info": "Average household size",
+   "definition": "Average household size (2021 Census, City of Toronto neighbourhood profile).",
+   "type": "mean",
+   "unit": "",
+   "country_column": "hhSizeMean"
+  },
+  "hh_size_universe": {
+   "info": "Total",
+   "definition": "Total - Private households by household size: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "country_column": "hh_size_universe"
+  },
+  "hhTypeCoupleFamilyHouseholds": {
+   "info": "Household type",
+   "definition": "Household type: Couple-family households.",
+   "type": "count",
+   "unit": "",
+   "country_column": "hhTypeCoupleFamilyHouseholds"
+  },
+  "hhTypeMultigenerationalHouseholds": {
+   "info": "Household type",
+   "definition": "Household type: Multigenerational households.",
+   "type": "count",
+   "unit": "",
+   "country_column": "hhTypeMultigenerationalHouseholds"
+  },
+  "hhTypeMultipleCensusFamilyHouseholds": {
+   "info": "Household type",
+   "definition": "Household type: Multiple-census-family households.",
+   "type": "count",
+   "unit": "",
+   "country_column": "hhTypeMultipleCensusFamilyHouseholds"
+  },
+  "hhTypeOneCensusFamilyHouseholdsWithAdditionalPersons": {
+   "info": "Household type",
+   "definition": "Household type: One-census-family households with additional persons.",
+   "type": "count",
+   "unit": "",
+   "country_column": "hhTypeOneCensusFamilyHouseholdsWithAdditionalPersons"
+  },
+  "hhTypeOneCensusFamilyHouseholdsWithoutAdditionalPersons": {
+   "info": "Household type",
+   "definition": "Household type: One-census-family households without additional persons.",
+   "type": "count",
+   "unit": "",
+   "country_column": "hhTypeOneCensusFamilyHouseholdsWithoutAdditionalPersons"
+  },
+  "hhTypeOneParentFamilyHouseholds": {
+   "info": "Household type",
+   "definition": "Household type: One-parent-family households.",
+   "type": "count",
+   "unit": "",
+   "country_column": "hhTypeOneParentFamilyHouseholds"
+  },
+  "hhTypeOnePersonHouseholds": {
+   "info": "Household type",
+   "definition": "Household type: One-person households.",
+   "type": "count",
+   "unit": "",
+   "country_column": "hhTypeOnePersonHouseholds"
+  },
+  "hh_type_universe": {
+   "info": "Total",
+   "definition": "Total - Household type: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "country_column": "hh_type_universe"
+  },
+  "hhTypeTwoOrMorePersonNonCensusFamilyHouseholds": {
+   "info": "Household type",
+   "definition": "Household type: Two-or-more-person non-census-family households.",
+   "type": "count",
+   "unit": "",
+   "country_column": "hhTypeTwoOrMorePersonNonCensusFamilyHouseholds"
+  },
+  "households": {
+   "info": "Private households",
+   "definition": "Private households. (2021 Census, City of Toronto neighbourhood profile.)",
+   "type": "count",
+   "unit": "",
+   "country_column": "households"
+  },
+  "maritalLivingCommonLaw": {
+   "info": "Marital status for the total population aged 15 years and",
+   "definition": "Marital status for the total population aged 15 years and over: Living common-law.",
+   "type": "count",
+   "unit": "",
+   "country_column": "maritalLivingCommonLaw"
+  },
+  "maritalLivingCommonLawDivorced": {
+   "info": "Marital status for the total population aged 15 years and",
+   "definition": "Marital status for the total population aged 15 years and over: Living common law - Divorced.",
+   "type": "count",
+   "unit": "",
+   "country_column": "maritalLivingCommonLawDivorced"
+  },
+  "maritalLivingCommonLawNeverMarried": {
+   "info": "Marital status for the total population aged 15 years and",
+   "definition": "Marital status for the total population aged 15 years and over: Living common law - Never married.",
+   "type": "count",
+   "unit": "",
+   "country_column": "maritalLivingCommonLawNeverMarried"
+  },
+  "maritalLivingCommonLawSeparated": {
+   "info": "Marital status for the total population aged 15 years and",
+   "definition": "Marital status for the total population aged 15 years and over: Living common law - Separated.",
+   "type": "count",
+   "unit": "",
+   "country_column": "maritalLivingCommonLawSeparated"
+  },
+  "maritalLivingCommonLawWidowed": {
+   "info": "Marital status for the total population aged 15 years and",
+   "definition": "Marital status for the total population aged 15 years and over: Living common law - Widowed.",
+   "type": "count",
+   "unit": "",
+   "country_column": "maritalLivingCommonLawWidowed"
+  },
+  "maritalMarried": {
+   "info": "Marital status for the total population aged 15 years and",
+   "definition": "Marital status for the total population aged 15 years and over: Married.",
+   "type": "count",
+   "unit": "",
+   "country_column": "maritalMarried"
+  },
+  "maritalMarriedOrLivingCommonLaw": {
+   "info": "Marital status for the total population aged 15 years and",
+   "definition": "Marital status for the total population aged 15 years and over: Married or living common-law.",
+   "type": "count",
+   "unit": "",
+   "country_column": "maritalMarriedOrLivingCommonLaw"
+  },
+  "maritalNotMarriedAndNotLivingCommonLaw": {
+   "info": "Marital status for the total population aged 15 years and",
+   "definition": "Marital status for the total population aged 15 years and over: Not married and not living common-law.",
+   "type": "count",
+   "unit": "",
+   "country_column": "maritalNotMarriedAndNotLivingCommonLaw"
+  },
+  "maritalNotMarriedAndNotLivingCommonLawDivorced": {
+   "info": "Marital status for the total population aged 15 years and",
+   "definition": "Marital status for the total population aged 15 years and over: Not married and not living common law - Divorced.",
+   "type": "count",
+   "unit": "",
+   "country_column": "maritalNotMarriedAndNotLivingCommonLawDivorced"
+  },
+  "maritalNotMarriedAndNotLivingCommonLawNeverMarried": {
+   "info": "Marital status for the total population aged 15 years and",
+   "definition": "Marital status for the total population aged 15 years and over: Not married and not living common law - Never married.",
+   "type": "count",
+   "unit": "",
+   "country_column": "maritalNotMarriedAndNotLivingCommonLawNeverMarried"
+  },
+  "maritalNotMarriedAndNotLivingCommonLawSeparated": {
+   "info": "Marital status for the total population aged 15 years and",
+   "definition": "Marital status for the total population aged 15 years and over: Not married and not living common law - Separated.",
+   "type": "count",
+   "unit": "",
+   "country_column": "maritalNotMarriedAndNotLivingCommonLawSeparated"
+  },
+  "maritalNotMarriedAndNotLivingCommonLawWidowed": {
+   "info": "Marital status for the total population aged 15 years and",
+   "definition": "Marital status for the total population aged 15 years and over: Not married and not living common law - Widowed.",
+   "type": "count",
+   "unit": "",
+   "country_column": "maritalNotMarriedAndNotLivingCommonLawWidowed"
+  },
+  "marital_universe": {
+   "info": "Total",
+   "definition": "Total - Marital status for the total population aged 15 years and over: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "country_column": "marital_universe"
+  },
+  "ownerAverageMonthlyShelterCostsForOwnedDwellings": {
+   "info": "Owner households in non-farm, non-reserve private dwellings",
+   "definition": "Owner households in non-farm, non-reserve private dwellings: Average monthly shelter costs for owned dwellings ($).",
+   "type": "count",
+   "unit": "",
+   "country_column": "ownerAverageMonthlyShelterCostsForOwnedDwellings"
+  },
+  "ownerAverageValueOfDwellings": {
+   "info": "Owner households in non-farm, non-reserve private dwellings",
+   "definition": "Owner households in non-farm, non-reserve private dwellings: Average value of dwellings ($).",
+   "type": "count",
+   "unit": "",
+   "country_column": "ownerAverageValueOfDwellings"
+  },
+  "ownerInCoreHousingNeed": {
+   "info": "Owner households in non-farm, non-reserve private dwellings",
+   "definition": "Owner households in non-farm, non-reserve private dwellings: % in core housing need.",
+   "type": "count",
+   "unit": "",
+   "country_column": "ownerInCoreHousingNeed"
+  },
+  "ownerMedianMonthlyShelterCostsForOwnedDwellings": {
+   "info": "Owner households in non-farm, non-reserve private dwellings",
+   "definition": "Owner households in non-farm, non-reserve private dwellings: Median monthly shelter costs for owned dwellings ($).",
+   "type": "count",
+   "unit": "",
+   "country_column": "ownerMedianMonthlyShelterCostsForOwnedDwellings"
+  },
+  "ownerMedianValueOfDwellings": {
+   "info": "Owner households in non-farm, non-reserve private dwellings",
+   "definition": "Owner households in non-farm, non-reserve private dwellings: Median value of dwellings ($).",
+   "type": "count",
+   "unit": "",
+   "country_column": "ownerMedianValueOfDwellings"
+  },
+  "owner_universe": {
+   "info": "Total",
+   "definition": "Total - Owner households in non-farm, non-reserve private dwellings: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "country_column": "owner_universe"
+  },
+  "personsHhLivingAlone": {
+   "info": "Persons in private households",
+   "definition": "Persons in private households: Living alone.",
+   "type": "count",
+   "unit": "",
+   "country_column": "personsHhLivingAlone"
+  },
+  "personsHhLivingWithNonRelativesOnly": {
+   "info": "Persons in private households",
+   "definition": "Persons in private households: Living with non-relatives only.",
+   "type": "count",
+   "unit": "",
+   "country_column": "personsHhLivingWithNonRelativesOnly"
+  },
+  "personsHhLivingWithOtherRelatives": {
+   "info": "Persons in private households",
+   "definition": "Persons in private households: Living with other relatives.",
+   "type": "count",
+   "unit": "",
+   "country_column": "personsHhLivingWithOtherRelatives"
+  },
+  "personsHhMarriedSpousesOrCommonLawPartners": {
+   "info": "Persons in private households",
+   "definition": "Persons in private households: Married spouses or common-law partners.",
+   "type": "count",
+   "unit": "",
+   "country_column": "personsHhMarriedSpousesOrCommonLawPartners"
+  },
+  "personsHhParentsInOneParentFamilies": {
+   "info": "Persons in private households",
+   "definition": "Persons in private households: Parents in one-parent families.",
+   "type": "count",
+   "unit": "",
+   "country_column": "personsHhParentsInOneParentFamilies"
+  },
+  "persons_hh_universe": {
+   "info": "Total",
+   "definition": "Total - Persons in private households: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "country_column": "persons_hh_universe"
+  },
+  "personsHhTotalPersonsInCensusFamilies": {
+   "info": "Persons in private households",
+   "definition": "Persons in private households: Total - Persons in census families.",
+   "type": "count",
+   "unit": "",
+   "country_column": "personsHhTotalPersonsInCensusFamilies"
+  },
+  "personsHhTotalPersonsNotInCensusFamiliesInPrivateHouseholds": {
+   "info": "Persons in private households",
+   "definition": "Persons in private households: Total - Persons not in census families in private households - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "country_column": "personsHhTotalPersonsNotInCensusFamiliesInPrivateHouseholds"
+  },
+  "tenureDwellingProvidedByTheLocalGovernmentFirstNationOrIndianBand": {
+   "info": "Private households by tenure",
+   "definition": "Private households by tenure: Dwelling provided by the local government, First Nation or Indian band.",
+   "type": "count",
+   "unit": "",
+   "country_column": "tenureDwellingProvidedByTheLocalGovernmentFirstNationOrIndianBand"
+  },
+  "tenureOwner": {
+   "info": "Private households by tenure",
+   "definition": "Private households by tenure: Owner.",
+   "type": "count",
+   "unit": "",
+   "country_column": "tenureOwner"
+  },
+  "tenure_universe": {
+   "info": "Total",
+   "definition": "Total - Private households by tenure: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "country_column": "tenure_universe"
+  }
+ }
+}

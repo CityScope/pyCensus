@@ -1,0 +1,96 @@
+{
+ "level": "group",
+ "columns": {
+  "adultPopulation": {
+   "info": "Adult population",
+   "definition": "Adult population (18 and over). Matches global_schema.json's adultPopulation exactly.",
+   "type": "count",
+   "unit": "",
+   "global": "adultPopulation"
+  },
+  "femalePopulation": {
+   "info": "Female population",
+   "definition": "Female population. Matches global_schema.json's femalePopulation exactly.",
+   "type": "count",
+   "unit": "",
+   "global": "femalePopulation"
+  },
+  "malePopulation": {
+   "info": "Male population",
+   "definition": "Male population. Matches global_schema.json's malePopulation exactly.",
+   "type": "count",
+   "unit": "",
+   "global": "malePopulation"
+  },
+  "over65Population": {
+   "info": "Population aged 65 and over",
+   "definition": "Population aged 65 and over. Global schema over65Population.",
+   "type": "count",
+   "unit": "",
+   "global": "over65Population"
+  },
+  "population": {
+   "info": "Total population",
+   "definition": "Total population.",
+   "type": "count",
+   "unit": "",
+   "global": "population"
+  },
+  "population0to14": {
+   "info": "Population aged 0-14",
+   "definition": "Population aged 0-14.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "population0to2": {
+   "info": "Population aged 0-2",
+   "definition": "Population aged 0-2.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "population15plus": {
+   "info": "Population aged 15 and over",
+   "definition": "Population aged 15 and over.",
+   "type": "count",
+   "unit": "",
+   "global": "population15plus"
+  },
+  "population15to64": {
+   "info": "Population aged 15-64",
+   "definition": "Population aged 15-64.",
+   "type": "count",
+   "unit": "",
+   "global": "population15to64"
+  },
+  "population18to24": {
+   "info": "Population aged 18-24",
+   "definition": "Population aged 18-24.",
+   "type": "count",
+   "unit": "",
+   "global": "population18to24"
+  },
+  "population60plus": {
+   "info": "Population aged 60 and over",
+   "definition": "Population aged 60 and over.",
+   "type": "count",
+   "unit": "",
+   "global": "population60plus"
+  },
+  "residentAbroad2015Population": {
+   "info": "Population aged 5+ who lived in another country in March",
+   "definition": "Population aged 5+ who lived in another country in March 2015.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "under18Population": {
+   "info": "Population under 18",
+   "definition": "Population under 18 (0-2 + 3-5 + 6-11 + 12-14 + 15-17 age groups). Global schema under18Population.",
+   "type": "count",
+   "unit": "",
+   "global": "under18Population"
+  }
+ }
+}

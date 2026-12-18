@@ -1,0 +1,19 @@
+{
+ "level": "group",
+ "columns": {
+  "femaleHeadedHouseholds": {
+   "info": "Census households headed by a woman",
+   "definition": "Census households headed by a woman.",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "households": {
+   "info": "Total households",
+   "definition": "Total households.",
+   "type": "count",
+   "unit": "",
+   "global": "households"
+  }
+ }
+}

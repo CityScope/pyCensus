@@ -1,0 +1,162 @@
+{
+ "country": "chile",
+ "source": "ine_manzana",
+ "full_name": "INE Chile Censo 2024 block-level base (manzana-entidad)",
+ "years": [
+  2024
+ ],
+ "levels": [
+  "manzana"
+ ],
+ "client": "pycensus.clients.ine_chile.ine.manzana",
+ "function": "load",
+ "source_features": [
+  "population",
+  "malePopulation",
+  "femalePopulation",
+  "population0to5",
+  "population6to13",
+  "population14to17",
+  "population18to24",
+  "population25to44",
+  "population45to59",
+  "population60plus",
+  "foreignBornPopulation",
+  "ethnoculturalMinority",
+  "religiousPopulation",
+  "disabledPopulation",
+  "employedResidents",
+  "unemployedResidents",
+  "selfEmployedResidents",
+  "carCommuters",
+  "publicTransportCommuters",
+  "walkCommuters",
+  "bikeCommuters",
+  "motorcycleCommuters",
+  "dwellings",
+  "households",
+  "singlePersonHouseholds",
+  "dwellingsHouse",
+  "dwellingsApartment",
+  "dwellingsTenement",
+  "dwellingsMediagua",
+  "dwellingsMobile",
+  "dwellingsIndigenous",
+  "dwellingsOtherType",
+  "meanSchoolingYears",
+  "under18Population",
+  "educationPrimaryOrLessPopulation",
+  "educationSecondaryPopulation",
+  "educationUniversityPopulation",
+  "laborForce",
+  "ownerHouseholds",
+  "renterHouseholds",
+  "motorizedCommuters",
+  "adultPopulation"
+ ],
+ "features": [
+  {
+   "category": "migration",
+   "feature_name": "foreignBornPopulation",
+   "info": "Number of residents born outside the country in which the",
+   "definition": "Number of residents born outside the country in which the geographic area is located. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "original_name": "n_inmigrantes",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_inmigrantes"
+   ],
+   "subtopic": "nativity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ],
+   "country_column": "foreignBornPopulation"
+  },
+  {
+   "category": "raceEthinicity",
+   "feature_name": "ethnoculturalMinority",
+   "info": "Number of residents belonging to an ethnic, racial",
+   "definition": "Number of residents belonging to an ethnic, racial, Indigenous, or other officially defined minority population category according to the country's census classification. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "original_name": "n_pueblos_orig",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_pueblos_orig"
+   ],
+   "subtopic": "ethnicity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ],
+   "country_column": "ethnoculturalMinority"
+  },
+  {
+   "category": "religion",
+   "feature_name": "religiousPopulation",
+   "info": "Number of residents reporting affiliation with any religion",
+   "definition": "Number of residents reporting affiliation with any religion or religious denomination. (INE Censo 2024, block level.)",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "relative_to": "population",
+   "original_name": "n_religion",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_religion"
+   ],
+   "subtopic": "religion",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ],
+   "country_column": "religiousPopulation"
+  },
+  {
+   "category": "population",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "feature_name": "dwellingsIndigenous",
+   "original_name": "n_tipo_viv_indigena",
+   "country": "chile",
+   "source": "ine_manzana",
+   "codes": [
+    "n_tipo_viv_indigena"
+   ],
+   "info": "DwellingsIndigenous",
+   "definition": "dwellingsIndigenous (INE Censo 2024, block level.)",
+   "subtopic": "ethnicity",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "manzana"
+   ],
+   "country_column": "dwellingsIndigenous"
+  }
+ ]
+}

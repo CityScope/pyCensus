@@ -31,9 +31,8 @@ CACHE = Path.home() / ".cache" / "pycensus_audit"
 
 
 def schemas():
-    for fn in sorted((ROOT / "census").rglob("*_schema.json")):
-        if fn.name == "global_schema.json":
-            continue
+    from pycensus.naming import client_schema_files
+    for fn, _stem in client_schema_files():
         try:
             s = json.loads(fn.read_text())
         except json.JSONDecodeError:

@@ -1,0 +1,82 @@
+{
+ "level": "group",
+ "columns": {
+  "adultPopulation": {
+   "info": "Resident population aged 18 or older, MOI RIS ODRP014",
+   "definition": "Resident population aged 18 or older, MOI RIS ODRP014 -- sum of the real single-year age buckets people_age_018..people_age_100up (m+f), computed in pycensus.clients.moi.moi.loader._add_derived_age_columns. Matches global_schema.json's adultPopulation exactly.",
+   "type": "count",
+   "unit": "",
+   "global": "adultPopulation"
+  },
+  "births": {
+   "info": "Live births registered in the last complete calendar year",
+   "definition": "Live births registered in the last complete calendar year (sum of 12 monthly ODRP012 tables). Global schema births.",
+   "type": "count",
+   "unit": "",
+   "global": "births"
+  },
+  "deaths": {
+   "info": "Deaths registered in the last complete calendar year",
+   "definition": "Deaths registered in the last complete calendar year (ODRP012).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "femalePopulation": {
+   "info": "Female resident population, MOI RIS ODRP013",
+   "definition": "Female resident population (現住人口數 總計_女), MOI RIS ODRP013. Matches global_schema.json's femalePopulation exactly.",
+   "type": "count",
+   "unit": "",
+   "global": "femalePopulation"
+  },
+  "malePopulation": {
+   "info": "Male resident population, MOI RIS ODRP013",
+   "definition": "Male resident population (現住人口數 總計_男), MOI RIS ODRP013. Matches global_schema.json's malePopulation exactly.",
+   "type": "count",
+   "unit": "",
+   "global": "malePopulation"
+  },
+  "marriages": {
+   "info": "Marriages registered in the last complete calendar year",
+   "definition": "Marriages registered in the last complete calendar year (ODRP012).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "medianAge": {
+   "info": "Median age of the resident population, MOI RIS ODRP014",
+   "definition": "Median age of the resident population, MOI RIS ODRP014 -- discrete weighted median computed directly from the real single-year age buckets people_age_000..people_age_100up (m+f) summed to the requested level (village/district/county_city/nation), in pycensus.clients.moi.moi.loader._weighted_median_age. Not simply averaged from lower-level medians (that would misweight small villages). The people_age_100up bucket is MOI's own top-coding (ages 100+), not an approximation. Matches global_schema.json's medianAge.",
+   "type": "median",
+   "unit": "years",
+   "global": "medianAge"
+  },
+  "over65Population": {
+   "info": "Resident population aged 65 or older, MOI RIS ODRP014",
+   "definition": "Resident population aged 65 or older, MOI RIS ODRP014 -- sum of the real single-year age buckets people_age_065..people_age_100up (m+f), computed in pycensus.clients.moi.moi.loader._add_derived_age_columns. Matches global_schema.json's over65Population exactly. Live-verified for Taipei City 2026-08-22: 580,555 / 2,451,007 = 23.7% over-65 share, plausible against Taipei's well-documented, unusually old age structure.",
+   "type": "count",
+   "unit": "",
+   "global": "over65Population"
+  },
+  "population": {
+   "info": "Total resident population, MOI RIS ODRP013, village",
+   "definition": "Total resident population (現住人口數 總計), MOI RIS ODRP013, village granularity.",
+   "type": "count",
+   "unit": "",
+   "global": "population"
+  },
+  "population15plus": {
+   "info": "Residents aged 15 and over",
+   "definition": "Residents aged 15 and over (ODRP020 education table).",
+   "type": "count",
+   "unit": "",
+   "global": "population15plus"
+  },
+  "under18Population": {
+   "info": "Resident population younger than 18, MOI RIS ODRP014 -- sum",
+   "definition": "Resident population younger than 18, MOI RIS ODRP014 (村里戶數、單一年齡人口) -- sum of the real single-year age buckets people_age_000..people_age_017 (m+f), computed in pycensus.clients.moi.moi.loader._add_derived_age_columns. Matches global_schema.json's under18Population exactly.",
+   "type": "count",
+   "unit": "",
+   "global": "under18Population"
+  }
+ }
+}

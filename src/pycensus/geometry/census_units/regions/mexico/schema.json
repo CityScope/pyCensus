@@ -1,0 +1,48 @@
+{
+  "level": "group",
+  "country": "mexico",
+  "info": "Geometry levels of Mexico.",
+  "levels": {
+    "nation": {
+      "global": "nation",
+      "info": "Whole country.",
+      "geometry": "inegi"
+    },
+    "state": {
+      "global": [
+        "region",
+        "subregion"
+      ],
+      "info": "32 federal entities; Mexico has no level between state and municipality.",
+      "geometry": "inegi"
+    },
+    "municipality": {
+      "global": "municipality",
+      "info": "Municipios.",
+      "geometry": "inegi"
+    },
+    "locality": {
+      "global": null,
+      "info": "Populated places; they leave gaps.",
+      "geometry": "inegi"
+    },
+    "ageb": {
+      "global": [
+        "district",
+        "section"
+      ],
+      "info": "Basic geostatistical areas.",
+      "geometry": "inegi"
+    },
+    "block": {
+      "global": "block",
+      "info": "Manzanas.",
+      "geometry": "inegi"
+    },
+    "ageb_rural": {
+      "global": null,
+      "info": "Rural AGEBs; with the urban AGEBs they make the section rung.",
+      "geometry": "inegi"
+    }
+  }
+}

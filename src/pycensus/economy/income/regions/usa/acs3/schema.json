@@ -1,0 +1,92 @@
+{
+ "country": "usa",
+ "source": "acs3",
+ "full_name": "US Census ACS 3-year (historical, through 2013)",
+ "description": "ACS 3-year provides historical 3-year averaged estimates for geographies with 20,000+ population. Data available for 2011-2013 only. Does NOT provide small-area geography (tracts, block groups, blocks).",
+ "years": [
+  2013
+ ],
+ "period_length": 3,
+ "levels": [
+  "nation",
+  "state",
+  "county",
+  "metropolitan_statistical_area",
+  "congressional_district",
+  "public_use_microdata_area",
+  "place"
+ ],
+ "client": "pycensus.clients.us_census.acs3",
+ "function": "load",
+ "source_features": [
+  "population",
+  "households",
+  "householdSizeMean",
+  "population16plus",
+  "medianHouseholdIncome",
+  "incomeMeanCapita",
+  "povertyPopulation",
+  "laborForce",
+  "unemployedResidents",
+  "workers",
+  "commutersNotWorkingFromHome",
+  "foreignBornPopulation",
+  "population25plus",
+  "educationHighSchool",
+  "educationSomeCollege"
+ ],
+ "features": [
+  {
+   "feature_name": "medianHouseholdIncome",
+   "original_name": "B19013_001",
+   "country": "usa",
+   "source": "acs3",
+   "codes": [
+    "B19013_001"
+   ],
+   "type": "median",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "unit": "",
+   "resampling_weight": "households",
+   "info": "Median annual household income",
+   "definition": "Median annual household income. Matches global_schema.json's medianHouseholdIncome exactly.",
+   "subtopic": "income",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "county",
+    "state",
+    "nation"
+   ],
+   "country_column": "medianHouseholdIncome"
+  },
+  {
+   "feature_name": "incomeMeanCapita",
+   "original_name": "B19301_001",
+   "country": "usa",
+   "source": "acs3",
+   "codes": [
+    "B19301_001"
+   ],
+   "type": "mean",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "unit": "",
+   "resampling_weight": "population",
+   "info": "Mean annual per-capita income",
+   "definition": "Mean annual per-capita income.",
+   "subtopic": "income",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": false,
+   "native_levels": [
+    "county",
+    "state",
+    "nation"
+   ],
+   "country_column": "incomeMeanCapita"
+  }
+ ]
+}

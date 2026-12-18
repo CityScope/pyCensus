@@ -1,0 +1,33 @@
+{
+ "level": "group",
+ "columns": {
+  "educationOtherTertiaryPopulation": {
+   "info": "Eustat municipal statistic",
+   "definition": "Eustat municipal statistic 'educationOtherTertiaryPopulation' (BDE table PX_040606_ceme_ni03b.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "global": "educationOtherTertiaryPopulation"
+  },
+  "educationPrimaryOrLessPopulation": {
+   "info": "Persons whose highest completed education is primary",
+   "definition": "Persons whose highest completed education is primary education or less (SDC21 per.ppal table, ID_ESREAL_GR5 category 'Educacion primaria e inferior').",
+   "type": "count",
+   "unit": "",
+   "global": "educationPrimaryOrLessPopulation"
+  },
+  "educationSecondaryPopulation": {
+   "info": "Persons whose highest completed education is lower or upper",
+   "definition": "Persons whose highest completed education is lower or upper secondary / post-secondary non-tertiary education (SDC21 per.ppal table, ID_ESREAL_GR5, both secondary categories summed).",
+   "type": "count",
+   "unit": "",
+   "global": "educationSecondaryPopulation"
+  },
+  "educationUniversityPopulation": {
+   "info": "Persons whose highest completed education is",
+   "definition": "Persons whose highest completed education is tertiary/higher education (SDC21 per.ppal table, ID_ESREAL_GR5 category 'Educacion Superior'). INE's 5-level ID_ESREAL_GR5 does not separate university from other tertiary, so educationOtherTertiaryPopulation is intentionally not implemented here -- see module docstring.",
+   "type": "count",
+   "unit": "",
+   "global": "educationUniversityPopulation"
+  }
+ }
+}

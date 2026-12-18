@@ -1,0 +1,12 @@
+{
+ "level": "group",
+ "columns": {
+  "academicDegreeRate": {
+   "info": "Share of residents age 25+ holding an academic",
+   "definition": "Share of residents age 25+ holding an academic degree/certificate.",
+   "type": "rate",
+   "unit": "%",
+   "global": null
+  }
+ }
+}

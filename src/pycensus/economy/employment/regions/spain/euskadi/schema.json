@@ -1,0 +1,33 @@
+{
+ "level": "group",
+ "columns": {
+  "employedResidents": {
+   "info": "Eustat municipal statistic 'employedResidents'",
+   "definition": "Eustat municipal statistic 'employedResidents' (BDE table PX_050407_cempa_empa_pa12.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "country_column": "employedResidents"
+  },
+  "inactivePopulation": {
+   "info": "Eustat municipal statistic 'inactivePopulation'",
+   "definition": "Eustat municipal statistic 'inactivePopulation' (BDE table PX_050407_cempa_empa_pa12.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "country_column": "inactivePopulation"
+  },
+  "laborForce": {
+   "info": "Eustat municipal statistic 'laborForce'",
+   "definition": "Eustat municipal statistic 'laborForce' (BDE table PX_050407_cempa_empa_pa12.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "country_column": "laborForce"
+  },
+  "unemployedResidents": {
+   "info": "Eustat municipal statistic 'unemployedResidents'",
+   "definition": "Eustat municipal statistic 'unemployedResidents' (BDE table PX_050407_cempa_empa_pa12.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "country_column": "unemployedResidents"
+  }
+ }
+}

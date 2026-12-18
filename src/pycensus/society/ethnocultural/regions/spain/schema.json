@@ -1,0 +1,107 @@
+{
+ "level": "group",
+ "columns": {
+  "bornElsewhereInSpainPopulation": {
+   "info": "Eustat municipal statistic 'bornElsewhereInSpainPopulation'",
+   "definition": "Eustat municipal statistic 'bornElsewhereInSpainPopulation' (BDE table PX_010154_cepv1_ep16c.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "bornInEuskadiPopulation": {
+   "info": "Eustat municipal statistic 'bornInEuskadiPopulation'",
+   "definition": "Eustat municipal statistic 'bornInEuskadiPopulation' (BDE table PX_010154_cepv1_ep16c.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "foreignBornPopulation": {
+   "info": "Residents born abroad",
+   "definition": "Residents born abroad (SDC21 per.ppal table, ID_LUGAR_NAC_EXT_N1 category 'Extranjero'). Live-verified nationwide total 7,254,795 abroad + 40,146,003 in Spain = 47,400,798, consistent with the other per.ppal breakdowns.",
+   "type": "count",
+   "unit": "",
+   "global": "foreignBornPopulation"
+  },
+  "foreignEU27Population": {
+   "info": "Residents with the nationality of another EU27 country",
+   "definition": "Residents with the nationality of another EU27 country. (Eustat, by census section, 2025-01-01.)",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "foreignOtherPopulation": {
+   "info": "Residents with a non-EU27 foreign nationality",
+   "definition": "Residents with a non-EU27 foreign nationality. (Eustat, by census section, 2025-01-01.)",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "nationalityAsiaOceaniaPopulation": {
+   "info": "Eustat municipal statistic",
+   "definition": "Eustat municipal statistic 'nationalityAsiaOceaniaPopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "nationalityEasternEuropePopulation": {
+   "info": "Eustat municipal statistic",
+   "definition": "Eustat municipal statistic 'nationalityEasternEuropePopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "nationalityMaghrebPopulation": {
+   "info": "Eustat municipal statistic 'nationalityMaghrebPopulation'",
+   "definition": "Eustat municipal statistic 'nationalityMaghrebPopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "nationalityOtherAfricaPopulation": {
+   "info": "Eustat municipal statistic",
+   "definition": "Eustat municipal statistic 'nationalityOtherAfricaPopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "nationalityOtherAmericaPopulation": {
+   "info": "Eustat municipal statistic",
+   "definition": "Eustat municipal statistic 'nationalityOtherAmericaPopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "nationalityOtherEuropePopulation": {
+   "info": "Eustat municipal statistic",
+   "definition": "Eustat municipal statistic 'nationalityOtherEuropePopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "nationalitySouthAmericaPopulation": {
+   "info": "Eustat municipal statistic",
+   "definition": "Eustat municipal statistic 'nationalitySouthAmericaPopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  },
+  "nationalitySpainPopulation": {
+   "info": "Eustat municipal statistic 'nationalitySpainPopulation'",
+   "definition": "Eustat municipal statistic 'nationalitySpainPopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
+   "type": "count",
+   "unit": "",
+   "global": null
+  }
+ },
+ "ethnoculturalMinority": {
+  "criterion": "people born abroad (country of birth is not loaded yet)",
+  "info": "People born abroad",
+  "partition": "birthplace_foreign_born",
+  "components": [
+   "foreignBornPopulation"
+  ],
+  "universe": "population",
+  "approximation": "Includes people from rich countries (the British in Spain are not a minority in the sense meant): replace by the INE census table of country of birth, excluding high-income countries, when it is added.",
+  "why": "Foreign-born people from poorer countries are the group the Spanish census can identify."
+ }
+}

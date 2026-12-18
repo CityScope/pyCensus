@@ -1,0 +1,71 @@
+{
+ "country": "canada",
+ "source": "statcan",
+ "full_name": "Statistics Canada 2021 Census of Population -- Population and dwelling counts (PID 98-10-0002)",
+ "years": [
+  2021
+ ],
+ "levels": [
+  "province",
+  "municipality",
+  "dissemination-area",
+  "dissemination-block"
+ ],
+ "client": "pycensus.clients.statcan.statcan",
+ "function": "load",
+ "source_features": [
+  "population",
+  "households",
+  "dwellings",
+  "householdSizeMean",
+  "medianHouseholdIncome",
+  "meanHouseholdIncome",
+  "ownerHouseholds",
+  "renterHouseholds",
+  "educationTotalPopulation",
+  "educationPrimaryOrLessPopulation",
+  "educationSecondaryPopulation",
+  "educationOtherTertiaryPopulation",
+  "educationUniversityPopulation",
+  "commuteTotalPopulation",
+  "carCommuters",
+  "publicTransportCommuters",
+  "walkCommuters",
+  "bikeCommuters",
+  "foreignBornPopulation",
+  "jobsTotal"
+ ],
+ "features": [
+  {
+   "category": "population",
+   "feature_name": "population",
+   "original_name": "Population and dwelling counts (13): Population, 2021 [1], Population and dwelling counts (5): Population, 2021 [1], DBPOP2021_IDPOP2021",
+   "country": "canada",
+   "source": "statcan",
+   "codes": [
+    "Population and dwelling counts (13): Population, 2021 [1]",
+    "Population and dwelling counts (5): Population, 2021 [1]",
+    "DBPOP2021_IDPOP2021"
+   ],
+   "info": "Total population, 2021 Census",
+   "definition": "Total population, 2021 Census (100% data). Verified against the real downloaded 98100002.csv: Canada total 36,991,981, Ontario 14,223,942, City of Toronto 2,794,356 -- all match StatCan's own published 2021 Census figures. DA-level rows come from the companion cube PID 98-10-0015 (98100002 stops at CSD level), same '...Population, 2021 [1]' column under a '(5)' variable-count label instead of '(13)'. Dissemination-block rows come from the 2021 Geographic Attribute File (catalogue 92-151-X, column DBPOP2021_IDPOP2021) -- verified live 2026-08-22: block-level sums reproduce the DA-level PID 98-10-0015 totals exactly for all 3,743 real Toronto DAs.",
+   "type": "count",
+   "unit": "",
+   "resampling_up": "sum",
+   "resampling_down": "weighted_divide",
+   "constant_total": true,
+   "subtopic": "age_sex",
+   "measurement": "count",
+   "data_type": "real",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "dissemination-block",
+    "dissemination-area",
+    "municipality",
+    "province"
+   ],
+   "country_column": "population"
+  }
+ ]
+}

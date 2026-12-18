@@ -1,0 +1,42 @@
+{
+  "level": "group",
+  "country": "chile",
+  "info": "Geometry levels of Chile.",
+  "levels": {
+    "nation": {
+      "global": "nation",
+      "info": "Whole country.",
+      "geometry": null
+    },
+    "region": {
+      "global": "region",
+      "info": "16 regions.",
+      "geometry": "ine_chile"
+    },
+    "provincia": {
+      "global": "subregion",
+      "info": "Provincias.",
+      "geometry": "ine_chile"
+    },
+    "comuna": {
+      "global": "municipality",
+      "info": "Comunas, where mayors are elected.",
+      "geometry": "ine_chile"
+    },
+    "distrito": {
+      "global": "district",
+      "info": "Distritos censales.",
+      "geometry": "ine_chile"
+    },
+    "manzana": {
+      "global": "block",
+      "info": "City blocks.",
+      "geometry": "ine_chile"
+    },
+    "zona_censal": {
+      "global": "section",
+      "info": "Zonas censales, between the census district and the block (urban areas). No boundary source wired yet.",
+      "geometry": null
+    }
+  }
+}

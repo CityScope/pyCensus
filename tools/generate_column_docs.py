@@ -2,7 +2,7 @@
 
     python tools/generate_column_docs.py
 
-Reads `census/global_schema.json` (the global columns), `reference/global_equivalents.json` (local -> global renames and the period patterns),
+Reads `census/global_schema.json` (the global columns), the `global` of the country schemas and the `latest_patterns` of the global schema (local -> global names and the period patterns),
 `derived_columns.py` (copy / sum / rate rules that create global columns from local ones) and every `countries/*/schema/*_schema.json`
 (which source of which country declares which feature) and writes, per global column: category, definition, type, unit, denominator,
 resampling, and which country sources supply it (directly, through an equivalent, or through a derived rule). Ends with a coverage matrix
@@ -27,14 +27,16 @@ def _prefix_matches(prefix: str, source: str) -> bool:
 
 def main() -> None:
     glob = json.loads((SRC / "census" / "global_schema.json").read_text(encoding="utf-8"))
-    eq = json.loads((SRC / "reference" / "global_equivalents.json").read_text(encoding="utf-8"))
+    from pycensus import global_names
+    eq = {"equivalents": global_names.equivalents(), "latest_patterns": global_names._latest_patterns()}   # from the global schema
     names = [g["feature_name"] for g in glob]
     dup = sorted({n for n in names if names.count(n) > 1})
 
     schemas = []   # (country, source, feature set)
-    for p in sorted([*(SRC / "census" / "worldwide").glob("schema/*_schema.json"), *(SRC / "census" / "countries").glob("*/schema/*_schema.json")]):
+    from pycensus.naming import client_schema_files
+    for p, stem in client_schema_files():
         d = json.loads(p.read_text(encoding="utf-8"))
-        schemas.append((d.get("country") or p.parts[-3], d.get("source") or p.stem.replace("_schema", ""), {f["feature_name"] for f in d.get("features", [])}))
+        schemas.append((d.get("country") or p.parts[-3], d.get("source") or stem, {f["feature_name"] for f in d.get("features", [])}))
 
     def locate(local: str):
         """(country, source) pairs whose schema declares the feature behind the local column name `prefix_feature`."""

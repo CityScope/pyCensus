@@ -1,0 +1,97 @@
+{
+ "country": "usa",
+ "source": "acs3",
+ "full_name": "US Census ACS 3-year (historical, through 2013)",
+ "description": "ACS 3-year provides historical 3-year averaged estimates for geographies with 20,000+ population. Data available for 2011-2013 only. Does NOT provide small-area geography (tracts, block groups, blocks).",
+ "years": [
+  2013
+ ],
+ "period_length": 3,
+ "levels": [
+  "nation",
+  "state",
+  "county",
+  "metropolitan_statistical_area",
+  "congressional_district",
+  "public_use_microdata_area",
+  "place"
+ ],
+ "client": "pycensus.clients.us_census.acs3",
+ "function": "load",
+ "source_features": [
+  "population",
+  "households",
+  "householdSizeMean",
+  "population16plus",
+  "medianHouseholdIncome",
+  "incomeMeanCapita",
+  "povertyPopulation",
+  "laborForce",
+  "unemployedResidents",
+  "workers",
+  "commutersNotWorkingFromHome",
+  "foreignBornPopulation",
+  "population25plus",
+  "educationHighSchool",
+  "educationSomeCollege"
+ ],
+ "features": [
+  {
+   "feature_name": "educationHighSchool",
+   "original_name": "B15003_017, B15003_018",
+   "country": "usa",
+   "source": "acs3",
+   "codes": [
+    "B15003_017",
+    "B15003_018"
+   ],
+   "info": "Population 25+ with high school diploma or equivalent",
+   "definition": "Population 25+ with high school diploma or equivalent (no college).",
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "population25plus",
+   "unit": "",
+   "subtopic": "attainment",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county",
+    "state",
+    "nation"
+   ],
+   "country_column": "educationHighSchool"
+  },
+  {
+   "feature_name": "educationSomeCollege",
+   "original_name": "B15003_019, B15003_020, B15003_021",
+   "country": "usa",
+   "source": "acs3",
+   "codes": [
+    "B15003_019",
+    "B15003_020",
+    "B15003_021"
+   ],
+   "info": "Population 25+ with some college or associate degree",
+   "definition": "Population 25+ with some college or associate degree.",
+   "type": "count",
+   "resampling_up": "relative",
+   "resampling_down": "relative",
+   "relative_to": "population25plus",
+   "unit": "",
+   "subtopic": "attainment",
+   "measurement": "estimate",
+   "data_type": "survey",
+   "count": true,
+   "resampling_weight": "built_area",
+   "native_levels": [
+    "county",
+    "state",
+    "nation"
+   ],
+   "country_column": "educationSomeCollege"
+  }
+ ]
+}

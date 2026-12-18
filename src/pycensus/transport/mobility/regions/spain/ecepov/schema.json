@@ -1,0 +1,31 @@
+{
+ "country": "spain",
+ "source": "ecepov",
+ "full_name": "INE ECEPOV 2021: persons 16+ by main means of transport to work or study",
+ "url": "https://www.ine.es/jaxi/Tabla.htm?tpx=55377",
+ "levels": [
+  "municipality"
+ ],
+ "features": [
+  {
+   "category": "commuting",
+   "feature_name": "transit_share",
+   "original_name": "transit_share",
+   "info": "Share of persons going to work or study by public transport",
+   "definition": "Share of the persons aged 16+ whose main means of transport to work or study is public transport.",
+   "type": "share",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "copy",
+   "native_levels": [
+    "municipality"
+   ],
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": false,
+   "country_column": "transit_share",
+   "universe_note": "persons 16+ who travel to work or study"
+  }
+ ]
+}

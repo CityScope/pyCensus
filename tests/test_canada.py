@@ -2,8 +2,8 @@
 
 Technical aspects:
     Mirrors ``tests/test_mexico.py``'s pattern: StatCan's real network calls
-    (:func:`pycensus.census.countries.canada.api.fetch_province_totals`/``fetch_municipality_totals``,
-    :func:`pycensus.census.countries.canada.geography.load_boundaries`) are monkeypatched out
+    (:func:`pycensus.clients.statcan.api.fetch_province_totals`/``fetch_municipality_totals``,
+    :func:`pycensus.clients.statcan.geography.load_boundaries`) are monkeypatched out
     with small synthetic frames so the suite stays offline and fast.
 
     The real download/cache pipeline was verified manually against the live
@@ -35,9 +35,9 @@ import pandas as pd
 import pytest
 from shapely.geometry import box
 
-from pycensus.census.countries.canada import api, constants, geography
-from pycensus.census.countries.canada.statcan import loader
-from pycensus.census.countries.canada.statcan.schema import SCHEMA
+from pycensus.clients.statcan import api, constants, geography
+from pycensus.clients.statcan.statcan import loader
+from pycensus.clients.statcan.statcan.schema import SCHEMA
 
 
 class TestConstants:
@@ -61,11 +61,13 @@ class TestConstants:
         with pytest.raises(ValueError):
             constants.province_code("Narnia")
 
-    def test_level_fallback(self):
-        assert constants.LEVEL_FALLBACK["state"] == "province"
-        assert constants.LEVEL_FALLBACK["county"] == "municipality"
-        assert constants.LEVEL_FALLBACK["tract"] == "dissemination-area"
-        assert constants.LEVEL_FALLBACK["blockgroup"] == "dissemination-area"
+    def test_level_names(self):
+        from pycensus import levels
+
+        assert levels.resolve("region", "canada") == "province"
+        assert levels.resolve("municipality", "canada") == "municipality"
+        assert levels.resolve("section", "canada") == "dissemination-area"
+        assert levels.resolve("block", "canada") == "dissemination-block"
 
     def test_latest_year(self):
         assert constants.LATEST_YEAR["census"] == 2021
@@ -73,7 +75,7 @@ class TestConstants:
 
     def test_boundary_urls_cover_implemented_levels(self):
         assert set(constants.BOUNDARY_URLS) == {
-            "province", "municipality", "dissemination-area", "dissemination-block",
+            "province", "census_division", "municipality", "census_tract", "dissemination-area", "dissemination-block",
         }
 
     def test_full_table_url_template_has_pid_placeholder(self):
@@ -89,8 +91,6 @@ class TestConstants:
         assert constants.GEOGRAPHIC_ATTRIBUTE_FILE_URL.endswith(".zip")
         assert constants.GEOGRAPHIC_ATTRIBUTE_FILE_CSV_NAME == "2021_92-151_X.csv"
 
-    def test_block_fallback_resolves_to_dissemination_block(self):
-        assert constants.LEVEL_FALLBACK["block"] == "dissemination-block"
 
 
 class TestSchema:
@@ -151,6 +151,7 @@ class TestSchema:
             "walkCommuters": "commuteTotalPopulation",
             "bikeCommuters": "commuteTotalPopulation",
             "foreignBornPopulation": "population",
+            "ethnoculturalMinority": "population",
         }
         for name in SCHEMA.columns:
             expected = expected_relative_to.get(name)
@@ -162,7 +163,7 @@ class TestSchema:
 class TestGeography:
     def test_implemented_levels(self):
         assert set(geography.IMPLEMENTED_LEVELS) == {
-            "province", "municipality", "dissemination-area", "dissemination-block",
+            "province", "census_division", "municipality", "census_tract", "dissemination-area", "dissemination-block",
         }
 
     def test_load_boundaries_requires_province(self):
@@ -173,14 +174,10 @@ class TestGeography:
         with pytest.raises(ValueError):
             geography.load_boundaries("nation", province="35")
 
-    def test_tract_resolves_to_dissemination_area(self):
-        # "tract" isn't a native Canada level -- LEVEL_FALLBACK should
-        # resolve it onto "dissemination-area" (StatCan's tract-equivalent).
-        from pycensus import geometry_levels
+    def test_section_resolves_to_dissemination_area(self):
+        from pycensus import levels
 
-        assert (
-            geometry_levels.resolve_level("tract", constants.LEVEL_FALLBACK) == "dissemination-area"
-        )
+        assert levels.resolve("section", "canada") == "dissemination-area"
 
 
 def _fake_province_gdf(geoid: str) -> gpd.GeoDataFrame:
@@ -266,6 +263,7 @@ def _fake_census_profile_da_totals(province, characteristic_names, data_dir=None
         "Walked": [10, 0],
         "Bicycle": [0, 0],
         "Immigrants": [160, 55],
+        "Total visible minority population": [90, 20],
     }
     data = {"GEOID": ["35200001", "35200002"]}
     for name in characteristic_names:
@@ -309,8 +307,8 @@ class TestLoader:
 
     @pytest.fixture(autouse=True)
     def patch_network(self, monkeypatch):
-        import pycensus.census.countries.canada.api as api_mod
-        import pycensus.census.countries.canada.statcan.loader as loader_mod
+        import pycensus.clients.statcan.api as api_mod
+        import pycensus.clients.statcan.statcan.loader as loader_mod
 
         monkeypatch.setattr(api_mod, "fetch_province_totals", _fake_province_totals)
         monkeypatch.setattr(api_mod, "fetch_municipality_totals", _fake_municipality_totals)
@@ -364,7 +362,7 @@ class TestLoader:
     def test_load_tract_falls_back_to_dissemination_area(self, tmp_path):
         # "tract" isn't native to Canada -- LEVEL_FALLBACK should resolve it
         # to "dissemination-area" and produce the same result.
-        gdf = loader.load(provinces=["35"], level="tract", cache_dir=str(tmp_path))
+        gdf = loader.load(provinces=["35"], level="section", cache_dir=str(tmp_path))
         assert len(gdf) == 2
         assert "population" in gdf.columns
 
@@ -399,7 +397,7 @@ class TestLoader:
         caught this: it needs a fake that behaves like the real source
         and rejects names it doesn't recognize.
         """
-        import pycensus.census.countries.canada.statcan.loader as loader_mod
+        import pycensus.clients.statcan.statcan.loader as loader_mod
 
         seen_names = []
 
@@ -428,6 +426,7 @@ class TestLoader:
             "Public transit",
             "Walked",
             "Bicycle",
+            "Total visible minority population",
             "Immigrants",
         }
         monkeypatch.setattr(
@@ -497,7 +496,7 @@ class TestLoader:
             calls["n"] += 1
             return _fake_province_totals(province, data_dir)
 
-        import pycensus.census.countries.canada.statcan.loader as loader_mod
+        import pycensus.clients.statcan.statcan.loader as loader_mod
 
         monkeypatch.setattr(loader_mod.api, "fetch_province_totals", counting_fetch)
 
@@ -519,7 +518,7 @@ def test_real_gaf_toronto_block_sums_match_da_totals_exactly():
     population exactly."""
     import re
 
-    from pycensus.census.countries.canada import api
+    from pycensus.clients.statcan import api
 
     block_df = api._read_geographic_attribute_file()
     toronto_pruid_da = block_df[block_df["PRUID_PRIDU"] == "35"]
@@ -527,7 +526,7 @@ def test_real_gaf_toronto_block_sums_match_da_totals_exactly():
     # read the raw CSV directly here (small extra column) for this check.
     import pandas as pd
 
-    from pycensus.census.countries.canada import constants
+    from pycensus.clients.statcan import constants
 
     csv_path = api.download_geographic_attribute_file()
     full = pd.read_csv(
@@ -559,7 +558,7 @@ def test_real_dissemination_block_boundary_matches_gaf_dbuids():
     real DBUIDs (the one gap is a coastal-water-only block, consistent
     with StatCan's own documented exclusion for this file), with bounds
     landing squarely inside Toronto's known extent."""
-    from pycensus.census.countries.canada import geography
+    from pycensus.clients.statcan import geography
 
     gdf = geography.load_boundaries("dissemination-block", province="35")
     assert gdf.crs is not None
@@ -568,7 +567,7 @@ def test_real_dissemination_block_boundary_matches_gaf_dbuids():
 
 class TestCensusProfile:
     """Offline tests for the long/tall 98-401-X2021006 pivot logic
-    (:func:`pycensus.census.countries.canada.api.fetch_census_profile_da_totals`),
+    (:func:`pycensus.clients.statcan.api.fetch_census_profile_da_totals`),
     using a small real fixture (``tests/fixtures/canada_census_profile_Ontario_sample.zip``)
     -- an actual excerpt (42 rows: 2 real Toronto DAs x 16 real target
     characteristics, plus one extra real row) captured directly from the
@@ -578,7 +577,7 @@ class TestCensusProfile:
     FIXTURE_ZIP = Path(__file__).parent / "fixtures" / "canada_census_profile_Ontario_sample.zip"
 
     def test_pivot_matches_real_captured_values(self, monkeypatch, tmp_path):
-        from pycensus.census.countries.canada import api
+        from pycensus.clients.statcan import api
 
         monkeypatch.setattr(api, "_census_profile_zip_path", lambda province, data_dir=None: self.FIXTURE_ZIP)
 
@@ -606,14 +605,14 @@ class TestCensusProfile:
         assert df.loc["35203712", "Public transit"] == 0
 
     def test_unrequested_columns_are_not_returned(self, monkeypatch):
-        from pycensus.census.countries.canada import api
+        from pycensus.clients.statcan import api
 
         monkeypatch.setattr(api, "_census_profile_zip_path", lambda province, data_dir=None: self.FIXTURE_ZIP)
         df = api.fetch_census_profile_da_totals("35", ["Average household size"])
         assert set(df.columns) == {"GEOID", "Average household size"}
 
     def test_non_ontario_province_raises_not_implemented(self):
-        from pycensus.census.countries.canada import api
+        from pycensus.clients.statcan import api
 
         with pytest.raises(NotImplementedError):
             api.fetch_census_profile_da_totals("Quebec", ["Average household size"])
@@ -631,7 +630,7 @@ def test_real_census_profile_household_size_and_income_match_prior_spot_check():
     Etobicoke) purely for internal consistency (plausible household-size
     and income ranges), since no independent live cross-check source was
     used beyond StatCan's own file."""
-    from pycensus.census.countries.canada import api
+    from pycensus.clients.statcan import api
 
     df = api.fetch_census_profile_da_totals(
         "35",
@@ -656,7 +655,7 @@ def test_real_census_profile_immigrants_matches_national_headline_figure():
     'Canada' row in the same real download, which reports 8,361,505
     Immigrants nationwide (23.0%), exactly matching StatCan's own widely
     published 2021 Census headline immigrant count/share."""
-    from pycensus.census.countries.canada import api
+    from pycensus.clients.statcan import api
 
     df = api.fetch_census_profile_da_totals("35", ["Immigrants"]).set_index("GEOID")
     assert df.loc["35204609", "Immigrants"] == 160
@@ -670,10 +669,10 @@ def test_real_workplace_jobs_toronto_matches_prior_spot_check():
     file. Verified 2026-08-23: summing every residence-CSD's flow into
     workplace CSDUID 3520005 (Toronto) gives 753,185, matching the value
     already spot-checked directly against the raw downloaded CSV in the
-    same session (see pycensus.census.countries.canada.constants.WORKPLACE_JOBS_PID's
+    same session (see pycensus.clients.statcan.constants.WORKPLACE_JOBS_PID's
     docstring for the full verification, including the national-total
     cross-check against table 98-10-0456)."""
-    from pycensus.census.countries.canada import api
+    from pycensus.clients.statcan import api
 
     df = api.fetch_workplace_jobs_totals().set_index("GEOID")
     assert df.loc["3520005", api._WORKPLACE_JOBS_COLUMN] == 753185
@@ -688,3 +687,15 @@ class TestAccessor:
         )
         assert hasattr(poly_gdf, "statcan")
         assert poly_gdf.statcan["population"].tolist() == [1000]
+
+
+def test_census_division_and_tract_boundaries_are_declared():
+    from pycensus import levels
+    from pycensus.clients.statcan import geography
+
+    assert levels.resolve("subregion", "canada") == "census_division"
+    assert levels.resolve("district", "canada") == "census_tract"
+    for level in ("census_division", "census_tract"):
+        assert level in geography.IMPLEMENTED_LEVELS
+        assert level in constants.BOUNDARY_URLS
+        assert levels.country_levels("canada")[level]["geometry"] == "statcan"

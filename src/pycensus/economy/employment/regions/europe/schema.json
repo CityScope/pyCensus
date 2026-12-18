@@ -1,0 +1,26 @@
+{
+ "level": "group",
+ "columns": {
+  "census_grid_employedResidents": {
+   "info": "Employed persons among the usual residents",
+   "definition": "Employed persons among the usual residents (place of residence). Disclosure control can make it exceed the total population of a cell. Eurostat Census 2021 population grid (1 km, EU regulation 1799/2018), value EMP; -8888 (confidential) and -9999 (not available) are read as missing.",
+   "type": "count",
+   "unit": "",
+   "global": "census_grid_employedResidents"
+  },
+  "eurostat_unemploymentRate": {
+   "info": "Unemployed persons as a share of the labour force aged 15-74",
+   "definition": "Unemployed persons as a share of the labour force aged 15-74 (Eurostat lfst_r_lfu3rt, Labour Force Survey, NUTS 2; published in % and stored as a 0-1 share).",
+   "type": "mean",
+   "unit": "share (0-1, shown as %)",
+   "global": "eurostat_unemploymentRate"
+  },
+  "eurostat_employmentRate20to64": {
+   "info": "Employed persons aged 20-64 as a share of the population",
+   "definition": "Employed persons aged 20-64 as a share of the population aged 20-64 (Eurostat lfst_r_lfe2emprt, Labour Force Survey, NUTS 2; stored as a 0-1 share).",
+   "type": "mean",
+   "unit": "share (0-1, shown as %)",
+   "global": "eurostat_employmentRate20to64"
+  }
+ }
+}

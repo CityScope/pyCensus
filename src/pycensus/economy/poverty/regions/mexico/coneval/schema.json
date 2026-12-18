@@ -1,0 +1,26 @@
+{
+ "country": "mexico",
+ "source": "coneval",
+ "full_name": "CONEVAL Grado de Rezago Social por AGEB urbana 2020",
+ "features": [
+  {
+   "category": "poverty",
+   "feature_name": "deprivationIndex",
+   "original_name": "deprivationIndex",
+   "country": "mexico",
+   "source": "coneval",
+   "info": "Deprivation grade 1 to 5 of the urban AGEB",
+   "definition": "Deprivation grade 1 (muy bajo) to 5 (muy alto) of the urban AGEB; not an income-poverty rate.",
+   "type": "index",
+   "subtopic": "deprivation",
+   "measurement": "derived",
+   "data_type": "survey",
+   "count": false,
+   "resampling_weight": "built_area",
+   "country_column": "deprivation_index",
+   "unit": "index",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean"
+  }
+ ]
+}

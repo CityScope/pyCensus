@@ -1,0 +1,31 @@
+{
+ "country": "spain",
+ "source": "emq_camp_tarragona",
+ "full_name": "Camp de Tarragona daily mobility survey 2020 (EMQ): weekday trips by mode per main municipality",
+ "url": "https://omc.cat/en/web/observatori/w/emq-camptarragona-en",
+ "levels": [
+  "municipality"
+ ],
+ "features": [
+  {
+   "category": "commuting",
+   "feature_name": "share_transit",
+   "original_name": "Mode principal del desplaçament: Públic",
+   "info": "Share of trips by public transport",
+   "definition": "Share of the weekday trips of the residents of a municipality made by public transport (main mode of the trip; not motorised / public / private).",
+   "type": "share",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "copy",
+   "native_levels": [
+    "municipality"
+   ],
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": false,
+   "country_column": "transit_share",
+   "universe_note": "weekday trips of the residents"
+  }
+ ]
+}

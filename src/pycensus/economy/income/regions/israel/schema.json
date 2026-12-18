@@ -1,0 +1,26 @@
+{
+ "level": "group",
+ "columns": {
+  "employeesMedianAnnualWage": {
+   "info": "Median annual wage for salaried employees, NIS",
+   "definition": "Median annual wage for salaried employees, NIS.",
+   "type": "rate",
+   "unit": "NIS/year",
+   "global": null
+  },
+  "selfEmployedMedianAnnualWage": {
+   "info": "Median annual wage for self-employed residents, NIS.",
+   "definition": "Median annual wage for self-employed residents, NIS. Verified live 2026-08-22: Beersheba (SETL_CODE=9000) SelfEmployedAnnual_medWage=69800.",
+   "type": "rate",
+   "unit": "NIS/year",
+   "global": null
+  },
+  "topWageDecileEmployeesRate": {
+   "info": "Share of salaried employees in the top two national wage",
+   "definition": "Share of salaried employees in the top two national wage deciles (9-10). Verified live 2026-08-22: Beersheba (SETL_CODE=9000) EmployeesWage_decile9Up=15.6.",
+   "type": "rate",
+   "unit": "%",
+   "global": null
+  }
+ }
+}
