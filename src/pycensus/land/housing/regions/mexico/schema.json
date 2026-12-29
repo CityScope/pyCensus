@@ -1,138 +1,565 @@
 {
  "level": "group",
  "columns": {
+  "dwelling_characteristics_universe": {
+   "info": "Inhabited private dwellings with answers",
+   "definition": "Inhabited private dwellings with answers. INEGI VIVPARH_CV.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
   "dwellings": {
    "info": "Total private dwellings",
    "definition": "Total private dwellings.",
    "type": "count",
    "unit": "",
-   "global": "dwellings"
+   "global": "dwellings",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "dwellingsAllServices": {
+   "info": "Dwellings with electricity, piped water and drainage",
+   "definition": "Dwellings with electricity, piped water and drainage. INEGI VPH_C_SERV.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "dwellingsAllServicesShare": {
+   "info": "Dwellings with electricity, piped water and drainage",
+   "definition": "Dwellings with electricity, piped water and drainage. INEGI PCN_VPH_C_SERV, survey estimate.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   "dwellingsCellphone": {
    "info": "Dwellings with a cellphone",
    "definition": "Dwellings with a cellphone.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingsComputer": {
    "info": "Dwellings with a computer",
    "definition": "Dwellings with a computer.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingsDirtFloor": {
    "info": "Dwellings with an earth floor",
    "definition": "Dwellings with an earth floor.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingsDrainage": {
    "info": "Dwellings connected to a drainage / sewer system",
    "definition": "Dwellings connected to a drainage / sewer system.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "dwellingsElectricity": {
+   "info": "Dwellings with electricity",
+   "definition": "Dwellings with electricity. INEGI VPH_C_ELEC.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingsInternet": {
    "info": "Dwellings with internet access",
    "definition": "Dwellings with internet access.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "dwellingsInternetShare": {
+   "info": "Dwellings with internet",
+   "definition": "Dwellings with internet. INEGI PCN_VPH_INTER, survey estimate.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   "dwellingsLandline": {
    "info": "Dwellings with a landline telephone",
    "definition": "Dwellings with a landline telephone.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "dwellingsMicrowave": {
+   "info": "Dwellings with a microwave oven",
+   "definition": "Dwellings with a microwave oven. INEGI VPH_HMICRO.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "dwellingsNoDrainage": {
+   "info": "Dwellings without drainage",
+   "definition": "Dwellings without drainage. INEGI VPH_NODREN.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingsNoElectricity": {
    "info": "Dwellings without electricity",
    "definition": "Dwellings without electricity.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "dwellingsNoGoods": {
+   "info": "Dwellings without any listed good",
+   "definition": "Dwellings without any listed good. INEGI VPH_SNBIEN.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingsNoICT": {
    "info": "Dwellings with none of the listed ICT goods",
    "definition": "Dwellings with none of the listed ICT goods (radio, TV, computer, phone, internet...).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "dwellingsNoPipedWater": {
+   "info": "Dwellings without piped water",
+   "definition": "Dwellings without piped water. INEGI VPH_AGUAFV.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "dwellingsNoServices": {
+   "info": "Dwellings without electricity, water or drainage",
+   "definition": "Dwellings without electricity, water or drainage. INEGI VPH_NDEAED.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingsOneRoom": {
    "info": "Dwellings with a single room",
    "definition": "Dwellings with a single room.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingsPipedWater": {
    "info": "Dwellings with piped water inside the dwelling",
    "definition": "Dwellings with piped water inside the dwelling.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingsRefrigerator": {
    "info": "Dwellings with a refrigerator",
    "definition": "Dwellings with a refrigerator.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingsTelevision": {
    "info": "Dwellings with a television",
    "definition": "Dwellings with a television.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "dwellingsThreePlusRooms": {
+   "info": "Dwellings with three or more rooms",
+   "definition": "Dwellings with three or more rooms. INEGI VPH_3YMASC.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "dwellingsTwoRooms": {
+   "info": "Dwellings with two rooms",
+   "definition": "Dwellings with two rooms. INEGI VPH_2CUART.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingsWashingMachine": {
    "info": "Dwellings with a washing machine",
    "definition": "Dwellings with a washing machine.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "earthFloorDwellings": {
+   "info": "Dwellings with an earth floor",
+   "definition": "Dwellings with an earth floor. INEGI VPH_PISOTI.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "lentDwellingsShare": {
+   "info": "Lent dwellings",
+   "definition": "Lent dwellings. INEGI PCN_VPH_PREST, survey estimate.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   "occupantsPerDwellingMean": {
    "info": "Average occupants per occupied dwelling",
    "definition": "Average occupants per occupied dwelling.",
    "type": "mean",
    "unit": "people",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   "occupiedDwellings": {
    "info": "Occupied private dwellings",
    "definition": "Occupied private dwellings.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": "occupiedDwellings",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "occupiedPrivateDwellings": {
+   "info": "Inhabited private dwellings",
+   "definition": "Inhabited private dwellings. INEGI TVIVPARHAB.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "oneBedroomDwellings": {
+   "info": "Dwellings with one bedroom",
+   "definition": "Dwellings with one bedroom. INEGI VPH_1DOR.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "overcrowdedDwellingsShare": {
+   "info": "Dwellings with more than 2.5 people per room",
+   "definition": "Dwellings with more than 2.5 people per room. INEGI PCN_VPH_2_5OCU, survey estimate.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "ownedDwellingsShare": {
+   "info": "Dwellings lived in by their owner",
+   "definition": "Dwellings lived in by their owner. INEGI PCN_VPH_PROPIA, survey estimate.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   "particularDwellings": {
    "info": "Total private dwellings",
    "definition": "Total private dwellings.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "rentedDwellingsShare": {
+   "info": "Rented dwellings",
+   "definition": "Rented dwellings. INEGI PCN_VPH_ALQUI, survey estimate.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "solidFloorDwellings": {
+   "info": "Dwellings with a floor other than earth",
+   "definition": "Dwellings with a floor other than earth. INEGI VPH_PISODT.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "temporaryUseDwellings": {
    "info": "Private dwellings for temporary use",
    "definition": "Private dwellings for temporary use.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "twoPlusBedroomDwellings": {
+   "info": "Dwellings with two or more bedrooms",
+   "definition": "Dwellings with two or more bedrooms. INEGI VPH_2YMASD.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "vacantDwellings": {
    "info": "Uninhabited private dwellings",
    "definition": "Uninhabited private dwellings.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": "vacantDwellings",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

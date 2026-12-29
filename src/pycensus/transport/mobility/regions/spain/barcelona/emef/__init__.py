@@ -41,8 +41,12 @@ MODE_OF_R1 = {0: "walk", 1: "walk", 2: "bicycle", 3: "bus", 4: "bus", 5: "metro"
 TRANSIT = ("bus", "metro", "tram", "rail")
 BIN_OF_CODE = {1: "0-0.5", 2: "0.5-2", 3: "2-5", 4: "5-10", 5: "10-50", 6: ">50", 7: ">50"}
 KM_OF_CODE = {1: 0.25, 2: 1.25, 3: 3.5, 4: 7.5, 5: 25.0, 6: 75.0, 7: 150.0}   # middle of each distance bin (the 50-100 and >100 km bins are merged in the public bins)
+PURPOSE_OF_R1 = {1: "home", 2: "work", 3: "personal"}      # V03A_R1: the way home, work or study, everything else
 METRO_ZONE = {1: "Barcelona", 2: "Resta 1a corona", 3: "Resta AMB", 4: "Resta RMB", 5: "Resta SIMMB", 6: "Fora SIMMB"}
 WEIGHT = "PESAIX"
+#: the survey's comarca codes (its own numbering, alphabetical) of the comarques it covers whole
+COMARCA = {3: "Alt Penedès", 6: "Anoia", 7: "Bages", 11: "Baix Llobregat", 13: "Barcelonès", 14: "Berguedà", 17: "Garraf", 21: "Maresme", 22: "Moianès", 25: "Osona", 41: "Vallès Occidental", 42: "Vallès Oriental"}
+MUNICIPALITIES = "https://analisi.transparenciacatalunya.cat/resource/9aju-tpwc.csv?$limit=5000"     # Generalitat de Catalunya, municipalities with their comarca
 
 
 def trips(year: int = 2024, cache_dir: Optional[str] = None) -> pd.DataFrame:
@@ -53,7 +57,7 @@ def trips(year: int = 2024, cache_dir: Optional[str] = None) -> pd.DataFrame:
         cache_dir: Cache folder; None = the pycensus cache.
 
     Returns:
-        ``person, mode, transit, bin, km (middle of the bin), hours, weight, origin_metro, destination_metro, residence_metro, residence_comarca, multimodal``.
+        ``person, mode, transit, bin, km (middle of the bin), hours, weight, origin_metro, destination_metro, residence_metro, residence_comarca, multimodal, purpose (home, work = work or study, personal)``.
     """
     d = (Path(cache_dir) if cache_dir else Path(default_cache_dir())) / "spain" / "barcelona_emef"
     f = download(BASE + FILES[year], d / f"emef{year}_desplacaments.csv")
@@ -64,7 +68,7 @@ def trips(year: int = 2024, cache_dir: Optional[str] = None) -> pd.DataFrame:
     return pd.DataFrame({
         "person": t["ID"], "mode": mode, "transit": mode.isin(TRANSIT), "bin": dist.map(BIN_OF_CODE), "km": dist.map(KM_OF_CODE), "hours": num("V03F").where(num("V03F") < 999) / 60.0,
         "weight": num(WEIGHT), "origin_metro": num("CAMB_O1").map(METRO_ZONE), "destination_metro": num("CAMB_D1").map(METRO_ZONE),
-        "residence_metro": num("CAMB").map(METRO_ZONE), "residence_comarca": num("COMARCA"), "multimodal": num("V03G_R5") == 2,
+        "residence_metro": num("CAMB").map(METRO_ZONE), "residence_comarca": num("COMARCA"), "multimodal": num("V03G_R5") == 2, "purpose": num("V03A_R1").map(PURPOSE_OF_R1),
     })
 
 
@@ -98,3 +102,32 @@ def mode_shares(year: int = 2024, by: str = "metro", cache_dir: Optional[str] = 
     out["share_transit"] = out[[f"share_{m}" for m in TRANSIT if f"share_{m}" in out]].sum(axis=1)
     out.insert(0, "trips", tot)
     return out
+
+
+def all_trips_ratio(year: int = 2024, cache_dir: Optional[str] = None) -> dict:
+    """What a transit share of the way to work or study is multiplied by to be that of the trips of every purpose: ``{comarca: ratio}``, and ``Barcelona`` for the city (left out of its comarca).
+
+    Both shares are transit / (transit + motorized) of the same residents: walking, cycling and other means are left out.
+
+    Args:
+        year: Edition.
+        cache_dir: Cache folder.
+    """
+    t = trips(year, cache_dir).dropna(subset=["mode", "weight"])
+    t = t[~t["mode"].isin(["walk", "bicycle", "other"])]
+    zone = t["residence_comarca"].map(COMARCA).where(t["residence_metro"] != METRO_ZONE[1], METRO_ZONE[1])
+    share = lambda x: (x["weight"] * x["transit"]).groupby(zone).sum() / x["weight"].groupby(zone).sum()   # noqa: E731
+    return (share(t) / share(t[t["purpose"] == "work"])).to_dict()
+
+
+def comarca_of_municipality(cache_dir: Optional[str] = None) -> dict:
+    """``{INE municipality code (5 digits): comarca}`` of the comarques of :data:`COMARCA`.
+
+    Args:
+        cache_dir: Cache folder.
+    """
+    d = (Path(cache_dir) if cache_dir else Path(default_cache_dir())) / "spain" / "barcelona_emef"
+    t = pd.read_csv(download(MUNICIPALITIES, d / "municipis_comarques.csv"), dtype=str)
+    t["nom_comarca"] = t["nom_comarca"].replace("Lluçanès", "Osona")     # a comarca since 2023, part of Osona in the survey
+    t = t[t["nom_comarca"].isin(COMARCA.values())]
+    return dict(zip(t["codi"].str[:5], t["nom_comarca"]))

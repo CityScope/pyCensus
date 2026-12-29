@@ -25,7 +25,14 @@
    "data_type": "survey",
    "count": false,
    "country_column": "transit_share",
-   "universe_note": "trips of the residents of the district"
+   "universe_note": "trips of the residents of the district",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   }
  ]
 }

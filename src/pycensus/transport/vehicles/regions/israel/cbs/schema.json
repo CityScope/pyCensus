@@ -86,7 +86,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "householdsNoVehicleRate"
+   "country_column": "householdsNoVehicleRate",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "feature_name": "households2plusVehicleRate",
@@ -110,7 +117,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "households2plusVehicleRate"
+   "country_column": "households2plusVehicleRate",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   }
  ]
 }

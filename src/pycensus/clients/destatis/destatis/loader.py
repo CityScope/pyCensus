@@ -10,25 +10,14 @@ Technical aspects:
     catch it and fall back to a non-census source, e.g.
     :mod:`pycensus.demography.population.worldwide.worldpop`, in the meantime.
 
-    Verified live 2026-08-21: the token in ``api_keys.json`` DOES
-    authenticate against the real (corrected) GENESIS-Online host and DOES
-    retrieve real data -- see :mod:`pycensus.germany.api` and
-    :mod:`pycensus.germany.destatis.README` for the fix (host without
-    "www-" prefix, credentials as HTTP headers not body fields) and the
-    live-verified numbers. Nation and state population are wired below,
-    parsed from real ``data/table`` responses (a semicolon-delimited flat
-    text format, not JSON rows) for tables ``12411-0001``/``12411-0010``.
+    Nation and state population are parsed from ``data/table`` responses
+    (semicolon-delimited text, not JSON) for tables ``12411-0001``/``12411-0010``.
 
-    District (``12411-0015``) is now wired too -- verified live 2026-08-22.
-    Its rows are keyed by real 5-digit AGS codes, which have no fixed
-    arithmetic relationship to GISCO's NUTS3 ``GEOID``\\ s; a real
-    name-matched crosswalk (:mod:`pycensus.clients.destatis.destatis.crosswalk`)
-    resolves this. See that module's docstring for the full match-rate and
-    population cross-check results (400/400 GENESIS district rows matched,
-    6 real districts spanning 6 different states independently
-    cross-checked against their real published Zensus 2022 populations).
+    District (``12411-0015``) rows are keyed by 5-digit AGS codes, matched to
+    GISCO NUTS3 ids by name
+    (:mod:`pycensus.clients.destatis.destatis.crosswalk`).
 
-    Municipality (Gemeinde) is wired too -- verified live 2026-08-22, but
+    Municipality (Gemeinde) is wired too, but
     from a *different* real source than nation/state/district: GENESIS-
     Online's public catalogue has no Gemeinde-level table under statistic
     12411 (confirmed by exhausting ``catalogue/tables2statistic`` and
@@ -38,16 +27,14 @@ Technical aspects:
     each boundary. No GENESIS account is required for this level. GISCO's
     ``LAU_ID`` for Germany is literally the 8-digit AGS code (verified
     against Flensburg/Kiel/Munich/Stuttgart/Berlin/Hamburg), so no
-    name-matching crosswalk is needed, unlike district. Sum-to-parent
-    cross-check: Landkreis Starnberg's 15 real LAU municipalities summed to
-    136,610 (2021 vintage) vs. GENESIS' 138,488 (31.12.2022) for the same
-    Kreis -- a +1.37% change over ~1.5 years, consistent with the growth
-    rates already verified for other districts.
+    name-matching crosswalk is needed, unlike district.
 """
 
 from __future__ import annotations
+from typing import TYPE_CHECKING
+from typing import Union
 
-from typing import List, Optional
+from typing import Dict, List, Optional
 
 import geopandas as gpd
 import pandas as pd
@@ -59,12 +46,14 @@ from pycensus.clients.destatis.destatis import crosswalk
 from pycensus.clients.destatis.destatis.schema import SCHEMA
 from pycensus.canonical import apply_canonical_names
 
+if TYPE_CHECKING:
+    from pathlib import Path
+
 
 def _parse_flat_table(content: str) -> List[tuple]:
     """Parse GENESIS' semicolon-delimited flat ``data/table`` text into ``(label, value)`` rows.
 
-    GENESIS' plain ``data/table`` response (verified live 2026-08-21, e.g.
-    for tables ``12411-0001``/``12411-0010``/``12411-0015``) is NOT JSON
+    GENESIS' plain ``data/table`` response is NOT JSON
     rows and NOT the documented ``ffcsv`` row-per-record format -- it's a
     human-readable flat text block: a few header lines (table title,
     statistic name, column labels), one data line per region (or, for the
@@ -99,8 +88,7 @@ def _parse_district_table(content: str) -> List[tuple]:
 
     Unlike the nation/state tables (see :func:`_parse_flat_table`), each
     real district data line has three semicolon-delimited fields -- e.g.
-    ``"09162;München, kreisfreie Stadt;1490516"`` -- confirmed live
-    2026-08-22 by fetching table ``12411-0015`` filtered to
+    ``"09162;München, kreisfreie Stadt;1490516"`` by fetching table ``12411-0015`` filtered to
     ``regionalvariable="KREISE"``. The first field is the real 5-digit AGS
     code (not a name, unlike the nation/state tables' label field), the
     second is the district's real name (with its Kreistyp suffix), the
@@ -128,7 +116,7 @@ def _parse_sex_table(content: str, n_key_fields: int) -> List[tuple]:
     data line is ``"<date>[;<key field>...];<male>;<female>;<total>"``.
     ``n_key_fields`` is the number of label fields before the three value
     columns (0 for nation: date only; 1 for state: date+name; 2 for
-    district: date+ags+name). Live-verified 2026-08-22 for all three (see
+    district: date+ags+name). for all three (see
     ``constants.GENESIS_SEX_TABLES``'s docstring for the real numbers).
     """
     rows = []
@@ -153,7 +141,7 @@ def _parse_foreign_population_table(content: str) -> List[tuple]:
     Same real ``"<date>;<ags>;<name>;<male>;<female>;<total>"`` shape as
     :func:`_parse_sex_table`'s district case, but keeps the real
     ``total`` field directly rather than deriving it from
-    ``male + female`` -- live-verified 2026-08-23: Muenchen's real total
+    ``male + female``: Muenchen's real total
     column is 505,760, while male (260,335) + female (245,420) = 505,755 --
     a genuine small real discrepancy (a real "unbekannt"/unspecified-gender
     residual counted in the total but not in the binary breakdown), not a
@@ -178,19 +166,9 @@ def _fetch_missing(missing_prefixed, level, region, year, api_key: str, cache_di
     """Fetch the real population column(s) for one region.
 
     Filters the underlying full-frame fetch (:func:`_fetch_missing_all`)
-    down to exactly ``missing_prefixed`` (plus the id column). This matters
-    because :func:`pycensus.cache.load_region` calls this on every
-    ``load()`` invocation with only the columns *actually absent* from the
-    on-disk cache -- e.g. a second call in the same run/cache_dir that only
-    needs ``destatis_foreignBornPopulation`` because population/sex were
-    already cached from an earlier call. Returning the full frame in that
-    case would hand ``cache.load_region`` a ``destatis_population`` column
-    it merges against a ``cached`` frame that *also* already has
-    ``destatis_population`` -- pandas' ``.merge()`` then tries to suffix
-    both to ``_x``/``_y``, which collide with pre-existing column names and
-    raise a real ``MergeError``. Reproduced live 2026-08-23 running
-    Hamburg's pipeline, which calls this `load()` twice per level (once at
-    the h3-grid join stage, once at map export) against the same cache_dir.
+    down to exactly ``missing_prefixed`` (plus the id column):
+    :func:`pycensus.cache.load_region` merges the result onto its cache, and a
+    column already there raises ``MergeError``.
 
     Raises:
         api.GenesisCredentialsError: If no real GENESIS-Online account is
@@ -208,180 +186,205 @@ def _fetch_missing(missing_prefixed, level, region, year, api_key: str, cache_di
     return result[keep]
 
 
-def _fetch_missing_all(level, region, year, api_key: str, cache_dir):
-    """Fetch the real full population/sex/foreign-born frame for one region.
-
-    Always returns every column this loader knows how to produce for
-    ``level`` (population, male/female sex breakdown, foreign-born where
-    available) -- callers needing only a subset (see :func:`_fetch_missing`)
-    must filter the result themselves. Split out from :func:`_fetch_missing`
-    so that filtering happens in exactly one place; see that function's
-    docstring for why the filtering is required.
-    """
-    label = SCHEMA.column_label("population")
-    male_label = SCHEMA.column_label("malePopulation")
-    female_label = SCHEMA.column_label("femalePopulation")
-    foreign_label = SCHEMA.column_label("foreignBornPopulation")
+def _missing_gemeinde(region: str, labels: Dict[str, str]) -> pd.DataFrame:
+    """GISCO LAU municipality population; sex and foreign-born are not published there, so NaN."""
+    label, male_label, female_label, foreign_label = (labels[k] for k in ("population", "male", "female", "foreign"))
     geoid_col = "GEOID"
+    state_code = utils.state_code(region)
+    ags_prefix = constants.STATE_AGS[state_code]
+    lau = geography.municipality_population(data_dir=None)
+    sub = lau[lau["GEOID"].str.startswith(ags_prefix)]
+    if sub.empty:
+        raise ValueError(
+            f"No real GISCO LAU municipality rows found for state {state_code} (AGS prefix {ags_prefix})"
+        )
+    # No real sex breakdown available at this level (GISCO LAU has none)
+    # -- male/femalePopulation are included as real NaN (not fabricated)
+    # rather than omitted, since `cache.load_region` requires every
+    # column it asked `fetch_columns` for to come back in the result
+    # (it does `cached[[..., *columns]]` unconditionally) -- omitting
+    # them here raised a real KeyError the first time this ran live
+    # against a full-schema `columns` list that includes both sex
+    # fields for every level. Same reasoning applies to
+    # foreignBornPopulation, which GENESIS statistic 12521 only
+    # publishes at nation/state/district (see constants.py) -- real NaN
+    # here, not fabricated, and not wired for this level.
+    n = len(sub)
+    return pd.DataFrame(
+        {
+            geoid_col: sub["GEOID"].tolist(),
+            label: sub["POP_2021"].astype(int).tolist(),
+            male_label: [None] * n,
+            female_label: [None] * n,
+            foreign_label: [None] * n,
+        }
+    )
 
-    if level == "gemeinde":
-        state_code = utils.state_code(region)
-        ags_prefix = constants.STATE_AGS[state_code]
-        lau = geography.municipality_population(data_dir=None)
-        sub = lau[lau["GEOID"].str.startswith(ags_prefix)]
-        if sub.empty:
-            raise ValueError(
-                f"No real GISCO LAU municipality rows found for state {state_code} (AGS prefix {ags_prefix})"
-            )
-        # No real sex breakdown available at this level (GISCO LAU has none)
-        # -- male/femalePopulation are included as real NaN (not fabricated)
-        # rather than omitted, since `cache.load_region` requires every
-        # column it asked `fetch_columns` for to come back in the result
-        # (it does `cached[[..., *columns]]` unconditionally) -- omitting
-        # them here raised a real KeyError the first time this ran live
-        # against a full-schema `columns` list that includes both sex
-        # fields for every level. Same reasoning applies to
-        # foreignBornPopulation, which GENESIS statistic 12521 only
-        # publishes at nation/state/district (see constants.py) -- real NaN
-        # here, not fabricated, and not wired for this level.
-        n = len(sub)
-        return pd.DataFrame(
-            {
-                geoid_col: sub["GEOID"].tolist(),
-                label: sub["POP_2021"].astype(int).tolist(),
-                male_label: [None] * n,
-                female_label: [None] * n,
-                foreign_label: [None] * n,
-            }
+
+def _missing_nation(year: int, labels: Dict[str, str]) -> pd.DataFrame:
+    """National population and sex totals (GEOID "DE")."""
+    label, male_label, female_label, foreign_label = (labels[k] for k in ("population", "male", "female", "foreign"))
+    geoid_col = "GEOID"
+    content = api.fetch_table(
+        constants.GENESIS_POPULATION_TABLES["nation"], startyear=year, endyear=year
+    )
+    rows = _parse_flat_table(content)
+    if not rows:
+        raise ValueError(f"GENESIS returned no parseable population row for nation/{year}")
+    # Single national row keyed by date, not name -- geometry's nation GEOID is "DE".
+    result = pd.DataFrame({geoid_col: ["DE"], label: [int(rows[-1][1])]})
+    sex_content = api.fetch_table(
+        constants.GENESIS_SEX_TABLES["nation"], startyear=year, endyear=year
+    )
+    sex_rows = _parse_sex_table(sex_content, n_key_fields=0)
+    if sex_rows:
+        result[male_label] = [sex_rows[-1][0]]
+        result[female_label] = [sex_rows[-1][1]]
+    # foreignBornPopulation (statistic 12521) is only wired at "kreis"
+    # level (see constants.GENESIS_FOREIGN_POPULATION_TABLES) -- real
+    # NaN here, not fabricated.
+    result[foreign_label] = [None]
+    return result
+
+
+def _missing_bundesland(region: str, year: int, labels: Dict[str, str]) -> pd.DataFrame:
+    """One state's population and sex totals (GEOID = NUTS1)."""
+    label, male_label, female_label, foreign_label = (labels[k] for k in ("population", "male", "female", "foreign"))
+    geoid_col = "GEOID"
+    state_code = utils.state_code(region)
+    ags = constants.STATE_AGS[state_code]
+    nuts1 = constants.STATE_NUTS1[state_code]
+    content = api.fetch_table(
+        constants.GENESIS_POPULATION_TABLES["bundesland"],
+        startyear=year,
+        endyear=year,
+        regionalvariable="DLAND",
+        regionalkey=ags,
+    )
+    rows = _parse_flat_table(content)
+    if not rows:
+        raise ValueError(
+            f"GENESIS returned no parseable population row for state {state_code} (AGS {ags})/{year}"
+        )
+    result = pd.DataFrame({geoid_col: [nuts1], label: [int(rows[0][1])]})
+    sex_content = api.fetch_table(
+        constants.GENESIS_SEX_TABLES["bundesland"],
+        startyear=year, endyear=year, regionalvariable="DLAND", regionalkey=ags,
+    )
+    sex_rows = _parse_sex_table(sex_content, n_key_fields=1)
+    if sex_rows:
+        result[male_label] = [sex_rows[0][1]]
+        result[female_label] = [sex_rows[0][2]]
+    # foreignBornPopulation (statistic 12521) is only wired at "kreis"
+    # level (see constants.GENESIS_FOREIGN_POPULATION_TABLES) -- real
+    # NaN here, not fabricated.
+    result[foreign_label] = [None]
+    return result
+
+
+def _district_ids(ags_rows: list, state_code: str, ags_prefix: str, year: int) -> list:
+    """NUTS3 ids of the AGS district rows; raises if any does not match."""
+    nuts_names = geography.district_names(data_dir=None)
+    crosswalk_map, unmatched = crosswalk.match_districts(ags_rows, nuts_names)
+    if unmatched:
+        raise ValueError(
+            f"Real AGS-to-NUTS3 crosswalk failed to match {len(unmatched)} district(s) in state "
+            f"{state_code}: {[(a, n) for a, n, _ in unmatched]}. Refusing to silently drop real "
+            "population data -- see pycensus.clients.destatis.destatis.crosswalk."
         )
 
-    # Fails loudly with a specific, actionable error if no real account is
-    # configured -- see pycensus.germany.api.GenesisCredentialsError.
+    geoids = [crosswalk_map[ags] for ags, _, _ in ags_rows]
+    return geoids
+
+
+def _missing_kreis(region: str, year: int, labels: Dict[str, str]) -> pd.DataFrame:
+    """One state's districts: population, sex and foreign-born (GEOID = NUTS3)."""
+    label, male_label, female_label, foreign_label = (labels[k] for k in ("population", "male", "female", "foreign"))
+    geoid_col = "GEOID"
+    state_code = utils.state_code(region)
+    ags_prefix = constants.STATE_AGS[state_code]
+    content = api.fetch_table(
+        constants.GENESIS_POPULATION_TABLES["kreis"],
+        startyear=year,
+        endyear=year,
+        regionalvariable="KREISE",
+        regionalkey=f"{ags_prefix}*",
+    )
+    ags_rows = _parse_district_table(content)
+    if not ags_rows:
+        raise ValueError(
+            f"GENESIS returned no parseable district population rows for state {state_code} "
+            f"(AGS prefix {ags_prefix})/{year}"
+        )
+
+    geoids = _district_ids(ags_rows, state_code, ags_prefix, year)
+    populations = [pop for _, _, pop in ags_rows]
+    sex_content = api.fetch_table(
+        constants.GENESIS_SEX_TABLES["kreis"],
+        startyear=year, endyear=year, regionalvariable="KREISE", regionalkey=f"{ags_prefix}*",
+    )
+    sex_by_ags = {ags: (male, female) for ags, _name, male, female in _parse_sex_table(sex_content, n_key_fields=2)}
+    result = pd.DataFrame({geoid_col: geoids, label: populations})
+    ags_order = [ags for ags, _, _ in ags_rows]
+    if sex_by_ags:
+        result[male_label] = [sex_by_ags.get(a, (None, None))[0] for a in ags_order]
+        result[female_label] = [sex_by_ags.get(a, (None, None))[1] for a in ags_order]
+
+    # foreignBornPopulation -- real AZR-derived data, statistic 12521,
+    # table 12521-0040 (see constants.GENESIS_FOREIGN_POPULATION_TABLES).
+    # Same real shape as the sex table (n_key_fields=2: ags, name), so
+    # reuse _parse_sex_table rather than a third bespoke parser --
+    #: Muenchen (AGS 09162) male=260,335 +
+    # female=245,420 = 505,760. Not every AGS in `ags_rows` necessarily
+    # has a matching foreign-population row (real administrative gaps
+    # exist, e.g. Saarland's Kreise share one Auslaenderbehoerde and are
+    # only reported under AGS 10044/Saarlouis -- see constants.py) --
+    # missing rows become real NaN, not fabricated zero.
+    foreign_content = api.fetch_table(
+        constants.GENESIS_FOREIGN_POPULATION_TABLES["kreis"],
+        startyear=year, endyear=year, regionalvariable="KREISE", regionalkey=f"{ags_prefix}*",
+    )
+    foreign_by_ags = {
+        ags: total for ags, _name, total in _parse_foreign_population_table(foreign_content)
+    }
+    result[foreign_label] = [foreign_by_ags.get(a) for a in ags_order]
+    return result
+
+
+def _fetch_missing_all(level: str, region: str, year: int, api_key: str, cache_dir: Optional[str]) -> pd.DataFrame:
+    """Every population, sex and foreign-born column for one region (NaN where not published)."""
+    labels = {
+        "population": SCHEMA.column_label("population"),
+        "male": SCHEMA.column_label("malePopulation"),
+        "female": SCHEMA.column_label("femalePopulation"),
+        "foreign": SCHEMA.column_label("foreignBornPopulation"),
+    }
+
+    if level == "gemeinde":
+        return _missing_gemeinde(region, labels)
+
+    # Fails loudly if no GENESIS account is configured.
     api.resolve_genesis_credentials(api_key)
 
     if level == "nation":
-        content = api.fetch_table(
-            constants.GENESIS_POPULATION_TABLES["nation"], startyear=year, endyear=year
-        )
-        rows = _parse_flat_table(content)
-        if not rows:
-            raise ValueError(f"GENESIS returned no parseable population row for nation/{year}")
-        # Single national row keyed by date, not name -- geometry's nation GEOID is "DE".
-        result = pd.DataFrame({geoid_col: ["DE"], label: [int(rows[-1][1])]})
-        sex_content = api.fetch_table(
-            constants.GENESIS_SEX_TABLES["nation"], startyear=year, endyear=year
-        )
-        sex_rows = _parse_sex_table(sex_content, n_key_fields=0)
-        if sex_rows:
-            result[male_label] = [sex_rows[-1][0]]
-            result[female_label] = [sex_rows[-1][1]]
-        # foreignBornPopulation (statistic 12521) is only wired at "kreis"
-        # level (see constants.GENESIS_FOREIGN_POPULATION_TABLES) -- real
-        # NaN here, not fabricated.
-        result[foreign_label] = [None]
-        return result
-
+        return _missing_nation(year, labels)
     if level == "bundesland":
-        state_code = utils.state_code(region)
-        ags = constants.STATE_AGS[state_code]
-        nuts1 = constants.STATE_NUTS1[state_code]
-        content = api.fetch_table(
-            constants.GENESIS_POPULATION_TABLES["bundesland"],
-            startyear=year,
-            endyear=year,
-            regionalvariable="DLAND",
-            regionalkey=ags,
-        )
-        rows = _parse_flat_table(content)
-        if not rows:
-            raise ValueError(
-                f"GENESIS returned no parseable population row for state {state_code} (AGS {ags})/{year}"
-            )
-        result = pd.DataFrame({geoid_col: [nuts1], label: [int(rows[0][1])]})
-        sex_content = api.fetch_table(
-            constants.GENESIS_SEX_TABLES["bundesland"],
-            startyear=year, endyear=year, regionalvariable="DLAND", regionalkey=ags,
-        )
-        sex_rows = _parse_sex_table(sex_content, n_key_fields=1)
-        if sex_rows:
-            result[male_label] = [sex_rows[0][1]]
-            result[female_label] = [sex_rows[0][2]]
-        # foreignBornPopulation (statistic 12521) is only wired at "kreis"
-        # level (see constants.GENESIS_FOREIGN_POPULATION_TABLES) -- real
-        # NaN here, not fabricated.
-        result[foreign_label] = [None]
-        return result
-
+        return _missing_bundesland(region, year, labels)
     if level == "kreis":
-        state_code = utils.state_code(region)
-        ags_prefix = constants.STATE_AGS[state_code]
-        content = api.fetch_table(
-            constants.GENESIS_POPULATION_TABLES["kreis"],
-            startyear=year,
-            endyear=year,
-            regionalvariable="KREISE",
-            regionalkey=f"{ags_prefix}*",
-        )
-        ags_rows = _parse_district_table(content)
-        if not ags_rows:
-            raise ValueError(
-                f"GENESIS returned no parseable district population rows for state {state_code} "
-                f"(AGS prefix {ags_prefix})/{year}"
-            )
-
-        nuts_names = geography.district_names(data_dir=None)
-        crosswalk_map, unmatched = crosswalk.match_districts(ags_rows, nuts_names)
-        if unmatched:
-            raise ValueError(
-                f"Real AGS-to-NUTS3 crosswalk failed to match {len(unmatched)} district(s) in state "
-                f"{state_code}: {[(a, n) for a, n, _ in unmatched]}. Refusing to silently drop real "
-                "population data -- see pycensus.clients.destatis.destatis.crosswalk."
-            )
-
-        geoids = [crosswalk_map[ags] for ags, _, _ in ags_rows]
-        populations = [pop for _, _, pop in ags_rows]
-        sex_content = api.fetch_table(
-            constants.GENESIS_SEX_TABLES["kreis"],
-            startyear=year, endyear=year, regionalvariable="KREISE", regionalkey=f"{ags_prefix}*",
-        )
-        sex_by_ags = {ags: (male, female) for ags, _name, male, female in _parse_sex_table(sex_content, n_key_fields=2)}
-        result = pd.DataFrame({geoid_col: geoids, label: populations})
-        ags_order = [ags for ags, _, _ in ags_rows]
-        if sex_by_ags:
-            result[male_label] = [sex_by_ags.get(a, (None, None))[0] for a in ags_order]
-            result[female_label] = [sex_by_ags.get(a, (None, None))[1] for a in ags_order]
-
-        # foreignBornPopulation -- real AZR-derived data, statistic 12521,
-        # table 12521-0040 (see constants.GENESIS_FOREIGN_POPULATION_TABLES).
-        # Same real shape as the sex table (n_key_fields=2: ags, name), so
-        # reuse _parse_sex_table rather than a third bespoke parser --
-        # live-verified 2026-08-23: Muenchen (AGS 09162) male=260,335 +
-        # female=245,420 = 505,760. Not every AGS in `ags_rows` necessarily
-        # has a matching foreign-population row (real administrative gaps
-        # exist, e.g. Saarland's Kreise share one Auslaenderbehoerde and are
-        # only reported under AGS 10044/Saarlouis -- see constants.py) --
-        # missing rows become real NaN, not fabricated zero.
-        foreign_content = api.fetch_table(
-            constants.GENESIS_FOREIGN_POPULATION_TABLES["kreis"],
-            startyear=year, endyear=year, regionalvariable="KREISE", regionalkey=f"{ags_prefix}*",
-        )
-        foreign_by_ags = {
-            ags: total for ags, _name, total in _parse_foreign_population_table(foreign_content)
-        }
-        result[foreign_label] = [foreign_by_ags.get(a) for a in ags_order]
-        return result
+        return _missing_kreis(region, year, labels)
+    return None  # type: ignore[return-value]  # unimplemented level, rejected by the caller
 
 
 def load(
-    aoi=None,
-    regions=None,
+    aoi: Optional[gpd.GeoDataFrame] = None,
+    regions: Optional[Union[str, List[str]]] = None,
     level: str="bundesland",
     year: str="latest",
     api_key: Optional[str]=None,
-    cache_dir=None,
+    cache_dir: Optional[str] = None,
     cache: bool=True,
-    data_dir=None,
-):
+    data_dir: Optional[str] = None,
+) -> gpd.GeoDataFrame:
     """Load Germany census data for one or more regions/an AOI.
 
     Raises:
@@ -451,7 +454,7 @@ def load(
     return apply_canonical_names(result, SCHEMA)
 
 
-def download_census_data(data_type: str="aggregated", level: str="bundesland", regions=None, year: int=2022, data_dir=None, cache_dir=None, overwrite: bool=False) -> str:
+def download_census_data(data_type: str="aggregated", level: str="bundesland", regions: Optional[Union[str, List[str]]] = None, year: int=2022, data_dir: Optional[str] = None, cache_dir: Optional[Union[str, Path]] = None, overwrite: bool=False) -> str:
     """Download real Germany geography, and real census data if credentials are configured.
 
     Args:

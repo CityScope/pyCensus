@@ -1,47 +1,201 @@
 {
  "level": "group",
  "columns": {
+  "disabledPopulation": {
+   "info": "Residents with a disability",
+   "definition": "Residents with a disability. INEGI PCON_DISC.",
+   "type": "count",
+   "unit": "",
+   "global": "disabledPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "healthInsuranceIMSSBienestarPopulation": {
+   "info": "Residents affiliated to IMSS Bienestar",
+   "definition": "Residents affiliated to IMSS Bienestar. INEGI PDER_IMSSB.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
   "healthInsuranceIMSSPopulation": {
    "info": "Population entitled to IMSS health services",
    "definition": "Population entitled to IMSS (private-sector social security) health services.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "healthInsuranceINSABIPopulation": {
+   "info": "Residents affiliated to INSABI",
+   "definition": "Residents affiliated to INSABI. INEGI PDER_SEGP.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "healthInsuranceISSSTEPopulation": {
    "info": "Population entitled to ISSSTE health services",
    "definition": "Population entitled to ISSSTE (public-servants) health services.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "healthInsurancePemexDefencePopulation": {
+   "info": "Residents affiliated to PEMEX, Defence or Navy",
+   "definition": "Residents affiliated to PEMEX, Defence or Navy. INEGI PAFIL_PDOM.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "healthInsurancePrivatePopulation": {
+   "info": "Residents affiliated to a private institution",
+   "definition": "Residents affiliated to a private institution. INEGI PAFIL_IPRIV.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "healthInsuranceStateISSSTEPopulation": {
+   "info": "Residents affiliated to a state ISSSTE",
+   "definition": "Residents affiliated to a state ISSSTE. INEGI PDER_ISTEE.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "mobilityDisabledPopulation": {
+   "info": "Residents with difficulty to walk or climb stairs",
+   "definition": "Residents with difficulty to walk or climb stairs. INEGI PCDISC_MOT.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "populationDisability": {
    "info": "Population with a disability",
    "definition": "Population with a disability.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "populationLimitation": {
    "info": "Population with a limitation in daily activity",
    "definition": "Population with a limitation in daily activity.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "populationWithHealthcare": {
    "info": "Population affiliated to a health service",
    "definition": "Population affiliated to a health service.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "populationWithoutHealthcare": {
    "info": "Population not affiliated to any health service",
    "definition": "Population not affiliated to any health service.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "visionDisabledPopulation": {
+   "info": "Residents with difficulty to see",
+   "definition": "Residents with difficulty to see. INEGI PCDISC_VIS.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

@@ -24,6 +24,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "locality"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -45,6 +52,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "locality"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -66,6 +80,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -87,6 +108,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -107,6 +135,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -127,6 +162,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -148,6 +190,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -169,6 +218,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -190,6 +246,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -210,6 +273,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -230,6 +300,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -250,6 +327,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -270,6 +354,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -290,6 +381,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -310,6 +408,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -330,6 +435,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -350,6 +462,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -370,6 +489,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -390,6 +516,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -410,6 +543,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -431,6 +571,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -452,6 +599,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -463,7 +617,7 @@
     "m_age_median"
    ],
    "info": "Median age of male residents",
-   "definition": "Median age of male residents. Verified live 2026-08-22: Beersheba (SETL_CODE=9000) m_age_median=32.",
+   "definition": "Median age of male residents.",
    "type": "rate",
    "unit": "years",
    "resampling_up": "weighted_mean",
@@ -472,6 +626,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -483,7 +644,7 @@
     "w_age_median"
    ],
    "info": "Median age of female residents",
-   "definition": "Median age of female residents. Verified live 2026-08-22: Beersheba (SETL_CODE=9000) w_age_median=35.",
+   "definition": "Median age of female residents.",
    "type": "rate",
    "unit": "years",
    "resampling_up": "weighted_mean",
@@ -492,6 +653,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -512,6 +680,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -523,7 +698,7 @@
     "HrsWrkWk_avg"
    ],
    "info": "Average weekly work hours among employed residents",
-   "definition": "Average weekly work hours among employed residents. Verified live 2026-08-22: Beersheba (SETL_CODE=9000) HrsWrkWk_avg=38.2.",
+   "definition": "Average weekly work hours among employed residents.",
    "type": "mean",
    "unit": "hours/week",
    "resampling_up": "weighted_mean",
@@ -532,6 +707,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -543,7 +725,7 @@
     "SelfEmployedAnnual_medWage"
    ],
    "info": "Median annual wage for self-employed residents, NIS.",
-   "definition": "Median annual wage for self-employed residents, NIS. Verified live 2026-08-22: Beersheba (SETL_CODE=9000) SelfEmployedAnnual_medWage=69800.",
+   "definition": "Median annual wage for self-employed residents, NIS.",
    "type": "rate",
    "unit": "NIS/year",
    "resampling_up": "weighted_mean",
@@ -552,6 +734,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -572,6 +761,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -592,6 +788,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -612,6 +815,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -623,7 +833,7 @@
     "ChldBorn_avg"
    ],
    "info": "Average number of children born per woman",
-   "definition": "Average number of children born per woman. Verified live 2026-08-22: Beersheba (SETL_CODE=9000) ChldBorn_avg=1.9.",
+   "definition": "Average number of children born per woman.",
    "type": "mean",
    "unit": "children",
    "resampling_up": "weighted_mean",
@@ -632,6 +842,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -651,6 +868,13 @@
    "count": true,
    "native_levels": [
     "locality"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -671,6 +895,13 @@
    "count": false,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -684,15 +915,25 @@
    ],
    "info": "CBS's own per-area dominant-religion classification code",
    "definition": "CBS's own per-area dominant-religion classification code (live-verified 2026-08-25 against both the locality layer's 'Religion_Code' and the statistical-area layer's 'Religion_Stat_Code' fields, same code scheme in both: 1=Jewish, 2=Muslim, 3=Christian, 5=Druze, 6=Other religion). A single categorical code per area, not a population breakdown -- used internally by pycensus.clients.cbs.cbs.loader.load() to derive the 5 real per-religion population columns below (jewishPopulation, muslimPopulation, ...), then dropped before returning (a raw 1-6 category code is meaningless to sum/average, unlike those derived counts). Not itself exposed as a column.",
-   "type": "count",
+   "type": "category",
    "unit": "",
    "resampling_up": "sum",
    "resampling_down": "divide_area_weighted",
-   "count": true,
+   "count": false,
    "resampling_weight": "built_area",
    "native_levels": [
     "locality"
-   ]
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "categorical",
+   "categories": {
+    "1": "Jewish",
+    "2": "Muslim",
+    "3": "Christian",
+    "5": "Druze",
+    "6": "Other"
+   }
   },
   {
    "feature_name": "jewishPopulation",
@@ -711,6 +952,13 @@
    "count": true,
    "native_levels": [
     "locality"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -730,6 +978,13 @@
    "count": true,
    "native_levels": [
     "locality"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -749,6 +1004,13 @@
    "count": true,
    "native_levels": [
     "locality"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -768,6 +1030,13 @@
    "count": true,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -787,6 +1056,13 @@
    "count": true,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -799,15 +1075,30 @@
    ],
    "info": "CBS's own per-area 'degree of religiosity' classification",
    "definition": "CBS's own per-area 'degree of religiosity' classification code among the Jewish population (live-verified 2026-08-25 against both the locality and statistical-area layers, same field name and code scheme on both: 1=secular (חילוני), 2=traditional (מסורתי), 3=religious/very religious (דתי/דתי מאוד), 4=Haredi/ultra-Orthodox (חרדי), 6=other (אחר). A single categorical code per area (real variation confirmed for Beersheba's statistical areas: 51 secular / 15 traditional / 1 religious / 16 unclassified out of 83), not a population breakdown -- used internally by pycensus.clients.cbs.cbs.loader.load() to derive the 5 real per-category population columns below, then dropped before returning (a raw 1-6 category code is meaningless to sum/average). Not itself exposed as a column.",
-   "type": "count",
+   "type": "category",
    "unit": "",
    "resampling_up": "sum",
    "resampling_down": "divide_area_weighted",
-   "count": true,
+   "count": false,
    "resampling_weight": "built_area",
    "native_levels": [
     "locality"
-   ]
+   ],
+   "scope": "country",
+   "dtype": "str",
+   "kind": "categorical",
+   "categories": {
+    "חילוני": "Secular",
+    "מסורתי": "Traditional",
+    "דתי/ דתי מאוד": "Religious or very religious",
+    "חרדי": "Haredi",
+    "אחר": "Other",
+    "1": "Secular",
+    "2": "Traditional",
+    "3": "Religious or very religious",
+    "4": "Haredi",
+    "6": "Other"
+   }
   },
   {
    "feature_name": "secularPopulation",
@@ -816,7 +1107,7 @@
    "source": "cbs",
    "codes": [],
    "info": "Derived",
-   "definition": "Derived (not a native CBS ArcGIS field): population of areas whose religiosityCode == 1, i.e. pop_approx where the area's dominant religious-observance classification matches that code, else 0. Named distinctly from the global-schema canonical 'religiousPopulation' feature (a different concept -- 'has any religion affiliation' vs. this field's 'degree of observance among the Jewish population') to avoid a semantic collision on canonical-name matching. Computed by pycensus.clients.cbs.cbs.loader.load() after fetching (never fetched from ArcGIS directly, hence empty 'codes').",
+   "definition": "Residents of areas where most Jewish residents are secular.",
    "type": "count",
    "unit": "",
    "resampling_up": "sum",
@@ -826,6 +1117,13 @@
    "count": true,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -835,7 +1133,7 @@
    "source": "cbs",
    "codes": [],
    "info": "Derived",
-   "definition": "Derived (not a native CBS ArcGIS field): population of areas whose religiosityCode == 2, i.e. pop_approx where the area's dominant religious-observance classification matches that code, else 0. Named distinctly from the global-schema canonical 'religiousPopulation' feature (a different concept -- 'has any religion affiliation' vs. this field's 'degree of observance among the Jewish population') to avoid a semantic collision on canonical-name matching. Computed by pycensus.clients.cbs.cbs.loader.load() after fetching (never fetched from ArcGIS directly, hence empty 'codes').",
+   "definition": "Residents of areas where most Jewish residents are traditional.",
    "type": "count",
    "unit": "",
    "resampling_up": "sum",
@@ -845,6 +1143,13 @@
    "count": true,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -854,7 +1159,7 @@
    "source": "cbs",
    "codes": [],
    "info": "Derived",
-   "definition": "Derived (not a native CBS ArcGIS field): population of areas whose religiosityCode == 3, i.e. pop_approx where the area's dominant religious-observance classification matches that code, else 0. Named distinctly from the global-schema canonical 'religiousPopulation' feature (a different concept -- 'has any religion affiliation' vs. this field's 'degree of observance among the Jewish population') to avoid a semantic collision on canonical-name matching. Computed by pycensus.clients.cbs.cbs.loader.load() after fetching (never fetched from ArcGIS directly, hence empty 'codes').",
+   "definition": "Residents of areas where most Jewish residents are religious.",
    "type": "count",
    "unit": "",
    "resampling_up": "sum",
@@ -864,6 +1169,13 @@
    "count": true,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -883,6 +1195,13 @@
    "count": true,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -902,6 +1221,13 @@
    "count": true,
    "native_levels": [
     "locality"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -922,6 +1248,13 @@
    "count": true,
    "native_levels": [
     "locality"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -942,6 +1275,13 @@
    "count": true,
    "native_levels": [
     "locality"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -962,6 +1302,13 @@
    "count": true,
    "native_levels": [
     "locality"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   }
  ],

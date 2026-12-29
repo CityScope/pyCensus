@@ -5,17 +5,18 @@ Public files, no key: ``estudios_completos/por-municipios/viajes-sin-medio-modo/
 
     from pycensus.transport.mobility.regions.spain.mitma import daily
     daily.typical_dates("working")         # for March, June and October 2024 the first published Tuesday-Thursday
-    daily.by_distance()                    # per distance bin: trips per working day, mean and median distance, median speed
+    daily.by_distance                    # per distance bin: trips per working day, mean and median distance, median speed
 
 Day types: ``working`` (a published Tuesday-Thursday), ``saturday``, ``sunday``, or any list of dates (the portal publishes 17 sampled days a month); ``tipo_dia`` of the file
 (``MT`` typical Tuesday, ``ST`` typical Saturday, ``XE`` special Wednesday ...) is checked and rows of other day types are dropped, so a holiday given as a date is ignored.
 Speed: the trip files have only whole-hour duration bins (0-1 h, 1-2 h ...), so the median speed per distance bin comes from the travel-time study
 (``travel_times.speed_by_distance``, 2023, median duration of each segment); it is missing under 5 km, where those durations are rounded. Distances = trip-km / trips of the origin zones
-(weighted median over the origins); rows whose trip-km per trip fall outside their bin are left out of the distances and kept in the trip counts. Cause (checked on 2024-12-31):
+(weighted median over the origins); rows whose trip-km per trip fall outside their bin are left out of the distances and kept in the trip counts. Cause:
 in the 5-10 km bin 12,766 rows (2.1 % of its trips) carry trip-km = 5,000 x trips: the lower edge of the bin, 5 km, written in metres, alone or averaged with correct
 rows of the same origin-destination row (kilometres per trip then between 7 and 5,000); the other bins have a few hundred rows slightly outside their edge (rounding).
 """
 from __future__ import annotations
+from typing import TYPE_CHECKING
 
 import datetime as dt
 import re
@@ -28,6 +29,9 @@ import pandas as pd
 from pycensus.cache import default_cache_dir
 from pycensus.clients.ine._http import download
 from pycensus.transport.mobility.regions.spain.speeds import LABELS, weighted_median
+
+if TYPE_CHECKING:
+    import geopandas as gpd
 
 BASE = "https://movilidad-opendata.mitma.es"
 TRIPS = BASE + "/estudios_completos/por-municipios/viajes-sin-medio-modo/ficheros-diarios/{ym}/{ymd}_Viajes_completa_sin_medio_modo_municipios.csv.gz"
@@ -137,7 +141,7 @@ def by_distance(day_type: str = "working", dates: Optional[Iterable[str]] = None
 ZONES = BASE + "/zonificacion/zonificacion_municipios/zonificacion_municipios.{e}"
 
 
-def municipality_zones(cache_dir: Optional[str] = None):
+def municipality_zones(cache_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """GeoDataFrame of the MITMA municipality zones (``ID`` as in the trip files, geometry EPSG:4326)."""
     import geopandas as gpd
 

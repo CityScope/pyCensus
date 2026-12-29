@@ -14,6 +14,7 @@ Columns: ``walk, bicycle, other_active, bus_tmb, bus_other, metro, rail_tram, tr
 of the totals. The sample per district is small: treat single districts with care (the 2014 report says the same).
 """
 from __future__ import annotations
+from typing import TYPE_CHECKING
 
 import re
 from pathlib import Path
@@ -23,6 +24,10 @@ import pandas as pd
 
 from pycensus.cache import default_cache_dir
 from pycensus.clients.ine._http import download
+from pycensus.documents import pdf_text
+
+if TYPE_CHECKING:
+    import geopandas as gpd
 
 URL = "https://www.omc.cat/documents/662112/1182871/EMEF+2022_Informe+BCN_setembre2023.pdf"
 MODES = {"Caminant": "walk", "Bicicleta": "bicycle", "Cadira de rodes i mitjans mobilitat reduida": "reduced_mobility", "VMP i altres ginys": "other_active",
@@ -84,12 +89,9 @@ def districts(by: str = "origin", cache_dir: Optional[str] = None) -> pd.DataFra
         by: ``origin`` (residents' district of origin) or ``destination``.
         cache_dir: Cache folder; None = the pycensus cache.
     """
-    import pdfplumber
-
     d = (Path(cache_dir) if cache_dir else Path(default_cache_dir())) / "spain" / "barcelona_emef"
     f = download(URL, d / "EMEF_2022_Informe_BCN.pdf")
-    with pdfplumber.open(f) as pdf:
-        text = "\n".join((p.extract_text(layout=True) or "") for p in pdf.pages)
+    text = pdf_text(f, layout=True)
     t = parse(text)
     counts = t[(by, "count")]
     out = counts.T.drop(index="Resta SIMMB", errors="ignore").drop(index="Total", errors="ignore")
@@ -102,7 +104,7 @@ def districts(by: str = "origin", cache_dir: Optional[str] = None) -> pd.DataFra
 UNITS_URL = "https://opendata-ajuntament.barcelona.cat/data/dataset/808daafa-d9ce-48c0-925a-fa5afdb1ed41/resource/cd800462-f326-429f-a67a-c69b7fc4c50a/download"   # open data of the city: administrative units (zip of GeoJSON layers), CC BY 4.0
 
 
-def zones(cache_dir: Optional[str] = None):
+def zones(cache_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """The 10 district polygons of the city (Ajuntament de Barcelona, administrative units; downloaded once), in WGS84.
 
     Args:
@@ -126,7 +128,7 @@ def zones(cache_dir: Optional[str] = None):
     return gpd.GeoDataFrame({"district": g["NOM"].to_numpy(), "code": g["CODI_UA"].to_numpy()}, geometry=g.geometry.to_numpy(), crs=4326)
 
 
-def districts_geo(by: str = "origin", cache_dir: Optional[str] = None):
+def districts_geo(by: str = "origin", cache_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """``districts(by)`` on the district polygons (``zones()``).
 
     Args:

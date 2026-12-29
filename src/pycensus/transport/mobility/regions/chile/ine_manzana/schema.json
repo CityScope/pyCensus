@@ -79,7 +79,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "publicTransportCommuters"
+   "country_column": "publicTransportCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "transport",
@@ -105,7 +112,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "walkCommuters"
+   "country_column": "walkCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "transport",
@@ -131,7 +145,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "bikeCommuters"
+   "country_column": "bikeCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -156,7 +177,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "motorcycleCommuters"
+   "country_column": "motorcycleCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "transport",
@@ -168,12 +196,11 @@
    "resampling_up": "sum",
    "resampling_down": "weighted_divide",
    "relative_to": "employedResidents",
-   "original_name": "n_transporte_auto+n_transporte_publico+n_transporte_motocicleta",
+   "original_name": "n_transporte_auto+n_transporte_motocicleta",
    "country": "chile",
    "source": "ine_manzana",
    "codes": [
     "n_transporte_auto",
-    "n_transporte_publico",
     "n_transporte_motocicleta"
    ],
    "subtopic": "commute_mode",
@@ -184,7 +211,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "motorizedCommuters"
+   "country_column": "motorizedCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

@@ -89,7 +89,6 @@ def test_nothing_native_returns_none():
     assert levels.choose_source("usa", "county", set(), _loader(**_us())) is None
 
 
-import pytest
 
 COUNTRIES = ["usa", "spain", "germany", "chile", "andorra", "canada", "mexico", "taiwan", "israel", "eu", "worldwide"]
 

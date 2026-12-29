@@ -372,7 +372,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "adultPopulation"
+   "country_column": "adultPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -397,7 +404,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "households"
+   "country_column": "households",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -422,7 +436,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhSizeMean"
+   "country_column": "hhSizeMean",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -447,7 +468,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "familySizeMean"
+   "country_column": "familySizeMean",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -472,7 +500,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "persons_hh_universe"
+   "country_column": "persons_hh_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -498,7 +533,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "personsHhTotalPersonsInCensusFamilies"
+   "country_column": "personsHhTotalPersonsInCensusFamilies",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -524,7 +566,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "personsHhMarriedSpousesOrCommonLawPartners"
+   "country_column": "personsHhMarriedSpousesOrCommonLawPartners",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -550,7 +599,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "personsHhParentsInOneParentFamilies"
+   "country_column": "personsHhParentsInOneParentFamilies",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -576,7 +632,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "personsHhTotalPersonsNotInCensusFamiliesInPrivateHouseholds"
+   "country_column": "personsHhTotalPersonsNotInCensusFamiliesInPrivateHouseholds",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -602,7 +665,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "personsHhLivingAlone"
+   "country_column": "personsHhLivingAlone",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -628,7 +698,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "personsHhLivingWithOtherRelatives"
+   "country_column": "personsHhLivingWithOtherRelatives",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -654,7 +731,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "personsHhLivingWithNonRelativesOnly"
+   "country_column": "personsHhLivingWithNonRelativesOnly",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -679,7 +763,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "marital_universe"
+   "country_column": "marital_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -705,7 +796,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "maritalMarriedOrLivingCommonLaw"
+   "country_column": "maritalMarriedOrLivingCommonLaw",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -731,7 +829,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "maritalMarried"
+   "country_column": "maritalMarried",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -757,7 +862,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "maritalLivingCommonLaw"
+   "country_column": "maritalLivingCommonLaw",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -783,7 +895,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "maritalLivingCommonLawNeverMarried"
+   "country_column": "maritalLivingCommonLawNeverMarried",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -809,7 +928,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "maritalLivingCommonLawSeparated"
+   "country_column": "maritalLivingCommonLawSeparated",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -835,7 +961,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "maritalLivingCommonLawDivorced"
+   "country_column": "maritalLivingCommonLawDivorced",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -861,7 +994,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "maritalLivingCommonLawWidowed"
+   "country_column": "maritalLivingCommonLawWidowed",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -887,7 +1027,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "maritalNotMarriedAndNotLivingCommonLaw"
+   "country_column": "maritalNotMarriedAndNotLivingCommonLaw",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -913,7 +1060,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "maritalNotMarriedAndNotLivingCommonLawNeverMarried"
+   "country_column": "maritalNotMarriedAndNotLivingCommonLawNeverMarried",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -939,7 +1093,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "maritalNotMarriedAndNotLivingCommonLawSeparated"
+   "country_column": "maritalNotMarriedAndNotLivingCommonLawSeparated",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -965,7 +1126,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "maritalNotMarriedAndNotLivingCommonLawDivorced"
+   "country_column": "maritalNotMarriedAndNotLivingCommonLawDivorced",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -991,7 +1159,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "maritalNotMarriedAndNotLivingCommonLawWidowed"
+   "country_column": "maritalNotMarriedAndNotLivingCommonLawWidowed",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1016,7 +1191,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hh_size_universe"
+   "country_column": "hh_size_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1042,7 +1224,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhSize1Person"
+   "country_column": "hhSize1Person",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1068,7 +1257,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhSize2Persons"
+   "country_column": "hhSize2Persons",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1094,7 +1290,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhSize3Persons"
+   "country_column": "hhSize3Persons",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1120,7 +1323,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhSize4Persons"
+   "country_column": "hhSize4Persons",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1146,7 +1356,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhSize5OrMorePersons"
+   "country_column": "hhSize5OrMorePersons",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1171,7 +1388,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hh_type_universe"
+   "country_column": "hh_type_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1197,7 +1421,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhTypeOneCensusFamilyHouseholdsWithoutAdditionalPersons"
+   "country_column": "hhTypeOneCensusFamilyHouseholdsWithoutAdditionalPersons",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1223,7 +1454,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhTypeCoupleFamilyHouseholds"
+   "country_column": "hhTypeCoupleFamilyHouseholds",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1249,7 +1487,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhTypeOneParentFamilyHouseholds"
+   "country_column": "hhTypeOneParentFamilyHouseholds",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1275,7 +1520,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhTypeMultigenerationalHouseholds"
+   "country_column": "hhTypeMultigenerationalHouseholds",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1301,7 +1553,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhTypeMultipleCensusFamilyHouseholds"
+   "country_column": "hhTypeMultipleCensusFamilyHouseholds",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1327,7 +1586,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhTypeOneCensusFamilyHouseholdsWithAdditionalPersons"
+   "country_column": "hhTypeOneCensusFamilyHouseholdsWithAdditionalPersons",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1353,7 +1619,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhTypeTwoOrMorePersonNonCensusFamilyHouseholds"
+   "country_column": "hhTypeTwoOrMorePersonNonCensusFamilyHouseholds",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1379,7 +1652,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhTypeOnePersonHouseholds"
+   "country_column": "hhTypeOnePersonHouseholds",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1404,7 +1684,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "tenure_universe"
+   "country_column": "tenure_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1430,7 +1717,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "tenureOwner"
+   "country_column": "tenureOwner",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1456,7 +1750,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "tenureDwellingProvidedByTheLocalGovernmentFirstNationOrIndianBand"
+   "country_column": "tenureDwellingProvidedByTheLocalGovernmentFirstNationOrIndianBand",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1481,7 +1782,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "owner_universe"
+   "country_column": "owner_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1507,7 +1815,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "ownerInCoreHousingNeed"
+   "country_column": "ownerInCoreHousingNeed",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1533,7 +1848,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "ownerMedianMonthlyShelterCostsForOwnedDwellings"
+   "country_column": "ownerMedianMonthlyShelterCostsForOwnedDwellings",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1559,7 +1881,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "ownerAverageMonthlyShelterCostsForOwnedDwellings"
+   "country_column": "ownerAverageMonthlyShelterCostsForOwnedDwellings",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1585,7 +1914,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "ownerMedianValueOfDwellings"
+   "country_column": "ownerMedianValueOfDwellings",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1611,7 +1947,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "ownerAverageValueOfDwellings"
+   "country_column": "ownerAverageValueOfDwellings",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1636,7 +1979,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "generation_universe"
+   "country_column": "generation_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1662,7 +2012,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "generationFirstGeneration"
+   "country_column": "generationFirstGeneration",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1688,7 +2045,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "generationSecondGeneration"
+   "country_column": "generationSecondGeneration",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1714,7 +2078,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "generationThirdGenerationOrMore"
+   "country_column": "generationThirdGenerationOrMore",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

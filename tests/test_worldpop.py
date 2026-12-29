@@ -146,7 +146,7 @@ class TestDownloadWorldpopLayer:
         monkeypatch.setattr(loader, "_resolve_iso3", lambda aoi: "AND")
 
         bins = ["00", "01", "05", "10", "15", "20", "25", "30", "35", "40", "45", "50", "55", "60", "65", "70", "75", "80", "85", "90"]
-        listing = {f"and_T_M_2025.tif": "https://example.com/and_T_M_2025.tif", f"and_T_F_2025.tif": "https://example.com/and_T_F_2025.tif"}
+        listing = {"and_T_M_2025.tif": "https://example.com/and_T_M_2025.tif", "and_T_F_2025.tif": "https://example.com/and_T_F_2025.tif"}
         for b in bins:
             listing[f"and_t_{b}_2025.tif"] = f"https://example.com/and_t_{b}_2025.tif"
         monkeypatch.setattr(loader, "_fetch_age_structure_listing", lambda iso3, year, resolution: listing)

@@ -3,7 +3,7 @@
 Technical aspects:
     GISCO publishes one LAU file per year (``https://gisco-services.ec.europa.eu/distribution/v2/lau/``) with the
     columns ``GISCO_ID, CNTR_CODE, LAU_ID, LAU_NAME, POP_<year>, POP_DENS_<year>, AREA_KM2, YEAR``. Not every country
-    reports every year: checked 2026-11-17, LAU 2024 has 0 population for all 8,132 Spanish and 34,946 French LAUs,
+    reports every year:, LAU 2024 has 0 population for all 8,132 Spanish and 34,946 French LAUs,
     while LAU 2023 has them. :func:`load` therefore picks, **per country**, the latest vintage in which at least 95 % of
     the country's LAUs have population, using the small CSV of each vintage, and then reads only that country's
     geometry from the vintage's GeoPackage.
@@ -26,8 +26,9 @@ import pandas as pd
 
 from pycensus.cache import get_data_dir
 
+from pygeofeatures.clients import gisco
 from pycensus.clients.eurostat import constants, geography
-from pycensus.clients.eurostat._http import download
+from pygeofeatures.clients.resumable import download
 
 MIN_REPORTED_SHARE = 0.95
 
@@ -71,7 +72,7 @@ def load(countries: Union[str, Iterable[str]], year: Optional[int] = None, data_
     Raises:
         ValueError: if a country has no population in the requested (or any wired) vintage.
     """
-    cc = [constants.to_eurostat(c) for c in ([countries] if isinstance(countries, str) else countries)]
+    cc = [gisco.to_eurostat(c) for c in ([countries] if isinstance(countries, str) else countries)]
     years = {c: year for c in cc} if year else vintage_by_country(data_dir)
     missing = [c for c in cc if c not in years]
     if missing:
@@ -83,7 +84,7 @@ def load(countries: Union[str, Iterable[str]], year: Optional[int] = None, data_
         if (g[f"POP_{y}"] <= 0).all():
             raise ValueError(f"LAU {y} has no population for {group}")
         # area from the geometry (ETRS89-LAEA, equal area): GISCO's AREA_KM2 is wrong in LAU 2023 for Spain (Barcelona
-        # 16,843 km2 instead of 99; 97 % of Spanish LAUs off by more than 10 %, checked 2026-11-17)
+        # 16,843 km2 instead of 99; 97 % of Spanish LAUs off by more than 10 %)
         g = g.rename(columns={f"POP_{y}": "population"})
         g["landAreaKm2"] = g.to_crs(3035).geometry.area / 1e6
         g["year"] = y

@@ -61,7 +61,14 @@
     "state",
     "nation"
    ],
-   "country_column": "households"
+   "country_column": "households",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -88,7 +95,14 @@
     "state",
     "nation"
    ],
-   "country_column": "householdSizeMean"
+   "country_column": "householdSizeMean",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

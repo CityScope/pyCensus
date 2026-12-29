@@ -7,7 +7,7 @@ Technical aspects:
     official INE-sourced boundary together with a real ``POP_2021`` figure:
     https://gisco-services.ec.europa.eu/distribution/v2/lau/gpkg/LAU_RG_01M_2021_4326.gpkg
 
-    Verified 2026-08-19 against real downloaded data: filtering to Spanish
+ against real downloaded data: filtering to Spanish
     ``LAU_ID`` codes starting with "20" (Gipuzkoa) yields exactly 88
     municipalities totalling ``POP_2021`` = 726,033; "01" (Araba) yields 51
     municipalities / 333,626 people; "48" (Bizkaia) yields 112

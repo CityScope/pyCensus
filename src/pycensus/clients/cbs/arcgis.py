@@ -11,7 +11,7 @@ Technical aspects:
 
     None of the endpoints used by this package require an API key or
     authentication token -- confirmed by live, unauthenticated queries
-    against both hosts on 2026-08-19.
+    against both hosts.
 """
 
 from __future__ import annotations

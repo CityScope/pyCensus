@@ -1,4 +1,4 @@
-"""Each global schema covers its worldwide columns: census (WorldPop, GBA) and cadaster (GBA buildings)."""
+"""The census global schema covers the worldwide columns (WorldPop, GBA) and the land use shares."""
 
 import json
 from pathlib import Path
@@ -22,13 +22,8 @@ def test_census_worldwide_columns_are_global():
             assert name in glob or eq.get(f"{d['source']}_{name}") in glob, (f.name, name)
 
 
-def _names(fields):
-    return set(fields) if isinstance(fields, dict) else {x["name"] if isinstance(x, dict) else x for x in fields}
+def test_landuse_names_are_global():
+    from pygeofeatures import landuse
 
-
-def test_cadaster_worldwide_fields_are_global():
-    glob = _names(json.loads((PKG / "land" / "cadaster" / "global_schema.json").read_text())["fields"])
-    files = sorted((PKG / "land" / "cadaster" / "worldwide").glob("*/schema.json"))
-    assert files
-    for f in files:
-        assert _names(json.loads(f.read_text())["fields"]) <= glob, f
+    glob = {f["feature_name"] for f in json.loads((PKG / "census" / "global_schema.json").read_text())}
+    assert set(json.loads((Path(landuse.__file__).parent / "schema.json").read_text())) <= glob

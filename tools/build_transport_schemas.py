@@ -52,3 +52,5 @@ if __name__ == "__main__":
             x["subtopic"] = _first(subs, x["feature_name"])
         f.write_text(json.dumps(j, indent=1, ensure_ascii=False) + "\n")
     write_groups(TRANS, COMMON)
+    from pycensus.schema_types import fill_all
+    fill_all()

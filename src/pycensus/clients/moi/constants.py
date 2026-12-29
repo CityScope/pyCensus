@@ -16,8 +16,7 @@ Technical aspects:
     ``COUNTY_CODES`` below is not looked up from a code table -- it was
     built directly from the real, live MOI RIS API response used by
     :mod:`pycensus.taiwan.api`/:mod:`pycensus.taiwan.moi.loader`
-    (``GET https://www.ris.gov.tw/rs-opendata/api/v1/datastore/ODRP013/11407``,
-    verified 2026-08-20): the first 5 digits of every row's
+: the first 5 digits of every row's
     ``district_code`` field, paired with the first 3 characters of that
     row's ``site_id`` field (the county/city name prefix of
     "<county/city><district>", e.g. "新北市板橋區" -> "新北市"). All 22
@@ -35,7 +34,7 @@ from pycensus.cache import get_data_dir
 from typing import Dict, List
 
 # Taiwan county/city (縣市) codes -- 5-digit codes, the first 5 digits of
-# MOI RIS's 11-digit district_code. Verified live against ODRP013/11407
+# MOI RIS's 11-digit district_code. verified against ODRP013/11407
 # (2025-07), see module docstring.
 COUNTY_CODES: Dict[str, str] = {
     "63000": "臺北市",  # Taipei City (special municipality)
@@ -99,7 +98,7 @@ COUNTY_NAMES_EN: Dict[str, str] = {
 # tier, and village is the finest tier MOI publishes population for.
 
 # geoBoundaries.org's Taiwan ADM1 (county/city) layer -- a real, keyless,
-# single-file GeoJSON download (~3.2MB, verified 2026-08-20:
+# single-file GeoJSON download (~3.2MB:
 # `GET https://www.geoboundaries.org/api/current/gbOpen/TWN/ADM1/` returns a
 # real catalog entry; `gjDownloadURL` resolves to a real 22-feature file).
 # This is NOT NLSC's official file -- NLSC's real county/city boundary
@@ -119,7 +118,7 @@ GEOBOUNDARIES_TWN_ADM1_URL = (
 # geoBoundaries' `shapeISO` (ISO 3166-2:TW) -> our 5-digit MOI county/city
 # code. Built by downloading GEOBOUNDARIES_TWN_ADM1_URL and matching each of
 # its 22 features' shapeISO/shapeName against COUNTY_CODES/COUNTY_NAMES_EN
-# above (verified 2026-08-20: exactly 22 features, one per COUNTY_CODES
+# above (: exactly 22 features, one per COUNTY_CODES
 # entry, no leftovers on either side).
 GEOBOUNDARIES_ISO_TO_COUNTY_CODE: Dict[str, str] = {
     "TW-TPE": "63000",  # Taipei
@@ -147,7 +146,7 @@ GEOBOUNDARIES_ISO_TO_COUNTY_CODE: Dict[str, str] = {
 }
 
 # geoBoundaries' Taiwan ADM2 (township/district) layer -- a real, keyless,
-# single-file GeoJSON download (~10.5MB, verified 2026-08-20:
+# single-file GeoJSON download (~10.5MB:
 # `GET https://www.geoboundaries.org/api/current/gbOpen/TWN/ADM2/` returns a
 # real catalog entry, `gjDownloadURL` resolves to a real 368-feature file
 # -- same OpenStreetMap/Wambacher source as ADM1, see
@@ -164,7 +163,7 @@ GEOBOUNDARIES_TWN_ADM2_URL = (
 # are English transliterations, not the Chinese names MOI RIS uses -- so
 # this table was built by:
 #   1. Downloading GEOBOUNDARIES_TWN_ADM2_URL (368 features, verified
-#      2026-08-20) and every district_code/site_id pair from MOI RIS's live
+#     ) and every district_code/site_id pair from MOI RIS's live
 #      ODRP013/11407 response (7749 village rows -> 368 unique 8-digit
 #      district_code prefixes, exactly matching the ADM2 feature count).
 #   2. Spatially joining each ADM2 feature's representative point against
@@ -578,17 +577,17 @@ GEOBOUNDARIES_ADM2_TO_DISTRICT_CODE: Dict[str, str] = {
 }
 
 # Most recent vintage confirmed live against MOI RIS's ODRP013 endpoint
-# (2026-08-20): "11407" is an ROC year-month (ROC year 114 = 2025, month
+#: "11407" is an ROC year-month (ROC year 114 = 2025, month
 # 07) -- the newest yyymm that actually returns data as of this writing;
 # 11508-11512 all returned "查無資料" (no data) at verification time.
 LATEST_YEAR: Dict[str, str] = {
     "census": "11407",  # ROC yyymm, see pycensus.taiwan.utils.roc_yyymm_to_year
 }
 
-# OpenStreetMap's Overpass API -- used for village (村里) boundaries, the
+# OpenStreetMap is used for village (村里) boundaries (geography._village_areas), the
 # only level where the polygons themselves carry MOI's own 11-digit
 # district_code directly (as OSM's `nat_ref` tag), needing no fuzzy name
-# matching at all. Verified live 2026-08-22: querying every
+# matching at all.: querying every
 # `admin_level=9`/`boundary=administrative` relation inside Taipei City's
 # OSM area returns exactly 456 relations, each with a unique `nat_ref`, and
 # that 456-element set is an *exact* match (zero missing, zero extra) to
@@ -601,9 +600,8 @@ LATEST_YEAR: Dict[str, str] = {
 # boundary download is the same TGOS-hosted, HTTP 403-blocked dead end
 # documented in GEOBOUNDARIES_TWN_ADM1_URL above), but independently
 # verifiable against MOI's own code list on every fetch (see
-# ``geography._download_village_geojson``, which raises loudly rather than
+# ``geography._load_village_boundaries``, which raises loudly rather than
 # silently using an unmatched relation).
-OVERPASS_API_URL = "https://overpass-api.de/api/interpreter"
 
 # Default data directory.
 DEFAULT_DATA_DIR = str(get_data_dir("taiwan"))  # env/temp default, resolved at import
@@ -615,7 +613,6 @@ __all__ = [
     "GEOBOUNDARIES_ISO_TO_COUNTY_CODE",
     "GEOBOUNDARIES_TWN_ADM2_URL",
     "GEOBOUNDARIES_ADM2_TO_DISTRICT_CODE",
-    "OVERPASS_API_URL",
     "LATEST_YEAR",
     "DEFAULT_DATA_DIR",
 ]

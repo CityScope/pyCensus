@@ -37,6 +37,13 @@
     "dissemination-area",
     "municipality",
     "province"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -64,6 +71,13 @@
     "dissemination-area",
     "municipality",
     "province"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -91,6 +105,13 @@
     "dissemination-area",
     "municipality",
     "province"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -102,8 +123,8 @@
    "codes": [
     "Average household size"
    ],
-   "info": "Average number of persons per private household, 2021 Census",
-   "definition": "Average number of persons per private household, 2021 Census (100% data). Dissemination-area only, Ontario only, from catalogue 98-401-X2021006 (Census Profile comprehensive bulk CSV, real per-province download GEONO=006_Ontario, verified live 2026-08-23). Live-verified against 4 real Toronto DAs: DA 35204609 (downtown core) = 1.9, DA 35203712 (Scarborough) = 3, DA 35204196 (North York) = 2.1, DA 35201868 (Etobicoke) = 3.4.",
+   "info": "Average number of persons per private household.",
+   "definition": "Average number of persons per private household.",
    "type": "mean",
    "unit": "persons/household",
    "resampling_up": "weighted_mean",
@@ -116,6 +137,13 @@
     "dissemination-area",
     "municipality",
     "province"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -141,6 +169,13 @@
     "dissemination-area",
     "municipality",
     "province"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -166,6 +201,13 @@
     "dissemination-area",
     "municipality",
     "province"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -192,6 +234,13 @@
     "dissemination-area",
     "municipality",
     "province"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -218,6 +267,13 @@
     "dissemination-area",
     "municipality",
     "province"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -229,8 +285,8 @@
    "codes": [
     "Total - Highest certificate, diploma or degree for the population aged 15 years and over in private households - 25% sample data"
    ],
-   "info": "Denominator for the educationXPopulation fields",
-   "definition": "Denominator for the educationXPopulation fields: population aged 15+ in private households with a highest-certificate-attained response, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006).",
+   "info": "Residents aged 15 and over whose education is known.",
+   "definition": "Residents aged 15 and over whose education is known.",
    "type": "count",
    "unit": "",
    "resampling_up": "sum",
@@ -243,6 +299,13 @@
     "dissemination-area",
     "municipality",
     "province"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -269,6 +332,13 @@
     "dissemination-area",
     "municipality",
     "province"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -295,6 +365,13 @@
     "dissemination-area",
     "municipality",
     "province"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -321,6 +398,13 @@
     "dissemination-area",
     "municipality",
     "province"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -347,6 +431,13 @@
     "dissemination-area",
     "municipality",
     "province"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -358,8 +449,8 @@
    "codes": [
     "Total - Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address - 25% sample data"
    ],
-   "info": "Denominator for the X Commuters fields",
-   "definition": "Denominator for the X Commuters fields: employed labour force aged 15+ with a usual place of work or no fixed workplace address, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006).",
+   "info": "Employed residents with a usual workplace or no fixed workplace.",
+   "definition": "Employed residents with a usual workplace or no fixed workplace.",
    "type": "count",
    "unit": "",
    "resampling_up": "sum",
@@ -372,6 +463,13 @@
     "dissemination-area",
     "municipality",
     "province"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -398,6 +496,13 @@
     "dissemination-area",
     "municipality",
     "province"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -424,6 +529,13 @@
     "dissemination-area",
     "municipality",
     "province"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -450,6 +562,13 @@
     "dissemination-area",
     "municipality",
     "province"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -476,6 +595,13 @@
     "dissemination-area",
     "municipality",
     "province"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -502,6 +628,13 @@
     "dissemination-area",
     "municipality",
     "province"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -513,8 +646,8 @@
    "codes": [
     "StatCan 98-10-0459 jobs by workplace CSD (usual place of work)"
    ],
-   "info": "Real workplace-located jobs count -- Canada's analog to the",
-   "definition": "Real workplace-located jobs count -- Canada's analog to the USA's LODES WAC total-jobs field (see pycensus.clients.statcan.constants.WORKPLACE_JOBS_PID's docstring for the full live verification). Census-subdivision level, all of Canada (not Ontario-only). Sourced from PID 98-10-0459 ('Commuting flow from geography of residence to geography of work'), summed over every residence CSD for each workplace CSD. Live-verified 2026-08-23: Toronto (CSDUID 3520005) = 753,185; Montreal (2466023) = 649,595; Calgary (4806016) = 370,125; Ottawa (3506008) = 272,920; national sum 10,680,335 is within ~1.5% of the companion table 98-10-0456's own published national 'Usual place of work' total (10,846,770), consistent with StatCan's routine small-cell random rounding. IMPORTANT CAVEAT: this measure EXCLUDES workers who worked from home or had no fixed workplace address (a large share in the pandemic-affected 2021 Census), so it materially UNDER-counts true total jobs-by-workplace compared to a complete LODES-style jobs census -- do not treat as directly comparable to usa_lodes_wac_jobsTotal without accounting for this gap.",
+   "info": "Jobs located in the area, by usual place of work. Workers who work from home or without a fixed workplace are not counted.",
+   "definition": "Jobs located in the area, by usual place of work. Workers who work from home or without a fixed workplace are not counted.",
    "type": "count",
    "unit": "",
    "resampling_up": "sum",
@@ -527,6 +660,13 @@
     "dissemination-area",
     "municipality",
     "province"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -550,6 +690,13 @@
    "count": true,
    "native_levels": [
     "dissemination-area"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   }
  ]

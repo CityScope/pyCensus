@@ -1,6 +1,6 @@
 # pyCensus
 
-Census and building data of many countries in one shared schema, organised by topic.
+Census data of many countries in one shared schema, organised by topic.
 
 ```bash
 pip install "pycensus @ git+https://github.com/CityScope/pyCensus.git"
@@ -12,13 +12,15 @@ Nothing to install: each notebook installs the package and downloads its data on
 
 | Notebook | |
 |---|---|
-| Census data of other countries | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CityScope/pyCensus/blob/main/examples/countries_quickstart.ipynb) |
-| pyCensus quickstart | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CityScope/pyCensus/blob/main/examples/quickstart.ipynb) |
-| pycensus.stats in five minutes | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CityScope/pyCensus/blob/main/examples/stats_quickstart.ipynb) |
+| Cambridge: census layers and statistics | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CityScope/pyCensus/blob/main/examples/cambridge_census.ipynb) |
+| Census of other countries | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CityScope/pyCensus/blob/main/examples/other_countries.ipynb) |
+| Statistics of census tables | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CityScope/pyCensus/blob/main/examples/statistics.ipynb) |
 
 Documentation and API reference: https://cityscope.github.io/pyCensus/
 
 ---
+
+Buildings, land use, protected areas, terrain, streets and tracks: [pygeofeatures](https://cityscope.github.io/pyGeoFeatures/).
 
 Common-schema census loaders for the [geohierarchy](../geohierarchy) package.
 
@@ -56,7 +58,7 @@ for anywhere else.
 ## Documentation
 
 * `docs/GLOBAL_CENSUS_COLUMNS.md` -- every global column (definition, type, unit, resampling, which country sources supply it, which none does). Generated: `python tools/generate_column_docs.py`.
-* `docs/AGENT_GUIDE_NEW_CITY_OR_COUNTRY.md` -- how to add a new census, cadastre or other source, what to search online, what to do when a source needs an API key, the resolution classes (for AI agents and people).
+* `docs/AGENT_GUIDE_NEW_CITY_OR_COUNTRY.md` -- how to add a new census or other source, what to search online, what to do when a source needs an API key, the resolution classes (for AI agents and people).
 * Site: `mkdocs serve` (API reference from the docstrings).
 * `tools/census_coverage.py` -- which global columns a result table fills (the census-gap monitor).
 
@@ -75,7 +77,7 @@ pip install -e .
 Optional statistics (which census variables go with an outcome such as a transit score, with correlated variables taken into account):
 
 ```bash
-pip install -e ".[stats]"      # adds scipy, scikit-learn, pyproj  (examples/stats_quickstart.ipynb runs every call in seconds)
+pip install -e ".[stats]"      # adds scipy, scikit-learn, pyproj  (examples/statistics.ipynb runs every call in seconds)
 ```
 
 ```python
@@ -157,9 +159,11 @@ WorldPop rasters use the `worldpop` folder of the cache root (shared with the ot
 
 ## Large files
 
-A pre-commit hook (`tools/check_large_files.py`, installed with `python3 tools/check_large_files.py --install`) refuses a commit with a file over 10 MB once: run the same commit again to keep it. Files over 50 MB are never committed.
+A pre-commit hook (`tools/check_large_files.py`, installed with `python3 tools/check_large_files.py --install`) refuses a commit with a file over 10 MB once: run the same commit again to keep it. Files over 49 MB are never committed.
 
 ## Local files
 
 This repository is public. API keys (`api_keys.json`, `.env`), notes about a particular machine or its processes (hosting, uploads,
 local paths) and upload scripts are never committed: keep notes as `*.local.md` or under `local/`, which `.gitignore` excludes.
+
+Licence: [EUPL-1.2](LICENSE)

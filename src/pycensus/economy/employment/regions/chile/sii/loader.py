@@ -18,7 +18,7 @@ Technical aspects:
     special case for "METROPOLITANA" (Region 13, abbreviated "RM" rather
     than a roman numeral).
 
-    Live-verified 2026-08-23: region "08" (Bio-Bio) -- all 33 real SII
+: region "08" (Bio-Bio) -- all 33 real SII
     comuna rows matched a real DPA GEOID (100% match rate, no silent
     drops); comuna Concepcion (GEOID 08101) resolved to 154,065 jobsTotal.
 

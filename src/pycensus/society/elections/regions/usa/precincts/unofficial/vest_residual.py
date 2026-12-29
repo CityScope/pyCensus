@@ -8,6 +8,8 @@ a precinct are an allocation, not a count: ``estimated`` is True on those rows.
 """
 
 from __future__ import annotations
+from typing import TYPE_CHECKING
+from typing import Optional, Union
 
 import glob
 import zipfile
@@ -17,6 +19,9 @@ import numpy as np
 import pandas as pd
 
 from pycensus.society.elections.common import default_elections_cache, download
+
+if TYPE_CHECKING:
+    from pathlib import Path
 
 DATAFILES = {"sd": 6082788, "vt": 14304794}
 ATTRIBUTION_SUFFIX = ("Precincts missing from the NYT file: ESTIMATED by allocating the MEDSL county shortfall over VEST 2020 precinct polygons "
@@ -40,7 +45,7 @@ def _vest(st: str, cache_dir=None) -> gpd.GeoDataFrame:
     return g[["county_fips", "w_dem", "w_rep", "w_tot", "geometry"]]
 
 
-def fill(st: str, base: gpd.GeoDataFrame, medsl_votes: pd.DataFrame, cache_dir=None) -> gpd.GeoDataFrame:
+def fill(st: str, base: gpd.GeoDataFrame, medsl_votes: pd.DataFrame, cache_dir: Optional[Union[str, Path]] = None) -> gpd.GeoDataFrame:
     """`base` (NYT precincts with ``county_fips`` and the three vote columns, unscaled) plus estimated rows for the uncovered VEST polygons.
 
     Args:

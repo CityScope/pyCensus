@@ -210,7 +210,14 @@
     "state",
     "nation"
    ],
-   "country_column": "carCommuters"
+   "country_column": "carCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "vehiclesHouseholds0",
@@ -244,7 +251,14 @@
     "state",
     "nation"
    ],
-   "country_column": "vehiclesHouseholds0"
+   "country_column": "vehiclesHouseholds0",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -279,7 +293,14 @@
     "state",
     "nation"
    ],
-   "country_column": "vehiclesHouseholds1"
+   "country_column": "vehiclesHouseholds1",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -314,7 +335,14 @@
     "state",
     "nation"
    ],
-   "country_column": "vehiclesHouseholds2"
+   "country_column": "vehiclesHouseholds2",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -353,7 +381,14 @@
     "state",
     "nation"
    ],
-   "country_column": "vehiclesHouseholds3Plus"
+   "country_column": "vehiclesHouseholds3Plus",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "carHouseholds",
@@ -395,7 +430,14 @@
     "state",
     "nation"
    ],
-   "country_column": "carHouseholds"
+   "country_column": "carHouseholds",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "twoCarHouseholds",
@@ -435,7 +477,14 @@
     "state",
     "nation"
    ],
-   "country_column": "twoCarHouseholds"
+   "country_column": "twoCarHouseholds",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "cars",
@@ -467,7 +516,14 @@
     "state",
     "nation"
    ],
-   "country_column": "cars"
+   "country_column": "cars",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

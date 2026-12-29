@@ -6,28 +6,56 @@
    "definition": "Employed residents commuting by car, truck or van. (2021 Census, City of Toronto neighbourhood profile.)",
    "type": "count",
    "unit": "",
-   "country_column": "carCommuters"
+   "country_column": "carCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "commuteModeCarTruckOrVan": {
    "info": "Main mode of commuting for the employed labour force aged",
    "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Car, truck or van.",
    "type": "count",
    "unit": "",
-   "country_column": "commuteModeCarTruckOrVan"
+   "country_column": "commuteModeCarTruckOrVan",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "commuteModeCarTruckOrVanAsADriver": {
    "info": "Main mode of commuting for the employed labour force aged",
    "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Car, truck or van - as a driver.",
    "type": "count",
    "unit": "",
-   "country_column": "commuteModeCarTruckOrVanAsADriver"
+   "country_column": "commuteModeCarTruckOrVanAsADriver",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "commuteModeCarTruckOrVanAsAPassenger": {
    "info": "Main mode of commuting for the employed labour force aged",
    "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Car, truck or van - as a passenger.",
    "type": "count",
    "unit": "",
-   "country_column": "commuteModeCarTruckOrVanAsAPassenger"
+   "country_column": "commuteModeCarTruckOrVanAsAPassenger",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

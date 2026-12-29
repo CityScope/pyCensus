@@ -35,7 +35,14 @@
    "native_levels": [
     "precinct"
    ],
-   "country_column": "national_total_votes"
+   "country_column": "national_total_votes",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "elections",
@@ -61,7 +68,14 @@
     "precinct"
    ],
    "country_column": "national_left_block_share",
-   "relative_to": "elec_national_2024_total_votes"
+   "relative_to": "elec_national_2024_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -87,7 +101,14 @@
     "precinct"
    ],
    "country_column": "national_right_block_share",
-   "relative_to": "elec_national_2024_total_votes"
+   "relative_to": "elec_national_2024_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -113,7 +134,14 @@
     "precinct"
    ],
    "country_column": "national_other_share",
-   "relative_to": "elec_national_2024_total_votes"
+   "relative_to": "elec_national_2024_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -138,7 +166,14 @@
    "native_levels": [
     "precinct"
    ],
-   "relative_to": "elec_national_2024_total_votes"
+   "relative_to": "elec_national_2024_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -163,7 +198,14 @@
    "native_levels": [
     "precinct"
    ],
-   "relative_to": "elec_national_2024_total_votes"
+   "relative_to": "elec_national_2024_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -188,7 +230,14 @@
    "native_levels": [
     "precinct"
    ],
-   "relative_to": "elec_national_2024_total_votes"
+   "relative_to": "elec_national_2024_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -213,7 +262,14 @@
    "native_levels": [
     "precinct"
    ],
-   "country_column": "state_total_votes"
+   "country_column": "state_total_votes",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "elections",
@@ -239,7 +295,14 @@
     "precinct"
    ],
    "country_column": "state_left_block_share",
-   "relative_to": "elec_state_2022_total_votes"
+   "relative_to": "elec_state_2022_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -265,7 +328,14 @@
     "precinct"
    ],
    "country_column": "state_right_block_share",
-   "relative_to": "elec_state_2022_total_votes"
+   "relative_to": "elec_state_2022_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -291,7 +361,14 @@
     "precinct"
    ],
    "country_column": "state_other_share",
-   "relative_to": "elec_state_2022_total_votes"
+   "relative_to": "elec_state_2022_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -316,7 +393,14 @@
    "native_levels": [
     "precinct"
    ],
-   "relative_to": "elec_state_2022_total_votes"
+   "relative_to": "elec_state_2022_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -341,7 +425,14 @@
    "native_levels": [
     "precinct"
    ],
-   "relative_to": "elec_state_2022_total_votes"
+   "relative_to": "elec_state_2022_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -366,7 +457,14 @@
    "native_levels": [
     "precinct"
    ],
-   "country_column": "municipal_total_votes"
+   "country_column": "municipal_total_votes",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "elections",
@@ -392,7 +490,14 @@
     "precinct"
    ],
    "country_column": "municipal_turnout_rate",
-   "universe_note": "registered electors (not a column of this source)"
+   "universe_note": "registered electors (not a column of this source)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -418,7 +523,14 @@
     "precinct"
    ],
    "country_column": "municipal_left_block_share",
-   "relative_to": "elec_municipal_2025_total_votes"
+   "relative_to": "elec_municipal_2025_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -444,7 +556,14 @@
     "precinct"
    ],
    "country_column": "municipal_right_block_share",
-   "relative_to": "elec_municipal_2025_total_votes"
+   "relative_to": "elec_municipal_2025_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -470,7 +589,14 @@
     "precinct"
    ],
    "country_column": "municipal_other_share",
-   "relative_to": "elec_municipal_2025_total_votes"
+   "relative_to": "elec_municipal_2025_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -495,7 +621,14 @@
    "native_levels": [
     "precinct"
    ],
-   "relative_to": "elec_municipal_2025_total_votes"
+   "relative_to": "elec_municipal_2025_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -520,7 +653,14 @@
    "native_levels": [
     "precinct"
    ],
-   "relative_to": "elec_municipal_2025_total_votes"
+   "relative_to": "elec_municipal_2025_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -545,7 +685,14 @@
    "native_levels": [
     "precinct"
    ],
-   "relative_to": "elec_municipal_2025_total_votes"
+   "relative_to": "elec_municipal_2025_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -571,7 +718,14 @@
     "precinct"
    ],
    "country_column": "national_turnout_rate",
-   "universe_note": "registered electors (not a column of this source)"
+   "universe_note": "registered electors (not a column of this source)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -596,7 +750,14 @@
    "native_levels": [
     "precinct"
    ],
-   "country_column": "municipal_total_votes"
+   "country_column": "municipal_total_votes",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "elections",
@@ -622,7 +783,14 @@
     "precinct"
    ],
    "country_column": "municipal_turnout_rate",
-   "universe_note": "registered electors (not a column of this source)"
+   "universe_note": "registered electors (not a column of this source)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -648,7 +816,14 @@
     "precinct"
    ],
    "country_column": "municipal_left_block_share",
-   "relative_to": "elec_municipal_2024_total_votes"
+   "relative_to": "elec_municipal_2024_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -674,7 +849,14 @@
     "precinct"
    ],
    "country_column": "municipal_right_block_share",
-   "relative_to": "elec_municipal_2024_total_votes"
+   "relative_to": "elec_municipal_2024_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -700,7 +882,14 @@
     "precinct"
    ],
    "country_column": "municipal_other_share",
-   "relative_to": "elec_municipal_2024_total_votes"
+   "relative_to": "elec_municipal_2024_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -725,7 +914,14 @@
    "native_levels": [
     "precinct"
    ],
-   "relative_to": "elec_municipal_2024_total_votes"
+   "relative_to": "elec_municipal_2024_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -750,7 +946,14 @@
    "native_levels": [
     "precinct"
    ],
-   "relative_to": "elec_municipal_2024_total_votes"
+   "relative_to": "elec_municipal_2024_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -775,7 +978,14 @@
    "native_levels": [
     "precinct"
    ],
-   "relative_to": "elec_municipal_2024_total_votes"
+   "relative_to": "elec_municipal_2024_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -800,7 +1010,14 @@
    "native_levels": [
     "precinct"
    ],
-   "relative_to": "elec_municipal_2024_total_votes"
+   "relative_to": "elec_municipal_2024_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   }
  ]
 }

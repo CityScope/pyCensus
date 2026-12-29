@@ -41,7 +41,7 @@ def _csv(data_dir: Optional[str]) -> Path:
     return path
 
 
-def load(aoi=None, data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
+def load(aoi: Optional[gpd.GeoDataFrame] = None, data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """Hamburg's social monitoring indices (status and dynamics) by statistical area, latest report year.
 
     Args:

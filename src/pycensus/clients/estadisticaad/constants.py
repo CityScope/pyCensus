@@ -3,7 +3,7 @@
 Technical aspects:
     Andorra has 7 parishes ("parroquies" in Catalan; "comú" is their local
     government body). ``PARISH_CODES`` below uses the real ISO 3166-2:AD
-    subdivision codes -- verified 2026-08-20 by cross-checking against the
+    subdivision codes by cross-checking against the
     ``Codi`` field of the Departament d'Estadistica's own hosted parish
     boundary layer (see :mod:`pycensus.andorra.geography`), which returned
     exactly these 7 codes/names:
@@ -33,7 +33,7 @@ PARISH_CODES: Dict[str, str] = {
 # The Departament d'Estadistica's population-by-locality layer
 # (sig.govern.ad, see pycensus.andorra.estadisticaad.loader) spells this
 # parish's name without the "i" ("Sant Julà de Lòria" instead of "Sant
-# Julià de Lòria") -- verified live 2026-08-20 by fetching every distinct
+# Julià de Lòria") by fetching every distinct
 # `parroquia` value from that layer. This is a real discrepancy in the
 # source data, not a guess -- map both spellings to the same code rather
 # than silently dropping that parish's population.
@@ -48,7 +48,7 @@ PARISH_NAME_TO_CODE: Dict[str, str] = {name: code for code, name in PARISH_CODES
 # pycensus.andorra.geography module docstring).
 
 LATEST_YEAR: Dict[str, int] = {
-    "geography": 2026,  # boundary layer fetched/verified live on this date
+    "geography": 2026,  # boundary layer fetched/verified on this date
     "census": 2025,  # latest year column (pob_2025) in the population layer
 }
 

@@ -63,7 +63,14 @@
     "municipality",
     "province"
    ],
-   "country_column": "medianHouseholdIncome"
+   "country_column": "medianHouseholdIncome",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "category": "income",
@@ -92,7 +99,14 @@
     "municipality",
     "province"
    ],
-   "country_column": "meanHouseholdIncome"
+   "country_column": "meanHouseholdIncome",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   }
  ]
 }

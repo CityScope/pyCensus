@@ -6,6 +6,7 @@ Technical aspects:
 """
 
 from __future__ import annotations
+from typing import Sequence
 
 from typing import Optional
 
@@ -120,7 +121,7 @@ def province_code(province: str) -> str:
     from pycensus.clients.ine.constants import PROVINCE_ABBR, PROVINCE_CODES
 
     # Explicit province token "prov01": a bare 2-digit code 01..19 is ambiguous with the autonomous-community codes (resolved first elsewhere),
-    # so callers that mean a PROVINCE (spain_fixed_score) pass "prov<NN>" -- it never matches a community.
+    # so callers that mean a PROVINCE pass "prov<NN>" -- it never matches a community.
     if isinstance(province, str) and province.lower().startswith("prov") and province[4:] in PROVINCE_CODES:
         return province[4:]
 
@@ -145,7 +146,7 @@ def province_code(province: str) -> str:
     raise ValueError(f"Unknown Spain province: '{province}'")
 
 
-def pick_geoid_column(columns) -> Optional[str]:
+def pick_geoid_column(columns: Sequence[str]) -> Optional[str]:
     """Pick the most specific GEOID-like column present.
 
     Args:

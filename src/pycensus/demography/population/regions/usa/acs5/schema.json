@@ -210,7 +210,14 @@
     "state",
     "nation"
    ],
-   "country_column": "population"
+   "country_column": "population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "population16plus",
@@ -243,7 +250,14 @@
     "state",
     "nation"
    ],
-   "country_column": "population16plus"
+   "country_column": "population16plus",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "population25plus",
@@ -276,7 +290,14 @@
     "state",
     "nation"
    ],
-   "country_column": "population25plus"
+   "country_column": "population25plus",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "medianAge",
@@ -308,7 +329,14 @@
     "state",
     "nation"
    ],
-   "country_column": "medianAge"
+   "country_column": "medianAge",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -341,7 +369,14 @@
     "state",
     "nation"
    ],
-   "country_column": "womenAge15to50"
+   "country_column": "womenAge15to50",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -374,7 +409,14 @@
     "state",
     "nation"
    ],
-   "country_column": "womenWithBirthPast12Months"
+   "country_column": "womenWithBirthPast12Months",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "civilianPopulation18plusVeterans",
@@ -406,7 +448,14 @@
     "state",
     "nation"
    ],
-   "country_column": "civilianPopulation18plusVeterans"
+   "country_column": "civilianPopulation18plusVeterans",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "veteranPopulation",
@@ -439,7 +488,14 @@
     "state",
     "nation"
    ],
-   "country_column": "veteranPopulation"
+   "country_column": "veteranPopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

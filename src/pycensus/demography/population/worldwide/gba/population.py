@@ -16,6 +16,7 @@
 `info` reports the totals (WorldPop, census, estimate), the rates, and how many people the estimate adds where WorldPop was incongruent.
 """
 from __future__ import annotations
+from typing import Any, Tuple
 
 import logging
 from typing import Optional
@@ -34,7 +35,7 @@ def _weighted_median(v: np.ndarray, w: np.ndarray) -> float:
 
 def built_surface_population(built: np.ndarray, worldpop: np.ndarray, profile: dict, census: Optional[gpd.GeoDataFrame] = None,
                              census_col: str = "population", min_ratio: float = 0.25, k_nearest: int = 5,
-                             out_tif: Optional[str] = None):
+                             out_tif: Optional[str] = None) -> Tuple[Any, Any]:
     """See the module docstring. Returns (estimate array, info dict).
 
     Args:

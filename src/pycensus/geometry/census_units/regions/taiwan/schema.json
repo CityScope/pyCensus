@@ -1,6 +1,7 @@
 {
   "level": "group",
   "country": "taiwan",
+  "iso": ["TW", "TWN"],
   "info": "Geometry levels of Taiwan.",
   "levels": {
     "nation": {
@@ -9,6 +10,7 @@
       "geometry": "moi"
     },
     "county_city": {
+      "label": "County or city",
       "global": [
         "region",
         "subregion"

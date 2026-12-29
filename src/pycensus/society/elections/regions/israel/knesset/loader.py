@@ -16,6 +16,7 @@ the polygons it overlaps (counts rescaled so each locality total is conserved) -
 Municipal (local authority) results: not obtainable, see :func:`load_local_authorities`.
 """
 from __future__ import annotations
+from typing import Any
 from pycensus.cache import get_data_dir
 
 import json
@@ -215,7 +216,7 @@ def load_knesset_localities(election: int = 25, localities: Iterable[int] = (900
     return electoral.finalize(k, f"national_{year}", "GEOID", sorted(slug.values()))
 
 
-def load_local_authorities(*args, **kw) -> None:
+def load_local_authorities(*args: Any, **kw: Any) -> None:
     """Not available: the Interior Ministry / Central Elections Committee local-authority (mayor + council) results by ballot box
     (Feb 2024 round) are only on gov.il / bechirot.gov.il pages that answer scripted clients with an HTTP 403 WAF block, and data.gov.il has
     no local-election results dataset (only polling-place lists). Not circumvented; see the module report.

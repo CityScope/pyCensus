@@ -32,7 +32,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "commuters_total"
+   "country_column": "commuters_total",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "commuting",
@@ -55,7 +62,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "commuters_public_transport"
+   "country_column": "commuters_public_transport",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "commuting",
@@ -78,7 +92,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "commuters_car"
+   "country_column": "commuters_car",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "commuting",
@@ -101,7 +122,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "commuters_walk"
+   "country_column": "commuters_walk",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "commuting",
@@ -124,7 +152,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "commuters_bike"
+   "country_column": "commuters_bike",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "commuting",
@@ -147,7 +182,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "otherModeCommuters"
+   "country_column": "otherModeCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

@@ -37,6 +37,13 @@
    "count": true,
    "native_levels": [
     "municipality"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -58,6 +65,13 @@
    "count": false,
    "native_levels": [
     "municipality"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   }
  ]

@@ -9,6 +9,8 @@ the matched polygons of their county in proportion to votes, so every county kee
 """
 
 from __future__ import annotations
+from typing import TYPE_CHECKING
+from typing import Any, Optional, Tuple, Union
 
 import gzip
 import json
@@ -20,6 +22,9 @@ import requests
 from pycensus.society.elections.common import default_elections_cache
 from pycensus.society.elections.regions.usa.precincts.nyt2024 import STATE_ABBR
 from pycensus.society.elections.regions.usa.precincts.unofficial import medsl
+
+if TYPE_CHECKING:
+    from pathlib import Path
 
 URL = "https://int.nyt.com/newsgraphics/elections/map-data/2024/national/{st}-precincts-with-results.geojson.gz"
 MIN_MATCHED = 0.90
@@ -39,7 +44,7 @@ def _nyt(st: str, cache_dir=None) -> gpd.GeoDataFrame:
     return g
 
 
-def match_report(st: str, cache_dir=None):
+def match_report(st: str, cache_dir: Optional[str] = None) -> Tuple[gpd.GeoDataFrame, Any, float, Any]:
     """(GeoDataFrame of matched precincts with MEDSL votes, share of MEDSL presidential votes matched, official_boundary share).
 
     Args:
@@ -62,7 +67,7 @@ def match_report(st: str, cache_dir=None):
     return gpd.GeoDataFrame(j, geometry="geometry", crs=4326), m, share, off
 
 
-def load(state_fips: str, cache_dir=None) -> gpd.GeoDataFrame:
+def load(state_fips: str, cache_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """MEDSL 2024 presidential votes matched to NYT precinct polygons (by county and vote counts); unmatched votes spread
     over the county's matched polygons.
 

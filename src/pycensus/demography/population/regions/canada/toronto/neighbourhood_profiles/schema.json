@@ -370,7 +370,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "population"
+   "country_column": "population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -396,7 +403,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "over65Population"
+   "country_column": "over65Population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -422,7 +436,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "under18Population"
+   "country_column": "under18Population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -447,7 +468,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "ageMean"
+   "country_column": "ageMean",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -472,7 +500,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "medianAge"
+   "country_column": "medianAge",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -497,7 +532,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "age_universe"
+   "country_column": "age_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -523,7 +565,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "age0To14Years"
+   "country_column": "age0To14Years",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -549,7 +598,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "age0To4Years"
+   "country_column": "age0To4Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -575,7 +631,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "age5To9Years"
+   "country_column": "age5To9Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -601,7 +664,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "age10To14Years"
+   "country_column": "age10To14Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -627,7 +697,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "age15To64Years"
+   "country_column": "age15To64Years",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -653,7 +730,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "age15To19Years"
+   "country_column": "age15To19Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -679,7 +763,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "age20To24Years"
+   "country_column": "age20To24Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -705,7 +796,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "age25To29Years"
+   "country_column": "age25To29Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -731,7 +829,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "age30To34Years"
+   "country_column": "age30To34Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -757,7 +862,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "age35To39Years"
+   "country_column": "age35To39Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -783,7 +895,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "age40To44Years"
+   "country_column": "age40To44Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -809,7 +928,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "age45To49Years"
+   "country_column": "age45To49Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -835,7 +961,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "age50To54Years"
+   "country_column": "age50To54Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -861,7 +994,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "age55To59Years"
+   "country_column": "age55To59Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -887,7 +1027,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "age60To64Years"
+   "country_column": "age60To64Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -913,7 +1060,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "age65YearsAndOver"
+   "country_column": "age65YearsAndOver",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -939,7 +1093,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "age65To69Years"
+   "country_column": "age65To69Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -965,7 +1126,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "age70To74Years"
+   "country_column": "age70To74Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -991,7 +1159,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "age75To79Years"
+   "country_column": "age75To79Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1017,7 +1192,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "age80To84Years"
+   "country_column": "age80To84Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1043,7 +1225,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "age85YearsAndOver"
+   "country_column": "age85YearsAndOver",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1069,7 +1258,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "personsHhChildren"
+   "country_column": "personsHhChildren",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1095,7 +1291,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "limAt0To17Years"
+   "country_column": "limAt0To17Years",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1121,7 +1324,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "limAt18To64Years"
+   "country_column": "limAt18To64Years",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1147,7 +1357,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "limAt65YearsAndOver"
+   "country_column": "limAt65YearsAndOver",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1173,7 +1390,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "licoAt0To17Years"
+   "country_column": "licoAt0To17Years",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1199,7 +1423,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "licoAt18To64Years"
+   "country_column": "licoAt18To64Years",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1225,7 +1456,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "licoAt65YearsAndOver"
+   "country_column": "licoAt65YearsAndOver",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1251,7 +1489,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhTypeWithChildren"
+   "country_column": "hhTypeWithChildren",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1277,7 +1522,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhTypeWithoutChildren"
+   "country_column": "hhTypeWithoutChildren",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

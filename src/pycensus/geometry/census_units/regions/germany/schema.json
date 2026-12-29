@@ -1,6 +1,7 @@
 {
   "level": "group",
   "country": "germany",
+  "iso": ["DE", "DEU"],
   "info": "Geometry levels of Germany.",
   "levels": {
     "nation": {

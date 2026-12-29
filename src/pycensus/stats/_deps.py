@@ -1,6 +1,6 @@
-from typing import Sequence
 
-def need(*names: Sequence[str]) -> list:
+def need(*names: str) -> list:
+    """Import the modules; ``ImportError`` naming the ``stats`` extra if one is missing."""
     try:
         import importlib
         return [importlib.import_module(n) for n in names]

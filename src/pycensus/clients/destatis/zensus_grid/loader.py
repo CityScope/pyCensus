@@ -1,7 +1,7 @@
 """Loader for Destatis' Zensus 2022 100m x 100m INSPIRE population grid.
 
 Technical aspects:
-    Real, keyless, live-downloadable source (verified live 2026-08-22):
+    Real, keyless, live-downloadable source:
     ``https://www.destatis.de/static/DE/zensus/gitterdaten/Zensus2022_Bevoelkerungszahl.zip``,
     linked from the official Zensus 2022 results page
     (https://www.zensus2022.de -> "Ergebnisse des Zensus" ->
@@ -18,7 +18,7 @@ Technical aspects:
     same CRS (verified: always corner + 50m); ``Einwohner`` is the real
     2022-05-15 census population count for that cell.
 
-    Verified live 2026-08-22: summing all 3,088,037 real cell populations
+: summing all 3,088,037 real cell populations
     gives 82,570,995 -- about 2.1% below Zensus 2022's official published
     national total (84,358,845). This gap is NOT a fabrication/sourcing
     problem: German gridded Zensus output applies statistical disclosure
@@ -57,7 +57,7 @@ import pandas as pd
 import requests
 from shapely.geometry import box
 
-# Real, live-verified 2026-08-22 (see module docstring).
+# Real (see module docstring).
 GRID_ZIP_URL = "https://www.destatis.de/static/DE/zensus/gitterdaten/Zensus2022_Bevoelkerungszahl.zip"
 GRID_CSV_NAME = "Zensus2022_Bevoelkerungszahl_100m-Gitter.csv"
 GRID_CRS = 3035  # ETRS89-LAEA Europe, the real INSPIRE grid CRS Destatis publishes in.
@@ -124,7 +124,7 @@ def download_grid(data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
 
 
 def load(
-    aoi=None,
+    aoi: Optional[gpd.GeoDataFrame] = None,
     data_dir: Optional[str] = None,
 ) -> gpd.GeoDataFrame:
     """Return real Zensus 2022 100m grid cells intersecting ``aoi``.
@@ -145,7 +145,7 @@ def load(
     return gdf
 
 
-#: Extra Zensus 2022 100 m grid tables (all from https://www.destatis.de/static/DE/zensus/gitterdaten/, verified live 2026-10-22):
+#: Extra Zensus 2022 100 m grid tables:
 #: logical table -> (zip name, csv name inside, {csv column -> destatis schema feature}); `adultPopulation` is the sum of the 18+ columns.
 EXTRA_TABLES = {
     "age": ("Alter_in_5_Altersklassen", "Zensus2022_Alter_in_5_Altersklassen_100m-Gitter.csv",
@@ -173,6 +173,10 @@ EXTRA_TABLES = {
 }
 
 
+#: the columns of EXTRA_TABLES that are averages or rates of a cell, with the column that weights them: they are averaged, never added up
+WEIGHT_OF = {"rentPerM2Mean": "households", "homeownerRate": "households", "vacancyRate": "households", "homeSizeM2Mean": "households", "ageMean": "population"}
+
+
 def _extra_table(key: str, raw_dir: Path) -> pd.DataFrame:
     """One extra grid table as a parquet-cached frame (GEOID + schema features); suppressed cells ('-') are NaN."""
     zip_name, csv_name, mapping = EXTRA_TABLES[key]
@@ -195,7 +199,7 @@ def _extra_table(key: str, raw_dir: Path) -> pd.DataFrame:
     return df
 
 
-def load_extra(aoi=None, data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
+def load_extra(aoi: Optional[gpd.GeoDataFrame] = None, data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """The base population grid cells in ``aoi`` joined with every `EXTRA_TABLES` column (``destatis_*`` schema names, no prefix).
 
     Args:
@@ -209,9 +213,11 @@ def load_extra(aoi=None, data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     grid = load(aoi, data_dir)[["GEOID", "geometry"]]
     for key in EXTRA_TABLES:
         grid = grid.merge(_extra_table(key, raw_dir), on="GEOID", how="left")
+    for rate in ("homeownerRate", "vacancyRate"):     # the tables hold no 0: a square with dwellings and no value has no owner / no vacant dwelling (with it Germany's owner rate is the official one)
+        grid[rate] = grid[rate].where(grid[rate].notna() | grid["homeSizeM2Mean"].isna(), 0.0)
     age = ["population18to29", "population30to49", "population50to64", "over65Population"]
     grid["adultPopulation"] = grid[age].sum(axis=1, min_count=1)
     return grid
 
 
-__all__ = ["load_extra", "EXTRA_TABLES", "download_grid", "load", "GRID_ZIP_URL", "GRID_CSV_NAME", "GRID_CRS", "CELL_SIZE_M"]
+__all__ = ["load_extra", "WEIGHT_OF", "EXTRA_TABLES", "download_grid", "load", "GRID_ZIP_URL", "GRID_CSV_NAME", "GRID_CRS", "CELL_SIZE_M"]

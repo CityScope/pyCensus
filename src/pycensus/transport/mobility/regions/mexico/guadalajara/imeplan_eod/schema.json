@@ -35,7 +35,14 @@
     "ageb",
     "microzone"
    ],
-   "country_column": "commuters_total"
+   "country_column": "commuters_total",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "commuting",
@@ -59,7 +66,14 @@
     "ageb",
     "microzone"
    ],
-   "country_column": "sampleCommuters"
+   "country_column": "sampleCommuters",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "commuting",
@@ -90,7 +104,14 @@
     "ageb",
     "microzone"
    ],
-   "country_column": "commuters_public_transport"
+   "country_column": "commuters_public_transport",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "commuting",
@@ -119,7 +140,14 @@
     "ageb",
     "microzone"
    ],
-   "country_column": "busCommuters"
+   "country_column": "busCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "commuting",
@@ -143,7 +171,14 @@
     "ageb",
     "microzone"
    ],
-   "country_column": "brtCommuters"
+   "country_column": "brtCommuters",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "commuting",
@@ -167,7 +202,14 @@
     "ageb",
     "microzone"
    ],
-   "country_column": "railCommuters"
+   "country_column": "railCommuters",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "commuting",
@@ -191,7 +233,14 @@
     "ageb",
     "microzone"
    ],
-   "country_column": "commuters_car"
+   "country_column": "commuters_car",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "commuting",
@@ -215,7 +264,14 @@
     "ageb",
     "microzone"
    ],
-   "country_column": "motorcycleCommuters"
+   "country_column": "motorcycleCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "commuting",
@@ -239,7 +295,14 @@
     "ageb",
     "microzone"
    ],
-   "country_column": "commuters_walk"
+   "country_column": "commuters_walk",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "commuting",
@@ -264,7 +327,14 @@
     "ageb",
     "microzone"
    ],
-   "country_column": "commuters_bike"
+   "country_column": "commuters_bike",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "commuting",
@@ -288,7 +358,14 @@
     "ageb",
     "microzone"
    ],
-   "country_column": "employerShuttleCommuters"
+   "country_column": "employerShuttleCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "commuting",
@@ -317,7 +394,14 @@
     "ageb",
     "microzone"
    ],
-   "country_column": "otherModeCommuters"
+   "country_column": "otherModeCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

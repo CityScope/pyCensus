@@ -6,6 +6,7 @@ Technical aspects:
 """
 
 from __future__ import annotations
+from typing import Sequence
 
 from typing import Optional
 
@@ -75,7 +76,7 @@ def state_code(state: str) -> str:
     raise ValueError(f"Unknown Mexico state: '{state}'")
 
 
-def pick_geoid_column(columns) -> Optional[str]:
+def pick_geoid_column(columns: Sequence[str]) -> Optional[str]:
     """Pick the most specific GEOID-like column present.
 
     Args:

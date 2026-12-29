@@ -34,7 +34,14 @@
     "comuna"
    ],
    "country_column": "workplace_jobs_total",
-   "unit": ""
+   "unit": "",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

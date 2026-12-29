@@ -17,12 +17,16 @@ races and the Hispanic group are. Black and Muslim are never in one partition.
     ethnocultural.add_ethnocultural_minority(df, "usa")             # adds ethnoculturalMinority (the sum) to a table
 """
 from __future__ import annotations
+from typing import TYPE_CHECKING
 
 import json
 from pathlib import Path
 from typing import Dict, List, Optional
 
 import numpy as np
+
+if TYPE_CHECKING:
+    import pandas as pd
 
 ROOT = Path(__file__).resolve().parent / "society" / "ethnocultural" / "regions"
 
@@ -78,7 +82,7 @@ def _find(df, name: str):
     return twins[0] if twins else None
 
 
-def add_ethnocultural_minority(df, country: str, region: Optional[str] = None, population: str = "population"):
+def add_ethnocultural_minority(df: pd.DataFrame, country: str, region: Optional[str] = None, population: str = "population") -> Optional[pd.Series]:
     """Add ``ethnoculturalMinority`` (the people of the preset's groups) to ``df`` when the preset is valid and every column it needs is present.
 
     Args:

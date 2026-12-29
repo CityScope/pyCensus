@@ -1,0 +1,38 @@
+{
+ "country": "spain",
+ "source": "ptma",
+ "full_name": "Andalusian metropolitan transport plans (PTMA): municipal transit share of the plans' household mobility surveys (Jaén EDJ18 so far)",
+ "url": "https://www.juntadeandalucia.es/organismos/fomentoymovilidad/areas/infraestructuras-movilidad/planes-movilidad-sostenible/paginas/plan-movilidad-area-jaen.html",
+ "levels": [
+  "municipality"
+ ],
+ "features": [
+  {
+   "category": "commuting",
+   "feature_name": "share_transit",
+   "original_name": "% Reparto Modal en Transporte Público",
+   "info": "Share of trips by public transport",
+   "definition": "Share of the trips of the residents of a municipality made by public transport (priority mode), household mobility survey of the metropolitan transport plan.",
+   "type": "share",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "copy",
+   "native_levels": [
+    "municipality"
+   ],
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": false,
+   "country_column": "transit_share",
+   "universe_note": "trips of the residents",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
+  }
+ ]
+}

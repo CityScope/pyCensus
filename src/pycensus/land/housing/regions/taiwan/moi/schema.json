@@ -71,7 +71,14 @@
     "district",
     "nation"
    ],
-   "country_column": "taxpayerUnits"
+   "country_column": "taxpayerUnits",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

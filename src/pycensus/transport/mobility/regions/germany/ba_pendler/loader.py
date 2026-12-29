@@ -1,8 +1,7 @@
 """Loader for BA (Bundesagentur fuer Arbeit) Pendlerstatistik (commuter statistics) by Gemeinde.
 
 Technical aspects:
-    Real, keyless, single-file national bulk download (verified live
-    2026-08-25): BA's "Gemeindedaten aus der Beschaeftigungsstatistik"
+    Real, keyless, single-file national bulk download: BA's "Gemeindedaten aus der Beschaeftigungsstatistik"
     report, found via
     https://statistik.arbeitsagentur.de/DE/Navigation/Footer/Top-Produkte/
     Gemeindedaten-sozialversicherungspflichtig-Beschaeftigter-Nav.html ->
@@ -12,7 +11,7 @@ Technical aspects:
     ``https://statistik.arbeitsagentur.de/Statistikdaten/Detail/{period}/
     iiia6/beschaeftigung-sozbe-gemband/gemband-dlk-0-{period}-xlsx.xlsx``.
     ``requests.get`` with no special headers/params returns it directly
-    (200, verified live).
+.
 
     The 'Gemeindedaten' sheet (11,836 rows for period 202506) is a real
     Wohnort/Arbeitsort/Pendler cross-tab: every row's first column ('Schl.
@@ -21,10 +20,7 @@ Technical aspects:
     AGS also present in the same sheet -- filtered to 8-digit rows only,
     see :func:`_parse_gemeindedaten`.
 
-    Real column layout (verified live against the workbook's merged
-    header rows 4-7, see ``germany/schema/ba_pendler_schema.json`` for the
-    full live-verification note and cross-checks against Hamburg and
-    Pinneberg):
+    Real column layout:
         col C  -- Wohnort (residentWorkers)
         col K  -- Arbeitsort (pendlerJobsAtWorkplace; matches ``..ba``'s
                   AMK ``jobsTotal`` exactly for Hamburg, same Stichtag)
@@ -44,6 +40,7 @@ Source:
 """
 
 from __future__ import annotations
+from typing import Union
 from pycensus.cache import get_data_dir
 
 import io
@@ -64,7 +61,7 @@ from pycensus.canonical import apply_canonical_names
 IMPLEMENTED_LEVELS = ("gemeinde", "kreis")
 
 # Latest "Gemeindedaten aus der Beschaeftigungsstatistik" period confirmed
-# live 2026-08-25 (yyyymm folder, Stichtag 30.06 of the corresponding year).
+# (yyyymm folder, Stichtag 30.06 of the corresponding year).
 LATEST_PENDLER_PERIOD = "202506"
 
 GEMBAND_XLSX_URL = (
@@ -218,11 +215,11 @@ def _fetch_missing(missing_prefixed, level, region, year, cache_dir, data_dir=No
 
 
 def load(
-    aoi=None,
-    regions=None,
+    aoi: Optional[gpd.GeoDataFrame] = None,
+    regions: Optional[Union[str, List[str]]] = None,
     level: str = "gemeinde",
     year: str="latest",
-    cache_dir=None,
+    cache_dir: Optional[str] = None,
     cache: bool = True,
     data_dir: Optional[str] = None,
 ) -> gpd.GeoDataFrame:

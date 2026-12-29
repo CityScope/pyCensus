@@ -5,11 +5,7 @@ Note:
     in :mod:`pycensus.israel.cbs.schema` (``population``, ``households``) --
     kept as convenience helpers even though CBS's own ``pop_density`` and
     ``size_avg`` fields already cover the same ground natively (schema.json
-    fields ``populationDensity``/``householdSizeMean``). Earlier versions of
-    this module defined formulas over fabricated fields (Jewish/Arab share,
-    immigration decade breakdowns, fertility rate, etc.) that do not exist
-    in the real CBS locality dataset wired up in ``cbs/schema.json`` -- those
-    were removed rather than kept as dead code referencing non-existent columns.
+    fields ``populationDensity``/``householdSizeMean``).
 """
 
 from __future__ import annotations

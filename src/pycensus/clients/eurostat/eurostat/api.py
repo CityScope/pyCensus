@@ -5,8 +5,7 @@ Technical aspects:
     JSON-stat dataset: ``value`` is a sparse ``{flat index: number}`` map over the cartesian product of the dimensions
     listed in ``id`` with sizes ``size``. :func:`fetch` fixes every dimension except ``geo`` and ``time`` (it raises if
     the filters leave another dimension with several categories, so values of different meaning are never mixed) and
-    returns a long table ``geo, time, value``. ``geoLevel=nuts0..3`` restricts ``geo`` to one NUTS level. Checked live
-    2026-11-17.
+    returns a long table ``geo, time, value``. ``geoLevel=nuts0..3`` restricts ``geo`` to one NUTS level.-17.
 """
 
 from __future__ import annotations

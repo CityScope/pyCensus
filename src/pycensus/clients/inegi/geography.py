@@ -2,16 +2,14 @@
 
 Technical aspects:
     Boundaries come from INEGI's Marco Geoestadistico Nacional (MGN), a
-    per-state shapefile bundle (see
-    :data:`pycensus.mexico.constants.MARCO_GEOESTADISTICO_URLS`, verified
-    2026-08-19). Real boundaries are implemented for ``state``,
+    per-state shapefile bundle. Real boundaries are implemented for ``state``,
     ``municipality``, ``ageb`` (urban AGEB only, ``{state}a.shp``), and
     ``block`` (urban manzana, ``{state}m.shp``) -- the levels INEGI's
     per-state MGN zip covers cleanly and that pair with a real
     attribute-side source (ITER for state/municipality, RESAGEBURB for
     AGEB/block, see :mod:`pycensus.mexico.api`).
 
-    ``block`` pairing was live-verified end-to-end 2026-08-22 against
+    ``block`` pairing was against
     Jalisco (state "14"): joining
     :func:`pycensus.mexico.api.fetch_block_totals`'s ``GEOID`` (16-digit
     ENTIDAD+MUN+LOC+AGEB+MZA) against the real ``14m.shp`` boundary's

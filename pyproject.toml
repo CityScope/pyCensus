@@ -4,11 +4,13 @@ version = "1.1.0"
 description = "Common-schema loaders for national census sources, ready to drop into a geohierarchy.GeoHierarchy."
 readme = "README.md"
 requires-python = ">=3.10"
+license = "EUPL-1.2"
 authors = [
     { name = "Miguel Ureña Pliego" }
 ]
 dependencies = [
     "geohierarchy @ git+https://github.com/CityScope/geohierarchy.git",
+    "pygeofeatures @ git+https://github.com/CityScope/pyGeoFeatures.git",
     "polars>=1.0.0",
     "geopandas>=0.14.0",
     "pandas>=2.3.3",
@@ -41,6 +43,10 @@ dev-dependencies = [
     "nbclient>=0.10.0",
 ]
 
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["live: network test, run with PTLOS_LIVE_TESTS=1"]
+
 [tool.setuptools]
 package-dir = {"" = "src"}
 
@@ -58,6 +64,8 @@ rapids = ["cudf-cu12", "cugraph-cu12"]
 stats = ["scipy>=1.11", "scikit-learn>=1.4", "pyproj>=3.6"]
 # Gradient-boosting attribution (pycensus.stats.attribution): SHAP per block and double machine learning.
 stats-boosting = ["pycensus[stats]", "lightgbm>=4.0", "shap>=0.45"]
+# Village outlines of Taiwan, read from OpenStreetMap extracts (.osm.pbf).
+osm = ["pygeofeatures[osm] @ git+https://github.com/CityScope/pyGeoFeatures.git"]
 
 # Street-network centrality per H3 cell (pycensus.transport.centrality): computed by UrbanAccessAnalyzer, imported only when the function is called.
 # UrbanAccessAnalyzer itself depends on pycensus, so this extra is the one place the layers meet upwards: it is optional and never needed to load census data.

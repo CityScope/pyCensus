@@ -6,98 +6,196 @@
    "definition": "Number of residents aged 18 to 64 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "civilianPopulation18plusVeterans": {
    "info": "Civilian population aged 18+",
    "definition": "Civilian population aged 18+ (universe of the veteran status table).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "femalePopulation": {
    "info": "Number of residents who are female",
    "definition": "Number of residents who are female.",
    "type": "count",
    "unit": "",
-   "global": "femalePopulation"
+   "global": "femalePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "malePopulation": {
    "info": "Number of residents who are male",
    "definition": "Number of residents who are male.",
    "type": "count",
    "unit": "",
-   "global": "malePopulation"
+   "global": "malePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "medianAge": {
    "info": "Median age of the population",
    "definition": "Median age of the population.",
    "type": "median",
    "unit": "years",
-   "global": "medianAge"
+   "global": "medianAge",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   "over65Population": {
    "info": "Number of residents aged 65 years or older",
    "definition": "Number of residents aged 65 years or older.",
    "type": "count",
    "unit": "",
-   "global": "over65Population"
+   "global": "over65Population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "population": {
    "info": "Number of people residing in the geographic area",
    "definition": "Number of people residing in the geographic area.",
    "type": "count",
    "unit": "",
-   "global": "population"
+   "global": "population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "population16plus": {
    "info": "Number of residents aged 16 years or older",
    "definition": "Number of residents aged 16 years or older.",
    "type": "count",
    "unit": "",
-   "global": "population16plus"
+   "global": "population16plus",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "population25plus": {
    "info": "Population aged 25 years or older",
    "definition": "Population aged 25 years or older (denominator for educational attainment breakdowns).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "under18Population": {
    "info": "Number of residents younger than 18 years old",
    "definition": "Number of residents younger than 18 years old.",
    "type": "count",
    "unit": "",
-   "global": "under18Population"
+   "global": "under18Population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "urbanPopulation": {
    "info": "Residents of 2020 Census urban areas",
    "definition": "Residents of 2020 Census urban areas (table P2 URBAN AND RURAL, !!Total:!!Urban).",
    "type": "count",
    "unit": "",
-   "global": "urbanPopulation"
+   "global": "urbanPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "veteranPopulation": {
    "info": "Civilian veterans aged 18+",
    "definition": "Civilian veterans aged 18+.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "womenAge15to50": {
    "info": "Number of women aged 15 to 50 years",
    "definition": "Number of women aged 15 to 50 years (denominator for recent-fertility breakdowns).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "womenWithBirthPast12Months": {
    "info": "Number of women aged 15 to 50 who had a birth in the past",
    "definition": "Number of women aged 15 to 50 who had a birth in the past 12 months.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

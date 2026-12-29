@@ -11,6 +11,7 @@ Layout: ``<domain>/<topic>/<worldwide|regions>/<region or country>/[<subregion>/
 from __future__ import annotations
 
 import json
+from functools import lru_cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -21,6 +22,11 @@ SCOPES = ("worldwide", "regions")
 CLIENT_FOLDER = {
     "usa": "us_census", "spain": "ine", "euskadi": "eustat", "andorra": "estadisticaad", "canada": "statcan", "chile": "ine_chile", "eu": "eurostat",
     "germany": "destatis", "israel": "cbs", "mexico": "inegi", "taiwan": "moi",
+    "albania": "instat_albania", "armenia": "armstat", "austria": "statistik_austria", "azerbaijan": "azstat", "belgium": "statbel", "croatia": "dzs",
+    "cyprus": "cystat", "czechia": "csu", "france": "insee", "georgia": "geostat", "greece": "elstat", "hungary": "ksh",
+    "italy": "agid", "kosovo": "ask_kosovo", "liechtenstein": "llv", "luxembourg": "statec", "moldova": "nbs_md", "monaco": "imsee",
+    "montenegro": "monstat", "netherlands": "cbs_nl", "north_macedonia": "makstat", "poland": "gugik", "portugal": "ine_portugal", "romania": "insse",
+    "serbia": "rzs", "slovakia": "susr", "slovenia": "surs", "switzerland": "bfs", "turkey": "tuik", "ukraine": "ocha_ukr",
 }
 
 
@@ -41,7 +47,7 @@ def load_columns(path: str | Path) -> dict[str, dict]:
     Returns:
         Column name -> metadata dict.
     """
-    j = json.loads(Path(path).read_text())
+    j = json.loads(Path(path).read_text(encoding="utf-8"))
     if isinstance(j, dict) and "features" in j:
         return {f["feature_name"]: f for f in j["features"]}
     if isinstance(j, dict) and isinstance(j.get("fields"), dict):  # a cadaster source: its fields are the unified building columns
@@ -99,12 +105,12 @@ def source_features(country: str, source: str) -> list[dict]:
     out = []
     for d in downloader_dirs():
         if d.name == source and country in d.relative_to(ROOT).parts:
-            j = json.loads((d / "schema.json").read_text())
+            j = json.loads((d / "schema.json").read_text(encoding="utf-8"))
             out += j.get("features", []) if isinstance(j, dict) else j
     if not out:
         f = client_schema(country, source)
         if f.is_file():
-            j = json.loads(f.read_text())
+            j = json.loads(f.read_text(encoding="utf-8"))
             out = j.get("features", []) if isinstance(j, dict) else j
     return out
 
@@ -124,19 +130,20 @@ def client_schema_files() -> list[tuple[Path, str]]:
 
 def is_group(schema: str | Path) -> bool:
     """True for the ``schema.json`` of a folder above the downloaders (it declares ``"level": "group"``)."""
-    j = json.loads(Path(schema).read_text())
+    j = json.loads(Path(schema).read_text(encoding="utf-8"))
     return isinstance(j, dict) and j.get("level") == "group"
+
+
+@lru_cache(maxsize=None)
+def _downloaders(root: Path, domains: tuple) -> tuple:
+    """Every downloader folder of these domains (the tree is read once per process)."""
+    return tuple(f.parent for dom in domains if (root / dom).is_dir() for f in sorted((root / dom).rglob("schema.json"))
+                 if len(f.relative_to(root).parts) >= 5 and f.relative_to(root).parts[2] in SCOPES and not is_group(f))
 
 
 def downloader_dirs(domain: str | None = None, topic: str | None = None) -> list[Path]:
     """Every downloader folder (its ``schema.json`` is not a group file) below ``<domain>/<topic>/<worldwide|regions>``, optionally for one domain / topic."""
-    out = []
-    for dom in ([domain] if domain else DOMAINS):
-        for f in sorted((ROOT / dom).rglob("schema.json")) if (ROOT / dom).is_dir() else []:
-            parts = f.relative_to(ROOT).parts
-            if len(parts) >= 5 and parts[2] in SCOPES and (topic is None or parts[1] == topic) and not is_group(f):
-                out.append(f.parent)
-    return out
+    return [d for d in _downloaders(ROOT, (domain,) if domain else tuple(DOMAINS)) if topic is None or d.relative_to(ROOT).parts[1] == topic]
 
 
 def all_schema_files() -> list[Path]:
@@ -179,7 +186,7 @@ def groups_above(downloader: str | Path) -> list[Path]:
 
 def _country_columns(schema: str | Path) -> dict[str, str]:
     """``{column: country_column}`` of a schema file (any of its forms)."""
-    j = json.loads(Path(schema).read_text())
+    j = json.loads(Path(schema).read_text(encoding="utf-8"))
     if isinstance(j, dict) and isinstance(j.get("country_columns"), dict):
         return dict(j["country_columns"])
     return {c: m["country_column"] for c, m in load_columns(schema).items() if isinstance(m, dict) and m.get("country_column")}
@@ -232,7 +239,7 @@ def validate(topic: str | Path) -> list[str]:
         List of messages (empty = valid).
     """
     t = Path(topic).resolve()
-    gnames = {f["feature_name"] for f in json.loads((ROOT / "census" / "global_schema.json").read_text())}
+    gnames = {f["feature_name"] for f in json.loads((ROOT / "census" / "global_schema.json").read_text(encoding="utf-8"))}
     msgs = []
     for d in [x for x in downloader_dirs() if t in x.parents]:
         for c, m in load_columns(d / "schema.json").items():

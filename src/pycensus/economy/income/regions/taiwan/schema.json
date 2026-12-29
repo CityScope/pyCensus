@@ -6,28 +6,56 @@
    "definition": "First quartile of total income per taxpayer unit. (Ministry of Finance income tax statistics by village.)",
    "type": "median",
    "unit": "TWD",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   "incomeThirdQuartile": {
    "info": "Third quartile of total income per taxpayer unit",
    "definition": "Third quartile of total income per taxpayer unit. (Ministry of Finance income tax statistics by village.)",
    "type": "median",
    "unit": "TWD",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   "meanHouseholdIncome": {
    "info": "Mean total income per taxpayer unit",
    "definition": "Mean total income per taxpayer unit. (Ministry of Finance income tax statistics by village.)",
    "type": "mean",
    "unit": "TWD",
-   "global": "meanHouseholdIncome"
+   "global": "meanHouseholdIncome",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   "medianHouseholdIncome": {
    "info": "Median total income per taxpayer unit",
    "definition": "Median total income per taxpayer unit. (Ministry of Finance income tax statistics by village.)",
    "type": "median",
    "unit": "TWD",
-   "global": "medianHouseholdIncome"
+   "global": "medianHouseholdIncome",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   }
  }
 }

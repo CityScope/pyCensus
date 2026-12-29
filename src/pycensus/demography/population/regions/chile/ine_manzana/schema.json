@@ -78,7 +78,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "population"
+   "country_column": "population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -104,7 +111,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "malePopulation"
+   "country_column": "malePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -130,7 +144,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "femalePopulation"
+   "country_column": "femalePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -155,7 +176,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "population0to5"
+   "country_column": "population0to5",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -180,7 +208,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "population6to13"
+   "country_column": "population6to13",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -205,7 +240,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "population14to17"
+   "country_column": "population14to17",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -230,7 +272,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "population18to24"
+   "country_column": "population18to24",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -255,7 +304,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "population25to44"
+   "country_column": "population25to44",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -280,7 +336,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "population45to59"
+   "country_column": "population45to59",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -305,7 +368,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "population60plus"
+   "country_column": "population60plus",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -333,7 +403,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "under18Population"
+   "country_column": "under18Population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -362,7 +439,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "adultPopulation"
+   "country_column": "adultPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

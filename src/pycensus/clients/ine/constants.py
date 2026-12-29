@@ -16,13 +16,10 @@ Technical aspects:
 
     Province codes below are INE's real 2-digit codification, cross-checked
     against GISCO's LAU ``LAU_ID`` prefixes and INE's own OGC API Features
-    ``CPRO`` field (both verified live in :mod:`pycensus.spain.geography`,
+    ``CPRO`` field (both verified in :mod:`pycensus.spain.geography`,
     e.g. ``CPRO="20"`` == Gipuzkoa, ``LAU_ID="44001"`` == Ababuj, Teruel
-    (province "44")). An earlier version of this module had these codes
-    shifted/fabricated (e.g. "23"=La Coruña, "28"=Lugo, missing Ceuta/
-    Melilla as 51/52) -- see ``tests/test_spain.py::
-    test_province_code_matches_real_ine_codification`` for the regression
-    guard.
+    (province "44")). ``tests/test_spain.py::
+    test_province_code_matches_real_ine_codification`` guards them.
 
 Source:
     https://www.ine.es/

@@ -12,6 +12,7 @@ Modes: ``walk`` (a pie), ``bicycle``, ``other``, ``transit`` (transporte publico
 (North, South, East, West). The counts are the survey's expanded trips of a working day; shares are of the district's total. Only the residence district is given (no origin-destination by mode).
 """
 from __future__ import annotations
+from typing import TYPE_CHECKING
 
 import re
 from pathlib import Path
@@ -21,6 +22,10 @@ import pandas as pd
 
 from pycensus.cache import default_cache_dir
 from pycensus.clients.ine._http import download
+from pycensus.documents import pdf_text
+
+if TYPE_CHECKING:
+    import geopandas as gpd
 
 URL = "https://www.zaragoza.es/contenidos/movilidad/resultados-encuesta-domiciliaria.pdf"
 ROW = re.compile(r"^(\d\d)\s*-\s*(.+?)\s+([\d.\-]+)\s+([\d.\-]+)\s+([\d.\-]+)\s+([\d.\-]+)\s+([\d.\-]+)\s+([\d.]+)\s+\d+%")
@@ -66,19 +71,16 @@ def districts(kind: str = "trips", cache_dir: Optional[str] = None) -> pd.DataFr
         kind: ``trips`` or ``stages``.
         cache_dir: Cache folder; None = the pycensus cache.
     """
-    import pdfplumber
-
     d = (Path(cache_dir) if cache_dir else Path(default_cache_dir())) / "spain" / "zaragoza"
     f = download(URL, d / "resultados-encuesta-domiciliaria.pdf")
-    with pdfplumber.open(f) as pdf:
-        text = "\n".join((p.extract_text(x_tolerance=1.5) or "") for p in pdf.pages)
+    text = pdf_text(f, x_tolerance=1.5)
     return parse(text)[kind]
 
 
 ZONES_URL = "https://idezar-sig.zaragoza.es/servicios/geoserver/urbanismo/wfs"   # open data of the city (IDEZar), layer urbanismo:Distritos_Municipales
 
 
-def zones(cache_dir: Optional[str] = None):
+def zones(cache_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """Polygons of the urban districts 01-14 of the city (the survey's rural zones 15-18, north / south / east / west, have no polygon in the city's layer), WGS84.
 
     Args:
@@ -103,7 +105,7 @@ def zones(cache_dir: Optional[str] = None):
     return gpd.GeoDataFrame({"district": g["codigo"].astype(str).str.zfill(2).to_numpy(), "name": g["nombre"].to_numpy()}, geometry=g.geometry.to_numpy(), crs=4326).sort_values("district").reset_index(drop=True)
 
 
-def districts_geo(kind: str = "trips", cache_dir: Optional[str] = None):
+def districts_geo(kind: str = "trips", cache_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """``districts(kind)`` on the polygons of ``zones()`` (the rural zones have no polygon and are left out).
 
     Args:
@@ -111,5 +113,14 @@ def districts_geo(kind: str = "trips", cache_dir: Optional[str] = None):
         cache_dir: Cache folder.
     """
     d = districts(kind, cache_dir)
-    d = d.reset_index() if "district" not in d.columns else d
-    return zones(cache_dir).merge(d.drop(columns=[c for c in ("name",) if c in d.columns]), on="district", how="left")
+    import unicodedata
+
+    def key(s):
+        return "".join(c for c in unicodedata.normalize("NFD", str(s).lower()) if c.isalnum() and not unicodedata.combining(c))
+
+    # the survey's district codes (alphabetical) are not the city layer's: the districts are matched by name
+    d = d.reset_index(drop=True).rename(columns={"district": "survey_district"})
+    d["_k"] = d["survey_district"].map(key)
+    z = zones(cache_dir)
+    z["_k"] = z["name"].map(key)
+    return z.merge(d, on="_k", how="left").drop(columns="_k")

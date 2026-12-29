@@ -15,6 +15,7 @@ The plan (PDF, 42 MB) and the city's neighbourhood polygons (``Auzoak.zip``, ope
     donostia_pmus.load()       # + neighbourhood geometry
 """
 from __future__ import annotations
+from typing import Any
 
 import re
 import subprocess
@@ -105,7 +106,7 @@ def table(cache_dir: Optional[str] = None) -> pd.DataFrame:
     return t
 
 
-def load(aoi: Optional[gpd.GeoDataFrame] = None, cache_dir: Optional[str] = None, **_) -> gpd.GeoDataFrame:
+def load(aoi: Optional[gpd.GeoDataFrame] = None, cache_dir: Optional[str] = None, **_: Any) -> gpd.GeoDataFrame:
     """Trips by mode with the neighbourhood polygons (the city's Auzoak layer, one polygon per code).
 
     Args:

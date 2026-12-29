@@ -7,6 +7,8 @@ district among its blocks, and as the ``eligible_voters`` the turnout is measure
 """
 
 from __future__ import annotations
+from typing import TYPE_CHECKING
+from typing import Any
 
 import io
 import time
@@ -15,6 +17,9 @@ from typing import Optional
 
 import numpy as np
 import pandas as pd
+
+if TYPE_CHECKING:
+    from numpy.typing import ArrayLike
 
 URL = "https://www2.census.gov/programs-surveys/decennial/rdo/datasets/2022/2022-cvap/CVAP_2018-2022_ACS_csv_files.zip"
 ATTRIBUTION = "U.S. Census Bureau, Citizen Voting Age Population by Race and Ethnicity, ACS 2018-2022 special tabulation (2020 block groups)."
@@ -61,7 +66,7 @@ def load_blockgroups(cache_dir: Optional[str] = None) -> pd.Series:
     return s
 
 
-def block_eligible(geoid, vap, cache_dir: Optional[str] = None) -> np.ndarray:
+def block_eligible(geoid: ArrayLike, vap: ArrayLike, cache_dir: Optional[str] = None) -> np.ndarray:
     """People with the right to vote in each block: the block's voting-age population x (its block group's CVAP / the group's total voting-age population), at most the voting-age population.
 
     A block group without a CVAP estimate keeps its voting-age population (all adults counted as eligible).

@@ -13,7 +13,7 @@ vectorize/sample the raster themselves and expose the result through the
 Technical aspects:
     WorldPop publishes population data across several REST-queryable
     dataset families (https://hub.worldpop.org/rest/data). Two are wired up
-    here, both real, verified live 2026-08-20:
+    here, both real:
 
     - ``pop`` (subset ``G2_CN_POP_R25A_{resolution}``): a single total-
       population GeoTIFF per country/year, covering 2015-2030. This is
@@ -34,10 +34,7 @@ Technical aspects:
         (ages 0-14) plus **0.6x** of bin ``15`` (ages 15-19), the linear-
         within-bin share that falls under 18 (ages 15-17 = 3 of the bin's
         5 years). WorldPop's per-year age-sex product has no dataset with
-        an exact 18-year cutoff for years other than 2015 (a one-off,
-        separately-published ``under_18``/``U18`` subset exists, but only
-        for 2015 -- verified live, its ``popyear`` is always ``"2015"``
-        regardless of the requested year). This is a documented linear-
+        an exact 18-year cutoff for years other than 2015. This is a documented linear-
         interpolation approximation, not an exact figure.
       - ``adultPopulation``: total population (sum of all ``t_XX`` bins)
         minus ``under18Population`` -- inherits the same bin-15
@@ -49,55 +46,18 @@ Technical aspects:
       identical totals -- both are real, independently verified WorldPop
       products, just not cross-consistent by construction.
 
-    Three more real WorldPop REST families are wired up as of 2026-08-25
-    (verified live via ``https://hub.worldpop.org/rest/data`` and its
-    per-dataset/per-country endpoints):
+    Three more REST families are used:
 
-    - ``births`` (subset ``bic`` = "Individual countries"): gridded
-      estimated-live-births-per-pixel rasters, single ``.7z``-compressed
-      GeoTIFF per country. Unlike ``pop``/``age_structures``, this is a
-      **2015-only** dataset (``popyear`` is reported as ``null`` by the API;
-      every file is a fixed ``*_births_pp_v{1,2}_2015.tif``) and does **not**
-      cover every country -- confirmed live: Israel (``ISR``), Chile
-      (``CHL``) and Mexico (``MEX``) have real data, but Spain (``ESP``),
-      the USA and Germany (``DEU``) return an empty ``data: []`` (WorldPop
-      only ever published this product for a subset of, largely
-      lower/middle-income, countries). :func:`download_worldpop_layer`
-      raises ``ValueError`` for an uncovered country rather than silently
-      returning nothing. Live-verified real totals: Israel's 2015 raster
-      sums to 166,214 estimated births (Israel's actual 2015 population was
-      ~8.3M at a ~20/1000 crude birth rate -> ~166-174k expected, matching
-      within ~5%); Chile's sums to 235,608 (2015 population ~17.9M at a
-      ~13.7/1000 rate -> ~245k expected, matching within ~4%).
-    - ``pregnancies`` (subset ``individual_countries``): the sibling
-      gridded-pregnancies-per-pixel product (live births plus estimated
-      stillbirths/miscarriages/abortions per the Guttmacher Institute),
-      same 2015-only/``.7z``/partial-coverage shape as ``births``.
-      Live-verified: Israel's 2015 raster sums to 245,337 pregnancies --
-      a pregnancies:births ratio of ~1.48, in the expected ~1.4-1.6 range
-      for a country with Israel's real abortion/miscarriage rates.
-    - ``dug`` (subset ``dug_g2_v1`` = "Degree of Urbanisation 2015-2030
-      using WorldPop Global2 R2025A"): **not** a count raster -- verified
-      live by downloading Israel's real 2015 ``_GRID_L1`` GeoTIFF and
-      inspecting its actual pixel values: it is a ``uint8`` categorical
-      settlement-grid classification with exactly the values ``{0
-      (nodata/water), 1 (rural grid cell), 2 (urban cluster grid cell), 3
-      (urban centre grid cell)}`` -- Israel's real 2015 L1 grid has 20,199
-      rural / 1,527 urban-cluster / 683 urban-centre land pixels, matching
-      the published GHSL/DEGURBA Level-1 settlement classification
-      standard (https://ghsl.jrc.ec.europa.eu/degurbaDefinitions.php), not
-      a guess. A raw class code isn't itself a summable quantity like the
-      rest of :data:`GLOBAL_SCHEMA_FEATURES`, so rather than exposing it
-      as-is, :func:`download_worldpop_layer`'s ``"urbanPopulation"``
-      feature multiplies this classification (reprojected/resampled
-      nearest-neighbour onto the population raster's own grid -- DUG ships
-      at 1km/Mollweide ESRI:54009, the population raster at the requested
-      ``resolution``/WGS84) against ``download_worldpop_population``'s
-      real per-pixel population raster, keeping only pixels DUG classifies
-      as urban cluster or urban centre (class 2 or 3). This is real,
-      derived-but-not-fabricated population attributable to WorldPop's own
-      real classification and real population products, both independently
-      verified above.
+    - ``births`` (subset ``bic``) and ``pregnancies`` (subset
+      ``individual_countries``): per-pixel estimates, one ``.7z`` GeoTIFF per
+      country, 2015 only, and only for some countries (not e.g. Spain, the USA
+      or Germany); an uncovered country raises ``ValueError``.
+    - ``dug`` (subset ``dug_g2_v1``, Degree of Urbanisation 2015-2030): a class
+      raster, not a count: 0 nodata/water, 1 rural, 2 urban cluster, 3 urban
+      centre (https://ghsl.jrc.ec.europa.eu/degurbaDefinitions.php). The
+      ``urbanPopulation`` feature resamples it (nearest, 1 km Mollweide
+      ESRI:54009) onto the population raster and keeps the population of
+      classes 2 and 3.
 
     Every downloaded/derived raster is cached on disk by
     (``iso3``, ``year``, ``resolution``, file/feature) -- re-running with
@@ -112,7 +72,7 @@ import threading
 import warnings
 import zipfile
 from datetime import date, datetime
-from typing import Dict, List, Optional, Tuple, Union
+from typing import Callable, Dict, List, Optional, Tuple, Union
 
 import geopandas as gpd
 import numpy as np
@@ -150,22 +110,8 @@ GLOBAL_SCHEMA_FEATURES: Tuple[str, ...] = (
 )
 """Feature names (matching global_schema.json) that :func:`download_worldpop_layer` supports.
 
-``births``/``pregnancies`` are deliberately NOT included here (2026-08-25):
-both are fixed at WorldPop's single 2015 vintage with no per-year files (see
-``download_worldpop_layer``'s ``feature == "pregnancies"`` branch, which
-already warns and falls back to 2015 regardless of the requested year) --
-real, live-verified data, but 11 years stale relative to this project's
-2020-2026 data-recency requirement. ``download_worldpop_layer`` still
-implements them (harmless, real, dead code kept for a future project with a
-looser recency bar) but no caller should request them for this project.
-``urbanPopulation`` (Degree of Urbanisation) stays: unlike births/
-pregnancies, WorldPop genuinely publishes a real per-year DUG raster for
-2015-2030 (live-verified 2026-08-25 -- Israel alone has 16 real per-year
-rows, ids 124025-124040, one per year 2015-2030), and
-``_fetch_single_country_dataset_row``'s ``year``-matching branch already
-selects the real row for whatever year is requested -- so a 2025 (or any
-2020-2026) `urbanPopulation` fetch is real, current data, not a stale
-fallback.
+``births``/``pregnancies`` are left out although implemented: WorldPop only has
+them for 2015. ``urbanPopulation`` has a raster for every year 2015-2030.
 """
 
 
@@ -307,8 +253,7 @@ def _clip_locked(src_path: str, aoi: gpd.GeoDataFrame, dest_path: str, overwrite
     that's tens of billions of pixels of wasted per-band computation for a result that only ever
     needs a few hundred thousand. A *remote* windowed read (GDAL ``/vsicurl/``) was tried first
     but WorldPop's file server advertises ``Accept-Ranges: bytes`` without actually honoring
-    Range requests (verified live: a ranged ``curl`` request returned the full file body, not
-    206 Partial Content) -- so this clips locally, right after the (unavoidable) full download,
+    Range requests -- so this clips locally, right after the (unavoidable) full download,
     before the file is handed to any per-pixel math. This is real, lossless clipping (an exact
     crop of real WorldPop pixels), not resampling or approximation.
     """
@@ -395,77 +340,8 @@ def _download_and_unzip(url: str, folder: str, overwrite: bool, prefer_substring
     )
 
 
-def download_worldpop_population(
-    aoi: gpd.GeoDataFrame,
-    date: Union[date, datetime, int],
-    folder: Optional[str] = None,
-    overwrite: bool = False,
-    resolution: str = "100m",
-    dataset: str = "pop",
-    subset: str = "wpgpunadj",
-    chunk_size: int = 1048576,
-) -> str:
-    """Download a WorldPop population (or age-structure) raster for an AOI and year.
-
-    Resolves the AOI's country via :func:`get_country_region`, queries the
-    WorldPop REST API (https://hub.worldpop.org/rest/data/) for the matching
-    dataset/subset/year, and streams the resulting GeoTIFF to disk. If the
-    resolved file is a ``.zip`` (e.g. the ``age_structures``/``U18`` subset),
-    it is automatically extracted and the path to the ``.tif`` inside is
-    returned -- callers never need to unzip it themselves.
-
-    For the global-schema-aligned features (population by sex, under-18,
-    over-65, adult), prefer :func:`download_worldpop_layer` instead --
-    it's built on the same underlying data but returns exactly one of
-    those logical features per call without the caller needing to know
-    WorldPop's dataset/subset naming.
-
-    Args:
-        aoi: Area of interest. Must have a CRS set (ideally EPSG:4326); its
-            centroid is used to resolve the country via reverse geocoding.
-        date: A :class:`datetime.date`/:class:`datetime.datetime`, or a bare
-            year as ``int``; only the year is used to query WorldPop.
-        folder: Directory to save the downloaded file to. If ``None``
-            (default), a system temporary directory is used. If ``""``, the
-            current working directory is used.
-        overwrite: If ``False`` (default) and the destination file already
-            exists, skip the download and reuse it.
-        resolution: Resolution of the WorldPop dataset, ``"100m"`` or
-            ``"1km"``.
-        dataset: WorldPop dataset family: ``"pop"`` for population counts, or
-            ``"age_structures"`` for age-structure rasters.
-        subset: WorldPop dataset subset code (e.g. ``"wpgpunadj"``). If not
-            applicable for the resolved year, it is overridden automatically
-            (see WorldPop's dataset catalog at
-            https://hub.worldpop.org/rest/data/ for all available
-            datasets/subsets). For ``dataset="age_structures"``, pass
-            ``"under_18"``/``"U18"`` to select the under-18 subset (only
-            available for year 2015, see :func:`download_worldpop_layer`'s
-            docstring for a per-year alternative).
-        chunk_size: Chunk size in bytes used when streaming the download.
-
-    Returns:
-        Path to the downloaded (and, if applicable, extracted) GeoTIFF file.
-
-    Raises:
-        ValueError: If the AOI has no CRS, its country cannot be resolved,
-            or no matching WorldPop dataset exists for the requested
-            year/dataset/subset combination.
-        requests.HTTPError: If a WorldPop API or file-download request fails.
-    """
-    if isinstance(date, int):
-        date = datetime(year=date, month=1, day=1)
-
-    if folder == "":
-        folder = os.getcwd()
-    elif folder is None:
-        from pycensus.cache import get_worldpop_dir as _gcd
-
-        folder = str(_gcd())
-
-    iso3 = _resolve_iso3(aoi)
-    year = _resolve_year(date)
-
+def _population_url(dataset: str, iso3: str, year: int, resolution: Optional[str], subset: Optional[str]) -> str:
+    """Hub API URL of the dataset/subset that serves this year."""
     url = None
     if dataset == "pop":
         if year < 2015:
@@ -499,6 +375,51 @@ def download_worldpop_population(
 
     else:
         raise ValueError(f"Unknown WorldPop dataset family '{dataset}'")
+
+    return url
+
+
+def download_worldpop_population(
+    aoi: gpd.GeoDataFrame,
+    date: Union[date, datetime, int],
+    folder: Optional[str] = None,
+    overwrite: bool = False,
+    resolution: str = "100m",
+    dataset: str = "pop",
+    subset: str = "wpgpunadj",
+) -> str:
+    """Download a WorldPop population (or age-structure) raster, clipped to the AOI.
+
+    Args:
+        aoi: Area with a CRS; its centroid gives the country.
+        date: Date or year.
+        folder: Output folder; default the shared ``worldpop`` cache, ``""`` the current one.
+        overwrite: Download again.
+        resolution: ``"100m"`` or ``"1km"``.
+        dataset: ``"pop"`` or ``"age_structures"``.
+        subset: Subset code, replaced where the year requires another; ``"under_18"``/``"U18"``
+            for age structures under 18.
+
+    Returns:
+        Path of the GeoTIFF (extracted if the download is a zip).
+
+    Raises:
+        ValueError: No country, CRS or matching dataset.
+        requests.HTTPError: A request failed.
+    """
+    if isinstance(date, int):
+        date = datetime(year=date, month=1, day=1)
+
+    if folder == "":
+        folder = os.getcwd()
+    elif folder is None:
+        from pycensus.cache import get_worldpop_dir as _gcd
+
+        folder = str(_gcd())
+
+    iso3 = _resolve_iso3(aoi)
+    year = _resolve_year(date)
+    url = _population_url(dataset, iso3, year, resolution, subset)
 
     r = _requests_get(url)
     r.raise_for_status()
@@ -543,16 +464,8 @@ def _weighted_sum_rasters(
     nodata, since "no under-18 residents counted" is a real, valid 0, not
     missing data).
 
-    Windowed/chunked implementation: reads and writes ``block_size`` x
-    ``block_size`` pixel windows at a time instead of loading whole
-    rasters into memory. This is a pure memory-shape change -- the output
-    values are byte-for-byte identical to the old whole-raster approach
-    (same weights, same math, same nodata rule), just computed one window
-    across all input sources at a time so peak memory is bounded by
-    ``O(block_size^2 * len(sources))`` rather than ``O(full_raster_size)``.
-    National age-structure GeoTIFFs (e.g. China, used for Shanghai) OOM-killed
-    a real run 3 times live on 2026-08-21 under the old whole-raster
-    approach -- see this function's git history / MEMORY.md.
+    Reads and writes ``block_size`` square windows, bounding memory by
+    ``O(block_size^2 * len(sources))``: national age rasters do not fit whole.
     """
     if os.path.isfile(out_path) and not overwrite:
         return out_path
@@ -605,7 +518,7 @@ def _download_and_extract_7z(url: str, folder: str, overwrite: bool, prefer_subs
 
     Mirrors :func:`_download_and_unzip`'s "handle the archive format for the
     caller" contract, but for WorldPop's ``births``/``pregnancies`` products,
-    which ship as ``.7z`` (not ``.zip``) archives -- confirmed live 2026-08-25
+    which ship as ``.7z`` (not ``.zip``) archives
     (``Israel_1km_Births.7z`` contains ``ISR_births_pp_v1_2015.tif`` plus
     ``.tfw``/``.aux.xml``/``.ovr``/``.xml`` sidecars and a ``README.txt``, not
     just the ``.tif`` alone, so a substring match -- not "the only .tif" --
@@ -639,8 +552,7 @@ def _fetch_single_country_dataset_row(alias: str, subset: str, iso3: str, year: 
     Shared by the ``births``/``pregnancies`` (year-less, single row per
     country) and ``dug`` (real per-year rows, ``popyear`` populated) REST
     families -- both queried the same way as ``pop``/``age_structures``
-    (``https://hub.worldpop.org/rest/data/<alias>/<subset>?iso3=<iso3>``,
-    verified live 2026-08-25), just with different row-selection rules.
+, just with different row-selection rules.
     """
     url = f"https://hub.worldpop.org/rest/data/{alias}/{subset}?iso3={iso3}"
     r = _requests_get(url)
@@ -655,7 +567,7 @@ def _fetch_single_country_dataset_row(alias: str, subset: str, iso3: str, year: 
         # `births`/`pregnancies` return >1 row for some countries -- e.g.
         # China (`CHN`) has both a 2014 "China 100m Births" row marked
         # `archive: "Y"` (superseded) and a 2018 "China 1km Births" row
-        # marked `archive: "N"` (current), confirmed live 2026-08-25. Drop
+        # marked `archive: "N"` (current)-25. Drop
         # archived rows before requiring a single unambiguous match.
         current = [d for d in data if d.get("archive") != "Y"] or data
         if len(current) != 1:
@@ -676,7 +588,7 @@ def _derive_urban_population(
     """``out`` = ``pop_path``'s population, kept only where ``dug_l1_path`` classifies the pixel as urban.
 
     "Urban" means GHS-DUG Level-1 class 2 (urban cluster) or 3 (urban
-    centre) -- see the module docstring's live-verified 2026-08-25
+    centre) -- see the module docstring's
     breakdown of Israel's real L1 grid. ``dug_l1_path`` ships at 1km
     resolution in ESRI:54009 (Mollweide); it is reprojected/resampled
     nearest-neighbour (a class code has no meaningful interpolation) onto
@@ -723,6 +635,119 @@ def _derive_urban_population(
     return out_path
 
 
+class _AgeFiles:
+    """The age-structure rasters of one country/year, listed on first use and clipped to the AOI."""
+
+    def __init__(self, aoi: gpd.GeoDataFrame, iso3: str, year: int, resolution: str, folder: str, raw_folder: str, overwrite: bool) -> None:
+        self.aoi, self.iso3, self.year, self.resolution = aoi, iso3, year, resolution
+        self.folder, self.raw_folder, self.overwrite = folder, raw_folder, overwrite
+        self.listing: Dict[str, str] = {}
+
+    def _fill_listing(self) -> None:
+        if self.listing:
+            return
+        iso3, year, resolution = self.iso3, self.year, self.resolution
+        try:
+            self.listing.update(_fetch_age_structure_listing(iso3, year, resolution))
+        except requests.RequestException:
+            # Hub unreachable (it resets connections now and then): use the files already downloaded.
+            local_dir = os.path.join(self.raw_folder, "raw_age_structures", iso3, str(year), resolution)
+            if not os.path.isdir(local_dir):
+                raise
+            self.listing.update({f: "" for f in os.listdir(local_dir) if f.endswith(".tif")})
+            warnings.warn(f"WorldPop hub unreachable: using the {len(self.listing)} cached age-structure files in {local_dir}.", UserWarning)
+
+    def local(self, fname: str) -> str:
+        """Path of the clipped copy of a listed file, downloading it if needed."""
+        self._fill_listing()
+        parts = (self.iso3, str(self.year), self.resolution)
+        raw_dir = os.path.join(self.raw_folder, "raw_age_structures", *parts)
+        full_path = _download_to(self.listing[fname], os.path.join(raw_dir, fname), self.overwrite)
+        clipped_dir = os.path.join(self.folder, "clipped_age_structures", *parts)
+        return _clip_to_aoi(full_path, self.aoi, os.path.join(clipped_dir, fname), self.overwrite)
+
+    def matching(self, predicate: Callable[[str], bool]) -> str:
+        """First listed file name satisfying ``predicate``."""
+        self._fill_listing()
+        return next(f for f in self.listing if predicate(f))
+
+    def age_bin(self, bin_: object) -> str:
+        """Clipped raster of one age bin (both sexes)."""
+        return self.local(self.matching(lambda f: f"_t_{bin_}_" in f))
+
+
+def _out_path(ages: _AgeFiles, name: str) -> str:
+    """Derived raster path ``<iso3>_<name>_<year>_<resolution>.tif``."""
+    return os.path.join(ages.folder, f"{ages.iso3.lower()}_{name}_{ages.year}_{ages.resolution}.tif")
+
+
+def _age_group_layer(ages: _AgeFiles, feature: str, date: Union[date, datetime, int]) -> str:
+    """Male, female, over-65, under-18 or adult population raster."""
+    overwrite = ages.overwrite
+    if feature == "malePopulation":
+        return ages.local(ages.matching(lambda f: "_T_M_" in f))
+    if feature == "femalePopulation":
+        return ages.local(ages.matching(lambda f: "_T_F_" in f))
+    if feature == "over65Population":
+        paths = [(ages.age_bin(bin_), 1.0) for bin_ in _OVER65_BINS]
+        return _weighted_sum_rasters(paths, _out_path(ages, "over65"), overwrite)
+    if feature == "under18Population":
+        paths = [(ages.age_bin(bin_), weight) for bin_, weight in _UNDER18_BIN_WEIGHT.items()]
+        return _weighted_sum_rasters(paths, _out_path(ages, "under18"), overwrite)
+
+    under18_path = download_worldpop_layer(
+        ages.aoi, date, "under18Population", folder=ages.folder, overwrite=overwrite, resolution=ages.resolution
+    )
+    total_paths = [(ages.age_bin(bin_), 1.0) for bin_ in _AGE_BIN_LOWER_BOUND]
+    total_path = _out_path(ages, "total_from_age")
+    _weighted_sum_rasters(total_paths, total_path, overwrite)
+    return _weighted_sum_rasters([(total_path, 1.0), (under18_path, -1.0)], _out_path(ages, "adult"), overwrite)
+
+
+def _births_or_pregnancies(feature: str, iso3: str, year: int, folder: str, raw_folder: str, overwrite: bool) -> str:
+    """The 2015 births or pregnancies raster (the only year published), warning otherwise."""
+    if year != 2015:
+        warnings.warn(
+            f"WorldPop '{feature}' is a 2015-only dataset -- returning the real 2015 raster even "
+            f"though year={year} was requested (see download_worldpop_layer's docstring).",
+            UserWarning,
+            stacklevel=2,
+        )
+    if feature == "births":
+        row = _fetch_single_country_dataset_row("births", "bic", iso3)
+        births_dir = os.path.join(folder, "raw_births", iso3)
+        return _download_and_extract_7z(row["files"][0], births_dir, overwrite, prefer_substring="_births_")
+    row = _fetch_single_country_dataset_row("pregnancies", "individual_countries", iso3)
+    preg_dir = os.path.join(raw_folder, "raw_pregnancies", iso3)
+    return _download_and_extract_7z(row["files"][0], preg_dir, overwrite, prefer_substring="_pregs_")
+
+
+def _urban_population(
+    aoi: gpd.GeoDataFrame, date: Union[date, datetime, int], iso3: str, year: int, folder: str, raw_folder: str,
+    resolution: str, overwrite: bool,
+) -> str:
+    """Population raster restricted to the DUG urban classes."""
+    cached_out = os.path.join(folder, f"{iso3.lower()}_urban_population_{year}_{resolution}.tif")
+    if os.path.exists(cached_out) and not overwrite:   # derived earlier: reuse (also when the WorldPop hub is unreachable)
+        return cached_out
+    dug_row = _fetch_single_country_dataset_row("dug", "dug_g2_v1", iso3, year=year)
+    l1_url = next((f for f in dug_row["files"] if "_GRID_L1_" in f), None)
+    if l1_url is None:
+        raise ValueError(f"WorldPop 'dug' row for {iso3}/{year} has no '_GRID_L1_' file: {dug_row['files']}")
+    dug_dir = os.path.join(raw_folder, "raw_dug", iso3, str(year))
+    dug_l1_full = _download_to(l1_url, os.path.join(dug_dir, os.path.basename(l1_url)), overwrite)
+    dug_clipped_dir = os.path.join(folder, "clipped_dug", iso3, str(year))
+    dug_l1_path = _clip_to_aoi(
+        dug_l1_full, aoi, os.path.join(dug_clipped_dir, os.path.basename(l1_url)), overwrite
+    )
+
+    pop_path = download_worldpop_population(
+        aoi, date, folder=folder, overwrite=overwrite, resolution=resolution, dataset="pop"
+    )
+    out_path = os.path.join(folder, f"{iso3.lower()}_urban_population_{year}_{resolution}.tif")
+    return _derive_urban_population(pop_path, dug_l1_path, out_path, overwrite)
+
+
 def download_worldpop_layer(
     aoi: gpd.GeoDataFrame,
     date: Union[date, datetime, int],
@@ -732,44 +757,23 @@ def download_worldpop_layer(
     resolution: str = "100m",
     raw_folder: Optional[str] = None,
 ) -> str:
-    """Download (or derive) a single global-schema-aligned WorldPop raster for an AOI and year.
-
-    This is the recommended entry point for anything beyond plain total
-    population -- it hides WorldPop's dataset/subset/file-naming details
-    behind the same logical feature names used across every other
-    ``pycensus`` country module (see :data:`GLOBAL_SCHEMA_FEATURES`), and
-    handles multi-file downloads/zip extraction/band-math internally.
+    """Download or derive one global-schema WorldPop raster for an AOI and year.
 
     Args:
-        aoi: Area of interest. Must have a CRS set; its centroid resolves
-            the country via reverse geocoding (see :func:`get_country_region`).
-        date: A date/datetime, or a bare year as ``int`` (2015-2030).
-        feature: One of :data:`GLOBAL_SCHEMA_FEATURES` --
-            ``"population"``, ``"malePopulation"``, ``"femalePopulation"``,
-            ``"under18Population"``, ``"over65Population"``,
-            ``"adultPopulation"``, ``"births"``, ``"pregnancies"``, or
-            ``"urbanPopulation"``. See the module docstring for exactly
-            how each is derived, and which are exact vs. approximated.
-            ``"births"``/``"pregnancies"`` are only available for a subset
-            of countries and are always the real 2015 dataset regardless
-            of ``date`` (WorldPop never published another year for these
-            two products -- see the module docstring); both raise
-            ``ValueError`` for a country WorldPop has no data for.
-        folder: Directory to save/derive files into (the clipped and derived rasters). Default: the ``worldpop`` folder of the shared cache root.
-        overwrite: If ``True``, re-download/re-derive even if a cached
-            file already exists.
+        aoi: Area with a CRS; its centroid gives the country.
+        date: Date or year (2015-2030).
+        feature: One of :data:`GLOBAL_SCHEMA_FEATURES`; births and pregnancies exist only for
+            2015 and some countries.
+        folder: Output folder of clipped and derived rasters; default the shared ``worldpop`` cache.
+        overwrite: Download and derive again.
         resolution: ``"100m"`` or ``"1km"``.
-        raw_folder: Directory of the country-wide downloads (``raw_age_structures``, ``raw_dug``, ``raw_pregnancies``); default ``folder``. Pass the shared
-            WorldPop folder here so that several places with their own ``folder`` do not each keep a copy of the (tens of GB) country rasters.
+        raw_folder: Folder of the country-wide downloads; default ``folder``.
 
     Returns:
-        Path to a single-band GeoTIFF for the requested feature.
+        Path of a single-band GeoTIFF.
 
     Raises:
-        ValueError: If ``feature`` isn't in :data:`GLOBAL_SCHEMA_FEATURES`,
-            the AOI's country/year has no matching WorldPop dataset, or (for
-            ``population``) the year is outside WorldPop's 2015-2030 ``pop``
-            coverage.
+        ValueError: Unknown feature, or no dataset for the country or year.
     """
     if feature not in GLOBAL_SCHEMA_FEATURES:
         raise ValueError(f"Unknown feature '{feature}' -- must be one of {GLOBAL_SCHEMA_FEATURES}")
@@ -791,113 +795,13 @@ def download_worldpop_layer(
     iso3 = _resolve_iso3(aoi)
     year = _resolve_year(date)
 
-    # Lazy: `births`/`pregnancies`/`urbanPopulation` don't use the
-    # `age_structures` family at all, so this is only fetched (and only
-    # allowed to fail) the first time an age-structure-backed feature
-    # below actually needs a filename out of it.
-    _listing_cache: Dict[str, str] = {}
-
-    def _fill_listing() -> None:
-        if _listing_cache:
-            return
-        try:
-            _listing_cache.update(_fetch_age_structure_listing(iso3, year, resolution))
-        except requests.RequestException:
-            # The WorldPop hub is unreachable (it resets connections now and then): fall back to the age-structure files already
-            # downloaded for this country/year/resolution, which `_download_to` reuses as they are.
-            local_dir = os.path.join(raw_folder, "raw_age_structures", iso3, str(year), resolution)
-            if not os.path.isdir(local_dir):
-                raise
-            _listing_cache.update({f: "" for f in os.listdir(local_dir) if f.endswith(".tif")})
-            warnings.warn(f"WorldPop hub unreachable: using the {len(_listing_cache)} cached age-structure files in {local_dir}.", UserWarning)
-
-    def _local(fname: str) -> str:
-        _fill_listing()
-        raw_dir = os.path.join(raw_folder, "raw_age_structures", iso3, str(year), resolution)
-        url = _listing_cache[fname]
-        full_path = _download_to(url, os.path.join(raw_dir, fname), overwrite)
-        clipped_dir = os.path.join(folder, "clipped_age_structures", iso3, str(year), resolution)
-        return _clip_to_aoi(full_path, aoi, os.path.join(clipped_dir, fname), overwrite)
-
-    def _matching(predicate) -> str:
-        _fill_listing()
-        return next(f for f in _listing_cache if predicate(f))
-
-    if feature == "malePopulation":
-        fname = _matching(lambda f: "_T_M_" in f)
-        return _local(fname)
-
-    if feature == "femalePopulation":
-        fname = _matching(lambda f: "_T_F_" in f)
-        return _local(fname)
-
-    if feature == "over65Population":
-        paths = [(_local(_matching(lambda f, bin_=bin_: f"_t_{bin_}_" in f)), 1.0) for bin_ in _OVER65_BINS]
-        out_path = os.path.join(folder, f"{iso3.lower()}_over65_{year}_{resolution}.tif")
-        return _weighted_sum_rasters(paths, out_path, overwrite)
-
-    if feature == "under18Population":
-        paths = [
-            (_local(_matching(lambda f, bin_=bin_: f"_t_{bin_}_" in f)), weight)
-            for bin_, weight in _UNDER18_BIN_WEIGHT.items()
-        ]
-        out_path = os.path.join(folder, f"{iso3.lower()}_under18_{year}_{resolution}.tif")
-        return _weighted_sum_rasters(paths, out_path, overwrite)
-
-    if feature == "adultPopulation":
-        under18_path = download_worldpop_layer(
-            aoi, date, "under18Population", folder=folder, overwrite=overwrite, resolution=resolution
-        )
-        total_paths = [
-            (_local(_matching(lambda f, bin_=bin_: f"_t_{bin_}_" in f)), 1.0) for bin_ in _AGE_BIN_LOWER_BOUND
-        ]
-        total_path = os.path.join(folder, f"{iso3.lower()}_total_from_age_{year}_{resolution}.tif")
-        _weighted_sum_rasters(total_paths, total_path, overwrite)
-        out_path = os.path.join(folder, f"{iso3.lower()}_adult_{year}_{resolution}.tif")
-        return _weighted_sum_rasters([(total_path, 1.0), (under18_path, -1.0)], out_path, overwrite)
-
-    if feature == "births":
-        if year != 2015:
-            warnings.warn(
-                f"WorldPop 'births' is a 2015-only dataset -- returning the real 2015 raster even "
-                f"though year={year} was requested (see download_worldpop_layer's docstring).",
-                UserWarning,
-            )
-        row = _fetch_single_country_dataset_row("births", "bic", iso3)
-        births_dir = os.path.join(folder, "raw_births", iso3)
-        return _download_and_extract_7z(row["files"][0], births_dir, overwrite, prefer_substring="_births_")
-
-    if feature == "pregnancies":
-        if year != 2015:
-            warnings.warn(
-                f"WorldPop 'pregnancies' is a 2015-only dataset -- returning the real 2015 raster even "
-                f"though year={year} was requested (see download_worldpop_layer's docstring).",
-                UserWarning,
-            )
-        row = _fetch_single_country_dataset_row("pregnancies", "individual_countries", iso3)
-        preg_dir = os.path.join(raw_folder, "raw_pregnancies", iso3)
-        return _download_and_extract_7z(row["files"][0], preg_dir, overwrite, prefer_substring="_pregs_")
-
+    if feature in ("births", "pregnancies"):
+        return _births_or_pregnancies(feature, iso3, year, folder, raw_folder, overwrite)
     if feature == "urbanPopulation":
-        cached_out = os.path.join(folder, f"{iso3.lower()}_urban_population_{year}_{resolution}.tif")
-        if os.path.exists(cached_out) and not overwrite:   # derived earlier: reuse (also when the WorldPop hub is unreachable)
-            return cached_out
-        dug_row = _fetch_single_country_dataset_row("dug", "dug_g2_v1", iso3, year=year)
-        l1_url = next((f for f in dug_row["files"] if "_GRID_L1_" in f), None)
-        if l1_url is None:
-            raise ValueError(f"WorldPop 'dug' row for {iso3}/{year} has no '_GRID_L1_' file: {dug_row['files']}")
-        dug_dir = os.path.join(raw_folder, "raw_dug", iso3, str(year))
-        dug_l1_full = _download_to(l1_url, os.path.join(dug_dir, os.path.basename(l1_url)), overwrite)
-        dug_clipped_dir = os.path.join(folder, "clipped_dug", iso3, str(year))
-        dug_l1_path = _clip_to_aoi(
-            dug_l1_full, aoi, os.path.join(dug_clipped_dir, os.path.basename(l1_url)), overwrite
-        )
-
-        pop_path = download_worldpop_population(
-            aoi, date, folder=folder, overwrite=overwrite, resolution=resolution, dataset="pop"
-        )
-        out_path = os.path.join(folder, f"{iso3.lower()}_urban_population_{year}_{resolution}.tif")
-        return _derive_urban_population(pop_path, dug_l1_path, out_path, overwrite)
+        return _urban_population(aoi, date, iso3, year, folder, raw_folder, resolution, overwrite)
+    if feature in ("malePopulation", "femalePopulation", "over65Population", "under18Population", "adultPopulation"):
+        ages = _AgeFiles(aoi, iso3, year, resolution, folder, raw_folder, overwrite)
+        return _age_group_layer(ages, feature, date)
 
     raise AssertionError(f"unreachable: feature={feature!r}")
 

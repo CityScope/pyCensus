@@ -116,3 +116,5 @@ def _child_name(folder: Path, parts: list[str], topic: str, root: Path = ECON) -
 if __name__ == "__main__":
     tag_downloaders()
     write_groups()
+    from pycensus.schema_types import fill_all
+    fill_all()

@@ -81,7 +81,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "households"
+   "country_column": "households",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -110,7 +117,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "households1Person"
+   "country_column": "households1Person",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -139,7 +153,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "households2Persons"
+   "country_column": "households2Persons",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -168,7 +189,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "households3Persons"
+   "country_column": "households3Persons",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -197,7 +225,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "households4Persons"
+   "country_column": "households4Persons",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -226,7 +261,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "households5Persons"
+   "country_column": "households5Persons",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -255,7 +297,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "households6PlusPersons"
+   "country_column": "households6PlusPersons",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -283,7 +332,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "homeownerRate"
+   "country_column": "homeownerRate",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   }
  ]
 }

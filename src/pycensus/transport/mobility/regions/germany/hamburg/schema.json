@@ -6,42 +6,84 @@
    "definition": "Cycling share.",
    "type": "percentage",
    "unit": "share (0-1)",
-   "country_column": "bike_trip_share"
+   "country_column": "bike_trip_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "car_driver_trip_share": {
    "info": "Car driver share",
    "definition": "Car driver share.",
    "type": "percentage",
    "unit": "share (0-1)",
-   "country_column": "car_driver_trip_share"
+   "country_column": "car_driver_trip_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "car_passenger_trip_share": {
    "info": "Car passenger share",
    "definition": "Car passenger share.",
    "type": "percentage",
    "unit": "share (0-1)",
-   "country_column": "car_passenger_trip_share"
+   "country_column": "car_passenger_trip_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "car_trip_share": {
    "info": "Car share of residents' trips",
    "definition": "Car share of residents' trips.",
    "type": "percentage",
    "unit": "%",
-   "country_column": "car_trip_share"
+   "country_column": "car_trip_share",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   "transit_trip_share": {
    "info": "Public transport share of residents' trips",
    "definition": "Public transport share of residents' trips.",
    "type": "percentage",
    "unit": "%",
-   "country_column": "transit_trip_share"
+   "country_column": "transit_trip_share",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   "walk_trip_share": {
    "info": "Walking share of residents' trips",
    "definition": "Walking share of residents' trips.",
    "type": "percentage",
    "unit": "%",
-   "country_column": "walk_trip_share"
+   "country_column": "walk_trip_share",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   }
  }
 }

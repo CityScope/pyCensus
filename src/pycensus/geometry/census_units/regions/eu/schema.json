@@ -1,6 +1,7 @@
 {
   "level": "group",
   "country": "eu",
+  "name": "European Union",
   "info": "Geometry levels of the EU (Eurostat, GISCO). NUTS 1 and 2 are a different rung in every country, so they have no global name.",
   "levels": {
     "nation": {
@@ -9,16 +10,19 @@
       "geometry": "eurostat"
     },
     "nuts1": {
+      "label": "NUTS 1",
       "global": null,
       "info": "NUTS 1.",
       "geometry": "eurostat"
     },
     "nuts2": {
+      "label": "NUTS 2",
       "global": "region",
       "info": "NUTS 2 basic regions (800,000 to 3 million people); the one NUTS level that is the same size class in every country.",
       "geometry": "eurostat"
     },
     "nuts3": {
+      "label": "NUTS 3",
       "global": "subregion",
       "info": "NUTS 3.",
       "geometry": "eurostat"

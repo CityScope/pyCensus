@@ -57,6 +57,32 @@ def _schema(country: str) -> dict[str, Any]:
     return _read(path)
 
 
+@lru_cache(maxsize=None)
+def country_key(country: str) -> str:
+    """The country key of a key, an ISO 3166 code or a display name (``ES``, ``ESP`` and ``Spain`` -> ``spain``).
+
+    Args:
+        country: Any of them, in any case.
+
+    Raises:
+        ValueError: If no country with a level schema has that name.
+    """
+    want = country.strip().lower()
+    key = want.replace(" ", "_")
+    if (ROOT / key / "schema.json").is_file():
+        return key
+    for path in sorted(ROOT.glob("*/schema.json")):
+        s = _schema(path.parent.name)
+        if want in [c.lower() for c in s.get("iso", [])] or want == str(s.get("name", "")).lower():
+            return path.parent.name
+    raise ValueError(f"no level schema for country {country!r}")
+
+
+def iso2(country: str) -> Optional[str]:
+    """Two-letter ISO 3166 code of a country, None when its schema has none (a group of countries)."""
+    return (_schema(country_key(country)).get("iso") or [None])[0]
+
+
 def country_levels(country: str) -> dict[str, dict[str, Any]]:
     """Levels of a country, or of a part of a country (``"spain/euskadi"``), with their metadata.
 
@@ -128,6 +154,28 @@ def from_global(name: str, country: str) -> Optional[str]:
         if name in _globals(meta):
             return level
     return None
+
+
+def level_label(level: str, country: str) -> str:
+    """The name of a level as a reader sees it: ``label`` of its schema entry, else the level name in words (``autonomous_community`` -> ``Autonomous community``).
+
+    Args:
+        level: Country level name or global name.
+        country: Country key.
+    """
+    level = resolve(level, country)
+    text = level.replace("_", " ")
+    return country_levels(country)[level].get("label") or text[:1].upper() + text[1:]
+
+
+def global_labels(country: str) -> dict[str, str]:
+    """``{global level: its name in the country}`` for the global levels the country has, coarse to fine (Spain: ``region`` -> ``Autonomous community`` ...)."""
+    return {g: level_label(g, country) for g in GLOBAL_LEVELS if from_global(g, country)}
+
+
+def country_name(country: str) -> str:
+    """Display name of a country: ``name`` of its schema, else its key in words (``north_macedonia`` -> ``North Macedonia``)."""
+    return _schema(country).get("name") or country.replace("_", " ").title()
 
 
 def resolve(name: str, country: str) -> str:

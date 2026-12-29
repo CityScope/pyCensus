@@ -3,7 +3,7 @@
 GEOIDs follow ``spain.adrh.eustat_sections``: 10-digit INE section = province(2)+municipality(3)+district(2)+section(3); 5-digit = INE municipality.
 Raw downloads are cached under ``<data_dir>/raw/eustat_housing`` (default ``data/euskadi``; keep outside git).
 
-Sources (verified live 2026-10):
+Sources:
   EMAL (rental-deposit statistic, Gobierno Vasco, CC BY): opendata.euskadi.eus/contenidos/estadistica/122417_emal_tablas_estad/opendata/
       EMAL.-Barrios-Municipios.-2016-2025_es.xlsx (municipalities >5,000 inh. T2.x annual; Donostia zones/districts/barrios T8.x) and
       EMAL-2016-2025_es.xlsx (province / municipality-size class T2.x).
@@ -12,6 +12,7 @@ Sources (verified live 2026-10):
   Eustat sale price per m2 (Registradores) by province: xls0019433_c.csv.
 """
 from __future__ import annotations
+from typing import Sequence
 from pycensus.cache import get_data_dir
 
 import io
@@ -65,7 +66,7 @@ def _year_cols(rows):
     raise ValueError("no year header")
 
 
-def load_emal_municipal(year: int = 2025, data_dir: Optional[str] = None, provinces=("01", "20", "48")) -> pd.DataFrame:
+def load_emal_municipal(year: int = 2025, data_dir: Optional[str] = None, provinces: Sequence[str] = ("01", "20", "48")) -> pd.DataFrame:
     """EMAL by municipality (>5,000 inhabitants), contracts started in ``year`` (2016-2025). GEOID = 5-digit INE municipality.
 
     emalRentM2 (EUR/m2 built/month, average), emalRentMonthly (EUR/month), emalDeposits (number of rental deposits).
@@ -144,7 +145,7 @@ def load_emal_size_context(year: int = 2025, data_dir: Optional[str] = None) -> 
     return pd.DataFrame(recs, columns=["area", "emalRentM2"]).assign(year=year)
 
 
-def load_income_sections(provinces=("20",), data_dir: Optional[str] = None) -> pd.DataFrame:
+def load_income_sections(provinces: Sequence[str] = ("20",), data_dir: Optional[str] = None) -> pd.DataFrame:
     """Eustat mean personal income (EUR, population 18+) 2019 by census section (``section 00`` rows = municipality totals are dropped).
 
     Columns: GEOID (10-digit), incomeTotal, incomeWork, incomeMovableCapital, incomeRealEstateCapital, incomeActivity, incomeTransfers, incomeDisposable.

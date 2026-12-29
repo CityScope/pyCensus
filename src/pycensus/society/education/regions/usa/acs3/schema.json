@@ -62,7 +62,14 @@
     "state",
     "nation"
    ],
-   "country_column": "educationHighSchool"
+   "country_column": "educationHighSchool",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "educationSomeCollege",
@@ -91,7 +98,14 @@
     "state",
     "nation"
    ],
-   "country_column": "educationSomeCollege"
+   "country_column": "educationSomeCollege",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

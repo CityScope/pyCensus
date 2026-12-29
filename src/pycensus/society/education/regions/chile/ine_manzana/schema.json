@@ -78,7 +78,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "meanSchoolingYears"
+   "country_column": "meanSchoolingYears",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "education",
@@ -105,7 +112,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "educationPrimaryOrLessPopulation"
+   "country_column": "educationPrimaryOrLessPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "education",
@@ -131,7 +145,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "educationSecondaryPopulation"
+   "country_column": "educationSecondaryPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "education",
@@ -157,7 +178,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "educationUniversityPopulation"
+   "country_column": "educationUniversityPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

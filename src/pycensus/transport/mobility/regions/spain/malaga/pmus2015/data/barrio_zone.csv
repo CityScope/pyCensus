@@ -1,0 +1,418 @@
+barrio_id,barrio,zone,how
+1860,EL PALO,Litoral Este (Costa),name
+1857,SAN ISIDRO,Guadalhorce,name
+1867,MIRAFLORES,Rosaleda,name
+1870,LA MALAGUETA,Litoral Este (Costa),name
+1874,LOS TILOS,Prolongación,name
+1725,CIUDAD JARDÍN,Pedrizas,name
+1538,CHURRIANA,Churriana,name
+1886,JARAZMIN,Litoral Este (Interior),name
+1887,OLIAS,Litoral Este (Interior),name
+1849,PEDREGALEJO,Litoral Este (Costa),name
+1783,CENTRO HISTORICO,Centro,name
+1787,CAPUCHINOS,Centro,name
+1790,LAGUNILLAS,Centro,name
+1638,LOS PRADOS,Guadalhorce,name
+1785,LA VICTORIA,Centro,name
+1689,NUEVO SAN ANDRES 1,Litoral Oeste (Oeste),name
+1871,ENSANCHE CENTRO,Centro,name
+1876,CARRANQUE,Prolongación,name
+1735,CARLOS HAYA,Rosaleda,name
+1765,MARTIRICOS,Pedrizas,name
+1708,COLONIA SANTA INES,Teatinos,name
+1610,LA LUZ,Litoral Oeste (Oeste),name
+1564,SAN JULIAN,Bahía Málaga,name
+1677,SANTA CRISTINA,Prolongación,name
+1772,LA PALMA,Pedrizas,name
+1681,SAN RAFAEL,Prolongación,name
+1622,EL CONSUL,Teatinos,name
+1808,EL LIMONAR,Litoral Este (Costa),name
+1621,EL TARAJAL,Teatinos,name
+1712,LA ARAÑA,Litoral Este (Costa),name
+1738,NUEVA MALAGA,Rosaleda,name
+1608,NUEVO SAN ANDRES 2,Litoral Oeste (Oeste),name
+1612,GIRON,Litoral Oeste (Este),name
+1696,LA UNION,Prolongación,name
+1560,GUADALMAR,Bahía Málaga,name
+1753,SUAREZ,Rosaleda,name
+1625,LOS ASPERONES 1 Y 3,Teatinos,name
+1512,COLMENAREJO,Campanillas,name
+1617,SAN JOSE DEL VISO,Guadalhorce,name
+1763,LA TRINIDAD,Pedrizas,name
+1585,MAINAKE,Litoral Oeste (Oeste),name
+1587,PARQUE MEDITERRANEO,Litoral Oeste (Este),name
+1734,PORTADA ALTA,Prolongación,name
+1730,TEATINOS,Teatinos,name
+1699,HUELIN,Litoral Oeste (Este),name
+1740,GRANJA SUAREZ,Rosaleda,name
+1823,PARQUE DEL SUR,Pedrizas,name
+1481,CAÑADA DE CEUTA,Churriana,nearest within 6 km
+1483,SAN JUAN-EL ALBARICOCAL,Churriana,nearest within 6 km
+1838,JARDIN DE MALAGA,Pedrizas,nearest within 6 km
+1798,CONDE DE UREÑA,Centro,nearest within 6 km
+1839,COLINAS DEL LIMONAR,Litoral Este (Costa),nearest within 6 km
+1840,EL LAGARILLO,Guadalhorce,nearest within 6 km
+1851,EL POLVORIN,Litoral Este (Costa),nearest within 6 km
+1852,LAS ACACIAS,Litoral Este (Costa),nearest within 6 km
+1853,ECHEVERRIA DEL PALO,Litoral Este (Costa),nearest within 6 km
+1854,VILLA CRISTINA,Guadalhorce,nearest within 6 km
+1532,LOS CHOCHALES,Bahía Málaga,nearest within 6 km
+1508,MERCAMALAGA,Teatinos,nearest within 6 km
+1841,PINARES DE SAN ANTÓN,Guadalhorce,nearest within 6 km
+1842,LOMAS DE SAN ANTON,Guadalhorce,nearest within 6 km
+1834,TASARA,Pedrizas,nearest within 6 km
+1856,SAN FRANCISCO,Guadalhorce,nearest within 6 km
+1859,PLAYAS DEL PALO,Litoral Este (Costa),nearest within 6 km
+1861,MIRAFLORES DEL PALO,Litoral Este (Costa),nearest within 6 km
+1863,EL DRAGO,Litoral Este (Costa),nearest within 6 km
+1964,EL HIGUERAL,Litoral Oeste (Oeste),nearest within 6 km
+1534,LOS PAREDONES,Churriana,nearest within 6 km
+1536,PARQUE DEL GUADALHORCE,Bahía Málaga,nearest within 6 km
+2165,EL CORTIJUELO JUNTA CAMINOS,Puerto de la Torre,nearest within 6 km
+1640,FUENTE ALEGRE,Puerto de la Torre,nearest within 6 km
+2160,DSMO DM PALMA-PALMILLA,Puerto de la Torre,nearest within 6 km
+2162,NUCLEO CORTIJO VALLEJO,Puerto de la Torre,nearest within 6 km
+2181,EL MALLORQUIN,Campanillas,nearest within 6 km
+2182,PARQUE TECNOLÓGICO,Campanillas,nearest within 6 km
+2201,CATERPILLAR,Campanillas,nearest within 6 km
+1836,CAMINO DEL COLMENAR,Pedrizas,nearest within 6 km
+1837,PEINADO GRANDE,Pedrizas,nearest within 6 km
+1884,VIRGEN DE LAS ANGUSTIAS,Rosaleda,nearest within 6 km
+2074,PARQ EMP ALAMEDA,Prolongación,nearest within 6 km
+2024,PARQ EMP EL VISO,Guadalhorce,nearest within 6 km
+1642,EL TOMILLAR,Puerto de la Torre,nearest within 6 km
+1643,LOS TOMILLARES,Puerto de la Torre,nearest within 6 km
+1796,CAÑADA DE LOS INGLESES,Litoral Este (Costa),nearest within 6 km
+1862,LAS CUEVAS,Litoral Este (Costa),nearest within 6 km
+1864,MIRAMAR DEL PALO,Litoral Este (Costa),nearest within 6 km
+1865,LA PELUSA,Rosaleda,nearest within 6 km
+1907,PARQ EMP SANTA CRUZ,Teatinos,nearest within 6 km
+1903,PARQ EMP GUADALHORCE,Guadalhorce,nearest within 6 km
+1814,LA TORRECILLA,Litoral Este (Costa),nearest within 6 km
+1799,BARCENILLAS,Centro,nearest within 6 km
+1829,LOS CASINIS,Pedrizas,nearest within 6 km
+1832,CORTIJO BAZAN,Pedrizas,nearest within 6 km
+1866,CAMINO DE OLIAS,Rosaleda,nearest within 6 km
+1932,PARQ EMP SANTA TERESA,Teatinos,nearest within 6 km
+1955,ESTACIÓN LOS PRADOS,Guadalhorce,nearest within 6 km
+1967,PARQ EMP SANTA BARBARA,Litoral Oeste (Oeste),nearest within 6 km
+1833,LOS ANTONIOS,Pedrizas,nearest within 6 km
+1789,SAN MIGUEL,Centro,nearest within 6 km
+1868,PLAYA VIRGINIA,Rosaleda,nearest within 6 km
+1869,POL ALAMEDA,Prolongación,nearest within 6 km
+1989,POL IND HAZA DE LA CRUZ,Litoral Oeste (Oeste),nearest within 6 km
+2004,PARQ EMP LA HUERTECILLA,Teatinos,nearest within 6 km
+1719,FINCA SAN JOSE,Pedrizas,nearest within 6 km
+1644,LOS MORALES 1,Puerto de la Torre,nearest within 6 km
+1816,BAÑOS DEL CARMEN,Litoral Este (Costa),nearest within 6 km
+1817,EL MORLACO,Litoral Este (Costa),nearest within 6 km
+1818,PARQUE DEL MORLACO,Litoral Este (Costa),nearest within 6 km
+1819,PARQUE CLAVERO,Litoral Este (Costa),nearest within 6 km
+1872,PERCHEL SUR,Prolongación,nearest within 6 km
+1873,LA AURORA,Prolongación,nearest within 6 km
+1875,NUCLEO GRAL FRANCO,Prolongación,nearest within 6 km
+1877,4 DE DICIEMBRE,Prolongación,nearest within 6 km
+1878,NTRA SRA DEL CARMEN,Prolongación,nearest within 6 km
+1720,FINCA LA CONCEPCION,Pedrizas,nearest within 6 km
+1722,SAN JOSE,Pedrizas,nearest within 6 km
+1723,LOS VIVEROS,Pedrizas,nearest within 6 km
+1506,PILAR DEL PRADO,Campanillas,nearest within 6 km
+1537,AEROPUERTO BASE AEREA,Churriana,nearest within 6 km
+1539,LA TOSCA,Churriana,nearest within 6 km
+1879,POL CTRA DE CARTAMA,Prolongación,nearest within 6 km
+1880,LA BARRIGUILLA,Prolongación,nearest within 6 km
+1883,LA PELUSILLA,Rosaleda,nearest within 6 km
+1881,EXPLANADA DE LA ESTACIÓN,Prolongación,nearest within 6 km
+1885,FINCA EL CANDADO,Rosaleda,nearest within 6 km
+1771,LA ROSALEDA,Pedrizas,nearest within 6 km
+1773,503 VIVIENDAS,Pedrizas,nearest within 6 km
+1774,LA PALMILLA,Pedrizas,nearest within 6 km
+1775,VIRREINA,Pedrizas,nearest within 6 km
+1776,HERRERA ORIA,Pedrizas,nearest within 6 km
+1777,VIRREINA ALTA,Pedrizas,nearest within 6 km
+1778,26 DE FEBRERO,Pedrizas,nearest within 6 km
+1528,CENTRO DE OCIO,Bahía Málaga,nearest within 6 km
+1604,EL TORCAL,Litoral Oeste (Oeste),nearest within 6 km
+1645,CAÑAVERAL,Puerto de la Torre,nearest within 6 km
+1646,EL LIMONERO,Puerto de la Torre,nearest within 6 km
+1844,LA MOSCA,Guadalhorce,nearest within 6 km
+1845,CERRADO DE CALDERON,Litoral Este (Costa),nearest within 6 km
+1858,PODADERA,Rosaleda,nearest within 6 km
+1779,PARQUE LAS VIRREINAS,Pedrizas,nearest within 6 km
+1523,EL CORONEL,Churriana,nearest within 6 km
+1525,CAMPO DE GOLF,Bahía Málaga,nearest within 6 km
+1792,OLLETAS,Centro,nearest within 6 km
+1697,JARDIN DE LA ABADIA,Litoral Oeste (Este),nearest within 6 km
+1752,HAZA DEL CAMPILLO,Rosaleda,nearest within 6 km
+1542,LA CONSULA,Churriana,nearest within 6 km
+1800,SEMINARIO,Centro,nearest within 6 km
+1485,PIZARRILLO,Churriana,nearest within 6 km
+1846,TORRE DE SAN TELMO,Litoral Este (Costa),nearest within 6 km
+1848,PEDREGALEJO PLAYA,Litoral Este (Costa),nearest within 6 km
+1850,HACIENDA PAREDES,Litoral Este (Costa),nearest within 6 km
+1526,LA CIZAÑA,Bahía Málaga,nearest within 6 km
+1633,PARQ EMP PEREZ TEXEIRA,Guadalhorce,nearest within 6 km
+1632,RECINTO FERIAL CORTIJO TORRES,Litoral Oeste (Oeste),nearest within 6 km
+1635,PARQ EMP LA ESTRELLA,Guadalhorce,nearest within 6 km
+1781,SAGRADA FAMILIA,Pedrizas,nearest within 6 km
+1782,LAS ERIZAS,Pedrizas,nearest within 6 km
+1835,SIERRA BLANQUILLA,Litoral Este (Costa),nearest within 6 km
+1784,LA MERCED,Centro,nearest within 6 km
+1786,SAN FELIPE NERI,Centro,nearest within 6 km
+1788,EL EJIDO,Centro,nearest within 6 km
+1527,VEGA DE ORO,Bahía Málaga,nearest within 6 km
+1529,CAMPAMENTO BENITEZ,Bahía Málaga,nearest within 6 km
+1480,CORTIJO DE MAZA,Churriana,nearest within 6 km
+1531,LOS CHOPOS,Teatinos,nearest within 6 km
+1888,LAS NIÑAS,Litoral Este (Costa),nearest within 6 km
+1533,CARAMBUCO,Churriana,nearest within 6 km
+1636,HACIENDA SANCHEZ BLANCA,Guadalhorce,nearest within 6 km
+1637,LA ESTACION,Guadalhorce,nearest within 6 km
+1793,CAMPOS ELISEOS,Litoral Este (Costa),nearest within 6 km
+1794,MONTE DE GIBRALFARO,Centro,nearest within 6 km
+1882,CRUZ DEL HUMILLADERO,Prolongación,nearest within 6 km
+1795,LA CALETA,Litoral Este (Costa),nearest within 6 km
+1791,CRISTO DE LA EPIDEMIA,Centro,nearest within 6 km
+1754,MIRAFLORES DE LOS ANGELES,Rosaleda,nearest within 6 km
+1545,LOS MANANTIALES,Churriana,nearest within 6 km
+1663,LOS MORALES 2,Puerto de la Torre,nearest within 6 km
+1755,NUESTRA SEÑORA DE FATIMA,Rosaleda,nearest within 6 km
+1797,MONTE SANCHA,Litoral Este (Costa),nearest within 6 km
+1535,LA NORIA,Churriana,nearest within 6 km
+1641,OROZCO,Puerto de la Torre,nearest within 6 km
+1733,LA FLORIDA,Rosaleda,nearest within 6 km
+2260,SANTA ROSALIA,Campanillas,nearest within 6 km
+2263,LOS CANTOS,Campanillas,nearest within 6 km
+2241,DSMO DM ESTE,Litoral Este (Interior),nearest within 6 km
+2242,NUCLEO LOS HERRERA,Puerto de la Torre,nearest within 6 km
+2240,VENTA EL DETALLE,Litoral Este (Interior),nearest within 6 km
+2400,HDA.ESPERANZA-CUESTA CERRADO,Campanillas,nearest within 6 km
+2401,DSMO DM CAMPANILLAS,Campanillas,nearest within 6 km
+2361,NÚCLEO CORTIJO SANTA AGUEDA,Campanillas,nearest within 6 km
+1494,SANTA AGUEDA,Teatinos,nearest within 6 km
+1673,UNIVERSIDAD LABORAL,Teatinos,nearest within 6 km
+1680,EL DUENDE,Litoral Oeste (Oeste),nearest within 6 km
+1683,LA ASUNCION,Prolongación,nearest within 6 km
+1686,POL IND RONDA EXTERIOR,Prolongación,nearest within 6 km
+1742,CARLINDA,Rosaleda,nearest within 6 km
+1515,HUERTECILLAS MAÑAS,Campanillas,nearest within 6 km
+1503,EL BRILLANTE,Campanillas,nearest within 6 km
+1694,R.E.N.F.E.,Prolongación,nearest within 6 km
+1671,VIRGEN DEL CARMEN,Teatinos,nearest within 6 km
+1736,PARQUE ARROYO DEL CUARTO,Rosaleda,nearest within 6 km
+1737,LOS MILLONES,Rosaleda,nearest within 6 km
+1597,SACABA BEACH,Litoral Oeste (Oeste),nearest within 6 km
+1598,BUTANO,Litoral Oeste (Oeste),nearest within 6 km
+1599,SAN ANDRES,Litoral Oeste (Este),nearest within 6 km
+1600,LA PAZ,Litoral Oeste (Este),nearest within 6 km
+1676,CORTIJO DE TORRES,Litoral Oeste (Oeste),nearest within 6 km
+1678,IND SIEMENS,Prolongación,nearest within 6 km
+1522,WITTEMBERG,Churriana,nearest within 6 km
+1942,POL IND EL TARAJAL,Teatinos,nearest within 6 km
+1654,TORRE ATALAYA,Teatinos,nearest within 6 km
+1655,PUERTOSOL,Puerto de la Torre,nearest within 6 km
+1824,PINARES DE OLLETAS,Pedrizas,nearest within 6 km
+1762,LA GOLETA,Centro,nearest within 6 km
+1668,EL TEJAR,Teatinos,nearest within 6 km
+1594,SANTA PAULA,Litoral Oeste (Este),nearest within 6 km
+1595,SAN CARLOS,Litoral Oeste (Este),nearest within 6 km
+1679,TIRO DE PICHON,Prolongación,nearest within 6 km
+1682,IND ALCALDE DIAZ ZAFRA,Prolongación,nearest within 6 km
+1684,REGIO,Litoral Oeste (Este),nearest within 6 km
+1685,DOS HERMANAS,Litoral Oeste (Este),nearest within 6 km
+1687,CEMENTERIO SAN RAFAEL,Prolongación,nearest within 6 km
+1743,LA ENCARNACION,Rosaleda,nearest within 6 km
+1514,PARQUE CEMENTERIO,Teatinos,nearest within 6 km
+1516,LOS ASPERONES 2,Campanillas,nearest within 6 km
+1517,VALLEJO,Campanillas,nearest within 6 km
+1825,MANGAS VERDES,Pedrizas,nearest within 6 km
+1807,LAS PALMERAS,Litoral Este (Costa),nearest within 6 km
+1809,MIRAMAR,Litoral Este (Costa),nearest within 6 km
+1744,LOS CASTILLEJOS,Rosaleda,nearest within 6 km
+1747,ARROYO DEL CUARTO,Rosaleda,nearest within 6 km
+1748,GAMARRA,Rosaleda,nearest within 6 km
+1658,LAS MORILLAS II,Puerto de la Torre,nearest within 6 km
+1501,LA FABRICA,Campanillas,nearest within 6 km
+1620,INTELHORCE,Guadalhorce,nearest within 6 km
+1707,TEJAR DE SALYT,Rosaleda,nearest within 6 km
+1709,IND SAN ALBERTO,Rosaleda,nearest within 6 km
+1768,LA CORTA,Rosaleda,nearest within 6 km
+1626,SUP-T.8 UNIVERSIDAD,Teatinos,nearest within 6 km
+1810,CLAVERO,Litoral Este (Costa),nearest within 6 km
+1811,SANTA PAULA MIRAMAR,Litoral Este (Costa),nearest within 6 km
+1554,ARRAIJANAL,Bahía Málaga,nearest within 6 km
+1502,OLIVEROS,Campanillas,nearest within 6 km
+1504,EL PRADO,Campanillas,nearest within 6 km
+1505,IND PILAR DEL PRADO,Campanillas,nearest within 6 km
+1601,SIXTO,Litoral Oeste (Este),nearest within 6 km
+1602,CORTIJO VALLEJO,Litoral Oeste (Este),nearest within 6 km
+1603,VISTAFRANCA,Litoral Oeste (Oeste),nearest within 6 km
+1605,HAZA ONDA,Litoral Oeste (Este),nearest within 6 km
+1710,FABRICA CEMENTO,Litoral Este (Costa),nearest within 6 km
+1713,EL CANDADO,Rosaleda,nearest within 6 km
+1766,SEGALERVA,Centro,nearest within 6 km
+1524,SAN FERNANDO,Churriana,nearest within 6 km
+1556,BUENAVISTA,Churriana,nearest within 6 km
+1557,SAN JERONIMO,Churriana,nearest within 6 km
+1497,ROQUERO,Campanillas,nearest within 6 km
+1606,ARDIRA,Litoral Oeste (Oeste),nearest within 6 km
+1607,LOS GIRASOLES,Litoral Oeste (Oeste),nearest within 6 km
+1609,BARCELO,Litoral Oeste (Oeste),nearest within 6 km
+1613,TABACALERA,Litoral Oeste (Este),nearest within 6 km
+1688,HAZA DE LA PESEBRERA,Litoral Oeste (Oeste),nearest within 6 km
+1690,SAN CARLOS CONDOTE,Litoral Oeste (Este),nearest within 6 km
+1691,SANTA MARTA,Prolongación,nearest within 6 km
+1767,SAN ALBERTO,Rosaleda,nearest within 6 km
+1769,LA ROCA,Pedrizas,nearest within 6 km
+1770,720 VIVIENDAS,Pedrizas,nearest within 6 km
+1518,SANTA TECLA,Churriana,nearest within 6 km
+1847,LA VIÑA,Litoral Este (Costa),nearest within 6 km
+1657,SALINAS,Puerto de la Torre,nearest within 6 km
+1659,ARROYO ESPAÑA,Puerto de la Torre,nearest within 6 km
+1827,MONTE DORADO,Pedrizas,nearest within 6 km
+1745,PAVERO,Rosaleda,nearest within 6 km
+1826,SANTA AMALIA,Pedrizas,nearest within 6 km
+1692,IND LA PELUSA,Prolongación,nearest within 6 km
+1693,SANTA JULIA,Prolongación,nearest within 6 km
+1695,PARQUE AYALA,Prolongación,nearest within 6 km
+1749,LAS CHAPAS,Rosaleda,nearest within 6 km
+1750,HAZA CUEVAS,Prolongación,nearest within 6 km
+1751,MARMOLES,Pedrizas,nearest within 6 km
+1519,LOS PASEROS,Bahía Málaga,nearest within 6 km
+1520,ROJAS,Churriana,nearest within 6 km
+2142,ALTOS DE JABONEROS,Litoral Este (Interior),nearest within 6 km
+1828,LOS CIPRESES,Pedrizas,nearest within 6 km
+1812,HACIENDA MIRAMAR,Litoral Este (Costa),nearest within 6 km
+1813,EL MAYORAZGO,Litoral Este (Costa),nearest within 6 km
+1559,PALACIO DEPORTES,Litoral Oeste (Oeste),nearest within 6 km
+1561,FINCA EL PATO,Litoral Oeste (Oeste),nearest within 6 km
+1756,PARQUE VICTORIA EUGENIA,Rosaleda,nearest within 6 km
+1507,ESTACION DE CAMPANILLAS,Campanillas,nearest within 6 km
+1521,EL OLIVAR,Churriana,nearest within 6 km
+1615,PACIFICO,Litoral Oeste (Este),nearest within 6 km
+1547,EL CUARTON,Churriana,nearest within 6 km
+1746,FLORISOL,Rosaleda,nearest within 6 km
+1706,IND SAN ALBERTO II,Rosaleda,nearest within 6 km
+1562,MINERVA,Litoral Oeste (Oeste),nearest within 6 km
+1509,PARQ EMP TREVENEZ,Teatinos,nearest within 6 km
+1510,POL IND CARAMBUCO,Teatinos,nearest within 6 km
+1614,AVE MARIA,Litoral Oeste (Este),nearest within 6 km
+1616,LAS DELICIAS,Litoral Oeste (Este),nearest within 6 km
+1627,EL ROMERAL,Teatinos,nearest within 6 km
+1630,EL CONSUL-II,Teatinos,nearest within 6 km
+1631,SANCHEZ BLANCA,Guadalhorce,nearest within 6 km
+1715,HAZA CARPINTERO,Pedrizas,nearest within 6 km
+1714,EL CHANQUETE,Rosaleda,nearest within 6 km
+1563,DEPURADORA GUADALHORCE,Guadalhorce,nearest within 6 km
+1660,LOS MORALES,Puerto de la Torre,nearest within 6 km
+1661,LOS ALMENDROS,Puerto de la Torre,nearest within 6 km
+1726,HACIENDA ROLDAN,Teatinos,nearest within 6 km
+1662,EL CHAPARRAL,Puerto de la Torre,nearest within 6 km
+1619,AMONIACO,Teatinos,nearest within 6 km
+1700,ALASKA,Litoral Oeste (Este),nearest within 6 km
+1698,LA PRINCESA,Prolongación,nearest within 6 km
+1701,TORRES DE LA SERNA,Litoral Oeste (Este),nearest within 6 km
+1702,25 AÑOS DE PAZ,Litoral Oeste (Este),nearest within 6 km
+1703,EL BULTO,Litoral Oeste (Este),nearest within 6 km
+1716,ALEGRIA DE LA HUERTA,Pedrizas,nearest within 6 km
+1717,HUERTA NUEVA,Pedrizas,nearest within 6 km
+1711,LA PLATERA,Litoral Este (Interior),nearest within 6 km
+1815,EL ROCIO,Litoral Este (Costa),nearest within 6 km
+1831,HACIENDA LOS MONTES,Pedrizas,nearest within 6 km
+1780,LAS VIRREINAS,Pedrizas,nearest within 6 km
+1704,PUERTO,Centro,nearest within 6 km
+1705,PLAZA DE TOROS VIEJA,Centro,nearest within 6 km
+1757,CAMINO DE SUAREZ,Rosaleda,nearest within 6 km
+1758,LA BRESCA,Rosaleda,nearest within 6 km
+1759,ARROYO DE LOS ANGELES,Pedrizas,nearest within 6 km
+1760,VICTORIA EUGENIA,Rosaleda,nearest within 6 km
+2066,CORTIJO ALTO,Prolongación,nearest within 6 km
+1634,PARQ EMP SAN LUIS,Guadalhorce,nearest within 6 km
+1830,JARDIN VIRGINIA,Pedrizas,nearest within 6 km
+1486,LA LOMA,Churriana,nearest within 6 km
+1487,POL IND EL ALAMO,Churriana,nearest within 6 km
+1761,PERCHEL NORTE,Centro,nearest within 6 km
+1764,EL MOLINILLO,Centro,nearest within 6 km
+1513,C.T.MERCANCIAS,Teatinos,nearest within 6 km
+1801,VENTAJA ALTA,Litoral Este (Costa),nearest within 6 km
+1802,LA MANIA,Litoral Este (Costa),nearest within 6 km
+1665,LAS MORILLAS,Teatinos,nearest within 6 km
+1565,POL IND MI MALAGA,Bahía Málaga,nearest within 6 km
+1566,IND SAN MIGUEL,Bahía Málaga,nearest within 6 km
+1567,PARQ EMP AEROPUERTO,Bahía Málaga,nearest within 6 km
+1568,CORTIJO SAN JULIAN,Bahía Málaga,nearest within 6 km
+1495,LOMA DEL CAMPO,Campanillas,nearest within 6 km
+1496,LOS MANCERAS,Campanillas,nearest within 6 km
+1580,MALAGA 2000,Litoral Oeste (Oeste),nearest within 6 km
+1581,POL COM VALDICIO,Litoral Oeste (Oeste),nearest within 6 km
+1582,POL IND GUADALJAIRE,Litoral Oeste (Oeste),nearest within 6 km
+1540,CEMENTERIO CHURRIANA,Churriana,nearest within 6 km
+1541,LAS PEDRIZAS,Churriana,nearest within 6 km
+1543,LOS ROSALES,Churriana,nearest within 6 km
+1544,LOS JAZMINES,Churriana,nearest within 6 km
+1569,MAKRO,Bahía Málaga,nearest within 6 km
+1570,PARQ EMP VILLA ROSA,Bahía Málaga,nearest within 6 km
+1571,LA AZUCARERA,Litoral Oeste (Oeste),nearest within 6 km
+1572,POL IND HAZA ANGOSTA,Litoral Oeste (Oeste),nearest within 6 km
+1664,TORREMAR,Puerto de la Torre,nearest within 6 km
+1583,POL IND CARRANZA,Litoral Oeste (Oeste),nearest within 6 km
+1584,PUERTA BLANCA,Litoral Oeste (Oeste),nearest within 6 km
+1586,TORRE DEL RIO,Litoral Oeste (Oeste),nearest within 6 km
+1588,IND NUEVO SAN ANDRES,Litoral Oeste (Oeste),nearest within 6 km
+1589,VIRGEN DE BELEN,Litoral Oeste (Oeste),nearest within 6 km
+1843,MIRAFLORES ALTO,Rosaleda,nearest within 6 km
+1651,PERI-PT4 LOS ALMENDROS,Puerto de la Torre,nearest within 6 km
+1652,SOLIVA ESTE,Teatinos,nearest within 6 km
+1653,HACIENDA ALTAMIRA,Teatinos,nearest within 6 km
+1820,HACIENDA CLAVERO,Litoral Este (Costa),nearest within 6 km
+1666,LOS MOLINOS,Teatinos,nearest within 6 km
+1729,HACIENDA CABELLO,Teatinos,nearest within 6 km
+1727,QUINTA ALEGRE,Teatinos,nearest within 6 km
+1728,ATABAL ESTE,Teatinos,nearest within 6 km
+1731,HACIENDA CAPITAN,Teatinos,nearest within 6 km
+1672,EL ATABAL,Teatinos,nearest within 6 km
+1675,HACIENDA BIZCOCHERO,Teatinos,nearest within 6 km
+1739,LA ALCUBILLA,Rosaleda,nearest within 6 km
+1741,SAN MARTIN,Rosaleda,nearest within 6 km
+2035,CIUDAD UNIVERSITARIA,Teatinos,nearest within 6 km
+1821,LAS FLORES,Pedrizas,nearest within 6 km
+1822,LOS NARANJOS,Pedrizas,nearest within 6 km
+1732,CAMINO DE ANTEQUERA,Prolongación,nearest within 6 km
+1491,CASTAÑETAS,Campanillas,nearest within 6 km
+1553,LA CASITA DE MADERA,Churriana,nearest within 6 km
+1623,CAÑADA DE LOS CARDOS,Teatinos,nearest within 6 km
+1555,FINCA MONSALVEZ,Churriana,nearest within 6 km
+1499,MIRANDA,Campanillas,nearest within 6 km
+1913,IND INTELHORCE,Teatinos,nearest within 6 km
+1855,VALLE DE LOS GALANES,Litoral Este (Costa),nearest within 6 km
+1994,POL IND ORDOÑEZ,Litoral Oeste (Oeste),nearest within 6 km
+1803,LA VAGUADA,Litoral Este (Costa),nearest within 6 km
+1804,LOS PINOS,Litoral Este (Costa),nearest within 6 km
+1805,BELLAVISTA,Litoral Este (Costa),nearest within 6 km
+1806,CASTILLO SANTA CATALINA,Litoral Este (Costa),nearest within 6 km
+1492,CAMPANILLAS,Campanillas,nearest within 6 km
+1493,SEGOVIA,Campanillas,nearest within 6 km
+1573,PARQUE EMPRESARIAL AZUCARERA,Litoral Oeste (Oeste),nearest within 6 km
+2220,EL RETIRO,Churriana,nearest within 6 km
+1500,MAQUEDA,Campanillas,nearest within 6 km
+1591,SANTA ISABEL,Litoral Oeste (Este),nearest within 6 km
+1592,LOS GUINDOS,Litoral Oeste (Este),nearest within 6 km
+1590,POL IND LOS GUINDOS,Litoral Oeste (Oeste),nearest within 6 km
+1593,POL COM PACIFICO,Litoral Oeste (Oeste),nearest within 6 km
+1596,IND LA TERMICA,Litoral Oeste (Oeste),nearest within 6 km
+1546,FINCA LA HACIENDA,Churriana,nearest within 6 km
+1548,HACIENDA PLATERO,Churriana,nearest within 6 km
+1549,LAS ESPEÑUELAS,Churriana,nearest within 6 km
+1550,COMERCIAL VILLAROSA,Bahía Málaga,nearest within 6 km
+1551,LOURDES,Churriana,nearest within 6 km
+1552,HELIOMAR,Churriana,nearest within 6 km
+2221,DSMO DM CHURRIANA,Churriana,nearest within 6 km
+1577,ALMUDENA,Litoral Oeste (Oeste),nearest within 6 km
+1578,GUADALJAIRE,Litoral Oeste (Oeste),nearest within 6 km
+1669,CIUDAD SANTA INES,Teatinos,nearest within 6 km
+1667,LOS RAMOS,Teatinos,nearest within 6 km
+1670,FINCA LA PALMA,Teatinos,nearest within 6 km
+1648,SANTA ISABEL PTO TORRE,Puerto de la Torre,name
+1649,LAS MORILLAS PTO TORRE,Puerto de la Torre,name
+2244,DISEMINADO DM P DE LA TORRE,Puerto de la Torre,name
+1647,HUERTA NUEVA-PTO TORRE,Puerto de la Torre,name

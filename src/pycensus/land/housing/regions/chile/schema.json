@@ -6,56 +6,112 @@
    "definition": "Number of dwellings (occupied or not). (INE Censo 2024, block level.)",
    "type": "count",
    "unit": "",
-   "global": "dwellings"
+   "global": "dwellings",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingsApartment": {
    "info": "DwellingsApartment",
    "definition": "dwellingsApartment (INE Censo 2024, block level.)",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingsHouse": {
    "info": "DwellingsHouse",
    "definition": "dwellingsHouse (INE Censo 2024, block level.)",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingsMediagua": {
    "info": "DwellingsMediagua",
    "definition": "dwellingsMediagua (INE Censo 2024, block level.)",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingsMobile": {
    "info": "DwellingsMobile",
    "definition": "dwellingsMobile (INE Censo 2024, block level.)",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingsOtherType": {
    "info": "DwellingsOtherType",
    "definition": "dwellingsOtherType (INE Censo 2024, block level.)",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingsTenement": {
    "info": "DwellingsTenement",
    "definition": "dwellingsTenement (INE Censo 2024, block level.)",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "renterHouseholds": {
    "info": "Households that rent their dwelling",
    "definition": "Households that rent their dwelling. (INE Censo 2024, block level.)",
    "type": "count",
    "unit": "",
-   "global": "renterHouseholds"
+   "global": "renterHouseholds",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

@@ -7,7 +7,14 @@
    "type": "share",
    "unit": "0-1",
    "global_schema_name": "elec_municipal_left_share",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "municipal_other_share": {
    "info": "Share of valid votes won by all other parties",
@@ -15,7 +22,14 @@
    "type": "share",
    "unit": "0-1",
    "global_schema_name": "elec_municipal_other_share",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "municipal_right_block_share": {
    "info": "Share of valid votes won by right / centre-right parties",
@@ -23,7 +37,14 @@
    "type": "share",
    "unit": "0-1",
    "global_schema_name": "elec_municipal_right_share",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "municipal_total_votes": {
    "info": "Valid votes cast",
@@ -31,7 +52,14 @@
    "type": "count",
    "unit": "votes",
    "global_schema_name": "elec_municipal_total_votes",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "municipal_turnout_rate": {
    "info": "Ballots cast divided by registered electors",
@@ -39,7 +67,14 @@
    "type": "rate",
    "unit": "0-1",
    "global_schema_name": "elec_municipal_turnout_rate",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "national_left_block_share": {
    "info": "Share of valid votes won by left / centre-left parties",
@@ -47,7 +82,28 @@
    "type": "share",
    "unit": "0-1",
    "global_schema_name": "elec_national_left_share",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
+  },
+  "national_left_block_votes": {
+   "info": "Votes of the left parties",
+   "definition": "Votes of the left parties. 45th general election, 28 April 2025; advance and special ballots spread over their district by registered electors.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "national_other_share": {
    "info": "Share of valid votes won by all other parties",
@@ -55,7 +111,126 @@
    "type": "share",
    "unit": "0-1",
    "global_schema_name": "elec_national_other_share",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
+  },
+  "national_other_votes": {
+   "info": "Votes of the other parties",
+   "definition": "Votes of the other parties. 45th general election, 28 April 2025; advance and special ballots spread over their district by registered electors.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "national_party_BlocQuebecois_votes": {
+   "info": "Votes of the party Bloc Québécois",
+   "definition": "Votes of the party Bloc Québécois. 45th general election, 28 April 2025; advance and special ballots spread over their district by registered electors.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "national_party_Conservative_votes": {
+   "info": "Votes of the party Conservative",
+   "definition": "Votes of the party Conservative. 45th general election, 28 April 2025; advance and special ballots spread over their district by registered electors.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "national_party_Green_votes": {
+   "info": "Votes of the party Green Party",
+   "definition": "Votes of the party Green Party. 45th general election, 28 April 2025; advance and special ballots spread over their district by registered electors.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "national_party_Liberal_votes": {
+   "info": "Votes of the party Liberal",
+   "definition": "Votes of the party Liberal. 45th general election, 28 April 2025; advance and special ballots spread over their district by registered electors.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "national_party_NDP_votes": {
+   "info": "Votes of the party NDP-New Democratic Party",
+   "definition": "Votes of the party NDP-New Democratic Party. 45th general election, 28 April 2025; advance and special ballots spread over their district by registered electors.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "national_party_PeoplesParty_votes": {
+   "info": "Votes of the party People's Party - PPC",
+   "definition": "Votes of the party People's Party - PPC. 45th general election, 28 April 2025; advance and special ballots spread over their district by registered electors.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "national_registered_voters": {
+   "info": "Registered electors",
+   "definition": "Registered electors. 45th general election, 28 April 2025; advance and special ballots spread over their district by registered electors.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "national_right_block_share": {
    "info": "Share of valid votes won by right / centre-right parties",
@@ -63,7 +238,28 @@
    "type": "share",
    "unit": "0-1",
    "global_schema_name": "elec_national_right_share",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
+  },
+  "national_right_block_votes": {
+   "info": "Votes of the right parties",
+   "definition": "Votes of the right parties. 45th general election, 28 April 2025; advance and special ballots spread over their district by registered electors.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "national_total_votes": {
    "info": "Valid votes cast",
@@ -71,7 +267,14 @@
    "type": "count",
    "unit": "votes",
    "global_schema_name": "elec_national_total_votes",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "national_turnout_rate": {
    "info": "Ballots cast divided by registered electors",
@@ -79,7 +282,28 @@
    "type": "rate",
    "unit": "0-1",
    "global_schema_name": "elec_national_turnout_rate",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
+  },
+  "national_voters": {
+   "info": "Ballots cast, rejected ones included",
+   "definition": "Ballots cast, rejected ones included. 45th general election, 28 April 2025; advance and special ballots spread over their district by registered electors.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "state_left_block_share": {
    "info": "Share of valid votes won by left / centre-left parties",
@@ -87,7 +311,14 @@
    "type": "share",
    "unit": "0-1",
    "global_schema_name": "elec_state_left_share",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "state_other_share": {
    "info": "Share of valid votes won by all other parties",
@@ -95,7 +326,14 @@
    "type": "share",
    "unit": "0-1",
    "global_schema_name": "elec_state_other_share",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "state_right_block_share": {
    "info": "Share of valid votes won by right / centre-right parties",
@@ -103,7 +341,14 @@
    "type": "share",
    "unit": "0-1",
    "global_schema_name": "elec_state_right_share",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "state_total_votes": {
    "info": "Valid votes cast",
@@ -111,7 +356,14 @@
    "type": "count",
    "unit": "votes",
    "global_schema_name": "elec_state_total_votes",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

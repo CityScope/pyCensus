@@ -17,6 +17,8 @@ downloaded once into ``<cache>/taiwan/taipei_mode_use/`` and read with ``pdftote
     taipei_mode_use.load()     # + district polygons (pycensus taiwan.geography "district")
 """
 from __future__ import annotations
+from typing import TYPE_CHECKING
+from typing import Any
 
 import re
 import subprocess
@@ -24,6 +26,9 @@ from pathlib import Path
 from typing import Optional
 
 import pandas as pd
+
+if TYPE_CHECKING:
+    import geopandas as gpd
 
 URL = ("https://data.taipei/api/getDatasetInfo/downloadResource?id=86c4e5f9-211e-41e1-91f1-84a65a99eca3"
        "&rid=95621ebf-b3d6-4389-87c8-7a97767b63f6")
@@ -122,7 +127,7 @@ def table(cache_dir: Optional[str] = None) -> pd.DataFrame:
     return parse(_text(cache_dir))
 
 
-def load(cache_dir: Optional[str] = None, data_dir: Optional[str] = None, **_) -> gpd.GeoDataFrame:
+def load(cache_dir: Optional[str] = None, data_dir: Optional[str] = None, **_: Any) -> gpd.GeoDataFrame:
     """The 12 districts with their shares and polygons.
 
     Args:

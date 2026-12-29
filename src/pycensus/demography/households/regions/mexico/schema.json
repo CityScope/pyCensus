@@ -1,19 +1,159 @@
 {
  "level": "group",
  "columns": {
+  "familyHouseholdsShare": {
+   "info": "Family households",
+   "definition": "Family households. INEGI PCN_HOG_FAM, survey estimate.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
   "femaleHeadedHouseholds": {
    "info": "Census households headed by a woman",
    "definition": "Census households headed by a woman.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "householdPopulation": {
+   "info": "Residents of census households",
+   "definition": "Residents of census households. INEGI POBHOG.",
+   "type": "count",
+   "unit": "",
+   "global": "householdPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "households": {
    "info": "Total households",
    "definition": "Total households.",
    "type": "count",
    "unit": "",
-   "global": "households"
+   "global": "households",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "indigenousHouseholds": {
+   "info": "Indigenous households",
+   "definition": "Indigenous households. INEGI HOG_IND, survey estimate.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "maleHeadedHouseholds": {
+   "info": "Households with a male reference person",
+   "definition": "Households with a male reference person. INEGI HOGJEF_M.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "marriedPopulation12plus": {
+   "info": "Residents aged 12 and over married or in union",
+   "definition": "Residents aged 12 and over married or in union. INEGI P12YM_CASA.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "occupantsPerDwellingMean": {
+   "info": "Occupants per inhabited private dwelling",
+   "definition": "Occupants per inhabited private dwelling. INEGI PROM_OCUP.",
+   "type": "mean",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "occupantsPerRoomMean": {
+   "info": "Occupants per room",
+   "definition": "Occupants per room. INEGI PRO_OCUP_C.",
+   "type": "mean",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "separatedPopulation12plus": {
+   "info": "Residents aged 12 and over formerly married",
+   "definition": "Residents aged 12 and over formerly married. INEGI P12YM_SEPA.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "singlePopulation12plus": {
+   "info": "Residents aged 12 and over never married",
+   "definition": "Residents aged 12 and over never married. INEGI P12YM_SOLT.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

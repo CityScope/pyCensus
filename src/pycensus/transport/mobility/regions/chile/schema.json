@@ -6,35 +6,70 @@
    "definition": "Number of employed residents whose usual journey to work is primarily by bicycle. (INE Censo 2024, block level.)",
    "type": "count",
    "unit": "",
-   "global": "bikeCommuters"
+   "global": "bikeCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "motorcycleCommuters": {
    "info": "Employed residents commuting mainly by motorcycle",
    "definition": "Employed residents commuting mainly by motorcycle. (INE Censo 2024, block level.)",
    "type": "count",
    "unit": "",
-   "global": "motorcycleCommuters"
+   "global": "motorcycleCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "motorizedCommuters": {
    "info": "Workers commuting by car or motorcycle",
    "definition": "Workers commuting by car or motorcycle (all private motorized modes). (INE Censo 2024, block level.)",
    "type": "count",
    "unit": "",
-   "global": "motorizedCommuters"
+   "global": "motorizedCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "publicTransportCommuters": {
    "info": "Number of employed residents whose usual journey to work is",
    "definition": "Number of employed residents whose usual journey to work is primarily by public transportation. (INE Censo 2024, block level.)",
    "type": "count",
    "unit": "",
-   "global": "publicTransportCommuters"
+   "global": "publicTransportCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "walkCommuters": {
    "info": "Number of employed residents whose usual journey to work is",
    "definition": "Number of employed residents whose usual journey to work is primarily on foot. (INE Censo 2024, block level.)",
    "type": "count",
    "unit": "",
-   "global": "walkCommuters"
+   "global": "walkCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

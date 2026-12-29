@@ -210,7 +210,14 @@
     "state",
     "nation"
    ],
-   "country_column": "laborForce"
+   "country_column": "laborForce",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "unemployedResidents",
@@ -243,7 +250,14 @@
     "state",
     "nation"
    ],
-   "country_column": "unemployedResidents"
+   "country_column": "unemployedResidents",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "workers",
@@ -275,7 +289,14 @@
     "state",
     "nation"
    ],
-   "country_column": "workers"
+   "country_column": "workers",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -309,7 +330,14 @@
     "state",
     "nation"
    ],
-   "country_column": "employedPopulation16plus"
+   "country_column": "employedPopulation16plus",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -344,7 +372,14 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsManagementBusinessScienceArts"
+   "country_column": "jobsManagementBusinessScienceArts",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -379,7 +414,14 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsService"
+   "country_column": "jobsService",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -414,7 +456,14 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsSalesOffice"
+   "country_column": "jobsSalesOffice",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -449,7 +498,14 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsNaturalResourcesConstructionMaintenance"
+   "country_column": "jobsNaturalResourcesConstructionMaintenance",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -484,7 +540,14 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsProductionTransportationMaterialMoving"
+   "country_column": "jobsProductionTransportationMaterialMoving",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -518,7 +581,14 @@
     "state",
     "nation"
    ],
-   "country_column": "employedMalePopulation16plus"
+   "country_column": "employedMalePopulation16plus",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -552,7 +622,14 @@
     "state",
     "nation"
    ],
-   "country_column": "employedFemalePopulation16plus"
+   "country_column": "employedFemalePopulation16plus",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -586,7 +663,14 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsManagementBusinessScienceArtsMale"
+   "country_column": "jobsManagementBusinessScienceArtsMale",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -620,7 +704,14 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsManagementBusinessScienceArtsFemale"
+   "country_column": "jobsManagementBusinessScienceArtsFemale",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -654,7 +745,14 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsServiceMale"
+   "country_column": "jobsServiceMale",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -688,7 +786,14 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsServiceFemale"
+   "country_column": "jobsServiceFemale",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -722,7 +827,14 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsSalesOfficeMale"
+   "country_column": "jobsSalesOfficeMale",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -756,7 +868,14 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsSalesOfficeFemale"
+   "country_column": "jobsSalesOfficeFemale",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -790,7 +909,14 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsNaturalResourcesConstructionMaintenanceMale"
+   "country_column": "jobsNaturalResourcesConstructionMaintenanceMale",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -824,7 +950,14 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsNaturalResourcesConstructionMaintenanceFemale"
+   "country_column": "jobsNaturalResourcesConstructionMaintenanceFemale",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -858,7 +991,14 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsProductionTransportationMaterialMovingMale"
+   "country_column": "jobsProductionTransportationMaterialMovingMale",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -892,7 +1032,14 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsProductionTransportationMaterialMovingFemale"
+   "country_column": "jobsProductionTransportationMaterialMovingFemale",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "employedResidents",
@@ -925,7 +1072,14 @@
     "state",
     "nation"
    ],
-   "country_column": "employedResidents"
+   "country_column": "employedResidents",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "industryAgriculture",
@@ -957,7 +1111,14 @@
     "state",
     "nation"
    ],
-   "country_column": "industryAgriculture"
+   "country_column": "industryAgriculture",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "industryConstruction",
@@ -989,7 +1150,14 @@
     "state",
     "nation"
    ],
-   "country_column": "industryConstruction"
+   "country_column": "industryConstruction",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "industryManufacturing",
@@ -1021,7 +1189,14 @@
     "state",
     "nation"
    ],
-   "country_column": "industryManufacturing"
+   "country_column": "industryManufacturing",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "industryWholesale",
@@ -1053,7 +1228,14 @@
     "state",
     "nation"
    ],
-   "country_column": "industryWholesale"
+   "country_column": "industryWholesale",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "industryRetail",
@@ -1085,7 +1267,14 @@
     "state",
     "nation"
    ],
-   "country_column": "industryRetail"
+   "country_column": "industryRetail",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "industryTransportUtilities",
@@ -1117,7 +1306,14 @@
     "state",
     "nation"
    ],
-   "country_column": "industryTransportUtilities"
+   "country_column": "industryTransportUtilities",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "industryInformation",
@@ -1149,7 +1345,14 @@
     "state",
     "nation"
    ],
-   "country_column": "industryInformation"
+   "country_column": "industryInformation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "industryFinanceRealEstate",
@@ -1181,7 +1384,14 @@
     "state",
     "nation"
    ],
-   "country_column": "industryFinanceRealEstate"
+   "country_column": "industryFinanceRealEstate",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "industryProfessionalServices",
@@ -1213,7 +1423,14 @@
     "state",
     "nation"
    ],
-   "country_column": "industryProfessionalServices"
+   "country_column": "industryProfessionalServices",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "industryEducationHealth",
@@ -1245,7 +1462,14 @@
     "state",
     "nation"
    ],
-   "country_column": "industryEducationHealth"
+   "country_column": "industryEducationHealth",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "industryArtsFood",
@@ -1277,7 +1501,14 @@
     "state",
     "nation"
    ],
-   "country_column": "industryArtsFood"
+   "country_column": "industryArtsFood",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "industryOtherServices",
@@ -1309,7 +1540,14 @@
     "state",
     "nation"
    ],
-   "country_column": "industryOtherServices"
+   "country_column": "industryOtherServices",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "industryPublicAdmin",
@@ -1341,7 +1579,14 @@
     "state",
     "nation"
    ],
-   "country_column": "industryPublicAdmin"
+   "country_column": "industryPublicAdmin",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

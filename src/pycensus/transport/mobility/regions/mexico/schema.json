@@ -6,98 +6,770 @@
    "definition": "Dwellings with a bicycle. Global schema bicycleHouseholds.",
    "type": "count",
    "unit": "",
-   "global": "bicycleHouseholds"
+   "global": "bicycleHouseholds",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "bicycleHouseholdsShare": {
+   "info": "Dwellings with a bicycle used for transport",
+   "definition": "Dwellings with a bicycle used for transport. INEGI PCN_VPH_BICI, survey estimate.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "bikeCommuters": {
+   "info": "Commuters whose main means is bicycle",
+   "definition": "Commuters whose main means is bicycle. Weekday (Tuesday to Thursday), residents of the district, expanded with the survey's factor.",
+   "type": "count",
+   "unit": "",
+   "global": "bikeCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "bikeCommutersShare": {
+   "info": "Workers who cycle",
+   "definition": "Workers who cycle. INEGI PCN_POCUP_BICI, survey estimate. Of 100 employed residents aged 12 and over who travel to work; several modes may be named.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "bikeStudentsShare": {
+   "info": "Students who cycle",
+   "definition": "Students who cycle. INEGI PCN_PASIS_BICI, survey estimate. Of 100 residents aged 3 and over who attend school and travel to it; several modes may be named.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "bikeTrips": {
+   "info": "Weekday trips by bicycle",
+   "definition": "Weekday trips by bicycle. Weekday (Tuesday to Thursday), residents of the district, expanded with the survey's factor.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "brtCommuters": {
    "info": "Commuters by the Mi Macro bus rapid transit",
    "definition": "Commuters by the Mi Macro bus rapid transit (Macrobus, Mi Macro Periferico).",
    "type": "count",
    "unit": "persons",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "busCommuters": {
    "info": "Commuters by bus, SITREN feeder line, suburban service or",
    "definition": "Commuters by bus, SITREN feeder line, suburban service or shared taxi.",
    "type": "count",
    "unit": "persons",
-   "global": null
+   "global": "busCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "busCommutersShare": {
+   "info": "Workers who use bus, trolleybus or shared van",
+   "definition": "Workers who use bus, trolleybus or shared van. INEGI PCN_POCUP_TROL, survey estimate. Of 100 employed residents aged 12 and over who travel to work; several modes may be named.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "busStudentsShare": {
+   "info": "Students who use bus, trolleybus or shared van",
+   "definition": "Students who use bus, trolleybus or shared van. INEGI PCN_PASIS_TROL, survey estimate. Of 100 residents aged 3 and over who attend school and travel to it; several modes may be named.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "carCommuters": {
+   "info": "Commuters whose main means is car",
+   "definition": "Commuters whose main means is car. Weekday (Tuesday to Thursday), residents of the district, expanded with the survey's factor.",
+   "type": "count",
+   "unit": "",
+   "global": "carCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "carCommutersShare": {
+   "info": "Workers who use car or van",
+   "definition": "Workers who use car or van. INEGI PCN_POCUP_AUTO, survey estimate. Of 100 employed residents aged 12 and over who travel to work; several modes may be named.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "carStudentsShare": {
+   "info": "Students who use car or van",
+   "definition": "Students who use car or van. INEGI PCN_PASIS_AUTO, survey estimate. Of 100 residents aged 3 and over who attend school and travel to it; several modes may be named.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "carTrips": {
+   "info": "Weekday trips by car",
+   "definition": "Weekday trips by car. Weekday (Tuesday to Thursday), residents of the district, expanded with the survey's factor.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "commuters_bike": {
    "info": "Workers commuting mainly by bicycle",
    "definition": "Workers commuting mainly by bicycle.",
    "type": "count",
    "unit": "people",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "commuters_car": {
    "info": "Workers commuting mainly by car",
    "definition": "Workers commuting mainly by car.",
    "type": "count",
    "unit": "people",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "commuters_public_transport": {
    "info": "Workers commuting mainly by public transport",
    "definition": "Workers commuting mainly by public transport.",
    "type": "count",
    "unit": "people",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "commuters_total": {
    "info": "Workers with a reported main means of transport to work",
    "definition": "Workers with a reported main means of transport to work.",
    "type": "count",
    "unit": "people",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "commuters_walk": {
    "info": "Workers commuting mainly on foot",
    "definition": "Workers commuting mainly on foot.",
    "type": "count",
    "unit": "people",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "commuteTime16To30MinShare": {
+   "info": "Workers who travel 16 to 30 minutes",
+   "definition": "Workers who travel 16 to 30 minutes. INEGI PCN_POCUP_30MIN, survey estimate. Of 100 employed residents who travel to work.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "commuteTime31To60MinShare": {
+   "info": "Workers who travel 31 to 60 minutes",
+   "definition": "Workers who travel 31 to 60 minutes. INEGI PCN_POCUP_1HOR, survey estimate. Of 100 employed residents who travel to work.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "commuteTime61To120MinShare": {
+   "info": "Workers who travel 1 to 2 hours",
+   "definition": "Workers who travel 1 to 2 hours. INEGI PCN_POCUP_2HOR, survey estimate. Of 100 employed residents who travel to work.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "commuteTimeOver120MinShare": {
+   "info": "Workers who travel more than 2 hours",
+   "definition": "Workers who travel more than 2 hours. INEGI PCN_POCUP_2HYM, survey estimate. Of 100 employed residents who travel to work.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "commuteTimeUpTo15MinShare": {
+   "info": "Workers who travel up to 15 minutes",
+   "definition": "Workers who travel up to 15 minutes. INEGI PCN_POCUP_15MIN, survey estimate. Of 100 employed residents who travel to work.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "commuteTotalPopulation": {
+   "info": "Residents with a trip to work",
+   "definition": "Residents with a trip to work. Weekday (Tuesday to Thursday), residents of the district, expanded with the survey's factor.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "employerShuttleCommuters": {
    "info": "Commuters in transport organised by the employer",
    "definition": "Commuters in transport organised by the employer.",
    "type": "count",
    "unit": "persons",
-   "global": "employerShuttleCommuters"
+   "global": "employerShuttleCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "employerShuttleCommutersShare": {
+   "info": "Workers who use staff transport",
+   "definition": "Workers who use staff transport. INEGI PCN_POCUP_TPER, survey estimate. Of 100 employed residents aged 12 and over who travel to work; several modes may be named.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "metroBrtCommutersShare": {
+   "info": "Workers who use metro or bus rapid transit",
+   "definition": "Workers who use metro or bus rapid transit. INEGI PCN_POCUP_MET, survey estimate. Of 100 employed residents aged 12 and over who travel to work; several modes may be named.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "metroBrtStudentsShare": {
+   "info": "Students who use metro or bus rapid transit",
+   "definition": "Students who use metro or bus rapid transit. INEGI PCN_PASIS_MET, survey estimate. Of 100 residents aged 3 and over who attend school and travel to it; several modes may be named.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   "motorcycleCommuters": {
    "info": "Commuters by motorcycle",
    "definition": "Commuters by motorcycle.",
    "type": "count",
    "unit": "persons",
-   "global": "motorcycleCommuters"
+   "global": "motorcycleCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "motorcycleCommutersShare": {
+   "info": "Workers who use motorcycle",
+   "definition": "Workers who use motorcycle. INEGI PCN_POCUP_MOTO, survey estimate. Of 100 employed residents aged 12 and over who travel to work; several modes may be named.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   "motorcycleHouseholds": {
    "info": "Dwellings with a motorcycle or scooter",
    "definition": "Dwellings with a motorcycle or scooter. Global schema motorcycleHouseholds.",
    "type": "count",
    "unit": "",
-   "global": "motorcycleHouseholds"
+   "global": "motorcycleHouseholds",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "motorcycleHouseholdsShare": {
+   "info": "Dwellings with a motorcycle",
+   "definition": "Dwellings with a motorcycle. INEGI PCN_VPH_MOTO, survey estimate.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "motorcycleStudentsShare": {
+   "info": "Students who use motorcycle",
+   "definition": "Students who use motorcycle. INEGI PCN_PASIS_MOTO, survey estimate. Of 100 residents aged 3 and over who attend school and travel to it; several modes may be named.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "motorcycleTrips": {
+   "info": "Weekday trips by motorcycle",
+   "definition": "Weekday trips by motorcycle. Weekday (Tuesday to Thursday), residents of the district, expanded with the survey's factor.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "otherModeCommuters": {
    "info": "Commuters by taxi, ride-hailing, motorcycle taxi, school",
    "definition": "Commuters by taxi, ride-hailing, motorcycle taxi, school transport or informal transport.",
    "type": "count",
    "unit": "persons",
-   "global": "otherModeCommuters"
+   "global": "otherModeCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "otherModeCommutersShare": {
+   "info": "Workers who use another mode",
+   "definition": "Workers who use another mode. INEGI PCN_POCUP_OMED, survey estimate. Of 100 employed residents aged 12 and over who travel to work; several modes may be named.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "otherModeStudentsShare": {
+   "info": "Students who use another mode",
+   "definition": "Students who use another mode. INEGI PCN_PASIS_OMED, survey estimate. Of 100 residents aged 3 and over who attend school and travel to it; several modes may be named.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "otherModeTrips": {
+   "info": "Weekday trips by other means",
+   "definition": "Weekday trips by other means. Weekday (Tuesday to Thursday), residents of the district, expanded with the survey's factor.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "publicTransportCommuters": {
+   "info": "Commuters whose main means is public transport",
+   "definition": "Commuters whose main means is public transport. Weekday (Tuesday to Thursday), residents of the district, expanded with the survey's factor.",
+   "type": "count",
+   "unit": "",
+   "global": "publicTransportCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "publicTransportTrips": {
+   "info": "Weekday trips by public transport",
+   "definition": "Weekday trips by public transport. Weekday (Tuesday to Thursday), residents of the district, expanded with the survey's factor.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "railCommuters": {
    "info": "Commuters by the light rail",
    "definition": "Commuters by the light rail (Tren Ligero lines 1-4).",
    "type": "count",
    "unit": "persons",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "sampleCommuters": {
    "info": "Surveyed persons with at least one work trip",
    "definition": "Surveyed persons with at least one work trip (not expanded): the sample behind the shares.",
    "type": "count",
    "unit": "persons",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "sampleTrips": {
+   "info": "Surveyed weekday trips (unexpanded)",
+   "definition": "Surveyed weekday trips (unexpanded). Weekday (Tuesday to Thursday), residents of the district, expanded with the survey's factor.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "schoolBusStudentsShare": {
+   "info": "Students who use a school bus",
+   "definition": "Students who use a school bus. INEGI PCN_PASIS_TESC, survey estimate. Of 100 residents aged 3 and over who attend school and travel to it; several modes may be named.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "taxiCommuters": {
+   "info": "Commuters whose main means is taxi",
+   "definition": "Commuters whose main means is taxi. Weekday (Tuesday to Thursday), residents of the district, expanded with the survey's factor.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "taxiCommutersShare": {
+   "info": "Workers who use taxi",
+   "definition": "Workers who use taxi. INEGI PCN_POCUP_TAXI, survey estimate. Of 100 employed residents aged 12 and over who travel to work; several modes may be named.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "taxiStudentsShare": {
+   "info": "Students who use taxi",
+   "definition": "Students who use taxi. INEGI PCN_PASIS_TAXI, survey estimate. Of 100 residents aged 3 and over who attend school and travel to it; several modes may be named.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "taxiTrips": {
+   "info": "Weekday trips by taxi",
+   "definition": "Weekday trips by taxi. Weekday (Tuesday to Thursday), residents of the district, expanded with the survey's factor.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "tripsTotal": {
+   "info": "Weekday trips of the residents",
+   "definition": "Weekday trips of the residents. Weekday (Tuesday to Thursday), residents of the district, expanded with the survey's factor.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "walkCommuters": {
+   "info": "Commuters whose main means is walking",
+   "definition": "Commuters whose main means is walking. Weekday (Tuesday to Thursday), residents of the district, expanded with the survey's factor.",
+   "type": "count",
+   "unit": "",
+   "global": "walkCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "walkCommutersShare": {
+   "info": "Workers who walk",
+   "definition": "Workers who walk. INEGI PCN_POCUP_CAM, survey estimate. Of 100 employed residents aged 12 and over who travel to work; several modes may be named.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "walkStudentsShare": {
+   "info": "Students who walk",
+   "definition": "Students who walk. INEGI PCN_PASIS_CAM, survey estimate. Of 100 residents aged 3 and over who attend school and travel to it; several modes may be named.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "walkTrips": {
+   "info": "Weekday trips by walking",
+   "definition": "Weekday trips by walking. Weekday (Tuesday to Thursday), residents of the district, expanded with the survey's factor.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "workInSameEntityShare": {
+   "info": "Workers who work in the state they live in",
+   "definition": "Workers who work in the state they live in. INEGI PCN_POCUP_ENT, survey estimate.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   }
  }
 }

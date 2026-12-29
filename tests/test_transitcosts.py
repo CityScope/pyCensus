@@ -40,6 +40,7 @@ def test_download_transit_costs_project():
 
 
 @pytest.mark.network
+@pytest.mark.network
 def test_download_ntd_and_world_bank():
     from pycensus.transport.transitcosts.regions.usa.ntd import operating_costs
     from pycensus.economy.income.worldwide.world_bank import income

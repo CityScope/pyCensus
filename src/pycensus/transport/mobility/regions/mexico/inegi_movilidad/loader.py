@@ -10,6 +10,7 @@ percentage (persons using the mode).
     inegi_movilidad.load(aoi=aoi)              # + municipality geometry (INEGI Marco Geoestadistico)
 """
 from __future__ import annotations
+from typing import Any
 
 import json
 from pathlib import Path
@@ -38,7 +39,7 @@ def _dir(cache_dir: Optional[str]) -> Path:
     return d
 
 
-# INEGI's own file abbreviations of the 2020 tabulados (verified for all 32 states, 2026-11-13)
+# INEGI's own file abbreviations of the 2020 tabulados
 FILE_ABBR = dict(zip([f"{i:02d}" for i in range(1, 33)], "ags bc bcs cam coa col chs chh cdmx dgo gto gro hgo jal mex mic mor nay nl oax pue qro qroo slp sin son tab tam tla ver yuc zac".split()))
 
 
@@ -110,7 +111,7 @@ def national(states: Optional[List[str]] = None, cache_dir: Optional[str] = None
 
 
 def load(aoi: Optional[gpd.GeoDataFrame] = None, states: Optional[List[str]] = None, level: str = "municipality",
-         cache_dir: Optional[str] = None, data_dir: Optional[str] = None, **_) -> gpd.GeoDataFrame:
+         cache_dir: Optional[str] = None, data_dir: Optional[str] = None, **_: Any) -> gpd.GeoDataFrame:
     """Municipal counts with INEGI municipality geometry, for the states of ``aoi`` (or ``states``).
 
     Args:

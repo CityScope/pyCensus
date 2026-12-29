@@ -1,8 +1,7 @@
 """Loader for the Eurostat Census 2021 population grid (1 km x 1 km, EU-wide).
 
 Technical aspects:
-    Source: ``https://gisco-services.ec.europa.eu/census/2021/Eurostat_Census-GRID_2021_V3.zip`` (566 MB, final
-    version based on data received 22/01/2025, published 2026-06-19; checked live 2026-11-17). The zip holds the same
+    Source: ``https://gisco-services.ec.europa.eu/census/2021/Eurostat_Census-GRID_2021_V3.zip``. The zip holds the same
     table as CSV, GeoPackage, GeoTIFF and a 76 MB Parquet; this loader extracts only the Parquet.
 
     Coverage: the EU-27 plus Switzerland, Liechtenstein and Norway; 4,595,932 cells (populated and unpopulated) plus one
@@ -14,7 +13,7 @@ Technical aspects:
     year before, ``LAND_SURFACE`` (km2), ``POPULATED``, ``CNTR_ID`` (countries reporting the cell, e.g. ``AT-CH-LI``
     for border cells). ``-8888`` = confidential, ``-9999`` = not available: both are read as missing (NaN), never as 0.
 
-    Verification (2026-11-17), sum of ``T`` over the cells of one country: Spain 47.371 M (INE Census 2021: 47.385 M),
+    Verification, sum of ``T`` over the cells of one country: Spain 47.371 M (INE Census 2021: 47.385 M),
     Italy 58.985 M + 0.096 M unallocated (ISTAT Census 2021: 59.03 M). Germany sums 81.6 M (official 83.2 M): German
     cells carry disclosure control (rounding / suppression of sparse cells), as in the Zensus grids. By-category
     columns need not add up to ``T`` for the same reason (documented in the file's read.me).
@@ -37,8 +36,9 @@ from shapely.geometry import box
 
 from pycensus.cache import get_data_dir
 
+from pygeofeatures.clients import gisco
 from pycensus.clients.eurostat import constants
-from pycensus.clients.eurostat._http import download
+from pygeofeatures.clients.resumable import download
 
 GRID_ZIP_URL = "https://gisco-services.ec.europa.eu/census/2021/Eurostat_Census-GRID_2021_V3.zip"
 PARQUET_MEMBER = "Eurostat_Census-GRID_2021_V3/ESTAT_Census_2021_V3.parquet"
@@ -97,7 +97,7 @@ def _corner(geoid: pd.Series):
     return p[1].astype("float64").to_numpy(), p[0].astype("float64").to_numpy()
 
 
-def load(aoi=None, countries: Union[None, str, Iterable[str]] = None, populated_only: bool = True,
+def load(aoi: Optional[gpd.GeoDataFrame] = None, countries: Union[None, str, Iterable[str]] = None, populated_only: bool = True,
          data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """1 km grid cells of the Census 2021 grid.
 
@@ -118,7 +118,7 @@ def load(aoi=None, countries: Union[None, str, Iterable[str]] = None, populated_
     if populated_only:
         df = df[(df["T"] > 0) | (df["POPULATED"] == 1)]
     if countries is not None:
-        cc = [constants.to_eurostat(c) for c in ([countries] if isinstance(countries, str) else countries)]
+        cc = [gisco.to_eurostat(c) for c in ([countries] if isinstance(countries, str) else countries)]
         parts = df["CNTR_ID"].astype(str).str.split("-")
         df = df[parts.apply(lambda s: any(c in s for c in cc))]
     e, n = _corner(df["GRD_ID"])

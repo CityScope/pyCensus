@@ -52,7 +52,14 @@
     "autonomous_community",
     "nation"
    ],
-   "country_column": "educationPrimaryOrLessPopulation"
+   "country_column": "educationPrimaryOrLessPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "education",
@@ -86,7 +93,14 @@
     "autonomous_community",
     "nation"
    ],
-   "country_column": "educationSecondaryPopulation"
+   "country_column": "educationSecondaryPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "education",
@@ -117,7 +131,14 @@
     "autonomous_community",
     "nation"
    ],
-   "country_column": "educationUniversityPopulation"
+   "country_column": "educationUniversityPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

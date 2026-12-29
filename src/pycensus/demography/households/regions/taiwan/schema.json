@@ -6,28 +6,56 @@
    "definition": "Number of registered households (戶數), MOI RIS ODRP014 (村里戶數、單一年齡人口), village granularity, merged onto ODRP013 rows by district_code. Matches global_schema.json's households exactly.",
    "type": "count",
    "unit": "",
-   "global": "households"
+   "global": "households",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "householdsBusiness": {
    "info": "Business households",
    "definition": "Business households (ODRP019).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "householdsOrdinary": {
    "info": "Ordinary households",
    "definition": "Ordinary (family) households (ODRP019).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "householdsSinglePerson": {
    "info": "Single-person households",
    "definition": "Single-person households (ODRP019).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

@@ -131,11 +131,11 @@ name**, the **source stays in front only when it is not the default** for the co
 | Another count, e.g. jobs, within 2 km | that column | `jobs_per_km2_buffer_2km` |
 | Share of transit trips | one survey | `<survey>_transit_share` (plain `transit_share` only when that survey is the country's default) |
 
-**The three population buffers exist by default for every place** (the census one wherever there is a census, WorldPop and the GBA estimate wherever those exist). Other count columns get buffers on request with the same pattern (`transitlos.neighbourhood.buffer_column(column, radius_m)`).
+**The three population buffers exist by default for every place** (the census one wherever there is a census, WorldPop and the GBA estimate wherever those exist). Other count columns get buffers on request with the same pattern (`transitlos.access.neighbourhood.buffer_column(column, radius_m)`).
 
 The same rules as for any other column then apply: at national level the plain name is the national source and the supranational variants stay as prefixed
 columns; below it every source is shown prefixed; between two places a source both have is used on both sides. The radius is part of the name (`3km`, `500m`) and the
-unit is people per km2. **A study that classifies cells by buffer density (the five urban classes of `transitlos.goals`) must use one source for every place it
+unit is people per km2. **A study that classifies cells by buffer density (the five urban classes of `transitlos.scenarios.goals`) must use one source for every place it
 compares**: the default `pop_density_{3,4,5}km`, or the `worldpop_` variant for all places when the places come from countries with different census definitions.
 
 **Which population feeds the default `pop_density_*`:** the **best census population source available for the place**: the one with the highest *resolution class* (`high`, then `normal`, then `low`; see
@@ -155,7 +155,7 @@ Every column is moved between geometries (census units, buildings, H3 cells, coa
   * **`area`** (the area of the geometry, km2): for columns that make no sense to assign to buildings: terrain, geology, hydrography, land cover, and geometry-only layers. It also works **everywhere
     and always** (it needs no cadaster and no GBA), so it is the **fallback** wherever built area is missing for the study area or a unit.
   A column may name another weight column (votes weighted by `total_votes`, a mean weighted by `population`). Default by topic: `demography/*`, `society/*`, `economy/*`, `transport/*`,
-  `land/housing`, `land/cadaster` -> `built_area`; `land/geology`, `land/hydrography`, `land/terrain`, `geometry/*` -> `area`. `tools/add_data_type.py` writes the default into every
+  `land/housing` -> `built_area`; `geometry/*` -> `area`. `tools/add_data_type.py` writes the default into every
   schema column that does not name a weight.
 
 **Counts**
@@ -180,7 +180,7 @@ columns are resampled with them; then the derived columns are recomputed.
 **Built floor area, the default weight**, comes from
 
 1. a **cadaster** when the whole study area has it at building level with the **footprint** and the **number of floors or the height**: floors = `max(round(height / 3), 1)` when only the height is
-   given (`pycensus.land.floors.floors_from_height`), built floor area = footprint x floors;
+   given (`pygeofeatures.buildings.floors.floors_from_height`), built floor area = footprint x floors;
 2. else the **Global Building Atlas** (footprint and height of every building, the same floors rule).
 
 A unit with no built area is split by `area` and flagged.

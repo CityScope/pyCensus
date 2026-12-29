@@ -526,7 +526,6 @@ def test_real_gaf_toronto_block_sums_match_da_totals_exactly():
     # read the raw CSV directly here (small extra column) for this check.
     import pandas as pd
 
-    from pycensus.clients.statcan import constants
 
     csv_path = api.download_geographic_attribute_file()
     full = pd.read_csv(

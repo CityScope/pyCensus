@@ -14,6 +14,7 @@ Method (areal interpolation with an ancillary layer):
 Identical units (same id, same geometry) are not split: they keep their values.
 """
 from __future__ import annotations
+from typing import Iterable
 
 from typing import Optional, Sequence, Tuple
 
@@ -44,16 +45,17 @@ def resample_to_latest(old: gpd.GeoDataFrame, new: gpd.GeoDataFrame, count_cols:
     tot_a = pieces.groupby("_old")["_area"].transform("sum")
     pieces["share"] = np.where(tot_w > 0, pieces["_w"] / tot_w.where(tot_w > 0, 1.0), pieces["_area"] / tot_a)
     pieces = pieces.merge(o.drop(columns="geometry"), on="_old")
-    out = pd.DataFrame(index=pd.Index(new[id_col].astype(str).unique(), name=id_col))
-    for c in count_cols:
-        out[c] = (pieces[c].fillna(0) * pieces["share"]).groupby(pieces["_new"].astype(str)).sum()
+    ids = pd.Index(new[id_col].astype(str).unique(), name=id_col)
+    unit, share = ids.get_indexer(pieces["_new"].astype(str)), pieces["share"].to_numpy(float)
+    total = lambda x: np.bincount(unit, x, len(ids))   # noqa: E731
+    value = lambda c: pd.to_numeric(pieces[c]).to_numpy(float, na_value=np.nan)   # noqa: E731
+    cols = {c: total(np.nan_to_num(value(c), posinf=np.inf, neginf=-np.inf) * share) for c in count_cols}
+    weight = np.nan_to_num(value(mean_weight)) * share if mean_weight else share
     for c in mean_cols:
-        w = (pieces[mean_weight].fillna(0) * pieces["share"]) if mean_weight else pieces["share"]
-        v = pieces[c]
-        num = (v.fillna(0) * w).groupby(pieces["_new"].astype(str)).sum()
-        den = w.where(v.notna(), 0.0).groupby(pieces["_new"].astype(str)).sum()
-        out[c] = num / den.where(den > 0)
-    out = out.fillna({c: 0.0 for c in count_cols}).reset_index()
+        v = value(c)
+        den = total(np.where(np.isnan(v), 0.0, weight))
+        cols[c] = np.divide(total(np.nan_to_num(v) * weight), den, out=np.full(len(ids), np.nan), where=den > 0)
+    out = pd.DataFrame(cols, index=ids).reset_index()
     out = new[[id_col, "geometry"]].assign(**{id_col: new[id_col].astype(str)}).merge(out, on=id_col, how="left")
     reached = set(pieces["_old"])
     rep = {"old_units": int(len(o)), "old_units_unreached": int((~o["_old"].isin(reached)).sum())}
@@ -77,19 +79,19 @@ def _unchanged(old: gpd.GeoDataFrame, new: gpd.GeoDataFrame, id_col: str, min_io
 
 
 def to_latest(values: pd.DataFrame, old: gpd.GeoDataFrame, new: gpd.GeoDataFrame, count_cols: Sequence[str], mean_cols: Sequence[str] = (), mean_weight: Optional[str] = None,
-              weights: Optional[gpd.GeoDataFrame] = None, id_col: str = "GEOID", min_iou: float = 0.95) -> Tuple[pd.DataFrame, dict]:
+              weights: Optional[gpd.GeoDataFrame] = None, id_col: str = "GEOID", min_iou: float = 0.95, unchanged: Optional[pd.Index] = None) -> Tuple[pd.DataFrame, dict]:
     """Values keyed by the ids of an OLDER geometry (``old``) -> values keyed by the ids of the latest one (``new``).
 
     Units whose id exists in both layers with the same shape (IoU >= ``min_iou``) keep their values; the others (split, merged, redrawn, renumbered) are resampled with
     :func:`resample_to_latest`. Returns the table (``id_col`` + the columns) and a report: ``same``, ``resampled`` (old units), ``new_units_filled`` and the conservation of every count of the
-    resampled part. Nothing is dropped for lack of a matching id (the failure of a plain join on the code)."""
+    resampled part. ``unchanged``: the ids already known to have kept their shape (several tables on the same two layers). Nothing is dropped for lack of a matching id (the failure of a plain join on the code)."""
     cols = [*count_cols, *[c for c in mean_cols if c not in count_cols], *([mean_weight] if mean_weight and mean_weight not in count_cols and mean_weight not in mean_cols else [])]
     v = values[[id_col, *cols]].copy()
     v[id_col] = v[id_col].astype(str)
     o = old[[id_col, "geometry"]].assign(**{id_col: old[id_col].astype(str)}).merge(v, on=id_col, how="inner")
     o = gpd.GeoDataFrame(o, geometry="geometry", crs=old.crs)
     n = new[[id_col, "geometry"]].assign(**{id_col: new[id_col].astype(str)})
-    same = _unchanged(o[[id_col, "geometry"]], n, id_col, min_iou)
+    same = _unchanged(o[[id_col, "geometry"]], n, id_col, min_iou) if unchanged is None else unchanged[unchanged.isin(o[id_col])]
     kept = v[v[id_col].isin(same)]
     o_ch = o[~o[id_col].isin(same)]
     n_ch = n[~n[id_col].isin(same)]
@@ -109,7 +111,7 @@ def schema_types() -> dict:
     """feature_name -> type (count / mean / median / share / ...) of the global schema."""
     import json
     from pathlib import Path
-    return {f["feature_name"]: f.get("type", "") for f in json.loads((Path(__file__).parent / "census" / "global_schema.json").read_text())}
+    return {f["feature_name"]: f.get("type", "") for f in json.loads((Path(__file__).parent / "census" / "global_schema.json").read_text(encoding="utf-8"))}
 
 
 _NOT_COUNT = re.compile(r"(Mean|Median|Share|share|Rate|rate|Index|index|Density|density|Percent|percent|Ratio|ratio|Average|average|Years|_pct|Speed|speed|Price|price|Rent|rent|Value|value)")
@@ -127,7 +129,7 @@ def split_columns(columns: Sequence[str]) -> Tuple[list, list]:
     return counts, means
 
 
-def fold_unmatched(values: pd.DataFrame, matched_ids, parent_len: int, count_cols: Sequence[str], weight_col: Optional[str] = None, id_col: str = "GEOID") -> Tuple[pd.DataFrame, dict]:
+def fold_unmatched(values: pd.DataFrame, matched_ids: Iterable, parent_len: int, count_cols: Sequence[str], weight_col: Optional[str] = None, id_col: str = "GEOID") -> Tuple[pd.DataFrame, dict]:
     """Rows whose unit has no geometry in the latest layer (a block of the census that the boundary file of another vintage lacks) hand their COUNTS to the units of the same
     parent (the first ``parent_len`` characters of the id: AGEB, tract) that do have one, in proportion to ``weight_col`` (equal shares when it is 0). Counts are conserved per parent;
     a parent with no unit left cannot place them (reported). Non-count columns of the unmatched rows are dropped with the rows."""
@@ -153,7 +155,7 @@ def schema_universe_chain(name: str) -> list:
     """The column itself, then its universe (``relative_to`` of the global schema), then that one's universe ...: ['laborForce', 'workingAgePopulation', 'population']."""
     import json
     from pathlib import Path
-    rel = {f["feature_name"]: f.get("relative_to") for f in json.loads((Path(__file__).parent / "census" / "global_schema.json").read_text())}
+    rel = {f["feature_name"]: f.get("relative_to") for f in json.loads((Path(__file__).parent / "census" / "global_schema.json").read_text(encoding="utf-8"))}
     chain, cur = [name], name
     while rel.get(cur) and rel[cur] not in chain:
         cur = rel[cur]

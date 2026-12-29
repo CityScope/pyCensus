@@ -370,7 +370,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "roomsMean"
+   "country_column": "roomsMean",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -395,7 +402,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "dwelling_universe"
+   "country_column": "dwelling_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -421,7 +435,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "dwellingSingleDetachedHouse"
+   "country_column": "dwellingSingleDetachedHouse",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -447,7 +468,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "dwellingSemiDetachedHouse"
+   "country_column": "dwellingSemiDetachedHouse",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -473,7 +501,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "dwellingRowHouse"
+   "country_column": "dwellingRowHouse",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -499,7 +534,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "dwellingApartmentOrFlatInADuplex"
+   "country_column": "dwellingApartmentOrFlatInADuplex",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -525,7 +567,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "dwellingApartmentInABuildingThatHasFewerThanFiveStoreys"
+   "country_column": "dwellingApartmentInABuildingThatHasFewerThanFiveStoreys",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -551,7 +600,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "dwellingApartmentInABuildingThatHasFiveOrMoreStoreys"
+   "country_column": "dwellingApartmentInABuildingThatHasFiveOrMoreStoreys",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -577,7 +633,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "dwellingOtherSingleAttachedHouse"
+   "country_column": "dwellingOtherSingleAttachedHouse",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -603,7 +666,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "dwellingMovableDwelling"
+   "country_column": "dwellingMovableDwelling",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -629,7 +699,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "tenureRenter"
+   "country_column": "tenureRenter",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -654,7 +731,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "condo_universe"
+   "country_column": "condo_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -680,7 +764,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "condoCondominium"
+   "country_column": "condoCondominium",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -706,7 +797,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "condoNotCondominium"
+   "country_column": "condoNotCondominium",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -731,7 +829,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "bedrooms_universe"
+   "country_column": "bedrooms_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -757,7 +862,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "bedroomsNoBedrooms"
+   "country_column": "bedroomsNoBedrooms",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -783,7 +895,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "bedrooms1Bedroom"
+   "country_column": "bedrooms1Bedroom",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -809,7 +928,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "bedrooms2Bedrooms"
+   "country_column": "bedrooms2Bedrooms",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -835,7 +961,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "bedrooms3Bedrooms"
+   "country_column": "bedrooms3Bedrooms",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -861,7 +994,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "bedrooms4OrMoreBedrooms"
+   "country_column": "bedrooms4OrMoreBedrooms",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -886,7 +1026,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "suitability_universe"
+   "country_column": "suitability_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -912,7 +1059,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "suitabilitySuitable"
+   "country_column": "suitabilitySuitable",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -938,7 +1092,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "suitabilityNotSuitable"
+   "country_column": "suitabilityNotSuitable",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -963,7 +1124,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "built_universe"
+   "country_column": "built_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -989,7 +1157,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "built1960OrBefore"
+   "country_column": "built1960OrBefore",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1015,7 +1190,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "built1961To1980"
+   "country_column": "built1961To1980",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1041,7 +1223,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "built1981To1990"
+   "country_column": "built1981To1990",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1067,7 +1256,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "built1991To2000"
+   "country_column": "built1991To2000",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1093,7 +1289,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "built2001To2005"
+   "country_column": "built2001To2005",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1119,7 +1322,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "built2006To2010"
+   "country_column": "built2006To2010",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1145,7 +1355,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "built2011To2015"
+   "country_column": "built2011To2015",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1171,7 +1388,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "built2016To2021"
+   "country_column": "built2016To2021",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1196,7 +1420,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "condition_universe"
+   "country_column": "condition_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1222,7 +1453,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "conditionOnlyRegularMaintenanceAndMinorRepairsNeeded"
+   "country_column": "conditionOnlyRegularMaintenanceAndMinorRepairsNeeded",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1248,7 +1486,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "conditionMajorRepairsNeeded"
+   "country_column": "conditionMajorRepairsNeeded",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1273,7 +1518,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "housing_indicator_universe"
+   "country_column": "housing_indicator_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1299,7 +1551,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "housingIndicatorAcceptableHousing"
+   "country_column": "housingIndicatorAcceptableHousing",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1325,7 +1584,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "ownerOfOwnerHouseholdsWithAMortgage"
+   "country_column": "ownerOfOwnerHouseholdsWithAMortgage",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1350,7 +1616,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "tenant_universe"
+   "country_column": "tenant_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1376,7 +1649,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "tenantOfTenantHouseholdsInSubsidizedHousing"
+   "country_column": "tenantOfTenantHouseholdsInSubsidizedHousing",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1402,7 +1682,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "tenantInCoreHousingNeed"
+   "country_column": "tenantInCoreHousingNeed",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1428,7 +1715,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "tenantMedianMonthlyShelterCostsForRentedDwellings"
+   "country_column": "tenantMedianMonthlyShelterCostsForRentedDwellings",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1454,7 +1748,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "tenantAverageMonthlyShelterCostsForRentedDwellings"
+   "country_column": "tenantAverageMonthlyShelterCostsForRentedDwellings",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

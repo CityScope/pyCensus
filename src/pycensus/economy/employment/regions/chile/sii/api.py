@@ -9,7 +9,7 @@ Technical aspects:
 
     (linked from https://www.sii.cl/sobre_el_sii/estadisticas_de_empresas.html
     and https://www.sii.cl/estadisticas/empresas_region.htm). Live-fetched
-    and inspected 2026-08-23: a single sheet named ``EMP_Reg_Com``, header
+    and inspected: a single sheet named ``EMP_Reg_Com``, header
     on row 6, one row per (year, region, comuna) with real columns:
 
         "Año Comercial", "ID_Region", "ID_Comuna", "Número de Empresas",
@@ -25,12 +25,8 @@ Technical aspects:
     ``pycensus.economy.employment.regions.usa.lodes_wac``) -- a real jobs-by-workplace
     count, not an employed-residents count.
 
-    Live-verified 2026-08-23: the file's ``Año Comercial`` column tops out
-    at 2015 (the file itself has an HTTP ``Last-Modified`` of 2025-03-04,
-    but SII appears to have stopped extending this particular historical
-    series past commercial year 2015 -- later years are published through
-    a different SII statistics product not identified/verified in this
-    session). Reading comuna Concepcion (Región VIII del Bío-Bío) for 2015
+: the file's ``Año Comercial`` column tops out
+    at 2015. Reading comuna Concepcion (Región VIII del Bío-Bío) for 2015
     gives 154,065 dependent jobs and comuna Santiago (Región Metropolitana)
     gives 1,141,309 -- both plausible given each comuna's real role as a
     regional/national commercial and institutional job center (each

@@ -3,262 +3,563 @@
  "columns": {
   "aboveMedianShare140": {
    "info": "Población con ingresos por unidad de consumo por encima",
-   "definition": "Población con ingresos por unidad de consumo por encima 140% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "definition": "Población con ingresos por unidad de consumo por encima 140% de la mediana (share of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
-   "unit": "%",
-   "global": null
+   "unit": "share (0-1)",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "aboveMedianShare160": {
    "info": "Población con ingresos por unidad de consumo por encima",
-   "definition": "Población con ingresos por unidad de consumo por encima 160% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "definition": "Población con ingresos por unidad de consumo por encima 160% de la mediana (share of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
-   "unit": "%",
-   "global": null
+   "unit": "share (0-1)",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "aboveMedianShare200": {
    "info": "Población con ingresos por unidad de consumo por encima",
-   "definition": "Población con ingresos por unidad de consumo por encima 200% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "definition": "Población con ingresos por unidad de consumo por encima 200% de la mediana (share of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
-   "unit": "%",
-   "global": null
+   "unit": "share (0-1)",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "ageMean": {
    "info": "Mean age of the population",
    "definition": "Mean age of the population. (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
    "unit": "years",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   "belowHalfMedianShare40": {
    "info": "Población con ingresos por unidad de consumo por debajo 40%",
-   "definition": "Población con ingresos por unidad de consumo por debajo 40% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "definition": "Población con ingresos por unidad de consumo por debajo 40% de la mediana (share of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
-   "unit": "%",
-   "global": null
+   "unit": "share (0-1)",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "belowMedianShare50": {
    "info": "Población con ingresos por unidad de consumo por debajo 50%",
-   "definition": "Población con ingresos por unidad de consumo por debajo 50% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "definition": "Población con ingresos por unidad de consumo por debajo 50% de la mediana (share of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
-   "unit": "%",
-   "global": null
+   "unit": "share (0-1)",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "belowMedianShare60": {
    "info": "Población con ingresos por unidad de consumo por debajo 60%",
-   "definition": "Población con ingresos por unidad de consumo por debajo 60% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "definition": "Población con ingresos por unidad de consumo por debajo 60% de la mediana (share of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
-   "unit": "%",
-   "global": null
+   "unit": "share (0-1)",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "femalePopulation": {
    "info": "Women",
    "definition": "Women.",
    "type": "count",
    "unit": "",
-   "global": "femalePopulation"
+   "global": "femalePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "foreignEU27Population": {
    "info": "Residents with another EU27 nationality",
    "definition": "Residents with another EU27 nationality.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "foreignNationalPopulation": {
    "info": "Residents without Spanish nationality",
    "definition": "Residents without Spanish nationality. (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "foreignOtherPopulation": {
    "info": "Residents with a non-EU27 foreign nationality",
    "definition": "Residents with a non-EU27 foreign nationality.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "householdSizeMean": {
    "info": "Mean household size",
    "definition": "Mean household size. (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   "households": {
    "info": "Households",
    "definition": "Households (population / mean household size). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "count",
    "unit": "",
-   "global": "households"
+   "global": "households",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "incomeFamilyMean": {
    "info": "Eustat municipal statistic 'incomeFamilyMean'",
    "definition": "Eustat municipal statistic 'incomeFamilyMean' (BDE table PX_173402_crpf_rpf_rf18s.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
    "type": "mean",
    "unit": "EUR",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   "incomeGrossHouseholdMean": {
    "info": "Renta bruta media por hogar",
    "definition": "Renta bruta media por hogar (EUR/year). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
    "unit": "EUR",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   "incomeGrossPersonMean": {
    "info": "Renta bruta media por persona",
    "definition": "Renta bruta media por persona (EUR/year). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
    "unit": "EUR",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   "incomePerConsumptionUnitMean": {
    "info": "Media de la renta por unidad de consumo",
    "definition": "Media de la renta por unidad de consumo (EUR/year). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
    "unit": "EUR",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   "incomePerConsumptionUnitMedian": {
    "info": "Mediana de la renta por unidad de consumo",
    "definition": "Mediana de la renta por unidad de consumo (EUR/year). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
    "unit": "EUR",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   "incomePersonalDisposableMean": {
    "info": "Eustat municipal statistic 'incomePersonalDisposableMean'",
    "definition": "Eustat municipal statistic 'incomePersonalDisposableMean' (BDE table PX_173402_crpf_rpf_rp11s.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
    "type": "mean",
    "unit": "EUR",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   "incomePersonalMean": {
    "info": "Eustat municipal statistic 'incomePersonalMean'",
    "definition": "Eustat municipal statistic 'incomePersonalMean' (BDE table PX_173402_crpf_rpf_rp11s.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
    "type": "mean",
    "unit": "EUR",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   "incomePersonalWorkMean": {
    "info": "Eustat municipal statistic 'incomePersonalWorkMean'",
    "definition": "Eustat municipal statistic 'incomePersonalWorkMean' (BDE table PX_173402_crpf_rpf_rp11s.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
    "type": "mean",
    "unit": "EUR",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   "incomeSourceOtherBenefitsShare": {
    "info": "Fuente de ingreso",
-   "definition": "Fuente de ingreso: otras prestaciones (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "definition": "Fuente de ingreso: otras prestaciones (share of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
-   "unit": "%",
-   "global": null
+   "unit": "share (0-1)",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "incomeSourceOtherShare": {
    "info": "Fuente de ingreso",
-   "definition": "Fuente de ingreso: otros ingresos (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "definition": "Fuente de ingreso: otros ingresos (share of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
-   "unit": "%",
-   "global": null
+   "unit": "share (0-1)",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "incomeSourcePensionsShare": {
    "info": "Fuente de ingreso",
-   "definition": "Fuente de ingreso: pensiones (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "definition": "Fuente de ingreso: pensiones (share of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
-   "unit": "%",
-   "global": null
+   "unit": "share (0-1)",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "incomeSourceSalaryShare": {
    "info": "Fuente de ingreso",
-   "definition": "Fuente de ingreso: salario (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "definition": "Fuente de ingreso: salario (share of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
-   "unit": "%",
-   "global": null
+   "unit": "share (0-1)",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "incomeSourceUnemploymentBenefitsShare": {
    "info": "Fuente de ingreso",
-   "definition": "Fuente de ingreso: prestaciones por desempleo (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "definition": "Fuente de ingreso: prestaciones por desempleo (share of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
-   "unit": "%",
-   "global": null
+   "unit": "share (0-1)",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "income_gini": {
    "info": "Gini index of income",
    "definition": "Gini index of income.",
    "type": "index",
    "unit": "0-100",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    100
+   ]
   },
   "income_p80_p20_ratio": {
    "info": "Ratio of the 80th to the 20th income percentile",
    "definition": "Ratio of the 80th to the 20th income percentile.",
    "type": "index",
    "unit": "ratio",
-   "global": null
-  },
-  "income_per_household_mean": {
-   "info": "Mean net income per household",
-   "definition": "Mean net income per household.",
-   "type": "mean",
-   "unit": "currency/year",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   "income_per_capita_mean": {
    "info": "Mean net income per capita",
    "definition": "Mean net income per capita.",
    "type": "mean",
    "unit": "currency/year",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
+  },
+  "income_per_household_mean": {
+   "info": "Mean net income per household",
+   "definition": "Mean net income per household.",
+   "type": "mean",
+   "unit": "currency/year",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   "low_income_population": {
    "info": "Residents below 60% of the median income per consumption",
    "definition": "Residents below 60% of the median income per consumption unit.",
    "type": "count",
    "unit": "people",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "malePopulation": {
    "info": "Men",
    "definition": "Men (Eustat, census section, 2025-01-01).",
    "type": "count",
    "unit": "",
-   "global": "malePopulation"
+   "global": "malePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "over65Population": {
    "info": "Residents aged 65 and over",
    "definition": "Residents aged 65 and over. (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "count",
    "unit": "",
-   "global": "over65Population"
+   "global": "over65Population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "over65_share": {
+   "info": "Residents of 65 and more, share of the residents",
+   "definition": "Residents of 65 and more, share of the residents. (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "share (0-1)",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "population0to19": {
    "info": "Residents aged 0-19",
    "definition": "Residents aged 0-19.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "population20to64": {
    "info": "Residents aged 20-64",
    "definition": "Residents aged 20-64.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "poverty_share": {
+   "info": "Residents below 60% of the median income per consumption unit, share of the residents",
+   "definition": "Residents below 60% of the median income per consumption unit, share of the residents. (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "share (0-1)",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "singlePersonHouseholdsShare": {
    "info": "Share of single-person households",
-   "definition": "Share of single-person households (%). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "definition": "Share of single-person households (0-1). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
-   "unit": "%",
-   "global": null
+   "unit": "share (0-1)",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "under18Population": {
    "info": "Residents under 18",
    "definition": "Residents under 18 (share of the section's registered population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "count",
    "unit": "",
-   "global": "under18Population"
+   "global": "under18Population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "under18_share": {
+   "info": "Residents under 18, share of the residents",
+   "definition": "Residents under 18, share of the residents. (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "share (0-1)",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   }
  }
 }

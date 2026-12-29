@@ -1,12 +1,10 @@
 """Resolve which vintage year(s) to fetch for a census source/level request.
 
 Technical aspects:
-    Per the schema redesign spec: "When doing a request on the census if no
-    year specified then take the latest year for every source (latest year
-    which provides the finest requested level). If a year is specified where
-    the source is not available interpolate between two available years.
-    year can be specified for the complete request or as a source:year
-    dict."
+    Without a year, each source uses its latest year that has the finest
+    requested level. A year a source lacks is interpolated between two
+    available ones. A year applies to the whole request or per source
+    (``{source: year}``).
 
     This module is pure logic -- it knows nothing about HTTP fetching. A
     loader (e.g. :mod:`pycensus.usa.acs5.loader`) calls

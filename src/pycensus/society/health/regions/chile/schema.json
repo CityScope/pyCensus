@@ -6,7 +6,14 @@
    "definition": "Residents with a disability or long-term limitation. (INE Censo 2024, block level.)",
    "type": "count",
    "unit": "",
-   "global": "disabledPopulation"
+   "global": "disabledPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

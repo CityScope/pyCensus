@@ -6,56 +6,112 @@
    "definition": "Number of workers whose primary commute mode is car, truck, or van. Matches global_schema.json's carCommuters exactly.",
    "type": "count",
    "unit": "",
-   "global": "carCommuters"
+   "global": "carCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "carHouseholds": {
    "info": "Households with at least one vehicle available",
    "definition": "Households with at least one vehicle available. Global schema carHouseholds.",
    "type": "count",
    "unit": "",
-   "global": "carHouseholds"
+   "global": "carHouseholds",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "cars": {
    "info": "Aggregate number of vehicles available to occupied housing",
    "definition": "Aggregate number of vehicles available to occupied housing units. Global schema cars.",
    "type": "count",
    "unit": "",
-   "global": "cars"
+   "global": "cars",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "twoCarHouseholds": {
    "info": "Households with two or more vehicles available",
    "definition": "Households with two or more vehicles available. Global schema twoCarHouseholds.",
    "type": "count",
    "unit": "",
-   "global": "twoCarHouseholds"
+   "global": "twoCarHouseholds",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "vehiclesHouseholds0": {
    "info": "Number of households with no vehicles available",
    "definition": "Number of households with no vehicles available.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "vehiclesHouseholds1": {
    "info": "Number of households with exactly 1 vehicle available",
    "definition": "Number of households with exactly 1 vehicle available.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "vehiclesHouseholds2": {
    "info": "Number of households with exactly 2 vehicles available",
    "definition": "Number of households with exactly 2 vehicles available.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "vehiclesHouseholds3Plus": {
    "info": "Number of households with 3 or more vehicles available",
    "definition": "Number of households with 3 or more vehicles available.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

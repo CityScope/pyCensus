@@ -6,56 +6,112 @@
    "definition": "Share (%) of dwellings occupied by their owners. (Zensus 2022 100 m grid.)",
    "type": "mean",
    "unit": "%",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   "households": {
    "info": "Private households",
    "definition": "Private households. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
    "type": "count",
    "unit": "",
-   "global": "households"
+   "global": "households",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "households1Person": {
    "info": "One-person households",
    "definition": "One-person households. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
    "type": "count",
    "unit": "",
-   "global": "singlePersonHouseholds"
+   "global": "singlePersonHouseholds",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "households2Persons": {
    "info": "Two-person households",
    "definition": "Two-person households. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
    "type": "count",
    "unit": "",
-   "global": "households2Persons"
+   "global": "households2Persons",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "households3Persons": {
    "info": "Three-person households",
    "definition": "Three-person households. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": "households3Persons",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "households4Persons": {
    "info": "Four-person households",
    "definition": "Four-person households. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": "households4Persons",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "households5Persons": {
    "info": "Five-person households",
    "definition": "Five-person households. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": "households5Persons",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "households6PlusPersons": {
    "info": "Households with six or more persons",
    "definition": "Households with six or more persons. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
    "type": "count",
    "unit": "",
-   "global": "households6PlusPersons"
+   "global": "households6PlusPersons",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

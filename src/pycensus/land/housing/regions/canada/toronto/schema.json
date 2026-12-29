@@ -6,301 +6,602 @@
    "definition": "Occupied private dwellings by number of bedrooms: 1 bedroom.",
    "type": "count",
    "unit": "",
-   "country_column": "bedrooms1Bedroom"
+   "country_column": "bedrooms1Bedroom",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "bedrooms2Bedrooms": {
    "info": "Occupied private dwellings by number of bedrooms",
    "definition": "Occupied private dwellings by number of bedrooms: 2 bedrooms.",
    "type": "count",
    "unit": "",
-   "country_column": "bedrooms2Bedrooms"
+   "country_column": "bedrooms2Bedrooms",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "bedrooms3Bedrooms": {
    "info": "Occupied private dwellings by number of bedrooms",
    "definition": "Occupied private dwellings by number of bedrooms: 3 bedrooms.",
    "type": "count",
    "unit": "",
-   "country_column": "bedrooms3Bedrooms"
+   "country_column": "bedrooms3Bedrooms",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "bedrooms4OrMoreBedrooms": {
    "info": "Occupied private dwellings by number of bedrooms",
    "definition": "Occupied private dwellings by number of bedrooms: 4 or more bedrooms.",
    "type": "count",
    "unit": "",
-   "country_column": "bedrooms4OrMoreBedrooms"
+   "country_column": "bedrooms4OrMoreBedrooms",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "bedroomsNoBedrooms": {
    "info": "Occupied private dwellings by number of bedrooms",
    "definition": "Occupied private dwellings by number of bedrooms: No bedrooms.",
    "type": "count",
    "unit": "",
-   "country_column": "bedroomsNoBedrooms"
+   "country_column": "bedroomsNoBedrooms",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "bedrooms_universe": {
    "info": "Total",
    "definition": "Total - Occupied private dwellings by number of bedrooms: total (denominator).",
    "type": "count",
    "unit": "",
-   "country_column": "bedrooms_universe"
+   "country_column": "bedrooms_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "built1960OrBefore": {
    "info": "Occupied private dwellings by period of construction",
    "definition": "Occupied private dwellings by period of construction: 1960 or before.",
    "type": "count",
    "unit": "",
-   "country_column": "built1960OrBefore"
+   "country_column": "built1960OrBefore",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "built1961To1980": {
    "info": "Occupied private dwellings by period of construction",
    "definition": "Occupied private dwellings by period of construction: 1961 to 1980.",
    "type": "count",
    "unit": "",
-   "country_column": "built1961To1980"
+   "country_column": "built1961To1980",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "built1981To1990": {
    "info": "Occupied private dwellings by period of construction",
    "definition": "Occupied private dwellings by period of construction: 1981 to 1990.",
    "type": "count",
    "unit": "",
-   "country_column": "built1981To1990"
+   "country_column": "built1981To1990",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "built1991To2000": {
    "info": "Occupied private dwellings by period of construction",
    "definition": "Occupied private dwellings by period of construction: 1991 to 2000.",
    "type": "count",
    "unit": "",
-   "country_column": "built1991To2000"
+   "country_column": "built1991To2000",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "built2001To2005": {
    "info": "Occupied private dwellings by period of construction",
    "definition": "Occupied private dwellings by period of construction: 2001 to 2005.",
    "type": "count",
    "unit": "",
-   "country_column": "built2001To2005"
+   "country_column": "built2001To2005",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "built2006To2010": {
    "info": "Occupied private dwellings by period of construction",
    "definition": "Occupied private dwellings by period of construction: 2006 to 2010.",
    "type": "count",
    "unit": "",
-   "country_column": "built2006To2010"
+   "country_column": "built2006To2010",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "built2011To2015": {
    "info": "Occupied private dwellings by period of construction",
    "definition": "Occupied private dwellings by period of construction: 2011 to 2015.",
    "type": "count",
    "unit": "",
-   "country_column": "built2011To2015"
+   "country_column": "built2011To2015",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "built2016To2021": {
    "info": "Occupied private dwellings by period of construction",
    "definition": "Occupied private dwellings by period of construction: 2016 to 2021.",
    "type": "count",
    "unit": "",
-   "country_column": "built2016To2021"
+   "country_column": "built2016To2021",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "built_universe": {
    "info": "Total",
    "definition": "Total - Occupied private dwellings by period of construction: total (denominator).",
    "type": "count",
    "unit": "",
-   "country_column": "built_universe"
+   "country_column": "built_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "conditionMajorRepairsNeeded": {
    "info": "Occupied private dwellings by dwelling condition",
    "definition": "Occupied private dwellings by dwelling condition: Major repairs needed.",
    "type": "count",
    "unit": "",
-   "country_column": "conditionMajorRepairsNeeded"
+   "country_column": "conditionMajorRepairsNeeded",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "conditionOnlyRegularMaintenanceAndMinorRepairsNeeded": {
    "info": "Occupied private dwellings by dwelling condition",
    "definition": "Occupied private dwellings by dwelling condition: Only regular maintenance and minor repairs needed.",
    "type": "count",
    "unit": "",
-   "country_column": "conditionOnlyRegularMaintenanceAndMinorRepairsNeeded"
+   "country_column": "conditionOnlyRegularMaintenanceAndMinorRepairsNeeded",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "condition_universe": {
    "info": "Total",
    "definition": "Total - Occupied private dwellings by dwelling condition: total (denominator).",
    "type": "count",
    "unit": "",
-   "country_column": "condition_universe"
+   "country_column": "condition_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "condoCondominium": {
    "info": "Occupied private dwellings by condominium status",
    "definition": "Occupied private dwellings by condominium status: Condominium.",
    "type": "count",
    "unit": "",
-   "country_column": "condoCondominium"
+   "country_column": "condoCondominium",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "condoNotCondominium": {
    "info": "Occupied private dwellings by condominium status",
    "definition": "Occupied private dwellings by condominium status: Not condominium.",
    "type": "count",
    "unit": "",
-   "country_column": "condoNotCondominium"
+   "country_column": "condoNotCondominium",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "condo_universe": {
    "info": "Total",
    "definition": "Total - Occupied private dwellings by condominium status: total (denominator).",
    "type": "count",
    "unit": "",
-   "country_column": "condo_universe"
+   "country_column": "condo_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingApartmentInABuildingThatHasFewerThanFiveStoreys": {
    "info": "Occupied private dwellings by structural type of dwelling",
    "definition": "Occupied private dwellings by structural type of dwelling: Apartment in a building that has fewer than five storeys.",
    "type": "count",
    "unit": "",
-   "country_column": "dwellingApartmentInABuildingThatHasFewerThanFiveStoreys"
+   "country_column": "dwellingApartmentInABuildingThatHasFewerThanFiveStoreys",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingApartmentInABuildingThatHasFiveOrMoreStoreys": {
    "info": "Occupied private dwellings by structural type of dwelling",
    "definition": "Occupied private dwellings by structural type of dwelling: Apartment in a building that has five or more storeys.",
    "type": "count",
    "unit": "",
-   "country_column": "dwellingApartmentInABuildingThatHasFiveOrMoreStoreys"
+   "country_column": "dwellingApartmentInABuildingThatHasFiveOrMoreStoreys",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingApartmentOrFlatInADuplex": {
    "info": "Occupied private dwellings by structural type of dwelling",
    "definition": "Occupied private dwellings by structural type of dwelling: Apartment or flat in a duplex.",
    "type": "count",
    "unit": "",
-   "country_column": "dwellingApartmentOrFlatInADuplex"
+   "country_column": "dwellingApartmentOrFlatInADuplex",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingMovableDwelling": {
    "info": "Occupied private dwellings by structural type of dwelling",
    "definition": "Occupied private dwellings by structural type of dwelling: Movable dwelling.",
    "type": "count",
    "unit": "",
-   "country_column": "dwellingMovableDwelling"
+   "country_column": "dwellingMovableDwelling",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingOtherSingleAttachedHouse": {
    "info": "Occupied private dwellings by structural type of dwelling",
    "definition": "Occupied private dwellings by structural type of dwelling: Other single-attached house.",
    "type": "count",
    "unit": "",
-   "country_column": "dwellingOtherSingleAttachedHouse"
+   "country_column": "dwellingOtherSingleAttachedHouse",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingRowHouse": {
    "info": "Occupied private dwellings by structural type of dwelling",
    "definition": "Occupied private dwellings by structural type of dwelling: Row house.",
    "type": "count",
    "unit": "",
-   "country_column": "dwellingRowHouse"
+   "country_column": "dwellingRowHouse",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingSemiDetachedHouse": {
    "info": "Occupied private dwellings by structural type of dwelling",
    "definition": "Occupied private dwellings by structural type of dwelling: Semi-detached house.",
    "type": "count",
    "unit": "",
-   "country_column": "dwellingSemiDetachedHouse"
+   "country_column": "dwellingSemiDetachedHouse",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingSingleDetachedHouse": {
    "info": "Occupied private dwellings by structural type of dwelling",
    "definition": "Occupied private dwellings by structural type of dwelling: Single-detached house.",
    "type": "count",
    "unit": "",
-   "country_column": "dwellingSingleDetachedHouse"
+   "country_column": "dwellingSingleDetachedHouse",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwelling_universe": {
    "info": "Total",
    "definition": "Total - Occupied private dwellings by structural type of dwelling: total (denominator).",
    "type": "count",
    "unit": "",
-   "country_column": "dwelling_universe"
+   "country_column": "dwelling_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "housingIndicatorAcceptableHousing": {
    "info": "Occupied private dwellings by housing indicators",
    "definition": "Occupied private dwellings by housing indicators: Acceptable housing.",
    "type": "count",
    "unit": "",
-   "country_column": "housingIndicatorAcceptableHousing"
+   "country_column": "housingIndicatorAcceptableHousing",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "housing_indicator_universe": {
    "info": "Total",
    "definition": "Total - Occupied private dwellings by housing indicators: total (denominator).",
    "type": "count",
    "unit": "",
-   "country_column": "housing_indicator_universe"
+   "country_column": "housing_indicator_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "ownerOfOwnerHouseholdsWithAMortgage": {
    "info": "Owner households in non-farm, non-reserve private dwellings",
    "definition": "Owner households in non-farm, non-reserve private dwellings: % of owner households with a mortgage.",
    "type": "count",
    "unit": "",
-   "country_column": "ownerOfOwnerHouseholdsWithAMortgage"
+   "country_column": "ownerOfOwnerHouseholdsWithAMortgage",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "roomsMean": {
    "info": "Average number of rooms per dwelling",
    "definition": "Average number of rooms per dwelling (2021 Census, City of Toronto neighbourhood profile).",
    "type": "mean",
    "unit": "",
-   "country_column": "roomsMean"
+   "country_column": "roomsMean",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   "suitabilityNotSuitable": {
    "info": "Private households by housing suitability",
    "definition": "Private households by housing suitability: Not suitable.",
    "type": "count",
    "unit": "",
-   "country_column": "suitabilityNotSuitable"
+   "country_column": "suitabilityNotSuitable",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "suitabilitySuitable": {
    "info": "Private households by housing suitability",
    "definition": "Private households by housing suitability: Suitable.",
    "type": "count",
    "unit": "",
-   "country_column": "suitabilitySuitable"
+   "country_column": "suitabilitySuitable",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "suitability_universe": {
    "info": "Total",
    "definition": "Total - Private households by housing suitability: total (denominator).",
    "type": "count",
    "unit": "",
-   "country_column": "suitability_universe"
+   "country_column": "suitability_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "tenantAverageMonthlyShelterCostsForRentedDwellings": {
    "info": "Tenant households in non-farm, non-reserve private dwellings",
    "definition": "Tenant households in non-farm, non-reserve private dwellings: Average monthly shelter costs for rented dwellings ($).",
    "type": "count",
    "unit": "",
-   "country_column": "tenantAverageMonthlyShelterCostsForRentedDwellings"
+   "country_column": "tenantAverageMonthlyShelterCostsForRentedDwellings",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   "tenantInCoreHousingNeed": {
    "info": "Tenant households in non-farm, non-reserve private dwellings",
    "definition": "Tenant households in non-farm, non-reserve private dwellings: % in core housing need.",
    "type": "count",
    "unit": "",
-   "country_column": "tenantInCoreHousingNeed"
+   "country_column": "tenantInCoreHousingNeed",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "tenantMedianMonthlyShelterCostsForRentedDwellings": {
    "info": "Tenant households in non-farm, non-reserve private dwellings",
    "definition": "Tenant households in non-farm, non-reserve private dwellings: Median monthly shelter costs for rented dwellings ($).",
    "type": "count",
    "unit": "",
-   "country_column": "tenantMedianMonthlyShelterCostsForRentedDwellings"
+   "country_column": "tenantMedianMonthlyShelterCostsForRentedDwellings",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   "tenantOfTenantHouseholdsInSubsidizedHousing": {
    "info": "Tenant households in non-farm, non-reserve private dwellings",
    "definition": "Tenant households in non-farm, non-reserve private dwellings: % of tenant households in subsidized housing.",
    "type": "count",
    "unit": "",
-   "country_column": "tenantOfTenantHouseholdsInSubsidizedHousing"
+   "country_column": "tenantOfTenantHouseholdsInSubsidizedHousing",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "tenant_universe": {
    "info": "Total",
    "definition": "Total - Tenant households in non-farm, non-reserve private dwellings: total (denominator).",
    "type": "count",
    "unit": "",
-   "country_column": "tenant_universe"
+   "country_column": "tenant_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "tenureRenter": {
    "info": "Private households by tenure",
    "definition": "Private households by tenure: Renter.",
    "type": "count",
    "unit": "",
-   "country_column": "tenureRenter"
+   "country_column": "tenureRenter",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

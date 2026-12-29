@@ -11,9 +11,10 @@ Subjects: P0 president (legis 00), L0 legislators (L4 = nationwide party-list vo
 municipality / county-city (00), T1/T2 council of special municipality / county-city (T1 = regional constituencies; indigenous seats T2/T3 excluded).
 
 Left/right: see ``blocs.json`` (DPP & progressive small parties = left, KMT/PFP/NP = right, TPP/independents = other).
-H3: village polygons (OSM Overpass via ``taiwan.geography.load_boundaries('village')``) -> res-8 cells, AREA-WEIGHTED (see ``pycensus.society.elections.blocs``).
+H3: village polygons (OpenStreetMap via ``taiwan.geography.load_boundaries('village')``) -> res-8 cells, AREA-WEIGHTED (see ``pycensus.society.elections.blocs``).
 """
 from __future__ import annotations
+from typing import Any
 from pycensus.cache import get_data_dir
 
 import json
@@ -152,7 +153,7 @@ def load_election(subject: str, legis: str, year: int, tag: str, counties: Itera
     return ElectionResult(electoral.finalize(cnt, tag, "GEOID", keep), h3df)
 
 
-def load_presidential(year: int = 2024, **kw) -> ElectionResult:
+def load_presidential(year: int = 2024, **kw: Any) -> ElectionResult:
     """President/VP ticket vote (party of the presidential candidate). Columns ``elec_national_<year>_*``.
 
     Args:
@@ -165,7 +166,7 @@ def load_presidential(year: int = 2024, **kw) -> ElectionResult:
     return load_election("P0", "00", year, f"national_{year}", **kw)
 
 
-def load_legislative(year: int = 2024, **kw) -> ElectionResult:
+def load_legislative(year: int = 2024, **kw: Any) -> ElectionResult:
     """Legislative Yuan nationwide party-list vote (L4). Columns ``elec_national_<year>leg_*`` (suffix ``leg`` avoids clashing with the presidential).
 
     Args:
@@ -178,7 +179,7 @@ def load_legislative(year: int = 2024, **kw) -> ElectionResult:
     return load_election("L0", "L4", year, f"national_{year}leg", **kw)
 
 
-def load_mayor(year: int = 2022, **kw) -> ElectionResult:
+def load_mayor(year: int = 2022, **kw: Any) -> ElectionResult:
     """Mayor / county magistrate election. Columns ``elec_municipal_<year>_*`` (party = candidate's party; leading independents get own column).
 
     Args:
@@ -191,7 +192,7 @@ def load_mayor(year: int = 2022, **kw) -> ElectionResult:
     return load_election("C1", "00", year, f"municipal_{year}", **kw)
 
 
-def load_council(year: int = 2022, **kw) -> ElectionResult:
+def load_council(year: int = 2022, **kw: Any) -> ElectionResult:
     """City/county council (regional constituencies, candidate votes summed by party). Columns ``elec_municipal_<year>council_*``.
 
     Args:

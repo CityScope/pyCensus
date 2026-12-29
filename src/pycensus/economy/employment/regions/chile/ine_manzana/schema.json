@@ -79,7 +79,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "employedResidents"
+   "country_column": "employedResidents",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -105,7 +112,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "unemployedResidents"
+   "country_column": "unemployedResidents",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -131,7 +145,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "selfEmployedResidents"
+   "country_column": "selfEmployedResidents",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -158,7 +179,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "laborForce"
+   "country_column": "laborForce",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

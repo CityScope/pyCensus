@@ -103,7 +103,7 @@ def apply_canonical_names(gdf: "gpd.GeoDataFrame", schema: "ColumnSchema") -> "g
     return gdf.rename(columns=mapping)
 
 
-def resolve_column(gdf, schema: "ColumnSchema", name: str) -> Optional[str]:
+def resolve_column(gdf: gpd.GeoDataFrame, schema: "ColumnSchema", name: str) -> Optional[str]:
     """Return the actual column of ``gdf`` holding logical ``name``, or ``None``.
 
     After :func:`apply_canonical_names`, a logical column may live on the

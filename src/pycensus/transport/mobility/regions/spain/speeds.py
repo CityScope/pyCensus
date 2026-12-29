@@ -63,7 +63,7 @@ def summarise(df: pd.DataFrame, mode: str, km: str, hours: str, weight: Optional
                      "mean_km": float(np.average(g[km], weights=g["w"])) if g["w"].sum() > 0 else float("nan"),
                      "median_km": weighted_median(g[km].to_numpy(), g["w"].to_numpy()), "median_hours": weighted_median(g[hours].to_numpy(), g["w"].to_numpy()), "median_kmh": weighted_median(s["kmh"].to_numpy(), s["w"].to_numpy())})
     out = pd.DataFrame(rows, columns=["mode", "bin", "rows", "trips", "mean_km", "median_km", "median_hours", "median_kmh"])
-    out["bin"] = pd.Categorical(out["bin"], LABELS, ordered=True)
+    out["bin"] = pd.Categorical(out["bin"], LABELS + [b for b in out["bin"].unique() if b not in LABELS], ordered=True)   # a caller's own labels (``all``) stay
     return out.sort_values(["mode", "bin"]).reset_index(drop=True)
 
 

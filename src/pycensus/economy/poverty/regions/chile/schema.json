@@ -6,14 +6,28 @@
    "definition": "Share of the population below the official income poverty line.",
    "type": "percentage",
    "unit": "%",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   "multidimensional_poverty_rate": {
    "info": "Share of the population in multidimensional poverty",
    "definition": "Share of the population in multidimensional poverty.",
    "type": "percentage",
    "unit": "%",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   }
  }
 }

@@ -12,6 +12,7 @@ The centrality is computed by UrbanAccessAnalyzer, which is an **optional** depe
     h3_table = h3_table.merge(cols, left_on="h3", right_on="h3_cell")
 """
 from __future__ import annotations
+from typing import Any
 
 import math
 from pathlib import Path
@@ -45,7 +46,7 @@ PER_KM2 = {
 
 
 def street_centrality(
-    network,
+    network: Any,
     cells: Optional[Sequence[str]] = None,
     resolution: int = 10,
     columns: Sequence[str] = tuple(COLUMNS) + tuple(PER_KM2),

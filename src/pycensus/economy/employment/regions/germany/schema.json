@@ -6,7 +6,14 @@
    "definition": "Jobs located in the area (by workplace).",
    "type": "count",
    "unit": "jobs",
-   "global": "workplace_jobs_total"
+   "global": "workplace_jobs_total",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

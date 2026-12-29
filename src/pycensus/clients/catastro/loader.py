@@ -1,6 +1,6 @@
 """Catastro buildings aggregated to census sections: building counts, dwellings, floor area and construction-year statistics.
 
-Technical aspects (verified 2026-10-25):
+Technical aspects:
     * STATE Catastro (Direccion General del Catastro), every province EXCEPT 01 Araba, 20 Gipuzkoa, 31 Navarra, 48 Bizkaia (foral cadastres):
       ATOM index ``https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/ES.SDGC.BU.atom.xml`` -> one feed per territorial office
       (``http://www.catastro.hacienda.gob.es/INSPIRE/buildings/<PP>/ES.SDGC.bu.atom_<PP>.xml``) -> one zip per municipality

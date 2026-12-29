@@ -6,7 +6,14 @@
    "definition": "Ordinal deprivation class of the small area (higher = more deprived in Mexico; see the source for its scale).",
    "type": "index",
    "unit": "class",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   }
  }
 }

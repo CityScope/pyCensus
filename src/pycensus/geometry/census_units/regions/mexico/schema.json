@@ -1,6 +1,7 @@
 {
   "level": "group",
   "country": "mexico",
+  "iso": ["MX", "MEX"],
   "info": "Geometry levels of Mexico.",
   "levels": {
     "nation": {
@@ -27,6 +28,7 @@
       "geometry": "inegi"
     },
     "ageb": {
+      "label": "AGEB",
       "global": [
         "district",
         "section"
@@ -40,6 +42,7 @@
       "geometry": "inegi"
     },
     "ageb_rural": {
+      "label": "Rural AGEB",
       "global": null,
       "info": "Rural AGEBs; with the urban AGEBs they make the section rung.",
       "geometry": "inegi"

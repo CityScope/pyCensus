@@ -1,0 +1,38 @@
+{
+ "country": "spain",
+ "source": "ptma_macrozone",
+ "full_name": "Andalusian metropolitan transport plans (PTMA): transit share of all trips by macrozone, a group of municipalities sharing one value (Almería, Huelva)",
+ "url": "https://www.juntadeandalucia.es/organismos/fomentoymovilidad/areas/infraestructuras-movilidad/planes-movilidad-sostenible/paginas/index.html",
+ "levels": [
+  "municipality"
+ ],
+ "features": [
+  {
+   "category": "commuting",
+   "feature_name": "share_transit",
+   "original_name": "% Reparto Modal en Transporte Público",
+   "info": "Share of trips by public transport",
+   "definition": "Share of the trips made by public transport, household mobility survey of the plan, by macrozone (all trips of the macrozone).",
+   "type": "share",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "copy",
+   "native_levels": [
+    "municipality"
+   ],
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": false,
+   "country_column": "transit_share",
+   "universe_note": "trips of the residents",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
+  }
+ ]
+}

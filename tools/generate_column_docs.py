@@ -5,7 +5,7 @@
 Reads `census/global_schema.json` (the global columns), the `global` of the country schemas and the `latest_patterns` of the global schema (local -> global names and the period patterns),
 `derived_columns.py` (copy / sum / rate rules that create global columns from local ones) and every `countries/*/schema/*_schema.json`
 (which source of which country declares which feature) and writes, per global column: category, definition, type, unit, denominator,
-resampling, and which country sources supply it (directly, through an equivalent, or through a derived rule). Ends with a coverage matrix
+how it is resampled, and which country sources supply it (directly, through an equivalent, or through a derived rule). Ends with a coverage matrix
 (global columns x countries) and a list of global columns that no source supplies yet -- the work list for a census-research agent.
 """
 from __future__ import annotations
@@ -23,6 +23,16 @@ sys.path.insert(0, str(ROOT / "src"))
 
 def _prefix_matches(prefix: str, source: str) -> bool:
     return bool(prefix) and (source == prefix or source.startswith(prefix) or prefix in source or prefix.startswith(source))
+
+
+def _rule(name: str) -> str:
+    """How the column goes to another geometry (docs/COLUMN_NAMES.md section 7), read from the schemas."""
+    from pycensus import resample
+
+    if resample.is_derived(name):
+        return "recomputed"
+    count, weight = resample.is_count(name), resample.weight_of(name)
+    return "" if count is None else f"{'count' if count else 'mean'}, by `{weight}`"
 
 
 def main() -> None:
@@ -78,20 +88,20 @@ def main() -> None:
            "Every city-science city ends up with the same column names for the same concept (the **global schema**). A source's own columns keep their "
            "prefixed names (`acs5_povertyBelow100`) and the global column repeats the value under the shared name (`povertyPopulation`); "
            "see `AGENT_GUIDE_NEW_CITY_OR_COUNTRY.md` for how to add a country, source or column.", "",
-           "**Types**: `count` (summable), `mean`/`rate`/`index` (intensive). **Resampling** columns: `up` = fine -> coarse level, `down` = coarse -> fine (weighted by the named column). "
+           "**Types**: `count` (summable), `mean`/`rate`/`index` (intensive). **Resampling** (`COLUMN_NAMES.md` section 7): a `count` is divided among finer units by the weight and added up in coarser ones; a `mean` is averaged with the weight; `recomputed` = worked out again from its resampled counts, never resampled itself. "
            "**Denominator** = the column the share is relative to (`.relative`).", ""]
     if dup:
         out += [f"> Duplicate entries in `global_schema.json`: {', '.join(dup)} (remove one).", ""]
     out += [f"{len(set(names))} global columns, {len(countries)} countries with schemas: {', '.join(countries)}.", ""]
     for cat in cats:
-        out += [f"## {cat}", "", "| Column | Definition | Type / unit | Denominator | Resampling (up / down, weight) | Supplied by |", "|---|---|---|---|---|---|"]
+        out += [f"## {cat}", "", "| Column | Definition | Type / unit | Denominator | Resampling | Supplied by |", "|---|---|---|---|---|---|"]
         for g in glob:
             if g["category"] != cat:
                 continue
             n = g["feature_name"]
             sup = "; ".join(f"**{c}**: " + ", ".join(sorted(h)) for c, h in sorted(supply[n].items())) or "*nobody yet*"
             tu = g.get("type", "") + (f" / {g['unit']}" if g.get("unit") else "")
-            rs = f"{g.get('resampling_up', '')} / {g.get('resampling_down', '')}" + (f", {g['resampling_weight']}" if g.get("resampling_weight") else "")
+            rs = _rule(n)
             out.append(f"| `{n}` | {g.get('definition', '').replace('|', '/')} | {tu} | {g.get('relative_to', '') or ''} | {rs} | {sup} |")
         out.append("")
     out += ["## Coverage matrix", "", "| Column | " + " | ".join(countries) + " |", "|---|" + "---|" * len(countries)]

@@ -6,434 +6,868 @@
    "definition": "Citizenship for the population in private households: Canadian citizens.",
    "type": "count",
    "unit": "",
-   "country_column": "citizenshipCanadianCitizens"
+   "country_column": "citizenshipCanadianCitizens",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "citizenshipCanadianCitizensAged18AndOver": {
    "info": "Citizenship for the population in private households",
    "definition": "Citizenship for the population in private households: Canadian citizens aged 18 and over.",
    "type": "count",
    "unit": "",
-   "country_column": "citizenshipCanadianCitizensAged18AndOver"
+   "country_column": "citizenshipCanadianCitizensAged18AndOver",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "citizenshipCanadianCitizensAgedUnder18": {
    "info": "Citizenship for the population in private households",
    "definition": "Citizenship for the population in private households: Canadian citizens aged under 18.",
    "type": "count",
    "unit": "",
-   "country_column": "citizenshipCanadianCitizensAgedUnder18"
+   "country_column": "citizenshipCanadianCitizensAgedUnder18",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "citizenshipNotCanadianCitizens": {
    "info": "Citizenship for the population in private households",
    "definition": "Citizenship for the population in private households: Not Canadian citizens.",
    "type": "count",
    "unit": "",
-   "country_column": "citizenshipNotCanadianCitizens"
+   "country_column": "citizenshipNotCanadianCitizens",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "citizenship_universe": {
    "info": "Total",
    "definition": "Total - Citizenship for the population in private households: total (denominator).",
    "type": "count",
    "unit": "",
-   "country_column": "citizenship_universe"
+   "country_column": "citizenship_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "firstOfficialLangEnglish": {
    "info": "First official language spoken for the population in",
    "definition": "First official language spoken for the population in private households: English.",
    "type": "count",
    "unit": "",
-   "country_column": "firstOfficialLangEnglish"
+   "country_column": "firstOfficialLangEnglish",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "firstOfficialLangEnglishAndFrench": {
    "info": "First official language spoken for the population in",
    "definition": "First official language spoken for the population in private households: English and French.",
    "type": "count",
    "unit": "",
-   "country_column": "firstOfficialLangEnglishAndFrench"
+   "country_column": "firstOfficialLangEnglishAndFrench",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "firstOfficialLangFrench": {
    "info": "First official language spoken for the population in",
    "definition": "First official language spoken for the population in private households: French.",
    "type": "count",
    "unit": "",
-   "country_column": "firstOfficialLangFrench"
+   "country_column": "firstOfficialLangFrench",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "firstOfficialLangNeitherEnglishNorFrench": {
    "info": "First official language spoken for the population in",
    "definition": "First official language spoken for the population in private households: Neither English nor French.",
    "type": "count",
    "unit": "",
-   "country_column": "firstOfficialLangNeitherEnglishNorFrench"
+   "country_column": "firstOfficialLangNeitherEnglishNorFrench",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "first_official_lang_universe": {
    "info": "Total",
    "definition": "Total - First official language spoken for the population in private households: total (denominator).",
    "type": "count",
    "unit": "",
-   "country_column": "first_official_lang_universe"
+   "country_column": "first_official_lang_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "foreignBornPopulation": {
    "info": "Immigrant population",
    "definition": "Immigrant population (born abroad). (2021 Census, City of Toronto neighbourhood profile.)",
    "type": "count",
    "unit": "",
-   "country_column": "foreignBornPopulation"
+   "country_column": "foreignBornPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "indigenousIndigenousIdentity": {
    "info": "Indigenous identity for the population in private households",
    "definition": "Indigenous identity for the population in private households: Indigenous identity.",
    "type": "count",
    "unit": "",
-   "country_column": "indigenousIndigenousIdentity"
+   "country_column": "indigenousIndigenousIdentity",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "indigenousNonIndigenousIdentity": {
    "info": "Indigenous identity for the population in private households",
    "definition": "Indigenous identity for the population in private households: Non-Indigenous identity.",
    "type": "count",
    "unit": "",
-   "country_column": "indigenousNonIndigenousIdentity"
+   "country_column": "indigenousNonIndigenousIdentity",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "indigenous_universe": {
    "info": "Total",
    "definition": "Total - Indigenous identity for the population in private households: total (denominator).",
    "type": "count",
    "unit": "",
-   "country_column": "indigenous_universe"
+   "country_column": "indigenous_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "ethnoculturalMinority": {
    "info": "Visible minority population",
    "definition": "Visible minority population. (2021 Census, City of Toronto neighbourhood profile.)",
    "type": "count",
    "unit": "",
-   "country_column": "ethnoculturalMinority"
+   "country_column": "ethnoculturalMinority",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "minorityReligionPopulation": {
    "info": "Population with a non-Christian religion",
    "definition": "Population with a non-Christian religion. (2021 Census, City of Toronto neighbourhood profile.)",
    "type": "count",
    "unit": "",
-   "country_column": "minorityReligionPopulation"
+   "country_column": "minorityReligionPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "officialLangEnglishAndFrench": {
    "info": "Knowledge of official languages for the population in",
    "definition": "Knowledge of official languages for the population in private households: English and French.",
    "type": "count",
    "unit": "",
-   "country_column": "officialLangEnglishAndFrench"
+   "country_column": "officialLangEnglishAndFrench",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "officialLangEnglishOnly": {
    "info": "Knowledge of official languages for the population in",
    "definition": "Knowledge of official languages for the population in private households: English only.",
    "type": "count",
    "unit": "",
-   "country_column": "officialLangEnglishOnly"
+   "country_column": "officialLangEnglishOnly",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "officialLangFrenchOnly": {
    "info": "Knowledge of official languages for the population in",
    "definition": "Knowledge of official languages for the population in private households: French only.",
    "type": "count",
    "unit": "",
-   "country_column": "officialLangFrenchOnly"
+   "country_column": "officialLangFrenchOnly",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "officialLangNeitherEnglishNorFrench": {
    "info": "Knowledge of official languages for the population in",
    "definition": "Knowledge of official languages for the population in private households: Neither English nor French.",
    "type": "count",
    "unit": "",
-   "country_column": "officialLangNeitherEnglishNorFrench"
+   "country_column": "officialLangNeitherEnglishNorFrench",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "official_lang_universe": {
    "info": "Total",
    "definition": "Total - Knowledge of official languages for the population in private households: total (denominator).",
    "type": "count",
    "unit": "",
-   "country_column": "official_lang_universe"
+   "country_column": "official_lang_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religionAnabaptist": {
    "info": "Religion for the population in private households",
    "definition": "Religion for the population in private households: Anabaptist.",
    "type": "count",
    "unit": "",
-   "country_column": "religionAnabaptist"
+   "country_column": "religionAnabaptist",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religionAnglican": {
    "info": "Religion for the population in private households",
    "definition": "Religion for the population in private households: Anglican.",
    "type": "count",
    "unit": "",
-   "country_column": "religionAnglican"
+   "country_column": "religionAnglican",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religionBaptist": {
    "info": "Religion for the population in private households",
    "definition": "Religion for the population in private households: Baptist.",
    "type": "count",
    "unit": "",
-   "country_column": "religionBaptist"
+   "country_column": "religionBaptist",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religionBuddhist": {
    "info": "Religion for the population in private households",
    "definition": "Religion for the population in private households: Buddhist.",
    "type": "count",
    "unit": "",
-   "country_column": "religionBuddhist"
+   "country_column": "religionBuddhist",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religionCatholic": {
    "info": "Religion for the population in private households",
    "definition": "Religion for the population in private households: Catholic.",
    "type": "count",
    "unit": "",
-   "country_column": "religionCatholic"
+   "country_column": "religionCatholic",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religionChristian": {
    "info": "Religion for the population in private households",
    "definition": "Religion for the population in private households: Christian.",
    "type": "count",
    "unit": "",
-   "country_column": "religionChristian"
+   "country_column": "religionChristian",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religionChristianNOS": {
    "info": "Religion for the population in private households",
    "definition": "Religion for the population in private households: Christian, n.o.s..",
    "type": "count",
    "unit": "",
-   "country_column": "religionChristianNOS"
+   "country_column": "religionChristianNOS",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religionChristianOrthodox": {
    "info": "Religion for the population in private households",
    "definition": "Religion for the population in private households: Christian Orthodox.",
    "type": "count",
    "unit": "",
-   "country_column": "religionChristianOrthodox"
+   "country_column": "religionChristianOrthodox",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religionHindu": {
    "info": "Religion for the population in private households",
    "definition": "Religion for the population in private households: Hindu.",
    "type": "count",
    "unit": "",
-   "country_column": "religionHindu"
+   "country_column": "religionHindu",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religionJehovahSWitness": {
    "info": "Religion for the population in private households",
    "definition": "Religion for the population in private households: Jehovah's Witness.",
    "type": "count",
    "unit": "",
-   "country_column": "religionJehovahSWitness"
+   "country_column": "religionJehovahSWitness",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religionJewish": {
    "info": "Religion for the population in private households",
    "definition": "Religion for the population in private households: Jewish.",
    "type": "count",
    "unit": "",
-   "country_column": "religionJewish"
+   "country_column": "religionJewish",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religionLatterDaySaints": {
    "info": "Religion for the population in private households",
    "definition": "Religion for the population in private households: Latter Day Saints.",
    "type": "count",
    "unit": "",
-   "country_column": "religionLatterDaySaints"
+   "country_column": "religionLatterDaySaints",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religionLutheran": {
    "info": "Religion for the population in private households",
    "definition": "Religion for the population in private households: Lutheran.",
    "type": "count",
    "unit": "",
-   "country_column": "religionLutheran"
+   "country_column": "religionLutheran",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religionMethodistAndWesleyanHoliness": {
    "info": "Religion for the population in private households",
    "definition": "Religion for the population in private households: Methodist and Wesleyan (Holiness).",
    "type": "count",
    "unit": "",
-   "country_column": "religionMethodistAndWesleyanHoliness"
+   "country_column": "religionMethodistAndWesleyanHoliness",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religionMuslim": {
    "info": "Religion for the population in private households",
    "definition": "Religion for the population in private households: Muslim.",
    "type": "count",
    "unit": "",
-   "country_column": "religionMuslim"
+   "country_column": "religionMuslim",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religionNoReligionAndSecularPerspectives": {
    "info": "Religion for the population in private households",
    "definition": "Religion for the population in private households: No religion and secular perspectives.",
    "type": "count",
    "unit": "",
-   "country_column": "religionNoReligionAndSecularPerspectives"
+   "country_column": "religionNoReligionAndSecularPerspectives",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religionOtherChristianAndChristianRelatedTraditions": {
    "info": "Religion for the population in private households",
    "definition": "Religion for the population in private households: Other Christian and Christian-related traditions.",
    "type": "count",
    "unit": "",
-   "country_column": "religionOtherChristianAndChristianRelatedTraditions"
+   "country_column": "religionOtherChristianAndChristianRelatedTraditions",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religionOtherReligionsAndSpiritualTraditions": {
    "info": "Religion for the population in private households",
    "definition": "Religion for the population in private households: Other religions and spiritual traditions.",
    "type": "count",
    "unit": "",
-   "country_column": "religionOtherReligionsAndSpiritualTraditions"
+   "country_column": "religionOtherReligionsAndSpiritualTraditions",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religionPentecostalAndOtherCharismatic": {
    "info": "Religion for the population in private households",
    "definition": "Religion for the population in private households: Pentecostal and other Charismatic.",
    "type": "count",
    "unit": "",
-   "country_column": "religionPentecostalAndOtherCharismatic"
+   "country_column": "religionPentecostalAndOtherCharismatic",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religionPresbyterian": {
    "info": "Religion for the population in private households",
    "definition": "Religion for the population in private households: Presbyterian.",
    "type": "count",
    "unit": "",
-   "country_column": "religionPresbyterian"
+   "country_column": "religionPresbyterian",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religionReformed": {
    "info": "Religion for the population in private households",
    "definition": "Religion for the population in private households: Reformed.",
    "type": "count",
    "unit": "",
-   "country_column": "religionReformed"
+   "country_column": "religionReformed",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religionSikh": {
    "info": "Religion for the population in private households",
    "definition": "Religion for the population in private households: Sikh.",
    "type": "count",
    "unit": "",
-   "country_column": "religionSikh"
+   "country_column": "religionSikh",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religion_universe": {
    "info": "Total",
    "definition": "Total - Religion for the population in private households: total (denominator).",
    "type": "count",
    "unit": "",
-   "country_column": "religion_universe"
+   "country_column": "religion_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religionTraditionalNorthAmericanIndigenousSpirituality": {
    "info": "Religion for the population in private households",
    "definition": "Religion for the population in private households: Traditional (North American Indigenous) spirituality.",
    "type": "count",
    "unit": "",
-   "country_column": "religionTraditionalNorthAmericanIndigenousSpirituality"
+   "country_column": "religionTraditionalNorthAmericanIndigenousSpirituality",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religionUnitedChurch": {
    "info": "Religion for the population in private households",
    "definition": "Religion for the population in private households: United Church.",
    "type": "count",
    "unit": "",
-   "country_column": "religionUnitedChurch"
+   "country_column": "religionUnitedChurch",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religiousPopulation": {
    "info": "Population reporting a religion",
    "definition": "Population reporting a religion (total minus no religion). (2021 Census, City of Toronto neighbourhood profile.)",
    "type": "count",
    "unit": "",
-   "country_column": "religiousPopulation"
+   "country_column": "religiousPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "visMinArab": {
    "info": "Visible minority for the population in private households",
    "definition": "Visible minority for the population in private households: Arab.",
    "type": "count",
    "unit": "",
-   "country_column": "visMinArab"
+   "country_column": "visMinArab",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "visMinBlack": {
    "info": "Visible minority for the population in private households",
    "definition": "Visible minority for the population in private households: Black.",
    "type": "count",
    "unit": "",
-   "country_column": "visMinBlack"
+   "country_column": "visMinBlack",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "visMinChinese": {
    "info": "Visible minority for the population in private households",
    "definition": "Visible minority for the population in private households: Chinese.",
    "type": "count",
    "unit": "",
-   "country_column": "visMinChinese"
+   "country_column": "visMinChinese",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "visMinFilipino": {
    "info": "Visible minority for the population in private households",
    "definition": "Visible minority for the population in private households: Filipino.",
    "type": "count",
    "unit": "",
-   "country_column": "visMinFilipino"
+   "country_column": "visMinFilipino",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "visMinJapanese": {
    "info": "Visible minority for the population in private households",
    "definition": "Visible minority for the population in private households: Japanese.",
    "type": "count",
    "unit": "",
-   "country_column": "visMinJapanese"
+   "country_column": "visMinJapanese",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "visMinKorean": {
    "info": "Visible minority for the population in private households",
    "definition": "Visible minority for the population in private households: Korean.",
    "type": "count",
    "unit": "",
-   "country_column": "visMinKorean"
+   "country_column": "visMinKorean",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "visMinLatinAmerican": {
    "info": "Visible minority for the population in private households",
    "definition": "Visible minority for the population in private households: Latin American.",
    "type": "count",
    "unit": "",
-   "country_column": "visMinLatinAmerican"
+   "country_column": "visMinLatinAmerican",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "visMinMultipleVisibleMinorities": {
    "info": "Visible minority for the population in private households",
    "definition": "Visible minority for the population in private households: Multiple visible minorities.",
    "type": "count",
    "unit": "",
-   "country_column": "visMinMultipleVisibleMinorities"
+   "country_column": "visMinMultipleVisibleMinorities",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "visMinNotAVisibleMinority": {
    "info": "Visible minority for the population in private households",
    "definition": "Visible minority for the population in private households: Not a visible minority.",
    "type": "count",
    "unit": "",
-   "country_column": "visMinNotAVisibleMinority"
+   "country_column": "visMinNotAVisibleMinority",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "visMinSouthAsian": {
    "info": "Visible minority for the population in private households",
    "definition": "Visible minority for the population in private households: South Asian.",
    "type": "count",
    "unit": "",
-   "country_column": "visMinSouthAsian"
+   "country_column": "visMinSouthAsian",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "visMinSoutheastAsian": {
    "info": "Visible minority for the population in private households",
    "definition": "Visible minority for the population in private households: Southeast Asian.",
    "type": "count",
    "unit": "",
-   "country_column": "visMinSoutheastAsian"
+   "country_column": "visMinSoutheastAsian",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "vis_min_universe": {
    "info": "Total",
    "definition": "Total - Visible minority for the population in private households: total (denominator).",
    "type": "count",
    "unit": "",
-   "country_column": "vis_min_universe"
+   "country_column": "vis_min_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "visMinTotalVisibleMinorityPopulation": {
    "info": "Visible minority for the population in private households",
    "definition": "Visible minority for the population in private households: Total visible minority population.",
    "type": "count",
    "unit": "",
-   "country_column": "visMinTotalVisibleMinorityPopulation"
+   "country_column": "visMinTotalVisibleMinorityPopulation",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "visMinVisibleMinorityNIE": {
    "info": "Visible minority for the population in private households",
    "definition": "Visible minority for the population in private households: Visible minority, n.i.e..",
    "type": "count",
    "unit": "",
-   "country_column": "visMinVisibleMinorityNIE"
+   "country_column": "visMinVisibleMinorityNIE",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "visMinWestAsian": {
    "info": "Visible minority for the population in private households",
    "definition": "Visible minority for the population in private households: West Asian.",
    "type": "count",
    "unit": "",
-   "country_column": "visMinWestAsian"
+   "country_column": "visMinWestAsian",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

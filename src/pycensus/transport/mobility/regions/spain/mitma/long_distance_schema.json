@@ -1,0 +1,65 @@
+{
+ "country": "spain",
+ "source": "mitma_long_distance",
+ "full_name": "MITMA travel-time study (complete study, 2023): modes of the trips over 5 km by zone of origin",
+ "url": "https://movilidad-opendata.mitma.es/estudios_completos/tiempos%20de%20viaje/",
+ "levels": [
+  "municipality"
+ ],
+ "features": [
+  {
+   "category": "commuting",
+   "feature_name": "share_rail",
+   "original_name": "mode of the trip (MITMA travel-time study)",
+   "info": "Share of the trips over 5 km made by conventional or high-speed rail.",
+   "definition": "Share of the trips over 5 km made by conventional or high-speed rail. Trips over 5 km only (the study identifies modes only for those); the count of a rail or air segment is estimated from the road segments (the files carry no counts for them).",
+   "type": "share",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "copy",
+   "native_levels": [
+    "municipality"
+   ],
+   "measurement": "estimate",
+   "subtopic": "long_distance_trips_by_mode",
+   "data_type": "model",
+   "count": false,
+   "country_column": "long_distance_share_rail",
+   "universe_note": "weekday trips over 5 km by zone of origin (mobile-phone study); not all trips: walking, cycling and most local transit are absent",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
+  },
+  {
+   "category": "commuting",
+   "feature_name": "share_air",
+   "original_name": "mode of the trip (MITMA travel-time study)",
+   "info": "Share of the trips over 5 km made by air.",
+   "definition": "Share of the trips over 5 km made by air. Trips over 5 km only (the study identifies modes only for those); the count of a rail or air segment is estimated from the road segments (the files carry no counts for them).",
+   "type": "share",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "copy",
+   "native_levels": [
+    "municipality"
+   ],
+   "measurement": "estimate",
+   "subtopic": "long_distance_trips_by_mode",
+   "data_type": "model",
+   "count": false,
+   "country_column": "long_distance_share_air",
+   "universe_note": "weekday trips over 5 km by zone of origin (mobile-phone study); not all trips: walking, cycling and most local transit are absent",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
+  }
+ ]
+}

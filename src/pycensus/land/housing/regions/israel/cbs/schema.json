@@ -87,7 +87,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "populationDensity"
+   "country_column": "populationDensity",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "householdsRenterRate",
@@ -111,7 +118,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "householdsRenterRate"
+   "country_column": "householdsRenterRate",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "feature_name": "institutionalizedResidentRate",
@@ -136,7 +150,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "institutionalizedResidentRate"
+   "country_column": "institutionalizedResidentRate",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   }
  ]
 }

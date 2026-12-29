@@ -6,91 +6,546 @@
    "definition": "Adult population (18 and over). Matches global_schema.json's adultPopulation exactly.",
    "type": "count",
    "unit": "",
-   "global": "adultPopulation"
+   "global": "adultPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "age0To4Years": {
+   "info": "Residents aged 0 to 4",
+   "definition": "Residents aged 0 to 4. INEGI P_0A4. Not published by AGEB or block.",
+   "type": "count",
+   "unit": "",
+   "global": "age0To4Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "age10To14Years": {
+   "info": "Residents aged 10 to 14",
+   "definition": "Residents aged 10 to 14. INEGI P_10A14. Not published by AGEB or block.",
+   "type": "count",
+   "unit": "",
+   "global": "age10To14Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "age15To19Years": {
+   "info": "Residents aged 15 to 19",
+   "definition": "Residents aged 15 to 19. INEGI P_15A19. Not published by AGEB or block.",
+   "type": "count",
+   "unit": "",
+   "global": "age15To19Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "age20To24Years": {
+   "info": "Residents aged 20 to 24",
+   "definition": "Residents aged 20 to 24. INEGI P_20A24. Not published by AGEB or block.",
+   "type": "count",
+   "unit": "",
+   "global": "age20To24Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "age25To29Years": {
+   "info": "Residents aged 25 to 29",
+   "definition": "Residents aged 25 to 29. INEGI P_25A29. Not published by AGEB or block.",
+   "type": "count",
+   "unit": "",
+   "global": "age25To29Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "age30To34Years": {
+   "info": "Residents aged 30 to 34",
+   "definition": "Residents aged 30 to 34. INEGI P_30A34. Not published by AGEB or block.",
+   "type": "count",
+   "unit": "",
+   "global": "age30To34Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "age35To39Years": {
+   "info": "Residents aged 35 to 39",
+   "definition": "Residents aged 35 to 39. INEGI P_35A39. Not published by AGEB or block.",
+   "type": "count",
+   "unit": "",
+   "global": "age35To39Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "age40To44Years": {
+   "info": "Residents aged 40 to 44",
+   "definition": "Residents aged 40 to 44. INEGI P_40A44. Not published by AGEB or block.",
+   "type": "count",
+   "unit": "",
+   "global": "age40To44Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "age45To49Years": {
+   "info": "Residents aged 45 to 49",
+   "definition": "Residents aged 45 to 49. INEGI P_45A49. Not published by AGEB or block.",
+   "type": "count",
+   "unit": "",
+   "global": "age45To49Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "age50To54Years": {
+   "info": "Residents aged 50 to 54",
+   "definition": "Residents aged 50 to 54. INEGI P_50A54. Not published by AGEB or block.",
+   "type": "count",
+   "unit": "",
+   "global": "age50To54Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "age55To59Years": {
+   "info": "Residents aged 55 to 59",
+   "definition": "Residents aged 55 to 59. INEGI P_55A59. Not published by AGEB or block.",
+   "type": "count",
+   "unit": "",
+   "global": "age55To59Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "age5To9Years": {
+   "info": "Residents aged 5 to 9",
+   "definition": "Residents aged 5 to 9. INEGI P_5A9. Not published by AGEB or block.",
+   "type": "count",
+   "unit": "",
+   "global": "age5To9Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "age60To64Years": {
+   "info": "Residents aged 60 to 64",
+   "definition": "Residents aged 60 to 64. INEGI P_60A64. Not published by AGEB or block.",
+   "type": "count",
+   "unit": "",
+   "global": "age60To64Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "age65To69Years": {
+   "info": "Residents aged 65 to 69",
+   "definition": "Residents aged 65 to 69. INEGI P_65A69. Not published by AGEB or block.",
+   "type": "count",
+   "unit": "",
+   "global": "age65To69Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "age70To74Years": {
+   "info": "Residents aged 70 to 74",
+   "definition": "Residents aged 70 to 74. INEGI P_70A74. Not published by AGEB or block.",
+   "type": "count",
+   "unit": "",
+   "global": "age70To74Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "age75To79Years": {
+   "info": "Residents aged 75 to 79",
+   "definition": "Residents aged 75 to 79. INEGI P_75A79. Not published by AGEB or block.",
+   "type": "count",
+   "unit": "",
+   "global": "age75To79Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "age80To84Years": {
+   "info": "Residents aged 80 to 84",
+   "definition": "Residents aged 80 to 84. INEGI P_80A84. Not published by AGEB or block.",
+   "type": "count",
+   "unit": "",
+   "global": "age80To84Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "age85YearsAndOver": {
+   "info": "Residents aged 85 and over",
+   "definition": "Residents aged 85 and over. INEGI P_85YMAS. Not published by AGEB or block.",
+   "type": "count",
+   "unit": "",
+   "global": "age85YearsAndOver",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "childrenPerWomanMean": {
+   "info": "Children born alive per woman aged 12 and over",
+   "definition": "Children born alive per woman aged 12 and over. INEGI PROM_HNV.",
+   "type": "mean",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   "femalePopulation": {
    "info": "Female population",
    "definition": "Female population. Matches global_schema.json's femalePopulation exactly.",
    "type": "count",
    "unit": "",
-   "global": "femalePopulation"
+   "global": "femalePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "malePopulation": {
    "info": "Male population",
    "definition": "Male population. Matches global_schema.json's malePopulation exactly.",
    "type": "count",
    "unit": "",
-   "global": "malePopulation"
+   "global": "malePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "medianAge": {
+   "info": "Median age",
+   "definition": "Median age. INEGI MEDIANA_POBTOT, survey estimate.",
+   "type": "median",
+   "unit": "years",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   "over65Population": {
    "info": "Population aged 65 and over",
    "definition": "Population aged 65 and over. Global schema over65Population.",
    "type": "count",
    "unit": "",
-   "global": "over65Population"
+   "global": "over65Population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "population": {
    "info": "Total population",
    "definition": "Total population.",
    "type": "count",
    "unit": "",
-   "global": "population"
+   "global": "population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "population0to14": {
    "info": "Population aged 0-14",
    "definition": "Population aged 0-14.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "population0to2": {
    "info": "Population aged 0-2",
    "definition": "Population aged 0-2.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "population12plus": {
+   "info": "Residents aged 12 and over",
+   "definition": "Residents aged 12 and over. INEGI P_12YMAS.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "population12to14": {
+   "info": "Residents aged 12 to 14",
+   "definition": "Residents aged 12 to 14. INEGI P_12A14.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "population15plus": {
    "info": "Population aged 15 and over",
    "definition": "Population aged 15 and over.",
    "type": "count",
    "unit": "",
-   "global": "population15plus"
+   "global": "population15plus",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "population15to17": {
+   "info": "Residents aged 15 to 17",
+   "definition": "Residents aged 15 to 17. INEGI P_15A17.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "population15to64": {
    "info": "Population aged 15-64",
    "definition": "Population aged 15-64.",
    "type": "count",
    "unit": "",
-   "global": "population15to64"
+   "global": "population15to64",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "population18to24": {
    "info": "Population aged 18-24",
    "definition": "Population aged 18-24.",
    "type": "count",
    "unit": "",
-   "global": "population18to24"
+   "global": "population18to24",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "population3to5": {
+   "info": "Residents aged 3 to 5",
+   "definition": "Residents aged 3 to 5. INEGI P_3A5.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "population60plus": {
    "info": "Population aged 60 and over",
    "definition": "Population aged 60 and over.",
    "type": "count",
    "unit": "",
-   "global": "population60plus"
+   "global": "population60plus",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "population6to11": {
+   "info": "Residents aged 6 to 11",
+   "definition": "Residents aged 6 to 11. INEGI P_6A11.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "residentAbroad2015Population": {
    "info": "Population aged 5+ who lived in another country in March",
    "definition": "Population aged 5+ who lived in another country in March 2015.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "under15Population": {
+   "info": "Residents under 15",
+   "definition": "Residents under 15. INEGI POB0_14.",
+   "type": "count",
+   "unit": "",
+   "global": "under15Population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "under18Population": {
    "info": "Population under 18",
    "definition": "Population under 18 (0-2 + 3-5 + 6-11 + 12-14 + 15-17 age groups). Global schema under18Population.",
    "type": "count",
    "unit": "",
-   "global": "under18Population"
+   "global": "under18Population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

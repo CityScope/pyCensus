@@ -45,8 +45,8 @@
    "codes": [
     "Total - Highest certificate, diploma or degree for the population aged 15 years and over in private households - 25% sample data"
    ],
-   "info": "Denominator for the educationXPopulation fields",
-   "definition": "Denominator for the educationXPopulation fields: population aged 15+ in private households with a highest-certificate-attained response, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006).",
+   "info": "Residents aged 15 and over whose education is known.",
+   "definition": "Residents aged 15 and over whose education is known.",
    "type": "count",
    "unit": "",
    "resampling_up": "sum",
@@ -63,7 +63,14 @@
     "municipality",
     "province"
    ],
-   "country_column": "educationTotalPopulation"
+   "country_column": "educationTotalPopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "education",
@@ -93,7 +100,14 @@
     "municipality",
     "province"
    ],
-   "country_column": "educationPrimaryOrLessPopulation"
+   "country_column": "educationPrimaryOrLessPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "education",
@@ -123,7 +137,14 @@
     "municipality",
     "province"
    ],
-   "country_column": "educationSecondaryPopulation"
+   "country_column": "educationSecondaryPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "education",
@@ -153,7 +174,14 @@
     "municipality",
     "province"
    ],
-   "country_column": "educationOtherTertiaryPopulation"
+   "country_column": "educationOtherTertiaryPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "education",
@@ -183,7 +211,14 @@
     "municipality",
     "province"
    ],
-   "country_column": "educationUniversityPopulation"
+   "country_column": "educationUniversityPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

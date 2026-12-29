@@ -1,7 +1,7 @@
 """Spain Censo de Poblacion y Viviendas 2021 (SDC21) source.
 
 See :mod:`pycensus.clients.ine.censo2021.api` and ``loader.py`` module
-docstrings for the real, live-verified source details and exactly which
+docstrings for the real, verified source details and exactly which
 fields are implemented.
 """
 

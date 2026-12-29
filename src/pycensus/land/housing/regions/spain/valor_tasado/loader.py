@@ -1,7 +1,7 @@
 """Valor tasado medio de vivienda libre (EUR/m2), municipalities above 25,000 inhabitants, quarterly (Boletin Online, table 4).
 
 Technical aspects:
-    ``https://apps.fomento.gob.es/BoletinOnline2/sedal/35103500.XLS`` (verified 2026-10-25, 4 MB, one sheet per quarter 'T1A2005'..'T2A2026').
+    ``https://apps.fomento.gob.es/BoletinOnline2/sedal/35103500.XLS``.
     Rows carry province and municipality NAMES only (no INE code): the join to 5-digit codes uses the SERPAVI 'Municipios' sheet
     (province+municipality names, accent/case/article-insensitive); unmatched rows keep GEOID NaN and are reported in ``attrs['unmatched']``.
     Needs ``xlrd`` (legacy .xls). Native resolution: municipality (about 480 municipalities), so only for coarse H3 levels / popups.

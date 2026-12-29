@@ -5,7 +5,7 @@ of the layer being built, one source, chosen in this order (``geohierarchy.resol
 
 1. only the **submunicipal** sources (``SourceLayer.submunicipal``: polygons below the municipality) if any has a value there; otherwise all of them,
 2. the **most accurate**: real (a count) over survey over accurate model over model (the ``data_type`` of the column in the source's ``schema.json``),
-3. the **best resolution** (every native polygon has a label: ``geohierarchy.resolution``, from ``pycensus.land.urbanization``).
+3. the **best resolution** (every native polygon has a label: ``geohierarchy.resolution``, from ``pygeofeatures.urbanization``).
 
     from pycensus.compose import SourceLayer, common_column
     layers = [SourceLayer("ine", ine_municipalities, "transit_share", ine_schema), SourceLayer("edm2018", madrid_zones, "share_transit", edm_schema, submunicipal=True)]
@@ -17,6 +17,8 @@ The columns of the sources keep their own prefixed names in the tables; this mod
 resolution of the value that was used so that a study can keep, for instance, the rows whose data is of high resolution.
 """
 from __future__ import annotations
+from typing import TYPE_CHECKING
+from typing import Any, Union
 
 import json
 from dataclasses import dataclass
@@ -28,7 +30,10 @@ import numpy as np
 import pandas as pd
 
 from geohierarchy import resolution as rs
-from geohierarchy.cell_resample import cell_resolution, polygon_values_at_cells
+from geohierarchy.cell_resample import cell_resolution, polygon_at_cells, polygon_values_at_cells
+
+if TYPE_CHECKING:
+    from geohierarchy.resolution import ResolutionRules
 
 DATA_TYPE_QUALITY = {"real": rs.COUNT, "survey": rs.SURVEY, "accurate_model": rs.ACCURATE_MODEL, "model": rs.MODEL}   # ``data_type`` of a column in a source schema -> quality
 
@@ -39,7 +44,7 @@ def _schema_dict(schema) -> dict:
     return json.loads(Path(schema).read_text(encoding="utf-8"))
 
 
-def column_quality(schema, column: str) -> int:
+def column_quality(schema: Union[str, Path, dict], column: str) -> int:
     """Quality of a column from its source's ``schema.json`` (``data_type``: ``real`` = a count, ``survey``, ``accurate_model`` = a model with good reason to count as accurate (validation or a documented track record; ``accuracy_reason`` in the schema), ``model`` = every other model (WorldPop, GBA)).
 
     Args:
@@ -73,9 +78,10 @@ class SourceLayer:
     name: str
     polygons: gpd.GeoDataFrame
     column: str
-    schema: object
+    schema: Union[str, Path, dict]
     labels: Optional[np.ndarray] = None
     submunicipal: Optional[bool] = None
+    attrs: Optional[dict] = None   # scalar attributes of the source's polygons (e.g. polygon_type, survey_date): the common column gets ``<name>_<attribute>`` from the winning source
 
     @property
     def is_submunicipal(self) -> bool:
@@ -87,10 +93,10 @@ class SourceLayer:
         """Quality of the column (``COUNT`` > ``SURVEY`` > ``ACCURATE_MODEL`` > ``MODEL``), from the schema."""
         return column_quality(self.schema, self.column)
 
-    def labels_of(self, cache_dir: Optional[str] = None, rules=None) -> np.ndarray:
+    def labels_of(self, cache_dir: Optional[str] = None, rules: Optional[ResolutionRules] = None) -> np.ndarray:
         """The label of every native polygon (cached on the layer)."""
         if self.labels is None:
-            from pycensus.land import urbanization
+            from pygeofeatures import urbanization
 
             self.labels = urbanization.polygon_resolution(self.polygons, cache_dir, rules=rules)
         return np.asarray(self.labels, np.int8)
@@ -99,7 +105,7 @@ class SourceLayer:
 SUBMUNICIPAL_RUNGS = ("district", "section", "block")   # global rungs below the municipality
 
 
-def column_submunicipal(schema, column: str) -> bool:
+def column_submunicipal(schema: Union[str, Path, dict], column: str) -> bool:
     """Whether a column's native polygons are below the municipality, from its source's ``schema.json`` (``native_level`` / ``native_levels`` and the country's level schema).
 
     Args:
@@ -135,7 +141,7 @@ def _cell_ids(cells) -> np.ndarray:
     return np.asarray(h3ronpy.cells_parse([str(c) for c in a])).astype(np.uint64)
 
 
-def common_column(name: str, layers: Sequence[SourceLayer], cells, cache_dir: Optional[str] = None, rules=None) -> pd.DataFrame:
+def common_column(name: str, layers: Sequence[SourceLayer], cells: Any, cache_dir: Optional[str] = None, rules: Optional[ResolutionRules] = None) -> pd.DataFrame:
     """The source-free column ``name`` on H3 cells.
 
     Args:
@@ -151,13 +157,14 @@ def common_column(name: str, layers: Sequence[SourceLayer], cells, cache_dir: Op
     ids = _cell_ids(cells)
     vals, ress = [], []
     for ly in layers:
-        v = polygon_values_at_cells(ly.polygons, ids, [ly.column])[ly.column].to_numpy(float)
+        at = polygon_at_cells(ly.polygons, ids)
+        v = polygon_values_at_cells(ly.polygons, ids, [ly.column], at)[ly.column].to_numpy(float)
         vals.append(v)
-        ress.append(cell_resolution(ly.polygons, ids, ly.labels_of(cache_dir, rules)))
+        ress.append(cell_resolution(ly.polygons, ids, ly.labels_of(cache_dir, rules), at))
     return _pack(name, layers, vals, ress)
 
 
-def common_column_polygons(name: str, layers: Sequence[SourceLayer], targets: gpd.GeoDataFrame, cache_dir: Optional[str] = None, rules=None) -> pd.DataFrame:
+def common_column_polygons(name: str, layers: Sequence[SourceLayer], targets: gpd.GeoDataFrame, cache_dir: Optional[str] = None, rules: Optional[ResolutionRules] = None) -> pd.DataFrame:
     """The source-free column ``name`` on a polygon layer (municipalities, districts ...): each polygon takes the value of the source polygon that holds its representative point.
 
     Args:
@@ -187,4 +194,9 @@ def _pack(name, layers, vals, ress) -> pd.DataFrame:
     quality = [ly.quality for ly in layers]
     value, src, res = rs.coalesce(vals, ress, quality=quality, submunicipal=[ly.is_submunicipal for ly in layers])
     names = np.array([ly.name for ly in layers] + [""], dtype=object)
-    return pd.DataFrame({name: value, f"{name}_source": names[np.where(src >= 0, src, len(layers))], f"{name}_resolution": res})
+    out = pd.DataFrame({name: value, f"{name}_source": names[np.where(src >= 0, src, len(layers))], f"{name}_resolution": res})
+    pick = np.where(src >= 0, src, len(layers))
+    for a in sorted({k for ly in layers for k in (ly.attrs or {})}):
+        vals_a = np.array([str((ly.attrs or {}).get(a, "")) for ly in layers] + [""], dtype=object)
+        out[f"{name}_{a}"] = vals_a[pick]
+    return out

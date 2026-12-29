@@ -194,3 +194,5 @@ if __name__ == "__main__":
                                "source_url": "https://open.toronto.ca/dataset/neighbourhood-profiles/", "years": [2021], "levels": ["neighbourhood"],
                                "features": feats}, ensure_ascii=False, indent=1))
     print(len(feats), "features ->", out)
+    from pycensus.schema_types import fill_all
+    fill_all()

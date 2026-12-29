@@ -1,7 +1,7 @@
 # Transport and mobility sources: how to write a downloader
 
 Everything under `src/pycensus/transport/` (mobility surveys, MITMA flows, transit costs, fuel prices, vehicles). Read
-[CONTRIBUTING_SOURCES.md](CONTRIBUTING_SOURCES.md) and [SCHEMAS.md](SCHEMAS.md) first: the rules there (cache, keys, no
+[CONTRIBUTING.md](https://github.com/CityScope/pyCensus/blob/main/CONTRIBUTING.md) and [SCHEMAS.md](SCHEMAS.md) first: the rules there (cache, keys, no
 fabricated values, schema per source) apply here too. This page adds what is specific to trips, modes, distances and speeds.
 
 ## 1. Where a source goes

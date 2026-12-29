@@ -1,6 +1,7 @@
 {
   "level": "group",
   "country": "spain",
+  "iso": ["ES", "ESP"],
   "info": "Geometry levels of Spain.",
   "levels": {
     "nation": {

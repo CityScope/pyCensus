@@ -4,7 +4,7 @@ Technical aspects:
     Real boundaries come from the Departament d'Estadistica's own hosted
     ArcGIS Server layer ``Parroquies_Pol_codi``
     (:data:`pycensus.andorra.api.PARISH_BOUNDARY_URL`), fetched live and
-    verified 2026-08-20: querying it returns exactly 7 polygon features,
+: querying it returns exactly 7 polygon features,
     whose ``Nom``/``Codi`` fields match Andorra's 7 real parishes and their
     ISO 3166-2:AD codes one-for-one (see
     :data:`pycensus.andorra.constants.PARISH_CODES`), and whose combined

@@ -49,7 +49,14 @@
     "provincia",
     "region"
    ],
-   "country_column": "population"
+   "country_column": "population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -79,7 +86,14 @@
     "provincia",
     "region"
    ],
-   "country_column": "malePopulation"
+   "country_column": "malePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -109,7 +123,14 @@
     "provincia",
     "region"
    ],
-   "country_column": "femalePopulation"
+   "country_column": "femalePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -139,7 +160,14 @@
     "provincia",
     "region"
    ],
-   "country_column": "urbanPopulation"
+   "country_column": "urbanPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -169,7 +197,14 @@
     "provincia",
     "region"
    ],
-   "country_column": "ruralPopulation"
+   "country_column": "ruralPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

@@ -10,8 +10,12 @@ survey, a regional agency): it is listed only for areas that touch the box.
     sources.keys("ESP")                      # every key of the country
 """
 from __future__ import annotations
+from typing import TYPE_CHECKING
 
 from typing import Dict, List, Optional
+
+if TYPE_CHECKING:
+    import geopandas as gpd
 
 BASQUE = [-3.50, 42.40, -1.70, 43.50]
 
@@ -89,7 +93,7 @@ def base_key(country: str) -> Optional[str]:
     return next((r["key"] for r in COUNTRY_SOURCES.get(country, []) if r["base"]), None)
 
 
-def for_area(country: str, aoi=None) -> List[dict]:
+def for_area(country: str, aoi: Optional[gpd.GeoDataFrame] = None) -> List[dict]:
     """The country's sources that apply to the area (those with a `bbox` only where the area touches it); each is a fresh dict."""
     out = []
     if aoi is not None:

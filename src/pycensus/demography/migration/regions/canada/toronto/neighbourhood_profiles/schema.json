@@ -370,7 +370,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "immigration_universe"
+   "country_column": "immigration_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -396,7 +403,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "immigrationNonImmigrants"
+   "country_column": "immigrationNonImmigrants",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -422,7 +436,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "immigrationImmigrants"
+   "country_column": "immigrationImmigrants",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -448,7 +469,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "immigrationBefore1980"
+   "country_column": "immigrationBefore1980",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -474,7 +502,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "immigration1980To1990"
+   "country_column": "immigration1980To1990",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -500,7 +535,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "immigration1991To2000"
+   "country_column": "immigration1991To2000",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -526,7 +568,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "immigration2001To2010"
+   "country_column": "immigration2001To2010",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -552,7 +601,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "immigration2011To2021"
+   "country_column": "immigration2011To2021",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -578,7 +634,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "immigrationNonPermanentResidents"
+   "country_column": "immigrationNonPermanentResidents",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -603,7 +666,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "mobility1y_universe"
+   "country_column": "mobility1y_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -629,7 +699,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "mobility1yNonMovers"
+   "country_column": "mobility1yNonMovers",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -655,7 +732,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "mobility1yMovers"
+   "country_column": "mobility1yMovers",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -681,7 +765,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "mobility1yNonMigrants"
+   "country_column": "mobility1yNonMigrants",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -707,7 +798,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "mobility1yMigrants"
+   "country_column": "mobility1yMigrants",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -732,7 +830,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "mobility5y_universe"
+   "country_column": "mobility5y_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -758,7 +863,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "mobility5yNonMovers"
+   "country_column": "mobility5yNonMovers",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -784,7 +896,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "mobility5yMovers"
+   "country_column": "mobility5yMovers",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -810,7 +929,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "mobility5yNonMigrants"
+   "country_column": "mobility5yNonMigrants",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -836,7 +962,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "mobility5yMigrants"
+   "country_column": "mobility5yMigrants",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

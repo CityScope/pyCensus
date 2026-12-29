@@ -17,8 +17,7 @@ Technical aspects:
     Dissemination-block population comes from a different source again --
     the 2021 Geographic Attribute File (catalogue 92-151-X), StatCan's
     finest unit is not part of the Full Table Download cube family -- see
-    :func:`pycensus.canada.api.fetch_block_totals`. This was live-verified
-    2026-08-22 to be real per-block population/dwelling *counts*, not a
+    :func:`pycensus.canada.api.fetch_block_totals`. This was to be real per-block population/dwelling *counts*, not a
     populated/unpopulated boolean flag: summing the GAF's DB-level
     population over every one of Toronto's 3,743 real dissemination areas
     exactly reproduces PID 98-10-0015's own published DA-level population

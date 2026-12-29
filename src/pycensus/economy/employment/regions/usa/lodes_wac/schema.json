@@ -28,7 +28,14 @@
     "state"
    ],
    "country_column": "workplace_jobs_total",
-   "unit": ""
+   "unit": "",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "jobsIncomeLow",
@@ -56,7 +63,14 @@
     "state"
    ],
    "country_column": "workplace_jobs_low_earnings",
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "jobsIncomeMid",
@@ -84,7 +98,14 @@
     "state"
    ],
    "country_column": "jobsIncomeMid",
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "jobsIncomeHigh",
@@ -112,7 +133,14 @@
     "state"
    ],
    "country_column": "workplace_jobs_high_earnings",
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "jobsAgeYoung",
@@ -140,7 +168,14 @@
     "state"
    ],
    "country_column": "jobsAgeYoung",
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "jobsAgePrime",
@@ -168,7 +203,14 @@
     "state"
    ],
    "country_column": "jobsAgePrime",
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "jobsAgeOlder",
@@ -196,7 +238,14 @@
     "state"
    ],
    "country_column": "jobsAgeOlder",
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ],
  "years": [

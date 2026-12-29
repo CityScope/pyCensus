@@ -42,11 +42,12 @@ def pytest_configure(config):
 
 
 def pytest_collection_modifyitems(config, items):
-    """`test_real_*` tests check real downloads against published figures: marked `network`, run only with `-m network`."""
+    """Tests marked `network` (every `test_real_*` one, and others that download) run only with `-m network`."""
     run_network = "network" in (config.getoption("-m") or "")
     skip = pytest.mark.skip(reason="needs live servers / downloads / keys: run with -m network")
     for item in items:
         if item.name.startswith("test_real_"):
             item.add_marker(pytest.mark.network)
+        if item.get_closest_marker("network"):
             if not run_network:
                 item.add_marker(skip)

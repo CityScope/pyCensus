@@ -25,8 +25,7 @@ Technical aspects:
 
     Region codes and names below were extracted directly from the real
     downloaded boundary file (see :mod:`pycensus.chile.geography`) --
-    ``comunas.shp``'s ``codregion``/``Region`` columns, verified
-    2026-08-20. Region "0" ("Zona sin demarcar" -- undemarcated maritime/
+    ``comunas.shp``'s ``codregion``/``Region`` columns-20. Region "0" ("Zona sin demarcar" -- undemarcated maritime/
     Antarctic claim area with no comuna) is excluded here; it carries no
     population data and no real comuna geometry.
 
@@ -40,7 +39,7 @@ from pycensus.cache import get_data_dir
 from typing import Dict, Tuple
 
 # Region codes -> Spanish name, extracted verbatim from the real BCN
-# "comunas_final.zip" boundary file's Region column (verified 2026-08-20:
+# "comunas_final.zip" boundary file's Region column (:
 # 16 distinct codregion values 1-16, excluding the "0"/"Zona sin demarcar"
 # placeholder row).
 REGION_CODES: Dict[str, str] = {
@@ -86,7 +85,7 @@ REGION_ABBR: Dict[str, str] = {
 # Approximate per-region bounding boxes (min_lon, min_lat, max_lon, max_lat)
 # in EPSG:4326, computed directly from the real BCN comuna boundary file's
 # actual geometry (per-region total_bounds over its member comunas),
-# verified 2026-08-20 -- not a guessed/hand-drawn extent. Region 5
+# -- not a guessed/hand-drawn extent. Region 5
 # (Valparaiso) legitimately spans to ~-109.4 because it includes Isla de
 # Pascua (Easter Island) and Juan Fernandez. Used only as a cheap
 # pre-filter in :func:`pycensus.chile.geography.regions_in_aoi` before

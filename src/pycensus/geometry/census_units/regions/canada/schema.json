@@ -1,6 +1,7 @@
 {
   "level": "group",
   "country": "canada",
+  "iso": ["CA", "CAN"],
   "info": "Geometry levels of Canada.",
   "levels": {
     "nation": {
@@ -29,11 +30,13 @@
       "geometry": "statcan"
     },
     "dissemination-area": {
+      "label": "Dissemination area",
       "global": "section",
       "info": "Dissemination areas, 400 to 700 people.",
       "geometry": "statcan"
     },
     "dissemination-block": {
+      "label": "Dissemination block",
       "global": "block",
       "info": "Dissemination blocks.",
       "geometry": "statcan"

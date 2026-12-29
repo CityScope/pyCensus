@@ -36,7 +36,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "income_per_capita_mean"
+   "country_column": "income_per_capita_mean",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "category": "income",
@@ -63,7 +70,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "income_per_household_mean"
+   "country_column": "income_per_household_mean",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "category": "income",
@@ -90,7 +104,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "incomePerConsumptionUnitMean"
+   "country_column": "incomePerConsumptionUnitMean",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "category": "income",
@@ -117,7 +138,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "incomePerConsumptionUnitMedian"
+   "country_column": "incomePerConsumptionUnitMedian",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "category": "income",
@@ -144,7 +172,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "incomeGrossPersonMean"
+   "country_column": "incomeGrossPersonMean",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "category": "income",
@@ -171,7 +206,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "incomeGrossHouseholdMean"
+   "country_column": "incomeGrossHouseholdMean",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "category": "income",
@@ -183,9 +225,9 @@
     "incomeSourceSalaryShare"
    ],
    "info": "Fuente de ingreso",
-   "definition": "Fuente de ingreso: salario (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "definition": "Fuente de ingreso: salario (share of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
-   "unit": "%",
+   "unit": "share (0-1)",
    "resampling_up": "weighted_mean",
    "resampling_down": "weighted_mean",
    "resampling_weight": "population",
@@ -198,7 +240,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "incomeSourceSalaryShare"
+   "country_column": "incomeSourceSalaryShare",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "income",
@@ -210,9 +259,9 @@
     "incomeSourcePensionsShare"
    ],
    "info": "Fuente de ingreso",
-   "definition": "Fuente de ingreso: pensiones (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "definition": "Fuente de ingreso: pensiones (share of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
-   "unit": "%",
+   "unit": "share (0-1)",
    "resampling_up": "weighted_mean",
    "resampling_down": "weighted_mean",
    "resampling_weight": "population",
@@ -225,7 +274,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "incomeSourcePensionsShare"
+   "country_column": "incomeSourcePensionsShare",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "income",
@@ -237,9 +293,9 @@
     "incomeSourceUnemploymentBenefitsShare"
    ],
    "info": "Fuente de ingreso",
-   "definition": "Fuente de ingreso: prestaciones por desempleo (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "definition": "Fuente de ingreso: prestaciones por desempleo (share of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
-   "unit": "%",
+   "unit": "share (0-1)",
    "resampling_up": "weighted_mean",
    "resampling_down": "weighted_mean",
    "resampling_weight": "population",
@@ -252,7 +308,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "incomeSourceUnemploymentBenefitsShare"
+   "country_column": "incomeSourceUnemploymentBenefitsShare",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "income",
@@ -264,9 +327,9 @@
     "incomeSourceOtherBenefitsShare"
    ],
    "info": "Fuente de ingreso",
-   "definition": "Fuente de ingreso: otras prestaciones (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "definition": "Fuente de ingreso: otras prestaciones (share of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
-   "unit": "%",
+   "unit": "share (0-1)",
    "resampling_up": "weighted_mean",
    "resampling_down": "weighted_mean",
    "resampling_weight": "population",
@@ -279,7 +342,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "incomeSourceOtherBenefitsShare"
+   "country_column": "incomeSourceOtherBenefitsShare",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "income",
@@ -291,9 +361,9 @@
     "incomeSourceOtherShare"
    ],
    "info": "Fuente de ingreso",
-   "definition": "Fuente de ingreso: otros ingresos (% of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "definition": "Fuente de ingreso: otros ingresos (share of income). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
-   "unit": "%",
+   "unit": "share (0-1)",
    "resampling_up": "weighted_mean",
    "resampling_down": "weighted_mean",
    "resampling_weight": "population",
@@ -306,7 +376,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "incomeSourceOtherShare"
+   "country_column": "incomeSourceOtherShare",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "income",
@@ -333,7 +410,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "income_gini"
+   "country_column": "income_gini",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "category": "income",
@@ -360,7 +444,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "income_p80_p20_ratio"
+   "country_column": "income_p80_p20_ratio",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "income",
@@ -372,9 +463,9 @@
     "belowHalfMedianShare40"
    ],
    "info": "Población con ingresos por unidad de consumo por debajo 40%",
-   "definition": "Población con ingresos por unidad de consumo por debajo 40% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "definition": "Población con ingresos por unidad de consumo por debajo 40% de la mediana (share of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
-   "unit": "%",
+   "unit": "share (0-1)",
    "resampling_up": "weighted_mean",
    "resampling_down": "weighted_mean",
    "resampling_weight": "population",
@@ -387,7 +478,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "belowHalfMedianShare40"
+   "country_column": "belowHalfMedianShare40",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "income",
@@ -399,9 +497,9 @@
     "belowMedianShare50"
    ],
    "info": "Población con ingresos por unidad de consumo por debajo 50%",
-   "definition": "Población con ingresos por unidad de consumo por debajo 50% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "definition": "Población con ingresos por unidad de consumo por debajo 50% de la mediana (share of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
-   "unit": "%",
+   "unit": "share (0-1)",
    "resampling_up": "weighted_mean",
    "resampling_down": "weighted_mean",
    "resampling_weight": "population",
@@ -414,7 +512,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "belowMedianShare50"
+   "country_column": "belowMedianShare50",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "income",
@@ -426,9 +531,9 @@
     "belowMedianShare60"
    ],
    "info": "Población con ingresos por unidad de consumo por debajo 60%",
-   "definition": "Población con ingresos por unidad de consumo por debajo 60% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "definition": "Población con ingresos por unidad de consumo por debajo 60% de la mediana (share of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
-   "unit": "%",
+   "unit": "share (0-1)",
    "resampling_up": "weighted_mean",
    "resampling_down": "weighted_mean",
    "resampling_weight": "population",
@@ -441,7 +546,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "belowMedianShare60"
+   "country_column": "belowMedianShare60",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "income",
@@ -453,9 +565,9 @@
     "aboveMedianShare140"
    ],
    "info": "Población con ingresos por unidad de consumo por encima",
-   "definition": "Población con ingresos por unidad de consumo por encima 140% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "definition": "Población con ingresos por unidad de consumo por encima 140% de la mediana (share of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
-   "unit": "%",
+   "unit": "share (0-1)",
    "resampling_up": "weighted_mean",
    "resampling_down": "weighted_mean",
    "resampling_weight": "population",
@@ -468,7 +580,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "aboveMedianShare140"
+   "country_column": "aboveMedianShare140",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "income",
@@ -480,9 +599,9 @@
     "aboveMedianShare160"
    ],
    "info": "Población con ingresos por unidad de consumo por encima",
-   "definition": "Población con ingresos por unidad de consumo por encima 160% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "definition": "Población con ingresos por unidad de consumo por encima 160% de la mediana (share of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
-   "unit": "%",
+   "unit": "share (0-1)",
    "resampling_up": "weighted_mean",
    "resampling_down": "weighted_mean",
    "resampling_weight": "population",
@@ -495,7 +614,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "aboveMedianShare160"
+   "country_column": "aboveMedianShare160",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "income",
@@ -507,9 +633,9 @@
     "aboveMedianShare200"
    ],
    "info": "Población con ingresos por unidad de consumo por encima",
-   "definition": "Población con ingresos por unidad de consumo por encima 200% de la mediana (% of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "definition": "Población con ingresos por unidad de consumo por encima 200% de la mediana (share of population). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
-   "unit": "%",
+   "unit": "share (0-1)",
    "resampling_up": "weighted_mean",
    "resampling_down": "weighted_mean",
    "resampling_weight": "population",
@@ -522,7 +648,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "aboveMedianShare200"
+   "country_column": "aboveMedianShare200",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "population",
@@ -549,7 +682,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "ageMean"
+   "country_column": "ageMean",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -576,7 +716,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "householdSizeMean"
+   "country_column": "householdSizeMean",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -588,9 +735,9 @@
     "singlePersonHouseholdsShare"
    ],
    "info": "Share of single-person households",
-   "definition": "Share of single-person households (%). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "definition": "Share of single-person households (0-1). (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
    "type": "mean",
-   "unit": "%",
+   "unit": "share (0-1)",
    "resampling_up": "weighted_mean",
    "resampling_down": "weighted_mean",
    "resampling_weight": "households",
@@ -603,7 +750,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "singlePersonHouseholdsShare"
+   "country_column": "singlePersonHouseholdsShare",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "population",
@@ -631,7 +785,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "under18Population"
+   "country_column": "under18Population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -659,7 +820,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "over65Population"
+   "country_column": "over65Population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -687,7 +855,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "foreignNationalPopulation"
+   "country_column": "foreignNationalPopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -714,7 +889,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "households"
+   "country_column": "households",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -742,7 +924,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "low_income_population"
+   "country_column": "low_income_population",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -770,7 +959,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "malePopulation"
+   "country_column": "malePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -798,7 +994,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "femalePopulation"
+   "country_column": "femalePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -826,7 +1029,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "population0to19"
+   "country_column": "population0to19",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -854,7 +1064,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "population20to64"
+   "country_column": "population20to64",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -882,7 +1099,14 @@
     "municipality",
     "district"
    ],
-   "country_column": "foreignEU27Population"
+   "country_column": "foreignEU27Population",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -910,7 +1134,116 @@
     "municipality",
     "district"
    ],
-   "country_column": "foreignOtherPopulation"
+   "country_column": "foreignOtherPopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "under18_share",
+   "original_name": "under18_share",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "under18_share"
+   ],
+   "info": "Residents under 18, share of the residents",
+   "definition": "Residents under 18, share of the residents. (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "share (0-1)",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "measurement": "derived",
+   "subtopic": "population_profile",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "under18_share",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
+  },
+  {
+   "category": "population",
+   "feature_name": "over65_share",
+   "original_name": "over65_share",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "over65_share"
+   ],
+   "info": "Residents of 65 and more, share of the residents",
+   "definition": "Residents of 65 and more, share of the residents. (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "share (0-1)",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "measurement": "derived",
+   "subtopic": "population_profile",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "over65_share",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
+  },
+  {
+   "category": "income",
+   "feature_name": "poverty_share",
+   "original_name": "poverty_share",
+   "country": "spain",
+   "source": "adrh",
+   "codes": [
+    "poverty_share"
+   ],
+   "info": "Residents below 60% of the median income per consumption unit, share of the residents",
+   "definition": "Residents below 60% of the median income per consumption unit, share of the residents. (INE Atlas de Distribución de Renta de los Hogares, latest year.)",
+   "type": "mean",
+   "unit": "share (0-1)",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "weighted_mean",
+   "resampling_weight": "population",
+   "measurement": "derived",
+   "subtopic": "low_income",
+   "data_type": "real",
+   "count": false,
+   "native_levels": [
+    "section",
+    "municipality",
+    "district"
+   ],
+   "country_column": "poverty_share",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   }
  ]
 }

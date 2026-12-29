@@ -11,6 +11,8 @@ independent county-level returns of the MIT Election Data + Science Lab (2008-20
 """
 
 from __future__ import annotations
+from typing import TYPE_CHECKING
+from typing import Union
 
 import io
 import re
@@ -23,6 +25,9 @@ import numpy as np
 import pandas as pd
 
 from pycensus.society.elections.common import default_elections_cache, download
+
+if TYPE_CHECKING:
+    import geopandas as gpd
 
 URL = "https://raw.githubusercontent.com/dra2020/vtd_data/master/2020_VTD/{st}/Election_Data_{st}.v{v:02d}.zip"
 VERSIONS = (8, 7, 6)   # newest first: DC stops at v07
@@ -54,7 +59,7 @@ def _csv(st: str, cache_dir=None) -> Optional[pd.DataFrame]:
     return None
 
 
-def load_shapes(state_abbr: str, cache_dir=None):
+def load_shapes(state_abbr: str, cache_dir: Optional[str] = None) -> Optional[gpd.GeoDataFrame]:
     """The source's own district shapes (GeoJSON of the same release): needed only for districts the Census files lack (Florida's split districts ``...A`` / ``...B``).
 
     Args:
@@ -112,7 +117,7 @@ def calibrate(out: pd.DataFrame, state_abbr: str) -> pd.DataFrame:
     """
     import json
 
-    ref = json.loads(_REF.read_text()).get(state_abbr.upper(), {}) if _REF.is_file() else {}
+    ref = json.loads(_REF.read_text(encoding="utf-8")).get(state_abbr.upper(), {}) if _REF.is_file() else {}
     for (year, office) in ELECTIONS:
         k = f"{year}_{office}"
         if f"{k}_total" not in out or out[f"{k}_total"].isna().all():
@@ -151,7 +156,7 @@ def calibrate(out: pd.DataFrame, state_abbr: str) -> pd.DataFrame:
     return out
 
 
-def load_state(state_abbr: str, cache_dir=None, check: bool = True) -> Optional[pd.DataFrame]:
+def load_state(state_abbr: str, cache_dir: Optional[Union[str, Path]] = None, check: bool = True) -> Optional[pd.DataFrame]:
     """Votes per voting district of one state.
 
     Args:
@@ -172,7 +177,7 @@ def load_state(state_abbr: str, cache_dir=None, check: bool = True) -> Optional[
     return calibrate(out, state_abbr) if check else out
 
 
-def validate(state_abbr: str, state_fips: str, cache_dir=None) -> pd.DataFrame:
+def validate(state_abbr: str, state_fips: str, cache_dir: Optional[Union[str, Path]] = None) -> pd.DataFrame:
     """Sum of the districts per county against the MEDSL county returns, for the elections MEDSL has at county level.
 
     Args:

@@ -1,8 +1,8 @@
 """Hamburg election results at Wahlbezirk (Stimmbezirk) level + H3 res 8: Bundestag 23-02-2025, Buergerschaft 02-03-2025, Bezirksversammlungen 09-06-2024.
 
-Sources (verified live 2026-10-25; Statistik Nord / Landeswahlleitung Hamburg, official final results; data licence dl-de/by-2.0):
-  Buergerschaft 2025 (state)   https://www.wahlen-hamburg.de/B%C3%BCrgerschaftswahl_2025/ergebnis-download-land.csv  (+ Landesliste_F_Feldbezeichner.xlsx)
-  Bundestag 2025 (national)    https://www.wahlen-hamburg.de/Bundestagswahl_2025/ergebnis-download.csv  (+ BTW2025_Feldbezeichner_Erst-_Zweitstimmen.xlsx)
+Sources:
+  Buergerschaft 2025 (state) https://www.wahlen-hamburg.de/B%C3%BCrgerschaftswahl_2025/ergebnis-download-land.csv (+ Landesliste_F_Feldbezeichner.xlsx)
+  Bundestag 2025 (national) https://www.wahlen-hamburg.de/Bundestagswahl_2025/ergebnis-download.csv (+ BTW2025_Feldbezeichner_Erst-_Zweitstimmen.xlsx)
   Bezirksversammlungen 2024 (municipal; Hamburg's 7 districts = municipal level)
                                https://www.wahlen-hamburg.de/bezirksversammlungswahlen_2024/ergebnis-download-bezirk.csv (+ Feldbezeichner_Download_2024_Bezirksstimmen.xlsx)
   Geometry: Wahlbezirke polygons (1,272, vintage 02-03-2025), WFS ``https://geodienste.hamburg.de/HH_WFS_Wahlen`` layer ``de.hh.up:wahlbezirke`` (Transparenzportal
@@ -16,6 +16,8 @@ GEOID = 5-digit Wahlbezirk number as string. Hamburg Statistische Gebiete / Zens
 H3 res 8: area-weighted split of each Wahlbezirk (see ``pycensus.society.elections.frame``).
 """
 from __future__ import annotations
+from typing import TYPE_CHECKING
+from typing import Union
 from pycensus.cache import get_data_dir
 
 import re
@@ -27,6 +29,9 @@ import pandas as pd
 import requests
 
 from pycensus.society.elections.frame import build_frame, h3_weights, load_blocs, order_columns, to_h3
+
+if TYPE_CHECKING:
+    import geopandas as gpd
 
 W = "https://www.wahlen-hamburg.de/"
 WFS = ("https://geodienste.hamburg.de/HH_WFS_Wahlen?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=de.hh.up:wahlbezirke&SRSNAME=EPSG:4326"
@@ -77,7 +82,7 @@ def _party_labels(path: Path, per_bezirk: bool = False):
     return {k: l[0] for k, l in out.items()}
 
 
-def load_wahlbezirke(data_dir: Optional[str] = None):
+def load_wahlbezirke(data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """Hamburg's 2025 electoral districts (Wahlbezirke) from the city's WFS, one polygon per number.
 
     Args:
@@ -167,7 +172,7 @@ def load_election(scope: str, year: int, level: str = "wahlbezirk", data_dir: Op
     return out
 
 
-def load_bundestag_2025(level: str="wahlbezirk", data_dir=None):
+def load_bundestag_2025(level: str="wahlbezirk", data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """Bundestag election 2025 in Hamburg (see :func:`load_election`).
 
     Args:
@@ -178,7 +183,7 @@ def load_bundestag_2025(level: str="wahlbezirk", data_dir=None):
         The election frame.
     """
     return load_election("national", 2025, level, data_dir)
-def load_buergerschaft_2025(level: str="wahlbezirk", data_dir=None):
+def load_buergerschaft_2025(level: str="wahlbezirk", data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """Hamburg Bürgerschaft election 2025 (see :func:`load_election`).
 
     Args:
@@ -189,7 +194,7 @@ def load_buergerschaft_2025(level: str="wahlbezirk", data_dir=None):
         The election frame.
     """
     return load_election("state", 2025, level, data_dir)
-def load_bezirksversammlung_2024(level: str="wahlbezirk", data_dir=None):
+def load_bezirksversammlung_2024(level: str="wahlbezirk", data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """Hamburg district assembly elections 2024 (see :func:`load_election`).
 
     Args:

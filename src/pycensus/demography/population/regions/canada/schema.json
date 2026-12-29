@@ -6,252 +6,574 @@
    "definition": "Age groups of the population: 0 to 14 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "age0To4Years": {
    "info": "Age groups of the population",
    "definition": "Age groups of the population: 0 to 4 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": "age0To4Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "age10To14Years": {
    "info": "Age groups of the population",
    "definition": "Age groups of the population: 10 to 14 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": "age10To14Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "age15To19Years": {
    "info": "Age groups of the population",
    "definition": "Age groups of the population: 15 to 19 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": "age15To19Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "age15To64Years": {
    "info": "Age groups of the population",
    "definition": "Age groups of the population: 15 to 64 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "age20To24Years": {
    "info": "Age groups of the population",
    "definition": "Age groups of the population: 20 to 24 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": "age20To24Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "age25To29Years": {
    "info": "Age groups of the population",
    "definition": "Age groups of the population: 25 to 29 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": "age25To29Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "age30To34Years": {
    "info": "Age groups of the population",
    "definition": "Age groups of the population: 30 to 34 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": "age30To34Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "age35To39Years": {
    "info": "Age groups of the population",
    "definition": "Age groups of the population: 35 to 39 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": "age35To39Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "age40To44Years": {
    "info": "Age groups of the population",
    "definition": "Age groups of the population: 40 to 44 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": "age40To44Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "age45To49Years": {
    "info": "Age groups of the population",
    "definition": "Age groups of the population: 45 to 49 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": "age45To49Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "age50To54Years": {
    "info": "Age groups of the population",
    "definition": "Age groups of the population: 50 to 54 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": "age50To54Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "age55To59Years": {
    "info": "Age groups of the population",
    "definition": "Age groups of the population: 55 to 59 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": "age55To59Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "age5To9Years": {
    "info": "Age groups of the population",
    "definition": "Age groups of the population: 5 to 9 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": "age5To9Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "age60To64Years": {
    "info": "Age groups of the population",
    "definition": "Age groups of the population: 60 to 64 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": "age60To64Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "age65To69Years": {
    "info": "Age groups of the population",
    "definition": "Age groups of the population: 65 to 69 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": "age65To69Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "age65YearsAndOver": {
    "info": "Age groups of the population",
    "definition": "Age groups of the population: 65 years and over.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "age70To74Years": {
    "info": "Age groups of the population",
    "definition": "Age groups of the population: 70 to 74 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": "age70To74Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "age75To79Years": {
    "info": "Age groups of the population",
    "definition": "Age groups of the population: 75 to 79 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": "age75To79Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "age80To84Years": {
    "info": "Age groups of the population",
    "definition": "Age groups of the population: 80 to 84 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": "age80To84Years",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "age85YearsAndOver": {
    "info": "Age groups of the population",
    "definition": "Age groups of the population: 85 years and over.",
    "type": "count",
    "unit": "",
-   "global": null
-  },
-  "ageMean": {
-   "info": "Average age of the population",
-   "definition": "Average age of the population (2021 Census, City of Toronto neighbourhood profile).",
-   "type": "mean",
-   "unit": "",
-   "global": "ageMean"
+   "global": "age85YearsAndOver",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "age_universe": {
    "info": "Total",
    "definition": "Total - Age groups of the population: total (denominator).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "ageMean": {
+   "info": "Average age of the population",
+   "definition": "Average age of the population (2021 Census, City of Toronto neighbourhood profile).",
+   "type": "mean",
+   "unit": "",
+   "global": "ageMean",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "femalePopulation": {
+   "info": "Female residents (women+)",
+   "definition": "Female residents (women+). Total - Age groups of the population - 100% data.",
+   "type": "count",
+   "unit": "",
+   "global": "femalePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "hhTypeWithChildren": {
    "info": "Household type",
    "definition": "Household type: With children.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "hhTypeWithoutChildren": {
    "info": "Household type",
    "definition": "Household type: Without children.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "landAreaKm2": {
+   "info": "Land area",
+   "definition": "Land area. Land area in square kilometres.",
+   "type": "count",
+   "unit": "km2",
+   "global": "landAreaKm2",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "licoAt0To17Years": {
    "info": "LICO low-income status in 2020 for the population in",
    "definition": "LICO low-income status in 2020 for the population in private households to whom the low-income concept is applicable: 0 to 17 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "licoAt18To64Years": {
    "info": "LICO low-income status in 2020 for the population in",
    "definition": "LICO low-income status in 2020 for the population in private households to whom the low-income concept is applicable: 18 to 64 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "licoAt65YearsAndOver": {
    "info": "LICO low-income status in 2020 for the population in",
    "definition": "LICO low-income status in 2020 for the population in private households to whom the low-income concept is applicable: 65 years and over.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "limAt0To17Years": {
    "info": "LIM low-income status in 2020 for the population in private",
    "definition": "LIM low-income status in 2020 for the population in private households: 0 to 17 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "limAt18To64Years": {
    "info": "LIM low-income status in 2020 for the population in private",
    "definition": "LIM low-income status in 2020 for the population in private households: 18 to 64 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "limAt65YearsAndOver": {
    "info": "LIM low-income status in 2020 for the population in private",
    "definition": "LIM low-income status in 2020 for the population in private households: 65 years and over.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "malePopulation": {
+   "info": "Male residents (men+)",
+   "definition": "Male residents (men+). Total - Age groups of the population - 100% data.",
+   "type": "count",
+   "unit": "",
+   "global": "malePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "medianAge": {
    "info": "Median age of the population",
    "definition": "Median age of the population (2021 Census, City of Toronto neighbourhood profile).",
    "type": "median",
    "unit": "",
-   "global": "medianAge"
+   "global": "medianAge",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   "over65Population": {
    "info": "Population aged 65 and over",
    "definition": "Population aged 65 and over. (2021 Census, City of Toronto neighbourhood profile.)",
    "type": "count",
    "unit": "",
-   "global": "over65Population"
+   "global": "over65Population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "personsHhChildren": {
    "info": "Persons in private households",
    "definition": "Persons in private households: Children.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "population": {
    "info": "Total population, 2021 Census",
    "definition": "Total population, 2021 Census (100% data). Verified against the real downloaded 98100002.csv: Canada total 36,991,981, Ontario 14,223,942, City of Toronto 2,794,356 -- all match StatCan's own published 2021 Census figures. DA-level rows come from the companion cube PID 98-10-0015 (98100002 stops at CSD level), same '...Population, 2021 [1]' column under a '(5)' variable-count label instead of '(13)'. Dissemination-block rows come from the 2021 Geographic Attribute File (catalogue 92-151-X, column DBPOP2021_IDPOP2021) -- verified live 2026-08-22: block-level sums reproduce the DA-level PID 98-10-0015 totals exactly for all 3,743 real Toronto DAs.",
    "type": "count",
    "unit": "",
-   "global": "population"
+   "global": "population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "population2016": {
+   "info": "Residents in 2016 in the 2021 area",
+   "definition": "Residents in 2016 in the 2021 area. Population, 2016.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "populationDensityKm2": {
+   "info": "Residents per square kilometre of land",
+   "definition": "Residents per square kilometre of land. Population density per square kilometre.",
+   "type": "mean",
+   "unit": "km-2",
+   "global": "populationDensityKm2",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   "under18Population": {
    "info": "Population under 18 in private households",
    "definition": "Population under 18 in private households. (2021 Census, City of Toronto neighbourhood profile.)",
    "type": "count",
    "unit": "",
-   "global": "under18Population"
+   "global": "under18Population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

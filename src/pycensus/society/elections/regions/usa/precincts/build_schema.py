@@ -1,5 +1,7 @@
 # -*- coding: utf-8 -*-
 """Regenerate ``schema.json`` by running every election (needs data access)."""
+from __future__ import annotations
+from typing import Dict, Optional, Union
 
 from pathlib import Path
 
@@ -9,7 +11,7 @@ from pycensus.society.elections.regions.usa.precincts.loader import ELECTIONS, l
 SCOPE_DESC = {"national": "latest national election (US President 2024)", "state": "latest state election (Governor 2022)", "municipal": "latest municipal election (Mayor; Boston 2025, SF 2024)"}
 
 
-def build(census_geometry_by_city=None, out=None):
+def build(census_geometry_by_city: Optional[Dict] = None, out: Optional[Path] = None) -> Path:
     """Write the US precinct-elections schema JSON from the columns the loader produces.
 
     Args:

@@ -65,7 +65,14 @@
     "municipality",
     "province"
    ],
-   "country_column": "dwellings"
+   "country_column": "dwellings",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -95,7 +102,14 @@
     "municipality",
     "province"
    ],
-   "country_column": "renterHouseholds"
+   "country_column": "renterHouseholds",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

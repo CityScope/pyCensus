@@ -1,15 +1,21 @@
 # -*- coding: utf-8 -*-
 """Regenerate ``schema.json`` (needs data access)."""
+from __future__ import annotations
+from typing import TYPE_CHECKING
+from typing import Any, Optional, Union
 
 from pathlib import Path
 
 from pycensus.society.elections.common import schema_features, write_schema
 from pycensus.society.elections.regions.mexico.guadalajara.ine_computos.loader import ELECTIONS, load_all
 
+if TYPE_CHECKING:
+    import geopandas as gpd
+
 SCOPE_DESC = {"national": "2024 federal election, President"}
 
 
-def build(census_geometry=None, aoi=None, out=None):
+def build(census_geometry: Any = None, aoi: Optional[gpd.GeoDataFrame] = None, out: Optional[Path] = None) -> Path:
     """Write the Mexico elections schema JSON from the columns the loader produces.
 
     Args:

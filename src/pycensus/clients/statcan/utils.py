@@ -11,13 +11,14 @@ Technical aspects:
 """
 
 from __future__ import annotations
+from typing import Sequence
 
 from typing import Optional
 
 from pycensus.clients.statcan.constants import province_abbr, province_code
 
 
-def pick_geoid_column(columns) -> Optional[str]:
+def pick_geoid_column(columns: Sequence[str]) -> Optional[str]:
     """Pick the most specific GEOID-like column present.
 
     Args:

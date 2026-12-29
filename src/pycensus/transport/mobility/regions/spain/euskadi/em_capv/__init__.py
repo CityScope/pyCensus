@@ -15,6 +15,8 @@ and is cut out of its comarca. The report (PDF) and the polygons are downloaded 
     em_capv.load()       # + zone polygons (EPSG:4326)
 """
 from __future__ import annotations
+from typing import TYPE_CHECKING
+from typing import Any
 
 import re
 import subprocess
@@ -22,6 +24,9 @@ from pathlib import Path
 from typing import Optional
 
 import pandas as pd
+
+if TYPE_CHECKING:
+    import geopandas as gpd
 
 REPORT_URL = "https://www.euskadi.eus/contenidos/documentacion/em2021/es_def/adjuntos/Informe_encuesta+telefonia-CAST.pdf"
 COMARCAS_URL = "https://www.geo.euskadi.eus/cartografia/DatosDescarga/Limites/COMARCAS_5000_ETRS89.zip"
@@ -130,7 +135,7 @@ def table(cache_dir: Optional[str] = None) -> pd.DataFrame:
     return t
 
 
-def load(aoi=None, cache_dir: Optional[str] = None, **_):
+def load(aoi: Optional[gpd.GeoDataFrame] = None, cache_dir: Optional[str] = None, **_: Any) -> pd.DataFrame:
     """Trips by mode with the zone polygons: comarcas, the capitals cut out of theirs.
 
     Args:

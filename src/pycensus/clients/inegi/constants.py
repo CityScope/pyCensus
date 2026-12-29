@@ -170,7 +170,7 @@ LATEST_YEAR: Dict[str, int] = {
 
 # Data download URLs for INEGI Census 2020.
 #
-# Verified 2026-08-19 with `curl -sI` (real zip Content-Type/Content-Length,
+# with `curl -sI` (real zip Content-Type/Content-Length,
 # not INEGI's generic ~2.3KB "file not found" HTML page that a lot of
 # plausible-looking guessed URLs on this site quietly 200-OK to).
 #

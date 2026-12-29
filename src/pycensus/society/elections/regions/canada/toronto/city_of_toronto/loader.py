@@ -35,6 +35,7 @@ partially cover pooled votes; reported as valid mayor votes / VOTER_COUNT, may e
 """
 
 from __future__ import annotations
+from typing import Any
 
 import glob
 import io
@@ -239,7 +240,7 @@ def _census(census_geometry, levels):
 
 
 def load_all(scope: str, census_geometry: Optional[Dict[str, gpd.GeoDataFrame]] = None, worldpop_path: Optional[str] = None,
-             cache_dir: Optional[str] = None, area=None) -> Dict[str, pd.DataFrame]:
+             cache_dir: Optional[str] = None, area: Any = None) -> Dict[str, pd.DataFrame]:
     """``{"poll", "h3", "da"}`` frames for scope in national/state/municipal.
 
     ``census_geometry``: ``{"da": GeoDataFrame(GEOID|DAUID, geometry)}`` (2021 dissemination areas around Toronto).
@@ -263,7 +264,7 @@ def load_all(scope: str, census_geometry: Optional[Dict[str, gpd.GeoDataFrame]] 
     return run_pipeline(geom, counts, scope, e["year"], "can", _census(census_geometry, None), worldpop_path, unit_label="poll")
 
 
-def load(scope: str, level: str = "da", **kw) -> pd.DataFrame:
+def load(scope: str, level: str = "da", **kw: Any) -> pd.DataFrame:
     """One frame: level ``da`` (index GEOID = DAUID), ``h3`` (index h3_cell, res 8) or ``poll``.
 
     Example: ``load("national", level="da")``.

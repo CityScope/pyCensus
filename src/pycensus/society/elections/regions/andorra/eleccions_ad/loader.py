@@ -1,6 +1,6 @@
 """Andorra election results at parish (comu) level: Consell General 2 April 2023 (national list) and Comunals 17 Dec 2023.
 
-Sources (verified live 2026-10-25), Govern d'Andorra election site:
+Sources, Govern d'Andorra election site:
   Comunals 2023: ``https://www.eleccions.ad/resultats`` (HTML, one block per parish: electors, escrutats, valids, blancs, nuls, votes per list). Parsed live
     (raw page cached to ``<data_dir>/raw/elections/eleccions_ad_resultats.html``; the site shows only the latest election, so keep the cache).
   Consell General 2023: ``https://www.eleccions.ad/documentacio/anteriors/EG_2023.pdf`` (image-only PDF, no text layer, no machine-readable file
@@ -13,6 +13,8 @@ cell of a parish gets the parish's vote shares (no sub-parish information exists
 Blocs: ``blocs.json``. Comunals lists are local coalitions that mix parties; almost all are marked uncertain.
 """
 from __future__ import annotations
+from typing import TYPE_CHECKING
+from typing import Union
 from pycensus.cache import get_data_dir
 
 import html
@@ -26,6 +28,9 @@ import requests
 from pycensus.society.elections.frame import build_frame, h3_weights, load_blocs, order_columns, to_h3
 from pycensus.clients.estadisticaad import geography
 from pycensus.clients.estadisticaad.constants import PARISH_NAME_TO_CODE
+
+if TYPE_CHECKING:
+    import geopandas as gpd
 
 RESULTS_URL = "https://www.eleccions.ad/resultats"
 BLOCS_PATH = Path(__file__).parent / "blocs.json"
@@ -116,7 +121,7 @@ def load_election(scope: str, year: int, level: str = "parish", data_dir: Option
     return to_h3(df, h3_weights(g, 8), scope, year)
 
 
-def load_consell_general_2023(level: str="parish", data_dir=None):
+def load_consell_general_2023(level: str="parish", data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """Consell General election 2023 (see :func:`load_election`).
 
     Args:
@@ -127,7 +132,7 @@ def load_consell_general_2023(level: str="parish", data_dir=None):
         The election frame.
     """
     return load_election("national", 2023, level, data_dir)
-def load_comunals_2023(level: str="parish", data_dir=None):
+def load_comunals_2023(level: str="parish", data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """Comunal (parish council) elections 2023 (see :func:`load_election`).
 
     Args:

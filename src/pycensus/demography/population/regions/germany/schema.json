@@ -6,70 +6,140 @@
    "definition": "Population aged 18 and over. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
    "type": "count",
    "unit": "",
-   "global": "adultPopulation"
+   "global": "adultPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "ageMean": {
    "info": "Average age of the population in the cell",
    "definition": "Average age of the population in the cell. (Zensus 2022 100 m grid.)",
    "type": "mean",
    "unit": "years",
-   "global": "ageMean"
+   "global": "ageMean",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   "femalePopulation": {
    "info": "Female population, statistic 12411, tables",
    "definition": "Female population (Bevoelkerungsstand nach Geschlecht: weiblich), statistic 12411, tables 12411-0003/0011/0016 (nation/state/district). Not available for municipality (GISCO LAU has no sex breakdown). Live-verified 2026-08-22.",
    "type": "count",
    "unit": "",
-   "global": "femalePopulation"
+   "global": "femalePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "malePopulation": {
    "info": "Male population, statistic 12411, tables",
    "definition": "Male population (Bevoelkerungsstand nach Geschlecht: maennlich), statistic 12411, tables 12411-0003/0011/0016 (nation/state/district). Not available for municipality (GISCO LAU has no sex breakdown). Live-verified 2026-08-22.",
    "type": "count",
    "unit": "",
-   "global": "malePopulation"
+   "global": "malePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "over65Population": {
    "info": "Population aged 65 and over",
    "definition": "Population aged 65 and over. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
    "type": "count",
    "unit": "",
-   "global": "over65Population"
+   "global": "over65Population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "population": {
    "info": "Number of people residing in the geographic area",
    "definition": "Number of people residing in the geographic area (Bevoelkerungsstand, Fortschreibung des Bevoelkerungsstandes, statistic 12411).",
    "type": "count",
    "unit": "",
-   "global": "population"
+   "global": "population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "population18to29": {
    "info": "Population aged 18-29",
    "definition": "Population aged 18-29. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "population30to49": {
    "info": "Population aged 30-49",
    "definition": "Population aged 30-49. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "population50to64": {
    "info": "Population aged 50-64",
    "definition": "Population aged 50-64. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "under18Population": {
    "info": "Population under 18",
    "definition": "Population under 18. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.)",
    "type": "count",
    "unit": "",
-   "global": "under18Population"
+   "global": "under18Population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

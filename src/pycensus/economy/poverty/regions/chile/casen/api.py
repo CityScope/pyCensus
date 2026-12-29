@@ -19,7 +19,7 @@ Technical aspects:
     subsidy/targeting policy), which is why they're wired in here despite
     being survey-based rather than full-census.
 
-    Two real, verified, live URLs (fetched and inspected 2026-08-23):
+    Two real, verified, live URLs (fetched and inspected):
 
         https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/
         pobreza-comunal/2022/Estimaciones_Tasa_Pobreza_Ingresos_Comunas_2022.xlsx

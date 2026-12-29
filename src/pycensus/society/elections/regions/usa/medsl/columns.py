@@ -19,19 +19,23 @@ Two more measures exist ONLY where the election's own source publishes the regis
     turnout            total_votes / registered_voters
 
 The statewide presidential and Senate results on the 2020 voting districts have neither, and the citizen-voting-age estimate (Census CVAP) is too noisy below the county to publish
-(it is used only inside ``add_vtd_elections`` to place a district's votes among its blocks), so those elections carry no turnout. Until 2026-11-28 the files also held an estimated
-``eligible_voters`` and ``turnout`` and shares over the eligible voters; ``usa_fixed_score/convert_election_shares.py`` converts older files (new share = old share / old turnout) and drops those two columns.
+(it is used only inside ``add_vtd_elections`` to place a district's votes among its blocks), so those elections carry no turnout.
 
 Offices use fixed names below no matter what the source calls them. ``democrat`` / ``republican`` means the major-party nominee of that
 party; fusion lines or a second party label for the same candidate are summed into the party. Years are election years (four digits).
 """
 
 from __future__ import annotations
+from typing import TYPE_CHECKING
+from typing import Any
 
 import re
 from typing import Dict, Optional, Tuple
 
 import numpy as np
+
+if TYPE_CHECKING:
+    from numpy.typing import ArrayLike
 
 OFFICES = (
     "president", "senate", "house", "governor", "lieutenant_governor", "attorney_general", "secretary_of_state",
@@ -73,7 +77,7 @@ def parse_column(name: str) -> Optional[Tuple[int, str, str]]:
     return (int(m.group(1)), m.group(2), m.group(3)) if m else None
 
 
-def votes_to_columns(year: int, office: str, dem, rep, total: int, registered=None) -> Dict[str, np.ndarray]:
+def votes_to_columns(year: int, office: str, dem: ArrayLike, rep: ArrayLike, total: ArrayLike, registered: Optional[ArrayLike] = None) -> Dict[str, np.ndarray]:
     """The seven standard columns from vote counts (arrays), plus ``registered_voters`` and ``turnout`` when ``registered`` is given; rows with no votes get NaN.
 
     Args:

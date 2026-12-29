@@ -1,6 +1,7 @@
 {
   "level": "group",
   "country": "chile",
+  "iso": ["CL", "CHL"],
   "info": "Geometry levels of Chile.",
   "levels": {
     "nation": {

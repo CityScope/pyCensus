@@ -31,7 +31,14 @@
     "ballot_box",
     "statistical_area"
    ],
-   "country_column": "national_total_votes"
+   "country_column": "national_total_votes",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "elections",
@@ -58,7 +65,14 @@
     "ballot_box",
     "statistical_area"
    ],
-   "country_column": "national_turnout_rate"
+   "country_column": "national_turnout_rate",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -85,7 +99,14 @@
     "ballot_box",
     "statistical_area"
    ],
-   "country_column": "national_left_block_share"
+   "country_column": "national_left_block_share",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -112,7 +133,14 @@
     "ballot_box",
     "statistical_area"
    ],
-   "country_column": "national_right_block_share"
+   "country_column": "national_right_block_share",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -139,7 +167,14 @@
     "ballot_box",
     "statistical_area"
    ],
-   "country_column": "national_other_share"
+   "country_column": "national_other_share",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -165,6 +200,13 @@
    "native_levels": [
     "ballot_box",
     "statistical_area"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -191,6 +233,13 @@
    "native_levels": [
     "ballot_box",
     "statistical_area"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -217,6 +266,13 @@
    "native_levels": [
     "ballot_box",
     "statistical_area"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -243,6 +299,13 @@
    "native_levels": [
     "ballot_box",
     "statistical_area"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -269,6 +332,13 @@
    "native_levels": [
     "ballot_box",
     "statistical_area"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -295,6 +365,13 @@
    "native_levels": [
     "ballot_box",
     "statistical_area"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   }
  ]

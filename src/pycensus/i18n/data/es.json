@@ -15,9 +15,9 @@
   "vehicle_km": "Vehículos-km",
   "occupancy": "Ocupación (viajeros-km por vehículo-km)",
   "mean_trip_km": "Longitud media del viaje (km)",
-  "transit_share": "Cuota de transporte público",
-  "car_share": "Cuota del coche",
-  "walk_share": "Cuota a pie",
+  "transit_share": "Reparto modal del transporte público",
+  "car_share": "Reparto modal del coche",
+  "walk_share": "Reparto modal a pie",
   "population": "Población",
   "households": "Hogares"
  },

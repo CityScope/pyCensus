@@ -28,7 +28,14 @@
     "gemeinde",
     "kreis"
    ],
-   "country_column": "workplace_jobs_total"
+   "country_column": "workplace_jobs_total",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ],
  "years": [

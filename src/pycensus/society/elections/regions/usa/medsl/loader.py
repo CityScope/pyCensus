@@ -5,7 +5,7 @@ MEDSL's primary distribution channel is Harvard Dataverse, but its
 newer/updated datasets (e.g. "County Presidential Election Returns
 2000-2024", doi:10.7910/DVN/VOQCHQ) are gated behind a Dataverse
 "Guestbook" survey response that can't be satisfied by a plain scripted
-request -- confirmed live 2026-09-29: `GET
+request: `GET
 /api/access/datafile/<id>` returns `"You may not download this file
 without the required Guestbook response for guestbookID 458."` even with
 no auth at all, and the same gate applies dataverse-wide. Getting past it
@@ -13,18 +13,11 @@ would need a real Harvard Dataverse account + API token that has
 answered the guestbook once through the actual web UI -- not something
 this module can or should fabricate.
 
-**Two genuinely NATIVE levels, not one** (per Miguel's explicit
-2026-09-29 direction: elections should be downloaded at their own real
-native level(s), then resampled onto census geography -- not treated as
-county-only): President and Senate are both fundamentally STATE-level
-contests (winner-take-all electors / one statewide seat), and MEDSL
-separately publishes real state-level totals for both, not merely a
-derived sum of its own county file -- so `level="state"` is just as
-native as `level="county"`, from a different, independently-published
-MEDSL file each time.
+**Two native levels**: MEDSL publishes President and Senate totals by state in
+files of their own (not sums of the county files), so ``level="state"`` is as
+native as ``level="county"``.
 
-**What's actually implemented, and why (all verified live 2026-09-29
-against real, ungated GitHub URLs, no guessing):**
+**What's actually implemented, and why:**
 
 - **President, county level, 2000-2016**: `github.com/MEDSL/
   county-returns` (`countypres_2000-2016.csv`), one combined CSV, real
@@ -45,27 +38,12 @@ against real, ungated GitHub URLs, no guessing):**
 - **Senate, STATE level, 1976-2018**: same repo, `1976-2018-senate.csv`.
 - **President/Senate, STATE level, 2024**: `2024-elections-official`'s
   own `2024-president-state.csv`/`2024-senate-state.csv`.
-- **NOT implemented, genuine gaps** (flagged here rather than silently
-  producing partial-looking-complete data):
-  - House: no ungated source found at either level, for any year --
-    House is its own distinct electoral geography (congressional
-    district, not county or state), a real, separate gap from "just
-    missing years."
-  - Senate at COUNTY level for years other than 2024, and President at
-    COUNTY level for 2024's full multi-state convenience (only per-state
-    on demand): no ungated county-level source found for these
-    specifically (state-level IS available for a wider year range, per
-    above -- this gap is about county granularity only).
-  - 2026: no election has happened yet as of this module's writing
-    (2026-09-29; the midterms are in November 2026) -- there is no data
-    to fetch.
-  - Local/municipal races: out of scope (see the separately-documented
-    decision to drop "local district" as a geography level entirely --
-    no national dataset for the districts themselves, let alone results).
+- **Not implemented** (no ungated source):
+  - House, at any level and year.
+  - County level: Senate other than 2024; President 2024 only state by state.
+  - Local/municipal races: out of scope.
 
-Output columns are named `{election_year}_{office}_...` per
-`usa_fixed_score/prompt.txt` ("Elections info should be `{election_year}_
-{election level or name}`"), e.g. `2024_president_total_votes`,
+Output columns are named `{election_year}_{office}_...`, e.g. `2024_president_total_votes`,
 `2016_president_democrat_share`.
 """
 
@@ -154,8 +132,7 @@ STATE_AVAILABLE: dict = {
     ("senate", 2024): "senate_2024_state",
 }
 
-#: Backward-compat alias -- `AVAILABLE` used to mean "county", before
-#: `level` existed as a parameter.
+#: Alias of COUNTY_AVAILABLE, kept for existing callers.
 AVAILABLE = COUNTY_AVAILABLE
 
 
@@ -167,7 +144,7 @@ def _cache_path(cache_dir: str, name: str) -> Path:
 
 def _download_text(url: str, cache_path: Path) -> str:
     if cache_path.is_file():
-        return cache_path.read_text()
+        return cache_path.read_text(encoding="utf-8")
     response = requests.get(url, timeout=120)
     response.raise_for_status()
     cache_path.write_text(response.text)
@@ -214,15 +191,13 @@ def _load_president_2024_precinct(state_abbr: str, cache_dir: str) -> pd.DataFra
     df["county_fips"] = df["county_fips"].str.zfill(5)
     # Some states' precinct-level files redact small vote counts with a
     # literal "*" (a real privacy-protection convention, not missing/bad
-    # data) -- confirmed live 2026-09-29: New Mexico's file has ~135k such
+    # data): New Mexico's file has ~135k such
     # cells, Rhode Island's has none. `errors="coerce"` turns those (and
     # any other non-numeric cell) into NaN; treating them as 0 rather than
     # dropping the row is standard practice for this kind of small-cell
     # redaction, but means county totals here can UNDERCOUNT true turnout
-    # by a small, bounded amount wherever a state redacts -- summing raw
-    # (uncoerced) strings, as an earlier version of this function did, is
-    # the wrong alternative: pandas silently string-concatenates instead
-    # of raising, producing garbage, not just an undercount.
+    # by a small amount where a state redacts. Coercing is required: summing raw
+    # strings concatenates them silently.
     df["votes"] = pd.to_numeric(df["votes"], errors="coerce").fillna(0)
     grouped = df.groupby(["county_fips", "candidate", "party_simplified"], as_index=False)["votes"].sum()
     grouped["year"] = 2024

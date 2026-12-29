@@ -90,7 +90,14 @@
     "state",
     "nation"
    ],
-   "country_column": "carCommuters"
+   "country_column": "carCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "vehiclesHouseholds0",
@@ -120,7 +127,14 @@
     "state",
     "nation"
    ],
-   "country_column": "vehiclesHouseholds0"
+   "country_column": "vehiclesHouseholds0",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

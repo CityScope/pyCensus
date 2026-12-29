@@ -11,8 +11,7 @@ Technical aspects:
     ``PROVINCE_CODES`` (PRUID -> English name) and every CSD's ``PRUID``
     prefix were cross-checked directly against the real 2021 boundary
     files (see :mod:`pycensus.canada.geography`) and the real 2021 Census
-    Population and Dwelling Counts table (PID 98-10-0002) -- both verified
-    live 2026-08-20. ``PROVINCE_ABBR`` uses Canada Post's standard 2-letter
+    Population and Dwelling Counts table (PID 98-10-0002) -- both-20. ``PROVINCE_ABBR`` uses Canada Post's standard 2-letter
     postal abbreviations (independently well-known, not StatCan-specific
     codes).
 
@@ -109,23 +108,23 @@ LATEST_YEAR: Dict[str, int] = {
     "census": 2021,
 }
 
-# Real StatCan boundary file URLs, verified live 2026-08-20 (HTTP 200,
+# Real StatCan boundary file URLs (HTTP 200,
 # application/x-zip-compressed, real shapefile content -- see
 # pycensus.canada.geography module docstring).
 BOUNDARY_URLS: Dict[str, str] = {
     "province": "https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/files-fichiers/lpr_000b21a_e.zip",
-    # Census divisions and census tracts: same file pattern (lcd_/lct_, cartographic, 2021); the ArcGIS layers 4 and 11 with the same columns (CDUID, CTUID, PRUID) verified live 2026-12-18.
+    # Census divisions and census tracts: same file pattern (lcd_/lct_, cartographic, 2021); the ArcGIS layers 4 and 11 with the same columns (CDUID, CTUID, PRUID)-18.
     "census_division": "https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/files-fichiers/lcd_000b21a_e.zip",
     "municipality": "https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/files-fichiers/lcsd000b21a_e.zip",
     "census_tract": "https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/files-fichiers/lct_000b21a_e.zip",
     # Dissemination area (DA) -- StatCan's tract-equivalent, finest unit with
-    # published Census Profile population data. Verified live 2026-08-20:
+    # published Census Profile population data.:
     # GET (not HEAD -- this server 404s HEAD requests) returns 200,
     # application/x-zip-compressed, 197,042,003 bytes, real shapefile
     # content (57,932 rows, columns DAUID/DGUID/LANDAREA/PRUID, EPSG:3347).
     "dissemination-area": "https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/files-fichiers/lda_000b21a_e.zip",
     # Dissemination block (DB) -- StatCan's actual finest geographic unit.
-    # Verified live 2026-08-22: real form-driven download flow (POST
+    #: real form-driven download flow (POST
     # bound=db_&type=b&format=a to
     # .../boundary-limites/index2021-eng.cfm?Year=21 302-redirects through
     # an accessibility interstitial to this exact URL), GET returns 200,
@@ -141,7 +140,7 @@ BOUNDARY_URLS: Dict[str, str] = {
     "dissemination-block": "https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/files-fichiers/ldb_000b21a_e.zip",
 }
 
-# Real StatCan Full Table Download URL template, verified live 2026-08-20.
+# Real StatCan Full Table Download URL template-20.
 # PID 98-10-0002 = "Population and dwelling counts: Canada, provinces and
 # territories, census divisions and census subdivisions" -- contains both
 # province-level and census-subdivision-level rows in one file.
@@ -151,7 +150,7 @@ CENSUS_PROFILE_PID = "98100002"
 # PID 98-10-0015 = "Population and dwelling counts: Canada, provinces and
 # territories, census subdivisions and dissemination areas" -- the
 # companion cube to 98-10-0002 that goes one level finer (DA rows,
-# DGUID prefix "2021S0512" + 8-digit DAUID). Verified live 2026-08-20:
+# DGUID prefix "2021S0512" + 8-digit DAUID).:
 # real download (3,895,735-byte zip), 98100015.csv (5,370,448 bytes)
 # contains 57,936 DA-level rows plus the same CSD/CD/PR/Canada rows as
 # 98100002. Column layout is identical (REF_DATE, GEO, DGUID, Coordinate,
@@ -165,7 +164,7 @@ DISSEMINATION_AREA_PID = "98100015"
 # population/dwelling counts) -- StatCan's dissemination block is NOT part
 # of the Full Table Download cube family (98100002/98100015 stop at DA),
 # so this is a separate, real, direct-download flat file rather than
-# another `FULL_TABLE_URL_TEMPLATE` PID. Verified live 2026-08-22: real
+# another `FULL_TABLE_URL_TEMPLATE` PID.: real
 # form-driven download flow (POST year=21&getgeo=Continue to
 # .../attribute-attribs/index2021-eng.cfm?Year=2021 302-redirects through
 # an accessibility interstitial to this exact URL), GET returns 200,
@@ -194,7 +193,7 @@ GEOGRAPHIC_ATTRIBUTE_FILE_CSV_NAME = "2021_92-151_X.csv"
 # commuting-flow matrix (5,161 residence CSDs x 5,161 workplace CSDs x
 # gender), so summing over every residence CSD for a fixed workplace CSD
 # gives that CSD's total count of "usual place of work" jobs located there
-# -- verified live 2026-08-23 by downloading the real 2.2GB Full Table CSV
+# by downloading the real 2.2GB Full Table CSV
 # (98100459.csv) and cross-checking against StatCan's own WDS
 # getCubeMetadata for this cube (both "Place of residence" and "Place of
 # work" dimensions share the same 5,161-member id space and ordering --
@@ -228,7 +227,7 @@ DEFAULT_DATA_DIR = str(get_data_dir("canada"))  # env/temp default, resolved at 
 # family above (98100002/98100015): a long/tall CHARACTERISTIC_ID-keyed
 # table with ~2,631 real characteristics per geography, covering household
 # size, income, education, housing tenure, and commuting mode -- fields not
-# present in 98100002/98100015 at all. Verified live 2026-08-23: the
+# present in 98100002/98100015 at all.: the
 # per-geography-level bulk download page
 # (https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/download-telecharger.cfm?Lang=E)
 # links real per-province GetFile.cfm downloads for GEONO=006 (Canada, PR,

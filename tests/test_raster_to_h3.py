@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import geopandas as gpd
 import h3
-import numpy as np
 import pytest
 from shapely.geometry import box
 

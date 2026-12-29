@@ -371,7 +371,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "educationPrimaryOrLessPopulation"
+   "country_column": "educationPrimaryOrLessPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "education",
@@ -397,7 +404,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "educationSecondaryPopulation"
+   "country_column": "educationSecondaryPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "education",
@@ -423,7 +437,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "educationOtherTertiaryPopulation"
+   "country_column": "educationOtherTertiaryPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "education",
@@ -449,7 +470,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "educationUniversityPopulation"
+   "country_column": "educationUniversityPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -474,7 +502,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu25to64_universe"
+   "country_column": "edu25to64_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -500,7 +535,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu25to64NoCertificateDiplomaOrDegree"
+   "country_column": "edu25to64NoCertificateDiplomaOrDegree",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -526,7 +568,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu25to64HighSecondarySchoolDiplomaOrEquivalencyCertificate"
+   "country_column": "edu25to64HighSecondarySchoolDiplomaOrEquivalencyCertificate",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -552,7 +601,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu25to64PostsecondaryCertificateDiplomaOrDegree"
+   "country_column": "edu25to64PostsecondaryCertificateDiplomaOrDegree",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -578,7 +634,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu25to64PostsecondaryCertificateOrDiplomaBelowBachelorLevel"
+   "country_column": "edu25to64PostsecondaryCertificateOrDiplomaBelowBachelorLevel",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -604,7 +667,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu25to64ApprenticeshipOrTradesCertificateOrDiploma"
+   "country_column": "edu25to64ApprenticeshipOrTradesCertificateOrDiploma",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -630,7 +700,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu25to64CollegeCEGEPOrOtherNonUniversityCertificateOrDiploma"
+   "country_column": "edu25to64CollegeCEGEPOrOtherNonUniversityCertificateOrDiploma",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -656,7 +733,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu25to64UniversityCertificateOrDiplomaBelowBachelorLevel"
+   "country_column": "edu25to64UniversityCertificateOrDiplomaBelowBachelorLevel",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -682,7 +766,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu25to64BachelorSDegreeOrHigher"
+   "country_column": "edu25to64BachelorSDegreeOrHigher",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -708,7 +799,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu25to64BachelorSDegree"
+   "country_column": "edu25to64BachelorSDegree",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -734,7 +832,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu25to64UniversityCertificateOrDiplomaAboveBachelorLevel"
+   "country_column": "edu25to64UniversityCertificateOrDiplomaAboveBachelorLevel",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -760,7 +865,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu25to64DegreeInMedicineDentistryVeterinaryMedicineOrOptometry"
+   "country_column": "edu25to64DegreeInMedicineDentistryVeterinaryMedicineOrOptometry",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -786,7 +898,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu25to64MasterSDegree"
+   "country_column": "edu25to64MasterSDegree",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -812,7 +931,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu25to64EarnedDoctorate"
+   "country_column": "edu25to64EarnedDoctorate",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -837,7 +963,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu15_universe"
+   "country_column": "edu15_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -863,7 +996,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu15NoCertificateDiplomaOrDegree"
+   "country_column": "edu15NoCertificateDiplomaOrDegree",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -889,7 +1029,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu15HighSecondarySchoolDiplomaOrEquivalencyCertificate"
+   "country_column": "edu15HighSecondarySchoolDiplomaOrEquivalencyCertificate",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -915,7 +1062,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu15PostsecondaryCertificateDiplomaOrDegree"
+   "country_column": "edu15PostsecondaryCertificateDiplomaOrDegree",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -941,7 +1095,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu15PostsecondaryCertificateOrDiplomaBelowBachelorLevel"
+   "country_column": "edu15PostsecondaryCertificateOrDiplomaBelowBachelorLevel",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -967,7 +1128,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu15ApprenticeshipOrTradesCertificateOrDiploma"
+   "country_column": "edu15ApprenticeshipOrTradesCertificateOrDiploma",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -993,7 +1161,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu15CollegeCEGEPOrOtherNonUniversityCertificateOrDiploma"
+   "country_column": "edu15CollegeCEGEPOrOtherNonUniversityCertificateOrDiploma",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1019,7 +1194,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu15UniversityCertificateOrDiplomaBelowBachelorLevel"
+   "country_column": "edu15UniversityCertificateOrDiplomaBelowBachelorLevel",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1045,7 +1227,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu15BachelorSDegreeOrHigher"
+   "country_column": "edu15BachelorSDegreeOrHigher",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1071,7 +1260,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu15BachelorSDegree"
+   "country_column": "edu15BachelorSDegree",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1097,7 +1293,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu15UniversityCertificateOrDiplomaAboveBachelorLevel"
+   "country_column": "edu15UniversityCertificateOrDiplomaAboveBachelorLevel",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1123,7 +1326,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu15DegreeInMedicineDentistryVeterinaryMedicineOrOptometry"
+   "country_column": "edu15DegreeInMedicineDentistryVeterinaryMedicineOrOptometry",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1149,7 +1359,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu15MasterSDegree"
+   "country_column": "edu15MasterSDegree",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1175,7 +1392,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "edu15EarnedDoctorate"
+   "country_column": "edu15EarnedDoctorate",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

@@ -104,7 +104,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "populationWithHealthcare"
+   "country_column": "populationWithHealthcare",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "health",
@@ -132,7 +139,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "populationWithoutHealthcare"
+   "country_column": "populationWithoutHealthcare",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "disability",
@@ -160,7 +174,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "populationDisability"
+   "country_column": "populationDisability",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "disability",
@@ -188,7 +209,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "populationLimitation"
+   "country_column": "populationLimitation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "health",
@@ -216,7 +244,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "healthInsuranceIMSSPopulation"
+   "country_column": "healthInsuranceIMSSPopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "health",
@@ -244,7 +279,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "healthInsuranceISSSTEPopulation"
+   "country_column": "healthInsuranceISSSTEPopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

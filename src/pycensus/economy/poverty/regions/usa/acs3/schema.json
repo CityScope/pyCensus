@@ -61,7 +61,14 @@
     "state",
     "nation"
    ],
-   "country_column": "povertyPopulation"
+   "country_column": "povertyPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

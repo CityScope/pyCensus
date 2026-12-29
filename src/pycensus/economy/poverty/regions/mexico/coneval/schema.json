@@ -20,7 +20,14 @@
    "country_column": "deprivation_index",
    "unit": "index",
    "resampling_up": "weighted_mean",
-   "resampling_down": "weighted_mean"
+   "resampling_down": "weighted_mean",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "numeric",
+   "range": [
+    1,
+    5
+   ]
   }
  ]
 }

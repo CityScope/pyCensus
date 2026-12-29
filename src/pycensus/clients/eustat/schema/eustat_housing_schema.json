@@ -35,6 +35,13 @@
     "section",
     "municipality",
     "territory"
+   ],
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -58,6 +65,13 @@
     "section",
     "municipality",
     "territory"
+   ],
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -81,6 +95,13 @@
     "section",
     "municipality",
     "territory"
+   ],
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -104,6 +125,13 @@
     "section",
     "municipality",
     "territory"
+   ],
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -127,6 +155,13 @@
     "section",
     "municipality",
     "territory"
+   ],
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -150,6 +185,13 @@
     "section",
     "municipality",
     "territory"
+   ],
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -173,6 +215,13 @@
     "section",
     "municipality",
     "territory"
+   ],
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -196,6 +245,13 @@
     "section",
     "municipality",
     "territory"
+   ],
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -219,6 +275,13 @@
     "section",
     "municipality",
     "territory"
+   ],
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -242,6 +305,13 @@
     "section",
     "municipality",
     "territory"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -265,6 +335,13 @@
     "section",
     "municipality",
     "territory"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -288,6 +365,13 @@
     "section",
     "municipality",
     "territory"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -311,6 +395,13 @@
     "section",
     "municipality",
     "territory"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -334,6 +425,13 @@
     "section",
     "municipality",
     "territory"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -358,6 +456,13 @@
     "section",
     "municipality",
     "territory"
+   ],
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -381,6 +486,13 @@
     "section",
     "municipality",
     "territory"
+   ],
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -404,6 +516,13 @@
     "section",
     "municipality",
     "territory"
+   ],
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -427,6 +546,13 @@
     "section",
     "municipality",
     "territory"
+   ],
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -450,6 +576,13 @@
     "section",
     "municipality",
     "territory"
+   ],
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -473,6 +606,13 @@
     "section",
     "municipality",
     "territory"
+   ],
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   }
  ]

@@ -46,7 +46,14 @@
     "autonomous_community",
     "nation"
    ],
-   "country_column": "population"
+   "country_column": "population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -75,7 +82,14 @@
     "nation"
    ],
    "country_column": "malePopulation",
-   "unit": ""
+   "unit": "",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -104,7 +118,14 @@
     "nation"
    ],
    "country_column": "femalePopulation",
-   "unit": ""
+   "unit": "",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

@@ -9,6 +9,8 @@ the NYT's, not cross-validated.
 """
 
 from __future__ import annotations
+from typing import TYPE_CHECKING
+from typing import Any, Optional, Tuple, Union
 
 import json
 from pathlib import Path
@@ -19,13 +21,16 @@ import pandas as pd
 from pycensus.society.elections.regions.usa.precincts.nyt2024 import STATE_ABBR
 from pycensus.society.elections.regions.usa.precincts.unofficial import medsl, nyt_medsl
 
+if TYPE_CHECKING:
+    import geopandas as gpd
+
 MAX_TOTAL_DEV = 0.06
 MAX_DEM_DEV = 0.07
 ATTRIBUTION = ("Precinct polygons and votes: The New York Times 2024 presidential precinct map (nytimes/presidential-precinct-map-2024), county totals scaled to "
                "MEDSL Precinct-Level Returns 2024 (doi:10.7910/DVN/NYTPDU). Unofficial; county totals validated against MEDSL.")
 
 
-def check(st: str, cache_dir=None):
+def check(st: str, cache_dir: Optional[str] = None) -> Tuple[gpd.GeoDataFrame, pd.DataFrame, float, float]:
     """NYT precinct votes against the MEDSL county totals of a state.
 
     Args:
@@ -54,8 +59,8 @@ PARTIAL_OK = {"sd", "vt"}
 _FEC = Path(__file__).resolve().parent / "verification" / "fec_2024_state_totals.json"
 
 
-def check_fec(st: str, cache_dir=None):
-    """NYT polygons+votes vs the FEC's official state totals: returns (frame, total deviation, Democratic deviation).
+def check_fec(st: str, cache_dir: Optional[str] = None) -> Tuple[gpd.GeoDataFrame, float, float, dict]:
+    """NYT polygons+votes vs the FEC's official state totals: returns (frame, total deviation, Democratic deviation, FEC totals).
 
     Args:
         st: State abbreviation (lower case).
@@ -64,7 +69,7 @@ def check_fec(st: str, cache_dir=None):
     g = nyt_medsl._nyt(st, cache_dir).copy()
     for c in ("votes_dem", "votes_rep", "votes_total"):
         g[c] = pd.to_numeric(g[c], errors="coerce")
-    ref = json.loads(_FEC.read_text())["states"][st.lower()]
+    ref = json.loads(_FEC.read_text(encoding="utf-8"))["states"][st.lower()]
     return g, abs(g.votes_total.sum() - ref["total"]) / ref["total"], abs(g.votes_dem.sum() - ref["dem"]) / ref["dem"], ref
 
 
@@ -122,7 +127,7 @@ def _vt_towns(g, cache_dir=None):
     return gpd.GeoDataFrame(j[["county_fips", "votes_dem", "votes_rep", "votes_total", "geometry"]], geometry="geometry", crs=g.crs)
 
 
-def load(state_fips: str, cache_dir=None):
+def load(state_fips: str, cache_dir: Optional[str] = None) -> Any:
     """NYT 2024 precinct polygons and votes when they agree with MEDSL (else with the FEC totals), scaled to the official
     totals.
 
@@ -156,7 +161,7 @@ def load(state_fips: str, cache_dir=None):
         g[c] = g[c] * f.fillna(1.0)
     g["geometry"] = g.geometry.make_valid()
     out = g[["county_fips", "votes_dem", "votes_rep", "votes_total", "geometry"]].reset_index(drop=True)
-    ref = json.loads(_FEC.read_text())["states"][st]
+    ref = json.loads(_FEC.read_text(encoding="utf-8"))["states"][st]
     if abs(out["votes_total"].sum() - ref["total"]) / ref["total"] > MAX_FEC_DEV:   # MEDSL's county totals themselves are off the official result (Alabama)
         return _load_fec(st, cache_dir)
     return out

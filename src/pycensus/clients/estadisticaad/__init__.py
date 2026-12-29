@@ -10,8 +10,7 @@ Technical aspects:
     Andorra's Departament d'Estadistica (https://www.estadistica.ad/) has no
     documented public API for its human-facing dataset browser, but that
     browser is itself built on Esri ArcGIS Hub -- and its underlying ArcGIS
-    Server exposes real, keyless, queryable FeatureServer layers, verified
-    live 2026-08-20: a real parish (comu) boundary layer, and (via a
+    Server exposes real, keyless, queryable FeatureServer layers: a real parish (comu) boundary layer, and (via a
     separate but linked government host, sig.govern.ad) a real
     population-by-locality-by-year table. See
     :mod:`pycensus.andorra.api`, :mod:`pycensus.andorra.geography`, and

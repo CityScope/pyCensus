@@ -35,6 +35,7 @@ group) population weighted by the same pixels.
 """
 
 from __future__ import annotations
+from typing import Any, Sequence
 
 import io
 import logging
@@ -216,7 +217,7 @@ def city_footprint(city: str, cache_dir: Optional[str] = None) -> gpd.GeoDataFra
 def load_all(
     city: str,
     scope: str,
-    census_levels=("tract", "blockgroup"),
+    census_levels: Sequence[str] = ("tract", "blockgroup"),
     census_geometry: Optional[Dict[str, gpd.GeoDataFrame]] = None,
     worldpop_path: Optional[str] = None,
     cache_dir: Optional[str] = None,
@@ -278,7 +279,7 @@ def load_all(
     return fin
 
 
-def load(city: str, scope: str, level: str = "tract", **kw) -> pd.DataFrame:
+def load(city: str, scope: str, level: str = "tract", **kw: Any) -> pd.DataFrame:
     """One frame: ``level`` in ``tract``, ``blockgroup`` (index GEOID), ``h3`` (index h3_cell, res 8) or ``precinct``.
 
     Example: ``load("boston", "national", level="tract")``.

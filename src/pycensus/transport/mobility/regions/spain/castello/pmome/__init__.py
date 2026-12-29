@@ -11,6 +11,7 @@ Mode groups: ``walk``, ``bicycle`` (own and public), ``bus`` (urban, interurban,
 ``motorcycle``. ``transit`` = bus + rail + tram.
 """
 from __future__ import annotations
+from typing import Union
 
 import re
 from pathlib import Path
@@ -45,7 +46,7 @@ def files(cache_dir: Optional[str] = None) -> list:
     return sorted(set(re.findall(r"downloads/(890_RESUMEN_EDM_[^\"']+\.xlsx)", Path(page).read_text(errors="ignore"))))
 
 
-def parse_workbook(path, municipality: Optional[str] = None) -> dict:
+def parse_workbook(path: Union[str, Path], municipality: Optional[str] = None) -> dict:
     """``{"municipality", "persons", "trips", "<mode group>": trips ...}`` of one municipality workbook (the *RESUMEN*, *Muestra* and *Viajes* sheets)."""
     x = pd.ExcelFile(path)
     res = x.parse("RESUMEN", header=None)

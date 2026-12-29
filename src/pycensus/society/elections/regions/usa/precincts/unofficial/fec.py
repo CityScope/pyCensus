@@ -7,16 +7,20 @@ official result exactly; a larger gap means missing precincts, and the source is
 """
 
 from __future__ import annotations
+from typing import TYPE_CHECKING
 
 import json
 from pathlib import Path
+
+if TYPE_CHECKING:
+    import geopandas as gpd
 
 
 MAX_DEV = 0.02
 _FEC = Path(__file__).resolve().parent / "verification" / "fec_2024_state_totals.json"
 
 
-def calibrate(gdf, state_abbr: str, max_dev: float = MAX_DEV):
+def calibrate(gdf: gpd.GeoDataFrame, state_abbr: str, max_dev: float = MAX_DEV) -> gpd.GeoDataFrame:
     """Scale a state's precinct votes to the FEC official totals, refusing files that deviate by more than ``max_dev``.
 
     Args:
@@ -30,7 +34,7 @@ def calibrate(gdf, state_abbr: str, max_dev: float = MAX_DEV):
     Raises:
         ValueError: If the file deviates too much.
     """
-    ref = json.loads(_FEC.read_text())["states"][state_abbr.lower()]
+    ref = json.loads(_FEC.read_text(encoding="utf-8"))["states"][state_abbr.lower()]
     tot = float(gdf["votes_total"].sum())
     dem = float(gdf["votes_dem"].sum())
     if abs(tot - ref["total"]) / ref["total"] > max_dev or abs(dem - ref["dem"]) / ref["dem"] > max_dev:

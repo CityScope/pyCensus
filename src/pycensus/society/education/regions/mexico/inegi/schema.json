@@ -103,7 +103,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "educationMeanGrade"
+   "country_column": "educationMeanGrade",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "education",
@@ -131,7 +138,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "illiteratePopulation15plus"
+   "country_column": "illiteratePopulation15plus",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "education",
@@ -159,7 +173,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "noSchoolingPopulation15plus"
+   "country_column": "noSchoolingPopulation15plus",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "education",
@@ -189,7 +210,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "educationPrimaryOrLessPopulation"
+   "country_column": "educationPrimaryOrLessPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "education",
@@ -218,7 +246,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "educationSecondaryPopulation"
+   "country_column": "educationSecondaryPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "education",
@@ -246,7 +281,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "educationPostBasicPopulation"
+   "country_column": "educationPostBasicPopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

@@ -1,0 +1,38 @@
+{
+ "country": "spain",
+ "source": "malaga_pmus2015",
+ "full_name": "Málaga PMUS 2015: modal split of the residents of the 13 mobility zones (2014 household mobility survey, values read from the plan's pie charts)",
+ "url": "https://www.malaga.eu/movilidad",
+ "levels": [
+  "mobility_zone"
+ ],
+ "features": [
+  {
+   "category": "commuting",
+   "feature_name": "share_transit",
+   "original_name": "BUS EMT + CERCANÍAS (residents)",
+   "info": "Share of trips by public transport",
+   "definition": "Share of the trips of the residents of a mobility zone made by the city bus (EMT) or the commuter train, from the pie charts of the sustainable urban mobility plan.",
+   "type": "share",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "copy",
+   "native_levels": [
+    "mobility_zone"
+   ],
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": false,
+   "country_column": "transit_share",
+   "universe_note": "trips of the residents; zones approximated by barrio polygons",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
+  }
+ ]
+}

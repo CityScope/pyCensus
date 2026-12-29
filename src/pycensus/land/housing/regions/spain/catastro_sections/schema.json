@@ -53,7 +53,14 @@
     "building",
     "section"
    ],
-   "country_column": "catastro_buildings"
+   "country_column": "catastro_buildings",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -80,7 +87,14 @@
     "building",
     "section"
    ],
-   "country_column": "catastro_dwellings"
+   "country_column": "catastro_dwellings",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -107,7 +121,14 @@
     "building",
     "section"
    ],
-   "country_column": "catastro_building_units"
+   "country_column": "catastro_building_units",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -134,7 +155,14 @@
     "building",
     "section"
    ],
-   "country_column": "catastro_floor_area_m2_total"
+   "country_column": "catastro_floor_area_m2_total",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -161,7 +189,14 @@
     "building",
     "section"
    ],
-   "country_column": "catastro_footprint_m2_total"
+   "country_column": "catastro_footprint_m2_total",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -187,7 +222,14 @@
     "building",
     "section"
    ],
-   "country_column": "catastro_year_built_median"
+   "country_column": "catastro_year_built_median",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -213,7 +255,14 @@
     "building",
     "section"
    ],
-   "country_column": "catastro_share_built_before_1960"
+   "country_column": "catastro_share_built_before_1960",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "housing",
@@ -239,7 +288,14 @@
     "building",
     "section"
    ],
-   "country_column": "catastro_share_built_since_2000"
+   "country_column": "catastro_share_built_since_2000",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "housing",
@@ -265,7 +321,14 @@
     "building",
     "section"
    ],
-   "country_column": "catastro_share_built_1970_1999"
+   "country_column": "catastro_share_built_1970_1999",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "housing",
@@ -291,7 +354,14 @@
     "building",
     "section"
    ],
-   "country_column": "catastro_share_built_1945_1969"
+   "country_column": "catastro_share_built_1945_1969",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "housing",
@@ -317,7 +387,14 @@
     "building",
     "section"
    ],
-   "country_column": "catastro_share_built_before_1945"
+   "country_column": "catastro_share_built_before_1945",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "housing",
@@ -343,7 +420,14 @@
     "building",
     "section"
    ],
-   "country_column": "catastro_residential_share"
+   "country_column": "catastro_residential_share",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "housing",
@@ -369,7 +453,14 @@
     "building",
     "section"
    ],
-   "country_column": "catastro_dwellings_per_building"
+   "country_column": "catastro_dwellings_per_building",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -395,7 +486,14 @@
     "building",
     "section"
    ],
-   "country_column": "catastro_height_mean_m"
+   "country_column": "catastro_height_mean_m",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -421,7 +519,14 @@
     "building",
     "section"
    ],
-   "country_column": "catastro_floors_mean"
+   "country_column": "catastro_floors_mean",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

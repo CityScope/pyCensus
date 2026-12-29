@@ -11,11 +11,15 @@ Metropolregion, MiD 2017 regional report (``kreise``).
     mid_hamburg.kreise()     # GeoDataFrame: 13 Kreise of the Metropolregion around the city, trip shares by mode (MiD 2017 regional report)
 """
 from __future__ import annotations
+from typing import TYPE_CHECKING
 
 from pathlib import Path
 from typing import Optional
 
 from pycensus.published_shares import fetch
+
+if TYPE_CHECKING:
+    import geopandas as gpd
 
 URL = "https://www.hamburg.de/resource/blob/1132384/df391ad7f5773fe715e834e4926039e6/mid2023-kurzbericht-hamburg-data.pdf"
 FIGURES = {
@@ -72,7 +76,7 @@ def _wfs(layer: str, name_field: str, cache_dir: Optional[str]):
     return g[["GEOID", "name", *SHARES, "car_trip_share", "geometry"]]
 
 
-def bezirke(cache_dir: Optional[str] = None):
+def bezirke(cache_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """The 7 Bezirke with the MiD 2023 shares of residents' trips by main mode (the city's WFS ``HH_WFS_Modalsplit``, layer
     ``modalsplit_bezirke``; the same values as slide 24 of the MiD 2023 Hamburg presentation).
 
@@ -85,7 +89,7 @@ def bezirke(cache_dir: Optional[str] = None):
     return _wfs("modalsplit_bezirke", "bezirk", cache_dir)
 
 
-def stadtregionen(cache_dir: Optional[str] = None):
+def stadtregionen(cache_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """The 7 Stadtregionen (the MiD's own structural zoning of the city: Kernstadt, Äußerer Ring, ...) with the MiD 2023 shares of residents'
     trips by main mode (WFS layer ``modalsplit_stadtregion``). A second partition of the city, crossing the Bezirke.
 

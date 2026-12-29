@@ -210,7 +210,14 @@
     "state",
     "nation"
    ],
-   "country_column": "households"
+   "country_column": "households",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "householdsOwner",
@@ -243,7 +250,14 @@
     "state",
     "nation"
    ],
-   "country_column": "householdsOwner"
+   "country_column": "householdsOwner",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "householdSizeMean",
@@ -275,7 +289,14 @@
     "state",
     "nation"
    ],
-   "country_column": "householdSizeMean"
+   "country_column": "householdSizeMean",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -309,7 +330,14 @@
     "state",
     "nation"
    ],
-   "country_column": "householdsWithChildren"
+   "country_column": "householdsWithChildren",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "familyHouseholds",
@@ -342,7 +370,14 @@
     "state",
     "nation"
    ],
-   "country_column": "familyHouseholds"
+   "country_column": "familyHouseholds",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "livingAloneHouseholds",
@@ -375,7 +410,14 @@
     "state",
     "nation"
    ],
-   "country_column": "livingAloneHouseholds"
+   "country_column": "livingAloneHouseholds",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "broadbandHouseholds",
@@ -408,7 +450,14 @@
     "state",
     "nation"
    ],
-   "country_column": "broadbandHouseholds"
+   "country_column": "broadbandHouseholds",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "noInternetHouseholds",
@@ -441,7 +490,14 @@
     "state",
     "nation"
    ],
-   "country_column": "noInternetHouseholds"
+   "country_column": "noInternetHouseholds",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "noComputerHouseholds",
@@ -474,7 +530,14 @@
     "state",
     "nation"
    ],
-   "country_column": "noComputerHouseholds"
+   "country_column": "noComputerHouseholds",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

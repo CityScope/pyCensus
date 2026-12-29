@@ -1,7 +1,7 @@
 """Loader for the VerBindungen project's static working-population (commuter) 1km grid.
 
 Technical aspects:
-    Real, keyless, live-downloadable source (verified live 2026-08-25):
+    Real, keyless, live-downloadable source:
     ``https://mobilithek.info//mdp-api/files/aux/767412562791673856/Statische-Arbeitsbevoelkerung-1x1km-Raster.csv``,
     linked from the govdata.de (Germany's national open-data catalog) listing
     "VerBindungen: Statische Arbeitsbevoelkerung nach 1x1km Gridzellen"
@@ -11,7 +11,7 @@ Technical aspects:
     and run by a consortium led by the Statistisches Bundesamt (Destatis), covering
     the period 2019-01-01 to 2020-01-01.
 
-    The real downloaded CSV (verified live 2026-08-25, HTTP 200, 544,475 bytes) has
+    The real downloaded CSV has
     exactly TWO columns and 27,828 real data rows:
     ``ao_1km`` (grid cell ID, e.g. ``"1kmN2698E4341"``) and ``gesamtpendler``
     ("total commuters" -- integer count). This is a much simpler shape than the
@@ -23,7 +23,7 @@ Technical aspects:
     :mod:`pycensus.clients.us_census.lodes`), not an O-D commute-flow table. No
     origin/residence-cell column is present in this file.
 
-    Verified live 2026-08-25: summing all 27,828 real ``gesamtpendler`` values
+: summing all 27,828 real ``gesamtpendler`` values
     gives 12,589,993. This is the right order of magnitude for a national
     German commuter/workplace count (Destatis's real 2019 commuter-statistics
     press releases report roughly 19-20 million cross-municipality commuters
@@ -34,11 +34,11 @@ Technical aspects:
     with the same small-cell disclosure-control convention documented in
     :mod:`pycensus.clients.destatis.zensus_grid.loader`).
 
-    IMPORTANT -- coverage is NOT nationwide: verified live 2026-08-25, the
+    IMPORTANT -- coverage is NOT nationwide:, the
     27,828 real cell IDs span EPSG:3035 northing 2698-3117 km and easting
     4032-4667 km only, i.e. roughly the southern/central half of Germany
     (Bavaria/Baden-Wuerttemberg/Hesse and neighbors). Real spot-check
-    2026-08-25: an AOI over Munich (11.3-11.8E, 48.0-48.3N) returns 631 real
+    an AOI over Munich (11.3-11.8E, 48.0-48.3N) returns 631 real
     cells summing to 972,896 jobsTotal -- a plausible order of magnitude for
     Munich's real workforce. An AOI over Hamburg (9.7-10.3E, 53.4-53.75N,
     northing ~3382 km) returns ZERO cells -- Hamburg is genuinely OUTSIDE
@@ -51,7 +51,7 @@ Technical aspects:
     the same INSPIRE 1km grid convention as Destatis's own Zensus grid family
     (see :mod:`pycensus.clients.destatis.zensus_grid.loader`), just a coarser
     1km resolution and a different ID string shape (no ``CRS3035RES...``
-    prefix). Spot-checked live 2026-08-25: sample IDs from the real file (e.g.
+    prefix). Spot-: sample IDs from the real file (e.g.
     ``1kmN2698E4341``, i.e. SW corner at EPSG:3035 (4341000, 2698000)) fall
     within a few hundred km of Stuttgart (EPSG:3035 ~(4260925, 2851721)) --
     consistent with real German territory in EPSG:3035, not a bogus/foreign
@@ -80,7 +80,7 @@ import pandas as pd
 import requests
 from shapely.geometry import box
 
-# Real, live-verified 2026-08-25 (see module docstring).
+# Real (see module docstring).
 GRID_CSV_URL = "https://mobilithek.info//mdp-api/files/aux/767412562791673856/Statische-Arbeitsbevoelkerung-1x1km-Raster.csv"
 GRID_CRS = 3035  # ETRS89-LAEA Europe, same INSPIRE grid CRS as zensus_grid.
 CELL_SIZE_M = 1000
@@ -156,15 +156,14 @@ def download_grid(data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
 
 
 def load(
-    aoi=None,
+    aoi: Optional[gpd.GeoDataFrame] = None,
     data_dir: Optional[str] = None,
 ) -> gpd.GeoDataFrame:
     """Return real VerBindungen 1km grid cells intersecting ``aoi``.
 
     Args:
         aoi: A GeoDataFrame/GeoSeries defining the area of interest. If
-            omitted, returns every populated German grid cell (27,828 rows
-            nationwide, verified live 2026-08-25).
+            omitted, returns every populated German grid cell.
         data_dir: Root directory for the raw/cached grid. Defaults to
             :data:`DEFAULT_DATA_DIR`.
 

@@ -8,15 +8,13 @@ Technical aspects:
     Destatis/GENESIS census-style data. No API key/account is needed --
     files are public, keyless downloads, unlike :mod:`..destatis`.
 
-    Real, keyless, versioned bulk download (verified live 2026-08-23):
+    Real, keyless, versioned bulk download:
     ``https://statistik.arbeitsagentur.de/Statistikdaten/Detail/{period}/
     arbeitsmarkt-kommunal/amk/amk-{ags5}-0-{period}-zip.zip`` -- one ZIP per
     Kreis (5-digit AGS). **Its contents are Gemeinde-level, not Kreis-level**
     -- for a multi-Gemeinde Kreis (e.g. AGS 10042, Landkreis Merzig-Wadern),
     the real ZIP contains one real ``.xlsx`` workbook *per Gemeinde*
-    (verified live: 7 files, ``Arbeitsmarkt-kommunal_10042111_Beckingen.xlsx``
-    etc., each with its own real "Sozialversicherungspflichtig Beschaeftigte
-    am Arbeitsort" / "Insgesamt" row -- Beckingen 2025: 1,883). A
+. A
     single-Gemeinde Kreis (Germany's city-states -- Hamburg AGS 02000,
     Berlin, Bremen) has exactly one file, whose own AGS already equals the
     Kreis AGS. This means AMK's real granularity is Gemeinde (municipality),
@@ -56,6 +54,7 @@ Source:
 """
 
 from __future__ import annotations
+from typing import Union
 from pycensus.cache import get_data_dir
 
 import io
@@ -79,7 +78,7 @@ from pycensus.canonical import apply_canonical_names
 # aggregation of it, not a second independently-fetched source.
 IMPLEMENTED_LEVELS = ("gemeinde", "kreis")
 
-# Latest AMK reporting period confirmed live 2026-08-23 (yyyymm folder;
+# Latest AMK reporting period (yyyymm folder;
 # 202603/202606 both 404 as of that check -- update this when a newer
 # period is confirmed live, do not guess ahead of what's actually published).
 LATEST_AMK_PERIOD = "202512"
@@ -155,8 +154,7 @@ def _parse_amk_workbook(content: bytes) -> dict:
     """Parse one real AMK Gemeinde workbook's 'Daten' sheet into ``{ags8, name, year, jobsTotal}``.
 
     See module docstring for the exact real row/column shape this expects
-    (verified live 2026-08-23 against Hamburg's AGS-02000000 and Landkreis
-    Merzig-Wadern's 7 real Gemeinde workbooks).
+.
     """
     import openpyxl
 
@@ -292,11 +290,11 @@ def _fetch_missing(missing_prefixed, level, region, year, cache_dir, data_dir=No
 
 
 def load(
-    aoi=None,
-    regions=None,
+    aoi: Optional[gpd.GeoDataFrame] = None,
+    regions: Optional[Union[str, List[str]]] = None,
     level: str = "gemeinde",
     year: str="latest",
-    cache_dir=None,
+    cache_dir: Optional[str] = None,
     cache: bool = True,
     data_dir: Optional[str] = None,
 ) -> gpd.GeoDataFrame:

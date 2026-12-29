@@ -19,7 +19,7 @@ Functions (all take a DataFrame with one row per unit -- block group, tract, H3 
   decomposition               gelbach: raw effect = explained by each control group + left (order-free)
   explained                   weighted R2 of a rate explained by blocks of variables, in and out of sample (spatial folds)
   attribution                 shap_blocks, double_ml_slopes (extra ``stats-boosting``: lightgbm, shap)
-  varying                     gwr_fit / gwr_heldout_r2 (geographically weighted regression at anchor points, scored by spatial block) and partial_pooling_fit (random slopes by shrinkage towards a region)
+  varying                     gwr_fit / gwr_heldout_r2 (multiscale geographically weighted regression, scored by spatial block) and partial_pooling_fit (random slopes by shrinkage towards a region)
   synthetic                   make_census: small table for examples and tests
 """
 from . import prepare, screening, models, blocks, outcomewide, density, spatial  # noqa: F401

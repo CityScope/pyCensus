@@ -1,44 +1,14 @@
 """StatCan Full Table Download client shared by Canada census sources.
 
 Technical aspects:
-    Statistics Canada's Web Data Service (WDS) is a per-vector/coordinate
-    query API; for a bulk load matching the ITER/csv-bulk-file pattern
-    already used by :mod:`pycensus.mexico.api`, the simpler and equally
-    keyless route is the Full Table Download:
+    Bulk tables are keyless zips,
+    ``https://www150.statcan.gc.ca/n1/en/tbl/csv/{PID}-eng.zip``
+    (``98100002``: 2021 population and dwellings), with a flat CSV
+    ``REF_DATE, GEO, DGUID, Coordinate, <value>, Symbols, ...``.
 
-        https://www150.statcan.gc.ca/n1/en/tbl/csv/{PID}-eng.zip
-
-    (verified real 2026-08-20 -- ``PID`` ``98100002`` is StatCan's 2021
-    Census "Population and dwelling counts: Canada, provinces and
-    territories, census divisions and census subdivisions" table. The
-    downloaded zip contains ``98100002.csv`` (806,597 bytes, real data)
-    and ``98100002_MetaData.csv`` -- confirmed by actually unzipping and
-    reading both files, not just checking the HTTP status. Canada's
-    national total row (``GEO == "Canada"``) reads ``36,991,981``, which
-    matches Canada's own published 2021 Census national population
-    figure exactly. Ontario's row reads ``14,223,942`` (matches its
-    published figure), and the City of Toronto row reads ``2,794,356``
-    (matches its known ~2.79M 2021 population).
-
-    The CSV has a flat ``REF_DATE, GEO, DGUID, Coordinate, <value column>,
-    Symbols, ...`` layout (one value/Symbols column pair per requested
-    variable) rather than the transposed layout StatCan uses for some
-    other cube families -- confirmed directly from the real downloaded
-    file, not assumed from the User Guide.
-
-    Every row's ``DGUID`` (Statistics Canada's globally unique geographic
-    identifier) encodes both the geography *type* and its native StatCan
-    id in one string:
-        - Canada:                ``2021A000011124``
-        - Province/territory:    ``2021A0002`` + 2-digit ``PRUID``
-        - Census division:       ``2021A0003`` + 4-digit CD code
-        - Census subdivision:    ``2021A0005`` + 7-digit ``CSDUID``
-    (verified by grepping the real downloaded CSV for known real
-    provinces/CSDs, e.g. Ontario -> ``2021A000235``, Toronto ->
-    ``2021A00053520005`` -- the ``3520005`` matches Toronto's real
-    ``CSDUID`` in the boundary shapefile, see
-    :mod:`pycensus.canada.geography`). :func:`fetch_province_totals` and
-    :func:`fetch_municipality_totals` use this to select the right rows.
+    ``DGUID`` encodes level and id, and selects the rows: Canada
+    ``2021A000011124``, province ``2021A0002`` + PRUID, census division
+    ``2021A0003`` + 4 digits, census subdivision ``2021A0005`` + CSDUID.
 
 Source:
     https://www150.statcan.gc.ca/n1/en/tbl/csv/98100002-eng.zip
@@ -63,14 +33,14 @@ from pycensus.clients.statcan import constants
 _PROVINCE_DGUID_RE = re.compile(r"^2021A0002(\d{2})$")
 _CSD_DGUID_RE = re.compile(r"^2021A0005(\d{7})$")
 # Dissemination area DGUID prefix, from PID 98-10-0015 (companion cube to
-# 98100002, one level finer -- verified live 2026-08-20 against the real
+# 98100002, one level finer against the real
 # downloaded 98100015.csv: DA rows have 17-char DGUIDs of the form
 # "2021S0512" + 8-digit DAUID, matching the boundary shapefile's DAUID
 # column exactly).
 _DA_DGUID_RE = re.compile(r"^2021S0512(\d{8})$")
 
 # 2021 Geographic Attribute File (GAF) raw column names actually present in
-# the downloaded 2021_92-151_X.csv header -- verified live 2026-08-22
+# the downloaded 2021_92-151_X.csv header
 # (see constants.GEOGRAPHIC_ATTRIBUTE_FILE_URL docstring). The GAF's own
 # real column names are used directly as this source's schema "codes"
 # (see statcan/schema.json's "dissemination-block"-only codes entries),
@@ -147,7 +117,7 @@ def download_geographic_attribute_file(data_dir: Optional[str] = None) -> Path:
 
     Unlike :func:`download_full_table_csv`, this hits a direct, fixed URL
     (:data:`pycensus.canada.constants.GEOGRAPHIC_ATTRIBUTE_FILE_URL`) --
-    verified live 2026-08-22 to work with a plain GET, no form/session
+ to work with a plain GET, no form/session
     dance required despite the file only being discoverable through
     StatCan's interstitial "Continue" form in a browser.
 
@@ -203,7 +173,7 @@ def fetch_tract_of_dissemination_area(data_dir: Optional[str] = None) -> pd.Data
 
 def _read_geographic_attribute_file(data_dir: Optional[str] = None) -> pd.DataFrame:
     csv_path = download_geographic_attribute_file(data_dir)
-    # Real file is latin-1 encoded (verified live 2026-08-22: French
+    # Real file is latin-1 encoded (: French
     # accented characters in e.g. province/CD names fail plain utf-8
     # decoding), and only the columns this source actually uses are read
     # to keep memory reasonable on this ~300MB, ~500k-row national file.
@@ -329,7 +299,7 @@ def _census_profile_zip_path(province: str, data_dir: Optional[str] = None) -> P
     and Dissemination Areas"), downloaded via the real per-region
     GetFile.cfm link on
     https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/download-telecharger.cfm?Lang=E
-    -- verified live 2026-08-23 for GEONO=006_Ontario (757,020,277 bytes,
+ for GEONO=006_Ontario (757,020,277 bytes,
     Content-Disposition: attachment;filename=98-401-X2021006_Ontario_eng_CSV.zip).
 
     Raises:
@@ -365,11 +335,11 @@ def _census_profile_zip_path(province: str, data_dir: Optional[str] = None) -> P
     # pyCensus (e.g. CS_transitLOS's `_join_census`) always pass their own
     # per-city `cache_dir`, which differs from `constants.DEFAULT_DATA_DIR`
     # (pyCensus's own persistent data directory, where this file was
-    # originally downloaded and live-verified). Without this fallback,
+    # originally downloaded and verified). Without this fallback,
     # every city re-attempts a fresh 757MB download on every run instead
     # of reusing the one real copy already on disk -- and a transient
     # download failure (e.g. StatCan's GetFile.cfm briefly returning 404,
-    # observed live 2026-08-23) then silently degrades every DA-level
+    #) then silently degrades every DA-level
     # field (education/income/commute/foreign-born) to real NaN instead of
     # reusing data that's already there.
     if data_dir is not None:
@@ -412,7 +382,7 @@ def fetch_census_profile_da_totals(
     directly out of the still-zipped download (never extracts the full
     file to disk) in chunks via ``pandas.read_csv(..., chunksize=...)``,
     filtering to ``GEO_LEVEL == "Dissemination area"`` and
-    ``CHARACTERISTIC_NAME.str.strip()`` in ``characteristic_names`` *before*
+    ``CHARACTERISTIC_NAME.str.strip`` in ``characteristic_names`` *before*
     accumulating anything -- this keeps peak memory bounded to roughly
     (target characteristics) x (Ontario's ~20,000 real DAs) rows, not the
     full ~50M-row file.
@@ -427,11 +397,7 @@ def fetch_census_profile_da_totals(
         data_dir: Base directory for the raw zip cache.
 
     Returns:
-        Wide DataFrame with a ``GEOID`` column (8-digit DAUID -- the raw
-        ``ALT_GEO_CODE`` for "Dissemination area" rows in this product,
-        verified live 2026-08-23 to already be the plain DAUID with no
-        DGUID-prefix decoding needed, e.g. ALT_GEO_CODE "35204609" for the
-        real downtown-Toronto DA) plus one column per matched
+        Wide DataFrame with a ``GEOID`` column plus one column per matched
         characteristic name, values coerced numeric with StatCan's real
         non-numeric symbols (``..``, ``...``, ``x``, ``F``, ``r``, ``rE``)
         becoming ``NaN`` -- never a fabricated 0.
@@ -516,7 +482,7 @@ _WORKPLACE_JOBS_COLUMN = "StatCan 98-10-0459 jobs by workplace CSD (usual place 
 def _workplace_jobs_member_id_to_csduid() -> "dict[str, str]":
     """Load the bundled, static Place-of-work-memberId -> CSDUID lookup.
 
-    Built once (2026-08-23) from a live call to StatCan's WDS
+    Built once from a live call to StatCan's WDS
     ``getCubeMetadata`` for PID 98-10-0459 -- see
     :data:`pycensus.clients.statcan.constants.WORKPLACE_JOBS_PID`'s
     docstring for how the "Place of work" dimension's member ids were

@@ -10,6 +10,7 @@ text (``pdftotext -layout``, else pypdf).
     enm_mobility.parish_table()      # GEOID (AD-0X), parish, respondents, walk / bike / pmv / transit / car / moto / other share (0-1)
 """
 from __future__ import annotations
+from typing import Any
 
 import re
 import subprocess
@@ -87,7 +88,7 @@ def parish_table(cache_dir: Optional[str] = None) -> pd.DataFrame:
     return t
 
 
-def load(cache_dir: Optional[str] = None, **_) -> pd.DataFrame:
+def load(cache_dir: Optional[str] = None, **_: Any) -> pd.DataFrame:
     """The parish table (no geometry needed: join on GEOID with :func:`pycensus.clients.estadisticaad.geography.load_boundaries`).
 
     Args:

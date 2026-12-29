@@ -1,6 +1,8 @@
 {
   "level": "group",
   "country": "usa",
+  "iso": ["US", "USA"],
+  "name": "United States",
   "info": "Geometry levels of the United States. Levels are flat; how they connect is measured when a column is resampled.",
   "levels": {
     "nation": {
@@ -22,6 +24,7 @@
       "geometry": "tiger"
     },
     "county_subdivision": {
+      "label": "County subdivision",
       "global": null,
       "info": "Minor civil divisions or census county divisions; cover every county.",
       "geometry": "tiger"
@@ -32,16 +35,19 @@
       "geometry": "tiger"
     },
     "puma": {
+      "label": "PUMA",
       "global": null,
       "info": "Public use microdata areas, at least 100,000 people.",
       "geometry": "tiger"
     },
     "tract": {
+      "label": "Census tract",
       "global": "district",
       "info": "Census tracts, 1,200 to 8,000 people.",
       "geometry": "tiger"
     },
     "blockgroup": {
+      "label": "Block group",
       "global": "section",
       "info": "Block groups, 600 to 3,000 people.",
       "geometry": "tiger"
@@ -52,6 +58,7 @@
       "geometry": "tiger"
     },
     "core_based_statistical_area": {
+      "label": "Metro area (Census CBSA)",
       "global": null,
       "info": "Metropolitan and micropolitan areas; whole counties, with gaps.",
       "geometry": "tiger"

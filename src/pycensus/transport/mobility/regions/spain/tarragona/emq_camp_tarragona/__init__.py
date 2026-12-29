@@ -8,6 +8,7 @@ Of these only Calafell is missing from the INE sources; the layer still holds al
     emq_camp_tarragona.municipalities()     # one row per municipality: share_transit (public), share_active (not motorised), share_private, trips
 """
 from __future__ import annotations
+from typing import Union
 
 import re
 from pathlib import Path
@@ -42,7 +43,7 @@ def workbook_url(cache_dir: Optional[str] = None) -> str:
     return BASE + m.group(1).replace("&amp;", "&")
 
 
-def parse(path) -> pd.DataFrame:
+def parse(path: Union[str, Path]) -> pd.DataFrame:
     """The mode block of the workbook: one row per municipality with ``trips`` (weekday trips of its residents), ``share_active``, ``share_transit`` and ``share_private``."""
     rows = pd.read_excel(path, header=None).values.tolist()
     head = next(i for i, r in enumerate(rows) if str(r[3]).strip() == "TOTAL")

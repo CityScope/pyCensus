@@ -6,28 +6,252 @@
    "definition": "Economically inactive population (12+).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "economicUnits": {
+   "info": "Economic units",
+   "definition": "Economic units. Economic Census 2019 (reference year 2018), establishments it covers, municipality of the establishment.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "employedResidents": {
    "info": "Employed population",
    "definition": "Employed population. Matches global_schema.json's employedResidents exactly.",
    "type": "count",
    "unit": "",
-   "global": "employedResidents"
+   "global": "employedResidents",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "establishments": {
+   "info": "Establishments (economic units)",
+   "definition": "Establishments (economic units). Establishments of the directory, counted by size class of persons working.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "establishments0to5Workers": {
+   "info": "Establishments with 0 to 5 workers",
+   "definition": "Establishments with 0 to 5 workers. Establishments of the directory, counted by size class of persons working.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "establishments101to250Workers": {
+   "info": "Establishments with 101 to 250 workers",
+   "definition": "Establishments with 101 to 250 workers. Establishments of the directory, counted by size class of persons working.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "establishments11to30Workers": {
+   "info": "Establishments with 11 to 30 workers",
+   "definition": "Establishments with 11 to 30 workers. Establishments of the directory, counted by size class of persons working.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "establishments251PlusWorkers": {
+   "info": "Establishments with 251 or more workers",
+   "definition": "Establishments with 251 or more workers. Establishments of the directory, counted by size class of persons working.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "establishments31to50Workers": {
+   "info": "Establishments with 31 to 50 workers",
+   "definition": "Establishments with 31 to 50 workers. Establishments of the directory, counted by size class of persons working.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "establishments51to100Workers": {
+   "info": "Establishments with 51 to 100 workers",
+   "definition": "Establishments with 51 to 100 workers. Establishments of the directory, counted by size class of persons working.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "establishments6to10Workers": {
+   "info": "Establishments with 6 to 10 workers",
+   "definition": "Establishments with 6 to 10 workers. Establishments of the directory, counted by size class of persons working.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "femaleEmployedResidents": {
+   "info": "Employed women aged 12 and over",
+   "definition": "Employed women aged 12 and over. INEGI POCUPADA_F.",
+   "type": "count",
+   "unit": "",
+   "global": "femaleEmployedResidents",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "jobs": {
+   "info": "Persons working in the establishments",
+   "definition": "Persons working in the establishments. Economic Census 2019 (reference year 2018), establishments it covers, municipality of the establishment.",
+   "type": "count",
+   "unit": "",
+   "global": "workplaceJobs",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "laborForce": {
    "info": "Economically active population",
    "definition": "Economically active population.",
    "type": "count",
    "unit": "",
-   "global": "laborForce"
+   "global": "laborForce",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "laborForceShare": {
+   "info": "Economically active residents aged 12 and over",
+   "definition": "Economically active residents aged 12 and over. INEGI PCN_PEA, survey estimate.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "selfEmployedShare": {
+   "info": "Employed residents who work on their own account",
+   "definition": "Employed residents who work on their own account. INEGI PCN_POCUP_CPRO, survey estimate.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   "unemployedResidents": {
    "info": "Unemployed population",
    "definition": "Unemployed population. Matches global_schema.json's unemployedResidents exactly.",
    "type": "count",
    "unit": "",
-   "global": "unemployedResidents"
+   "global": "unemployedResidents",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "unemploymentRate": {
+   "info": "Unemployed part of the active residents aged 12+",
+   "definition": "Unemployed part of the active residents aged 12+. INEGI PCN_PDESOCUP, survey estimate.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   }
  }
 }

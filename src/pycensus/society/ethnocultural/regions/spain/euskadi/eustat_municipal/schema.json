@@ -80,7 +80,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "foreignBornPopulation"
+   "country_column": "foreignBornPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "migration",
@@ -106,7 +113,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "bornInEuskadiPopulation"
+   "country_column": "bornInEuskadiPopulation",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "migration",
@@ -132,7 +146,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "bornElsewhereInSpainPopulation"
+   "country_column": "bornElsewhereInSpainPopulation",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "migration",
@@ -158,7 +179,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "nationalitySpainPopulation"
+   "country_column": "nationalitySpainPopulation",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "migration",
@@ -184,7 +212,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "nationalityEasternEuropePopulation"
+   "country_column": "nationalityEasternEuropePopulation",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "migration",
@@ -210,7 +245,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "nationalityOtherEuropePopulation"
+   "country_column": "nationalityOtherEuropePopulation",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "migration",
@@ -236,7 +278,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "nationalityMaghrebPopulation"
+   "country_column": "nationalityMaghrebPopulation",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "migration",
@@ -262,7 +311,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "nationalityOtherAfricaPopulation"
+   "country_column": "nationalityOtherAfricaPopulation",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "migration",
@@ -288,7 +344,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "nationalitySouthAmericaPopulation"
+   "country_column": "nationalitySouthAmericaPopulation",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "migration",
@@ -314,7 +377,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "nationalityOtherAmericaPopulation"
+   "country_column": "nationalityOtherAmericaPopulation",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "migration",
@@ -340,7 +410,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "nationalityAsiaOceaniaPopulation"
+   "country_column": "nationalityAsiaOceaniaPopulation",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "migration",
@@ -366,7 +443,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "foreignEU27Population"
+   "country_column": "foreignEU27Population",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "migration",
@@ -392,7 +476,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "foreignOtherPopulation"
+   "country_column": "foreignOtherPopulation",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

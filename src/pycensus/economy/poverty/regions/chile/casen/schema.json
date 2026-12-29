@@ -35,7 +35,14 @@
     "comuna"
    ],
    "country_column": "income_poverty_rate",
-   "accuracy_reason": "Official small-area (comuna) estimates of the Ministry of Social Development from the CASEN survey, published with their confidence intervals and used for national poverty policy."
+   "accuracy_reason": "Official small-area (comuna) estimates of the Ministry of Social Development from the CASEN survey, published with their confidence intervals and used for national poverty policy.",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "income",
@@ -63,7 +70,14 @@
     "comuna"
    ],
    "country_column": "multidimensional_poverty_rate",
-   "accuracy_reason": "Official small-area (comuna) estimates of the Ministry of Social Development from the CASEN survey, published with their confidence intervals and used for national poverty policy."
+   "accuracy_reason": "Official small-area (comuna) estimates of the Ministry of Social Development from the CASEN survey, published with their confidence intervals and used for national poverty policy.",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   }
  ]
 }

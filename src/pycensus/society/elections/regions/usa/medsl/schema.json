@@ -24,7 +24,14 @@
     "state"
    ],
    "country_column": "national_total_votes",
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1976_president_democrat_share",
@@ -48,7 +55,14 @@
    ],
    "country_column": "national_left_block_share",
    "unit": "share (0-1)",
-   "relative_to": "1976_president_total_votes"
+   "relative_to": "1976_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1976_president_republican_share",
@@ -72,7 +86,14 @@
    ],
    "country_column": "national_right_block_share",
    "unit": "share (0-1)",
-   "relative_to": "1976_president_total_votes"
+   "relative_to": "1976_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1980_president_total_votes",
@@ -95,7 +116,14 @@
     "state"
    ],
    "country_column": "national_total_votes",
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1980_president_democrat_share",
@@ -119,7 +147,14 @@
    ],
    "country_column": "national_left_block_share",
    "unit": "share (0-1)",
-   "relative_to": "1980_president_total_votes"
+   "relative_to": "1980_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1980_president_republican_share",
@@ -143,7 +178,14 @@
    ],
    "country_column": "national_right_block_share",
    "unit": "share (0-1)",
-   "relative_to": "1980_president_total_votes"
+   "relative_to": "1980_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1984_president_total_votes",
@@ -166,7 +208,14 @@
     "state"
    ],
    "country_column": "national_total_votes",
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1984_president_democrat_share",
@@ -190,7 +239,14 @@
    ],
    "country_column": "national_left_block_share",
    "unit": "share (0-1)",
-   "relative_to": "1984_president_total_votes"
+   "relative_to": "1984_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1984_president_republican_share",
@@ -214,7 +270,14 @@
    ],
    "country_column": "national_right_block_share",
    "unit": "share (0-1)",
-   "relative_to": "1984_president_total_votes"
+   "relative_to": "1984_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1988_president_total_votes",
@@ -237,7 +300,14 @@
     "state"
    ],
    "country_column": "national_total_votes",
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1988_president_democrat_share",
@@ -261,7 +331,14 @@
    ],
    "country_column": "national_left_block_share",
    "unit": "share (0-1)",
-   "relative_to": "1988_president_total_votes"
+   "relative_to": "1988_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1988_president_republican_share",
@@ -285,7 +362,14 @@
    ],
    "country_column": "national_right_block_share",
    "unit": "share (0-1)",
-   "relative_to": "1988_president_total_votes"
+   "relative_to": "1988_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1992_president_total_votes",
@@ -308,7 +392,14 @@
     "state"
    ],
    "country_column": "national_total_votes",
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1992_president_democrat_share",
@@ -332,7 +423,14 @@
    ],
    "country_column": "national_left_block_share",
    "unit": "share (0-1)",
-   "relative_to": "1992_president_total_votes"
+   "relative_to": "1992_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1992_president_republican_share",
@@ -356,7 +454,14 @@
    ],
    "country_column": "national_right_block_share",
    "unit": "share (0-1)",
-   "relative_to": "1992_president_total_votes"
+   "relative_to": "1992_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1996_president_total_votes",
@@ -379,7 +484,14 @@
     "state"
    ],
    "country_column": "national_total_votes",
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1996_president_democrat_share",
@@ -403,7 +515,14 @@
    ],
    "country_column": "national_left_block_share",
    "unit": "share (0-1)",
-   "relative_to": "1996_president_total_votes"
+   "relative_to": "1996_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1996_president_republican_share",
@@ -427,7 +546,14 @@
    ],
    "country_column": "national_right_block_share",
    "unit": "share (0-1)",
-   "relative_to": "1996_president_total_votes"
+   "relative_to": "1996_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2000_president_total_votes",
@@ -450,7 +576,14 @@
     "state"
    ],
    "country_column": "national_total_votes",
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2000_president_democrat_share",
@@ -474,7 +607,14 @@
    ],
    "country_column": "national_left_block_share",
    "unit": "share (0-1)",
-   "relative_to": "2000_president_total_votes"
+   "relative_to": "2000_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2000_president_republican_share",
@@ -498,7 +638,14 @@
    ],
    "country_column": "national_right_block_share",
    "unit": "share (0-1)",
-   "relative_to": "2000_president_total_votes"
+   "relative_to": "2000_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2004_president_total_votes",
@@ -521,7 +668,14 @@
     "state"
    ],
    "country_column": "national_total_votes",
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2004_president_democrat_share",
@@ -545,7 +699,14 @@
    ],
    "country_column": "national_left_block_share",
    "unit": "share (0-1)",
-   "relative_to": "2004_president_total_votes"
+   "relative_to": "2004_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2004_president_republican_share",
@@ -569,7 +730,14 @@
    ],
    "country_column": "national_right_block_share",
    "unit": "share (0-1)",
-   "relative_to": "2004_president_total_votes"
+   "relative_to": "2004_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2008_president_total_votes",
@@ -593,7 +761,14 @@
     "state"
    ],
    "country_column": "national_total_votes",
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2008_president_democrat_share",
@@ -618,7 +793,14 @@
    ],
    "country_column": "national_left_block_share",
    "unit": "share (0-1)",
-   "relative_to": "2008_president_total_votes"
+   "relative_to": "2008_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2008_president_republican_share",
@@ -643,7 +825,14 @@
    ],
    "country_column": "national_right_block_share",
    "unit": "share (0-1)",
-   "relative_to": "2008_president_total_votes"
+   "relative_to": "2008_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2012_president_total_votes",
@@ -667,7 +856,14 @@
     "state"
    ],
    "country_column": "national_total_votes",
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2012_president_democrat_share",
@@ -692,7 +888,14 @@
    ],
    "country_column": "national_left_block_share",
    "unit": "share (0-1)",
-   "relative_to": "2012_president_total_votes"
+   "relative_to": "2012_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2012_president_republican_share",
@@ -717,7 +920,14 @@
    ],
    "country_column": "national_right_block_share",
    "unit": "share (0-1)",
-   "relative_to": "2012_president_total_votes"
+   "relative_to": "2012_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2016_president_total_votes",
@@ -741,7 +951,14 @@
     "state"
    ],
    "country_column": "national_total_votes",
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2016_president_democrat_share",
@@ -766,7 +983,14 @@
    ],
    "country_column": "national_left_block_share",
    "unit": "share (0-1)",
-   "relative_to": "2016_president_total_votes"
+   "relative_to": "2016_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2016_president_republican_share",
@@ -791,7 +1015,14 @@
    ],
    "country_column": "national_right_block_share",
    "unit": "share (0-1)",
-   "relative_to": "2016_president_total_votes"
+   "relative_to": "2016_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2024_president_total_votes",
@@ -815,7 +1046,14 @@
     "state"
    ],
    "country_column": "national_total_votes",
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2024_president_democrat_share",
@@ -840,7 +1078,14 @@
    ],
    "country_column": "national_left_block_share",
    "unit": "share (0-1)",
-   "relative_to": "2024_president_total_votes"
+   "relative_to": "2024_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2024_president_republican_share",
@@ -865,7 +1110,14 @@
    ],
    "country_column": "national_right_block_share",
    "unit": "share (0-1)",
-   "relative_to": "2024_president_total_votes"
+   "relative_to": "2024_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1976_senate_total_votes",
@@ -887,7 +1139,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1976_senate_democrat_share",
@@ -910,7 +1169,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1976_senate_total_votes"
+   "relative_to": "1976_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1976_senate_republican_share",
@@ -933,7 +1199,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1976_senate_total_votes"
+   "relative_to": "1976_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1978_senate_total_votes",
@@ -955,7 +1228,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1978_senate_democrat_share",
@@ -978,7 +1258,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1978_senate_total_votes"
+   "relative_to": "1978_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1978_senate_republican_share",
@@ -1001,7 +1288,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1978_senate_total_votes"
+   "relative_to": "1978_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1980_senate_total_votes",
@@ -1023,7 +1317,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1980_senate_democrat_share",
@@ -1046,7 +1347,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1980_senate_total_votes"
+   "relative_to": "1980_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1980_senate_republican_share",
@@ -1069,7 +1377,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1980_senate_total_votes"
+   "relative_to": "1980_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1982_senate_total_votes",
@@ -1091,7 +1406,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1982_senate_democrat_share",
@@ -1114,7 +1436,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1982_senate_total_votes"
+   "relative_to": "1982_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1982_senate_republican_share",
@@ -1137,7 +1466,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1982_senate_total_votes"
+   "relative_to": "1982_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1984_senate_total_votes",
@@ -1159,7 +1495,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1984_senate_democrat_share",
@@ -1182,7 +1525,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1984_senate_total_votes"
+   "relative_to": "1984_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1984_senate_republican_share",
@@ -1205,7 +1555,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1984_senate_total_votes"
+   "relative_to": "1984_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1986_senate_total_votes",
@@ -1227,7 +1584,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1986_senate_democrat_share",
@@ -1250,7 +1614,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1986_senate_total_votes"
+   "relative_to": "1986_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1986_senate_republican_share",
@@ -1273,7 +1644,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1986_senate_total_votes"
+   "relative_to": "1986_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1988_senate_total_votes",
@@ -1295,7 +1673,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1988_senate_democrat_share",
@@ -1318,7 +1703,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1988_senate_total_votes"
+   "relative_to": "1988_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1988_senate_republican_share",
@@ -1341,7 +1733,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1988_senate_total_votes"
+   "relative_to": "1988_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1990_senate_total_votes",
@@ -1363,7 +1762,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1990_senate_democrat_share",
@@ -1386,7 +1792,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1990_senate_total_votes"
+   "relative_to": "1990_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1990_senate_republican_share",
@@ -1409,7 +1822,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1990_senate_total_votes"
+   "relative_to": "1990_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1992_senate_total_votes",
@@ -1431,7 +1851,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1992_senate_democrat_share",
@@ -1454,7 +1881,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1992_senate_total_votes"
+   "relative_to": "1992_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1992_senate_republican_share",
@@ -1477,7 +1911,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1992_senate_total_votes"
+   "relative_to": "1992_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1994_senate_total_votes",
@@ -1499,7 +1940,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1994_senate_democrat_share",
@@ -1522,7 +1970,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1994_senate_total_votes"
+   "relative_to": "1994_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1994_senate_republican_share",
@@ -1545,7 +2000,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1994_senate_total_votes"
+   "relative_to": "1994_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1996_senate_total_votes",
@@ -1567,7 +2029,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1996_senate_democrat_share",
@@ -1590,7 +2059,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1996_senate_total_votes"
+   "relative_to": "1996_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1996_senate_republican_share",
@@ -1613,7 +2089,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1996_senate_total_votes"
+   "relative_to": "1996_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1998_senate_total_votes",
@@ -1635,7 +2118,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1998_senate_democrat_share",
@@ -1658,7 +2148,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1998_senate_total_votes"
+   "relative_to": "1998_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1998_senate_republican_share",
@@ -1681,7 +2178,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1998_senate_total_votes"
+   "relative_to": "1998_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2000_senate_total_votes",
@@ -1703,7 +2207,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2000_senate_democrat_share",
@@ -1726,7 +2237,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2000_senate_total_votes"
+   "relative_to": "2000_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2000_senate_republican_share",
@@ -1749,7 +2267,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2000_senate_total_votes"
+   "relative_to": "2000_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2002_senate_total_votes",
@@ -1771,7 +2296,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2002_senate_democrat_share",
@@ -1794,7 +2326,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2002_senate_total_votes"
+   "relative_to": "2002_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2002_senate_republican_share",
@@ -1817,7 +2356,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2002_senate_total_votes"
+   "relative_to": "2002_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2004_senate_total_votes",
@@ -1839,7 +2385,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2004_senate_democrat_share",
@@ -1862,7 +2415,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2004_senate_total_votes"
+   "relative_to": "2004_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2004_senate_republican_share",
@@ -1885,7 +2445,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2004_senate_total_votes"
+   "relative_to": "2004_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2006_senate_total_votes",
@@ -1907,7 +2474,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2006_senate_democrat_share",
@@ -1930,7 +2504,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2006_senate_total_votes"
+   "relative_to": "2006_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2006_senate_republican_share",
@@ -1953,7 +2534,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2006_senate_total_votes"
+   "relative_to": "2006_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2008_senate_total_votes",
@@ -1975,7 +2563,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2008_senate_democrat_share",
@@ -1998,7 +2593,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2008_senate_total_votes"
+   "relative_to": "2008_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2008_senate_republican_share",
@@ -2021,7 +2623,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2008_senate_total_votes"
+   "relative_to": "2008_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2010_senate_total_votes",
@@ -2043,7 +2652,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2010_senate_democrat_share",
@@ -2066,7 +2682,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2010_senate_total_votes"
+   "relative_to": "2010_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2010_senate_republican_share",
@@ -2089,7 +2712,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2010_senate_total_votes"
+   "relative_to": "2010_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2012_senate_total_votes",
@@ -2111,7 +2741,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2012_senate_democrat_share",
@@ -2134,7 +2771,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2012_senate_total_votes"
+   "relative_to": "2012_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2012_senate_republican_share",
@@ -2157,7 +2801,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2012_senate_total_votes"
+   "relative_to": "2012_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2014_senate_total_votes",
@@ -2179,7 +2830,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2014_senate_democrat_share",
@@ -2202,7 +2860,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2014_senate_total_votes"
+   "relative_to": "2014_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2014_senate_republican_share",
@@ -2225,7 +2890,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2014_senate_total_votes"
+   "relative_to": "2014_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2016_senate_total_votes",
@@ -2247,7 +2919,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2016_senate_democrat_share",
@@ -2270,7 +2949,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2016_senate_total_votes"
+   "relative_to": "2016_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2016_senate_republican_share",
@@ -2293,7 +2979,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2016_senate_total_votes"
+   "relative_to": "2016_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2018_senate_total_votes",
@@ -2315,7 +3008,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2018_senate_democrat_share",
@@ -2338,7 +3038,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2018_senate_total_votes"
+   "relative_to": "2018_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2018_senate_republican_share",
@@ -2361,7 +3068,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2018_senate_total_votes"
+   "relative_to": "2018_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2024_senate_total_votes",
@@ -2384,7 +3098,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2024_senate_democrat_share",
@@ -2408,7 +3129,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2024_senate_total_votes"
+   "relative_to": "2024_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2024_senate_republican_share",
@@ -2432,7 +3160,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2024_senate_total_votes"
+   "relative_to": "2024_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1976_president_other_share",
@@ -2456,7 +3191,14 @@
    ],
    "country_column": "national_other_share",
    "unit": "share (0-1)",
-   "relative_to": "1976_president_total_votes"
+   "relative_to": "1976_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1980_president_other_share",
@@ -2480,7 +3222,14 @@
    ],
    "country_column": "national_other_share",
    "unit": "share (0-1)",
-   "relative_to": "1980_president_total_votes"
+   "relative_to": "1980_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1984_president_other_share",
@@ -2504,7 +3253,14 @@
    ],
    "country_column": "national_other_share",
    "unit": "share (0-1)",
-   "relative_to": "1984_president_total_votes"
+   "relative_to": "1984_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1988_president_other_share",
@@ -2528,7 +3284,14 @@
    ],
    "country_column": "national_other_share",
    "unit": "share (0-1)",
-   "relative_to": "1988_president_total_votes"
+   "relative_to": "1988_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1992_president_other_share",
@@ -2552,7 +3315,14 @@
    ],
    "country_column": "national_other_share",
    "unit": "share (0-1)",
-   "relative_to": "1992_president_total_votes"
+   "relative_to": "1992_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1996_president_other_share",
@@ -2576,7 +3346,14 @@
    ],
    "country_column": "national_other_share",
    "unit": "share (0-1)",
-   "relative_to": "1996_president_total_votes"
+   "relative_to": "1996_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2000_president_other_share",
@@ -2600,7 +3377,14 @@
    ],
    "country_column": "national_other_share",
    "unit": "share (0-1)",
-   "relative_to": "2000_president_total_votes"
+   "relative_to": "2000_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2004_president_other_share",
@@ -2624,7 +3408,14 @@
    ],
    "country_column": "national_other_share",
    "unit": "share (0-1)",
-   "relative_to": "2004_president_total_votes"
+   "relative_to": "2004_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2008_president_other_share",
@@ -2649,7 +3440,14 @@
    ],
    "country_column": "national_other_share",
    "unit": "share (0-1)",
-   "relative_to": "2008_president_total_votes"
+   "relative_to": "2008_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2012_president_other_share",
@@ -2674,7 +3472,14 @@
    ],
    "country_column": "national_other_share",
    "unit": "share (0-1)",
-   "relative_to": "2012_president_total_votes"
+   "relative_to": "2012_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2016_president_other_share",
@@ -2699,7 +3504,14 @@
    ],
    "country_column": "national_other_share",
    "unit": "share (0-1)",
-   "relative_to": "2016_president_total_votes"
+   "relative_to": "2016_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2024_president_other_share",
@@ -2724,7 +3536,14 @@
    ],
    "country_column": "national_other_share",
    "unit": "share (0-1)",
-   "relative_to": "2024_president_total_votes"
+   "relative_to": "2024_president_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1976_senate_other_share",
@@ -2747,7 +3566,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1976_senate_total_votes"
+   "relative_to": "1976_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1978_senate_other_share",
@@ -2770,7 +3596,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1978_senate_total_votes"
+   "relative_to": "1978_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1980_senate_other_share",
@@ -2793,7 +3626,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1980_senate_total_votes"
+   "relative_to": "1980_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1982_senate_other_share",
@@ -2816,7 +3656,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1982_senate_total_votes"
+   "relative_to": "1982_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1984_senate_other_share",
@@ -2839,7 +3686,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1984_senate_total_votes"
+   "relative_to": "1984_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1986_senate_other_share",
@@ -2862,7 +3716,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1986_senate_total_votes"
+   "relative_to": "1986_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1988_senate_other_share",
@@ -2885,7 +3746,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1988_senate_total_votes"
+   "relative_to": "1988_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1990_senate_other_share",
@@ -2908,7 +3776,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1990_senate_total_votes"
+   "relative_to": "1990_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1992_senate_other_share",
@@ -2931,7 +3806,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1992_senate_total_votes"
+   "relative_to": "1992_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1994_senate_other_share",
@@ -2954,7 +3836,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1994_senate_total_votes"
+   "relative_to": "1994_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1996_senate_other_share",
@@ -2977,7 +3866,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1996_senate_total_votes"
+   "relative_to": "1996_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1998_senate_other_share",
@@ -3000,7 +3896,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "1998_senate_total_votes"
+   "relative_to": "1998_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2000_senate_other_share",
@@ -3023,7 +3926,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2000_senate_total_votes"
+   "relative_to": "2000_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2002_senate_other_share",
@@ -3046,7 +3956,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2002_senate_total_votes"
+   "relative_to": "2002_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2004_senate_other_share",
@@ -3069,7 +3986,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2004_senate_total_votes"
+   "relative_to": "2004_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2006_senate_other_share",
@@ -3092,7 +4016,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2006_senate_total_votes"
+   "relative_to": "2006_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2008_senate_other_share",
@@ -3115,7 +4046,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2008_senate_total_votes"
+   "relative_to": "2008_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2010_senate_other_share",
@@ -3138,7 +4076,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2010_senate_total_votes"
+   "relative_to": "2010_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2012_senate_other_share",
@@ -3161,7 +4106,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2012_senate_total_votes"
+   "relative_to": "2012_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2014_senate_other_share",
@@ -3184,7 +4136,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2014_senate_total_votes"
+   "relative_to": "2014_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2016_senate_other_share",
@@ -3207,7 +4166,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2016_senate_total_votes"
+   "relative_to": "2016_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2018_senate_other_share",
@@ -3230,7 +4196,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2018_senate_total_votes"
+   "relative_to": "2018_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2024_senate_other_share",
@@ -3254,7 +4227,14 @@
     "state"
    ],
    "unit": "share (0-1)",
-   "relative_to": "2024_senate_total_votes"
+   "relative_to": "2024_senate_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1976_president_turnout",
@@ -3277,7 +4257,14 @@
     "state"
    ],
    "country_column": "national_turnout_rate",
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1980_president_turnout",
@@ -3300,7 +4287,14 @@
     "state"
    ],
    "country_column": "national_turnout_rate",
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1984_president_turnout",
@@ -3323,7 +4317,14 @@
     "state"
    ],
    "country_column": "national_turnout_rate",
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1988_president_turnout",
@@ -3346,7 +4347,14 @@
     "state"
    ],
    "country_column": "national_turnout_rate",
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1992_president_turnout",
@@ -3369,7 +4377,14 @@
     "state"
    ],
    "country_column": "national_turnout_rate",
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1996_president_turnout",
@@ -3392,7 +4407,14 @@
     "state"
    ],
    "country_column": "national_turnout_rate",
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2000_president_turnout",
@@ -3415,7 +4437,14 @@
     "state"
    ],
    "country_column": "national_turnout_rate",
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2004_president_turnout",
@@ -3438,7 +4467,14 @@
     "state"
    ],
    "country_column": "national_turnout_rate",
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2008_president_turnout",
@@ -3462,7 +4498,14 @@
     "state"
    ],
    "country_column": "national_turnout_rate",
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2012_president_turnout",
@@ -3486,7 +4529,14 @@
     "state"
    ],
    "country_column": "national_turnout_rate",
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2016_president_turnout",
@@ -3510,7 +4560,14 @@
     "state"
    ],
    "country_column": "national_turnout_rate",
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2024_president_turnout",
@@ -3534,7 +4591,14 @@
     "state"
    ],
    "country_column": "national_turnout_rate",
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1976_senate_turnout",
@@ -3556,7 +4620,14 @@
     "county",
     "state"
    ],
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1978_senate_turnout",
@@ -3578,7 +4649,14 @@
     "county",
     "state"
    ],
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1980_senate_turnout",
@@ -3600,7 +4678,14 @@
     "county",
     "state"
    ],
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1982_senate_turnout",
@@ -3622,7 +4707,14 @@
     "county",
     "state"
    ],
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1984_senate_turnout",
@@ -3644,7 +4736,14 @@
     "county",
     "state"
    ],
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1986_senate_turnout",
@@ -3666,7 +4765,14 @@
     "county",
     "state"
    ],
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1988_senate_turnout",
@@ -3688,7 +4794,14 @@
     "county",
     "state"
    ],
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1990_senate_turnout",
@@ -3710,7 +4823,14 @@
     "county",
     "state"
    ],
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1992_senate_turnout",
@@ -3732,7 +4852,14 @@
     "county",
     "state"
    ],
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1994_senate_turnout",
@@ -3754,7 +4881,14 @@
     "county",
     "state"
    ],
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1996_senate_turnout",
@@ -3776,7 +4910,14 @@
     "county",
     "state"
    ],
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1998_senate_turnout",
@@ -3798,7 +4939,14 @@
     "county",
     "state"
    ],
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2000_senate_turnout",
@@ -3820,7 +4968,14 @@
     "county",
     "state"
    ],
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2002_senate_turnout",
@@ -3842,7 +4997,14 @@
     "county",
     "state"
    ],
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2004_senate_turnout",
@@ -3864,7 +5026,14 @@
     "county",
     "state"
    ],
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2006_senate_turnout",
@@ -3886,7 +5055,14 @@
     "county",
     "state"
    ],
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2008_senate_turnout",
@@ -3908,7 +5084,14 @@
     "county",
     "state"
    ],
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2010_senate_turnout",
@@ -3930,7 +5113,14 @@
     "county",
     "state"
    ],
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2012_senate_turnout",
@@ -3952,7 +5142,14 @@
     "county",
     "state"
    ],
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2014_senate_turnout",
@@ -3974,7 +5171,14 @@
     "county",
     "state"
    ],
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2016_senate_turnout",
@@ -3996,7 +5200,14 @@
     "county",
     "state"
    ],
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2018_senate_turnout",
@@ -4018,7 +5229,14 @@
     "county",
     "state"
    ],
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "2024_senate_turnout",
@@ -4041,7 +5259,14 @@
     "county",
     "state"
    ],
-   "unit": "share (0-1)"
+   "unit": "share (0-1)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "feature_name": "1976_president_eligible_voters",
@@ -4063,7 +5288,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1980_president_eligible_voters",
@@ -4085,7 +5317,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1984_president_eligible_voters",
@@ -4107,7 +5346,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1988_president_eligible_voters",
@@ -4129,7 +5375,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1992_president_eligible_voters",
@@ -4151,7 +5404,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1996_president_eligible_voters",
@@ -4173,7 +5433,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2000_president_eligible_voters",
@@ -4195,7 +5462,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2004_president_eligible_voters",
@@ -4217,7 +5491,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2008_president_eligible_voters",
@@ -4240,7 +5521,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2012_president_eligible_voters",
@@ -4263,7 +5551,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2016_president_eligible_voters",
@@ -4286,7 +5581,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2024_president_eligible_voters",
@@ -4309,7 +5611,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1976_senate_eligible_voters",
@@ -4331,7 +5640,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1978_senate_eligible_voters",
@@ -4353,7 +5669,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1980_senate_eligible_voters",
@@ -4375,7 +5698,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1982_senate_eligible_voters",
@@ -4397,7 +5727,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1984_senate_eligible_voters",
@@ -4419,7 +5756,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1986_senate_eligible_voters",
@@ -4441,7 +5785,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1988_senate_eligible_voters",
@@ -4463,7 +5814,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1990_senate_eligible_voters",
@@ -4485,7 +5843,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1992_senate_eligible_voters",
@@ -4507,7 +5872,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1994_senate_eligible_voters",
@@ -4529,7 +5901,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1996_senate_eligible_voters",
@@ -4551,7 +5930,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "1998_senate_eligible_voters",
@@ -4573,7 +5959,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2000_senate_eligible_voters",
@@ -4595,7 +5988,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2002_senate_eligible_voters",
@@ -4617,7 +6017,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2004_senate_eligible_voters",
@@ -4639,7 +6046,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2006_senate_eligible_voters",
@@ -4661,7 +6075,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2008_senate_eligible_voters",
@@ -4683,7 +6104,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2010_senate_eligible_voters",
@@ -4705,7 +6133,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2012_senate_eligible_voters",
@@ -4727,7 +6162,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2014_senate_eligible_voters",
@@ -4749,7 +6191,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2016_senate_eligible_voters",
@@ -4771,7 +6220,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2018_senate_eligible_voters",
@@ -4793,7 +6249,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "2024_senate_eligible_voters",
@@ -4816,7 +6279,14 @@
     "county",
     "state"
    ],
-   "unit": ""
+   "unit": "",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ],
  "years": [

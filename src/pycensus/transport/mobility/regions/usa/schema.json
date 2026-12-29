@@ -6,70 +6,140 @@
    "definition": "Number of workers who commute by bicycle. Matches global_schema.json's bikeCommuters exactly.",
    "type": "count",
    "unit": "",
-   "global": "bikeCommuters"
+   "global": "bikeCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "carpoolCommuters": {
    "info": "Workers who carpool to work",
    "definition": "Workers who carpool to work.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "commute60PlusMinutes": {
    "info": "Commuters with a travel time of 60 minutes or more",
    "definition": "Commuters with a travel time of 60 minutes or more.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "commuteUnder15Minutes": {
    "info": "Commuters with a travel time under 15 minutes",
    "definition": "Commuters with a travel time under 15 minutes.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "commutersNotWorkingFromHome": {
    "info": "Workers 16+ who do not work from home",
    "definition": "Workers 16+ who do not work from home (the total of the ACS travel-time-to-work table B08303; the table has no mean).",
    "type": "count",
    "unit": "persons",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "driveAloneCommuters": {
    "info": "Workers who drive alone to work",
    "definition": "Workers who drive alone to work.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "motorcycleCommuters": {
    "info": "Workers who commute by motorcycle",
    "definition": "Workers who commute by motorcycle.",
    "type": "count",
    "unit": "",
-   "global": "motorcycleCommuters"
+   "global": "motorcycleCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "publicTransportCommuters": {
    "info": "Number of workers whose primary commute mode is public",
    "definition": "Number of workers whose primary commute mode is public transportation. Matches global_schema.json's publicTransportCommuters exactly.",
    "type": "count",
    "unit": "",
-   "global": "publicTransportCommuters"
+   "global": "publicTransportCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "walkCommuters": {
    "info": "Number of workers who walk to work",
    "definition": "Number of workers who walk to work. Matches global_schema.json's walkCommuters exactly.",
    "type": "count",
    "unit": "",
-   "global": "walkCommuters"
+   "global": "walkCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "workFromHome": {
    "info": "Workers who work from home",
    "definition": "Workers who work from home.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

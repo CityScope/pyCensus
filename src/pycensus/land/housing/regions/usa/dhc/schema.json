@@ -91,7 +91,14 @@
     "state",
     "nation"
    ],
-   "country_column": "housingUnits"
+   "country_column": "housingUnits",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

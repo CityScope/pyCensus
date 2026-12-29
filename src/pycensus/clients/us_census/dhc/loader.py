@@ -51,7 +51,7 @@ def _fetch_missing(
 
     raw = api.fetch_variables("dec/dhc", year, level, state, codes, api_key, counties=[county] if county else None)
     exprs = [
-        # 2026-11-15: all codes null (a table not published at this level) -> null, not the 0 that sum_horizontal(ignore_nulls=True) gives
+        # all codes null (a table not published at this level) -> null, not the 0 that sum_horizontal(ignore_nulls=True) gives
         pl.when(pl.all_horizontal([pl.col(c).cast(pl.Float64, strict=False).is_null() for c in col.codes]))
         .then(None)
         .otherwise(

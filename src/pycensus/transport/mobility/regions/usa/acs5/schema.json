@@ -210,7 +210,14 @@
     "state",
     "nation"
    ],
-   "country_column": "publicTransportCommuters"
+   "country_column": "publicTransportCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "walkCommuters",
@@ -243,7 +250,14 @@
     "state",
     "nation"
    ],
-   "country_column": "walkCommuters"
+   "country_column": "walkCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "bikeCommuters",
@@ -276,7 +290,14 @@
     "state",
     "nation"
    ],
-   "country_column": "bikeCommuters"
+   "country_column": "bikeCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "commutersNotWorkingFromHome",
@@ -308,7 +329,14 @@
     "state",
     "nation"
    ],
-   "country_column": "commutersNotWorkingFromHome"
+   "country_column": "commutersNotWorkingFromHome",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "driveAloneCommuters",
@@ -341,7 +369,14 @@
     "state",
     "nation"
    ],
-   "country_column": "driveAloneCommuters"
+   "country_column": "driveAloneCommuters",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "carpoolCommuters",
@@ -374,7 +409,14 @@
     "state",
     "nation"
    ],
-   "country_column": "carpoolCommuters"
+   "country_column": "carpoolCommuters",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "motorcycleCommuters",
@@ -407,7 +449,14 @@
     "state",
     "nation"
    ],
-   "country_column": "motorcycleCommuters"
+   "country_column": "motorcycleCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "workFromHome",
@@ -440,7 +489,14 @@
     "state",
     "nation"
    ],
-   "country_column": "workFromHome"
+   "country_column": "workFromHome",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "commuteUnder15Minutes",
@@ -475,7 +531,14 @@
     "state",
     "nation"
    ],
-   "country_column": "commuteUnder15Minutes"
+   "country_column": "commuteUnder15Minutes",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "commute60PlusMinutes",
@@ -509,7 +572,14 @@
     "state",
     "nation"
    ],
-   "country_column": "commute60PlusMinutes"
+   "country_column": "commute60PlusMinutes",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

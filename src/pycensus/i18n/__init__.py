@@ -14,10 +14,14 @@ A key without a translation falls back along ``FALLBACK`` (Catalan, Basque and G
 Add a language by creating its JSON file (copy ``en.json``) and putting it in ``FALLBACK``.
 """
 from __future__ import annotations
+from typing import TYPE_CHECKING
 
 import json
 from pathlib import Path
 from typing import Iterable, Optional
+
+if TYPE_CHECKING:
+    import pandas as pd
 
 DATA = Path(__file__).resolve().parent / "data"
 FALLBACK = {"en": (), "es": ("en",), "ca": ("es", "en"), "eu": ("es", "en"), "gl": ("es", "en")}
@@ -28,7 +32,7 @@ _extra: dict = {}
 
 def languages() -> list:
     """Languages with a data file."""
-    return sorted(p.stem for p in DATA.glob("*.json"))
+    return sorted(p.stem for p in DATA.glob("*.json") if not p.stem.startswith("literals_"))
 
 
 def _load(lang: str) -> dict:
@@ -47,6 +51,22 @@ def register(lang: str, words: dict, section: str = "ui") -> None:
         section: ``columns``, ``modes``, ``bins`` or ``ui``.
     """
     _extra.setdefault(lang, {}).setdefault(section, {}).update(words)
+
+
+def literals(lang: str) -> dict:
+    """English-keyed translations of the labels and descriptions maps show for census columns: ``{english text: text in lang}``.
+
+    Read from ``i18n/data/literals_<lang>.json`` (sections ``columns`` and ``metadata``; one file per language, English is the key so a page can translate
+    the text it already has). An unknown language gives an empty dict.
+    """
+    f = DATA / f"literals_{lang}.json"
+    if not f.is_file():
+        return {}
+    d = json.loads(f.read_text(encoding="utf-8"))
+    out: dict = {}
+    for sec in ("columns", "metadata"):
+        out.update(d.get(sec, {}))
+    return out
 
 
 def _find(lang: str, section: str, key: str) -> Optional[str]:
@@ -105,7 +125,7 @@ def both(key: str, langs: Iterable[str] = ("es", "en"), sep: str = " / ") -> str
     return sep.join(out)
 
 
-def translate_columns(df, lang: str = "en"):
+def translate_columns(df: pd.DataFrame, lang: str = "en") -> pd.DataFrame:
     """DataFrame with its column names replaced by their labels in ``lang`` (index and values untouched)."""
     return df.rename(columns={c: label(str(c), lang) for c in df.columns})
 

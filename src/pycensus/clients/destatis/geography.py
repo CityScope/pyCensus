@@ -4,7 +4,7 @@ Technical aspects:
     Boundaries come from Eurostat/GISCO's NUTS (Nomenclature of Territorial
     Units for Statistics) geojson distribution -- a real, keyless, verified
     source (see :data:`pycensus.germany.constants.GISCO_NUTS_GEOJSON_URL`).
-    Verified live 2026-08-19: NUTS level 0/1/3, filtered to
+: NUTS level 0/1/3, filtered to
     ``CNTR_CODE == "DE"``, returned exactly 1 nation / 16 state / 401
     district feature -- the real, documented counts of Germany's
     administrative divisions -- and Hamburg's real NUTS1 geometry (DE6) has
@@ -25,6 +25,7 @@ Source:
 """
 
 from __future__ import annotations
+from typing import TYPE_CHECKING
 from pycensus.cache import get_data_dir
 
 from pathlib import Path
@@ -35,6 +36,9 @@ import requests
 
 from pycensus.levels import resolve as _resolve_level
 from pycensus.clients.destatis import constants, utils
+
+if TYPE_CHECKING:
+    import pandas as pd
 
 # NUTS level (LEVL_CODE) each geography level corresponds to.
 _LEVEL_TO_NUTS: dict = {
@@ -64,7 +68,7 @@ ERASE_WATER: dict = {
 }
 
 # Eurostat/GISCO LAU (Local Administrative Units) geojson distribution --
-# Germany's real Gemeinde-equivalent. Verified live 2026-08-22:
+# Germany's real Gemeinde-equivalent.:
 # https://gisco-services.ec.europa.eu/distribution/v2/lau/geojson/LAU_RG_01M_2021_4326.geojson
 # returns 11,001 real German municipality features (CNTR_CODE == "DE"),
 # matching Germany's documented ~10,800-11,000 Gemeinde count. Each real
@@ -77,7 +81,7 @@ ERASE_WATER: dict = {
 # catalogue and find/find search).
 #
 # Critically, for Germany, GISCO's ``LAU_ID`` IS the real 8-digit AGS
-# (Amtlicher Gemeindeschluessel) code -- verified live against four known
+# (Amtlicher Gemeindeschluessel) code -- verified against four known
 # municipalities (Flensburg 01001000, Kiel 01002000, Munich 09162000,
 # Stuttgart 08111000, Berlin 11000000, Hamburg 02000000) -- so, unlike the
 # district level's AGS-to-NUTS3 crosswalk (destatis/crosswalk.py), no
@@ -155,7 +159,7 @@ def _load_germany_lau(data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     return gdf
 
 
-def fold_to_latest_municipalities(values, data_dir: Optional[str] = None):
+def fold_to_latest_municipalities(values: pd.DataFrame, data_dir: Optional[str] = None) -> pd.DataFrame:
     """Municipality rows (``GEOID`` = 8-digit AGS of the data's own reporting period) -> the municipalities of the latest geometry (LAU 2024).
 
     Municipalities merged or renumbered after the geometry's year have no polygon: their counts go to the polygons of the same Kreis (first 5 digits), pro rata to the LAU population, so

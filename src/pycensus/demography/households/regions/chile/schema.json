@@ -6,21 +6,42 @@
    "definition": "Total dwellings (Censo 2017), Total Viviendas across urban+rural.",
    "type": "count",
    "unit": "",
-   "global": "households"
+   "global": "households",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "ownerHouseholds": {
    "info": "Households that own their dwelling",
    "definition": "Households that own their dwelling. (INE Censo 2024, block level.)",
    "type": "count",
    "unit": "",
-   "global": "ownerHouseholds"
+   "global": "ownerHouseholds",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "singlePersonHouseholds": {
    "info": "Households with a single resident",
    "definition": "Households with a single resident. (INE Censo 2024, block level.)",
    "type": "count",
    "unit": "",
-   "global": "singlePersonHouseholds"
+   "global": "singlePersonHouseholds",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

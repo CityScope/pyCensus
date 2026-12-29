@@ -393,6 +393,7 @@ def test_real_cbs_new_fields_present_at_statistical_area_level():
 
 
 @pytest.mark.network
+@pytest.mark.network
 def test_no_finer_real_population_geography_below_statistical_area():
     """Task 1 finding, recorded as a live regression check: CBS's own
     'שכונות' (neighborhoods) ArcGIS layer -- the only real, live,

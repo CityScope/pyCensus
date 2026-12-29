@@ -28,7 +28,14 @@
     "gemeinde",
     "kreis"
    ],
-   "country_column": "pendlerJobsAtWorkplace"
+   "country_column": "pendlerJobsAtWorkplace",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "jobs",
@@ -54,7 +61,14 @@
     "gemeinde",
     "kreis"
    ],
-   "country_column": "residentWorkers"
+   "country_column": "residentWorkers",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "jobs",
@@ -80,7 +94,14 @@
     "gemeinde",
     "kreis"
    ],
-   "country_column": "sameGemeindeWorkers"
+   "country_column": "sameGemeindeWorkers",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "jobs",
@@ -106,7 +127,14 @@
     "gemeinde",
     "kreis"
    ],
-   "country_column": "workplace_in_commuters"
+   "country_column": "workplace_in_commuters",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "jobs",
@@ -132,7 +160,14 @@
     "gemeinde",
     "kreis"
    ],
-   "country_column": "workplace_out_commuters"
+   "country_column": "workplace_out_commuters",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ],
  "years": [

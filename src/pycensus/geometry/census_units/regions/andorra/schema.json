@@ -1,6 +1,7 @@
 {
   "level": "group",
   "country": "andorra",
+  "iso": ["AD", "AND"],
   "info": "Geometry levels of Andorra.",
   "levels": {
     "nation": {

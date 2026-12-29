@@ -2,9 +2,7 @@
 
 Technical aspects:
     Real boundaries, no fabrication. Two live, unauthenticated ArcGIS
-    endpoints are used (verified 2026-08-19/2026-08-20, see
-    :mod:`pycensus.israel.constants` for exact URLs and field
-    cross-checks):
+    endpoints are used:
 
     - CBS's own hosted ArcGIS Online layer (``STAT_AREAS_2022_URL``) for
       statistical-area polygons.

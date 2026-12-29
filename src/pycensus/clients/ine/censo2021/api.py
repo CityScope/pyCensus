@@ -1,44 +1,15 @@
 """API client for Spain's Censo de Poblacion y Viviendas 2021 (SDC21) dissemination API.
 
 Technical aspects:
-    This is a *different* real, public, keyless INE API from
-    ``spain.api``'s Tempus3/PC-Axis Padron sources -- INE's "Sistema de
-    Difusion de los Censos de Poblacion y Viviendas 2021" (SDC21), a
-    dedicated POST-JSON API documented at
-    https://www.ine.es/dyngs/DataLab/es/manual.html?cid=1259945952385.
+    A keyless POST-JSON API (``https://www.ine.es/Censo2021/api``), separate
+    from the Tempus3/Padron one; manual:
+    https://www.ine.es/dyngs/DataLab/es/manual.html?cid=1259945952385. Example:
+    ``{"tabla": "per.ppal", "idioma": "ES", "metrica": ["SPERSONAS"],
+    "variables": ["ID_RESIDENCIA_N3", "ID_RESIDENCIA_N5"]}``.
 
-    Verified live 2026-08-22:
-        ``POST https://www.ine.es/Censo2021/api``
-        ``{"tabla": "per.ppal", "idioma": "ES", "metrica": ["SPERSONAS"],
-           "variables": ["ID_RESIDENCIA_N3", "ID_RESIDENCIA_N5"]}``
-        returns 36,333 rows, one per real census section nationwide, each
-        keyed by a 10-digit ``CUSEC``-format code embedded in
-        ``ID_RESIDENCIA_N5`` (e.g. ``"Seccion 0105101001"``) -- the same
-        section-code format ``spain.api.fetch_padron_secciones`` already
-        uses. Summing every section's value for
-        ``variables=["ID_ESREAL_GR5"]`` (education) gives 47,400,798;
-        summing ``["ID_RELA2"]`` (activity status) also gives 47,400,798;
-        summing ``["ID_LUGAR_NAC_EXT_N1"]`` (birthplace) also gives
-        47,400,798 -- all three internally consistent with each other and
-        matching Spain's real published 2021 census population
-        (47,385,107) to within ~0.03%, the expected effect of INE's
-        statistical-disclosure-control rounding of the 2021 census
-        microdata. Querying ``table="hog"``, ``metrica="SHOGARES"``
-        nationwide gives 18,539,214 households, matching INE's own
-        published Censo 2021 household count of "18.539.223" (Nota de
-        Prensa) almost exactly. Donostia-San Sebastian (municipality code
-        "20069")'s 144 real sections summed to 187,881 residents, matching
-        its well-documented ~188,000 2021 population.
-
-    Only census-*section*-level (and coarser, by summing) geography is
-    verified here -- the API's ``ID_RESIDENCIA_N4``/``N5`` variables give
-    district/section, nothing finer (no manzana-level variable exists in
-    this API; see :mod:`pycensus.clients.ine.geography` module
-    docstring for why manzana boundaries themselves also aren't
-    implemented).
-
-    No API key is required -- this is INE's own public, unauthenticated
-    endpoint.
+    ``ID_RESIDENCIA_N5`` carries the 10-digit section code, as
+    ``spain.api.fetch_padron_secciones``. The finest geography is the census
+    section. Counts are rounded for disclosure control.
 
 Source:
     https://www.ine.es/Censo2021/api
@@ -58,21 +29,8 @@ from pycensus.clients.ine import _http as _ine_http
 
 CENSO2021_API_URL = "https://www.ine.es/Censo2021/api"
 
-# Real, live-observed failure modes (2026-08-25, fetching all 8 Gipuzkoa
-# censo2021 features nationwide back-to-back): the SDC21 API is genuinely
-# slow and occasionally flaky under sequential load, not broken -- a plain
-# `curl` retry of the exact same request that failed always succeeded a
-# moment later. Two distinct transient errors were observed in the same
-# run: (1) an intermittent bare HTTP 404 on a request that succeeds when
-# retried seconds later (server-side hiccup, not a real "not found" -- the
-# table/variable/metric combination is valid, verified in this module's
-# docstring), and (2) a `requests.exceptions.ReadTimeout` at the old 180s
-# default -- the `ID_ESREAL_GR5`/`ID_RELA`/`ID_LUGAR_NAC_EXT_N1` category
-# requests return ~20MB nationwide payloads that took 76-182s in repeated
-# real timing tests, so 180s had no headroom on a slow day. Fixed here with
-# a longer default timeout plus bounded retries with backoff, rather than
-# raising the exception straight up to `censo2021/loader.py`'s
-# swallow-and-fall-back-to-Padron-only handling.
+# The API is slow and flaky under load (stray 404s that succeed on retry, and
+# ~20 MB category queries taking up to ~3 min), hence a long timeout and retries.
 _DEFAULT_TIMEOUT = 300
 _MAX_ATTEMPTS = 4
 _RETRY_BACKOFF_SECONDS = 10
@@ -128,7 +86,7 @@ def fetch_section_breakdown(
 
     payload = None
     if raw_cache_path is not None and raw_cache_path.exists():
-        payload = json.loads(raw_cache_path.read_text())
+        payload = json.loads(raw_cache_path.read_text(encoding="utf-8"))
         if not payload.get("data"):   # an empty answer cached by an earlier failed request (all-zero employed / unemployed in Gipuzkoa): ask again
             payload = None
     if payload is None:

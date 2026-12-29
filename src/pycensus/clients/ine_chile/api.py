@@ -1,50 +1,24 @@
 """Low-level HTTP client for INE Chile's Division Politico Administrativa y Censal service.
 
 Technical aspects:
-    Chile's national statistics agency (INE, Instituto Nacional de
-    Estadisticas, https://www.ine.gob.cl/) does not publish a documented
-    REST API of its own for census tables (its "Geodatos Abiertos" page --
-    https://www.ine.gob.cl/herramientas/portal-de-mapas/geodatos-abiertos
-    -- points to bulk shapefile/geodatabase downloads, and REDATAM
-    (http://redatam-ine.ine.cl/) is a browse-only web app, not an API).
-
-    What *is* real, live, keyless, and verified (2026-08-20) is INE's own
-    Census 2017 "Division Politico Administrativa y Censal" dataset,
-    republished as a queryable Esri ArcGIS FeatureServer by Esri Chile
-    under a CC BY-SA 4.0 license that explicitly names INE as the data
-    source (ArcGIS item id `cae0235c672c4eed808e70c474f5f26b`, license
-    text fetched and confirmed to require only attribution, no commercial
-    restriction -- unlike the OCUC-republished "Comunas_de_Chile" dataset
-    considered and rejected during research for carrying a non-commercial
-    clause):
+    INE Chile has no documented census REST API. Its Census 2017 data is
+    served by an Esri Chile ArcGIS FeatureServer (item
+    ``cae0235c672c4eed808e70c474f5f26b``, CC BY-SA 4.0, attribution only):
 
         https://services.arcgis.com/r7t1P5pnkoOLRdhr/arcgis/rest/services/
         Divisi%C3%B3n_Pol%C3%ADtico_Administrativa_y_Censal/FeatureServer
 
-    It has four layers, each with real Census 2017 attribute columns
-    (T_POB/T_HOM/T_MUJ = total/male/female population, T_VIV = total
-    dwellings) alongside the real DPA geometry and codes:
+    Layers, with geometry, codes and T_POB/T_HOM/T_MUJ (population
+    total/male/female) and T_VIV (dwellings):
 
         0  Regiones   (REGION, NOM_REGION)
         1  Provincias (REGION, PROVINCIA, NOM_PROVIN)
         2  Comunas    (REGION, PROVINCIA, COMUNA, NOM_COMUNA)
         3  Distritos  (REGION, ..., COMUNA, COD_DISTRI, CODIGO_C17)
 
-    Cross-checked against real, independently published figures: Region
-    Metropolitana de Santiago T_POB=7,112,808; comuna Santiago
-    T_POB=404,495; summing T_POB across all 16 regions gives exactly
-    17,574,003 -- Chile's real published Census 2017 national total
-    population. Comuna-level codes ("COMUNA": "13101" for Santiago,
-    "8101" for Concepcion once zero-padded) match real published DIVIPOLA
-    /CUT codes.
-
-    Every query below fetches geometry *and* attributes in a single
-    request (`f=geojson`, `outFields=*`), then caches the raw GeoJSON
-    response on disk (independent of `pycensus.cache`'s parquet cache).
-    `geography.py` reads geometry+GEOID from the cached file;
-    `ine/loader.py` reads attribute columns from the very same cached
-    file, so a boundary fetch and a data fetch for the same
-    level/region never trigger two separate network calls.
+    Comuna codes are the CUT codes (8101 needs zero-padding). Each query gets
+    geometry and attributes at once and caches the GeoJSON, so
+    `geography.py` and `ine/loader.py` share one download.
 """
 
 from __future__ import annotations
@@ -158,7 +132,7 @@ def fetch_features(level: str, region: str, data_dir: Optional[str] = None) -> d
     return data
 
 
-def build_geoid(level: str, raw_code) -> str:
+def build_geoid(level: str, raw_code: str) -> str:
     """Zero-pad a raw DPA code (as returned by the API, e.g. "8" or "8101") to its real GEOID width.
 
     Args:

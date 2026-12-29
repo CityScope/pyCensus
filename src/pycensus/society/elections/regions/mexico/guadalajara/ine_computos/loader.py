@@ -20,6 +20,7 @@ NOT implemented (blocked / not published)
 """
 
 from __future__ import annotations
+from typing import Any
 
 import glob
 import io
@@ -132,7 +133,7 @@ def load_all(scope: str = "national", census_geometry: Optional[Dict[str, gpd.Ge
     return run_pipeline(geom, counts, scope, e["year"], "mex", _census(census_geometry), worldpop_path, unit_label="seccion")
 
 
-def load(scope: str = "national", level: str = "ageb", **kw) -> pd.DataFrame:
+def load(scope: str = "national", level: str = "ageb", **kw: Any) -> pd.DataFrame:
     """Example: ``load("national", level="ageb", aoi=gdf)``; levels ``ageb``, ``manzana``, ``h3``, ``seccion``.
 
     Args:

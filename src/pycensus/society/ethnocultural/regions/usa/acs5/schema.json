@@ -212,7 +212,14 @@
    "partitions": [
     "birthplace_foreign_born"
    ],
-   "country_column": "foreignBornPopulation"
+   "country_column": "foreignBornPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "limitedEnglishHouseholds",
@@ -248,7 +255,14 @@
     "state",
     "nation"
    ],
-   "country_column": "limitedEnglishHouseholds"
+   "country_column": "limitedEnglishHouseholds",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "nativity_universe",
@@ -279,7 +293,14 @@
     "state",
     "nation"
    ],
-   "country_column": "nativity_universe"
+   "country_column": "nativity_universe",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "nonCitizenPopulation",
@@ -311,7 +332,14 @@
     "state",
     "nation"
    ],
-   "country_column": "nonCitizenPopulation"
+   "country_column": "nonCitizenPopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "naturalizedCitizenPopulation",
@@ -343,7 +371,14 @@
     "state",
     "nation"
    ],
-   "country_column": "naturalizedCitizenPopulation"
+   "country_column": "naturalizedCitizenPopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

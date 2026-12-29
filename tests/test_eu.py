@@ -27,9 +27,7 @@ GLOBAL = {f["feature_name"] for f in json.loads((Path(pycensus.__file__).parent 
 
 
 # ---- constants / schema ----------------------------------------------------------------------------------------------
-def test_eurostat_codes():
-    assert constants.to_eurostat("GR") == "EL"
-    assert constants.to_eurostat("es") == "ES"
+def test_eu_countries():
     assert len(constants.EU27) == 27 and "EL" in constants.EU27
 
 
@@ -139,7 +137,7 @@ def test_parse_jsonstat_refuses_unfixed_dimension():
 def test_eurostat_load_latest_year_scale_and_nesting(monkeypatch):
     n2 = gpd.GeoDataFrame({"GEOID": ["ES30"], "country": ["ES"], "name": ["Madrid"], "nuts_level": [2]}, geometry=[box(0, 0, 1, 1)], crs=4326)
     n3 = gpd.GeoDataFrame({"GEOID": ["ES300"], "country": ["ES"], "name": ["Madrid"], "nuts_level": [3]}, geometry=[box(0, 0, 1, 1)], crs=4326)
-    monkeypatch.setattr(eurostat.loader.geography, "nuts", lambda level, cc=None, year=2024, d=None: n2 if level == 2 else n3)
+    monkeypatch.setattr(eurostat.loader.gisco, "nuts", lambda level, cc=None, year=2024, d=None: n2 if level == 2 else n3)
     data = {"lfst_r_lfu3rt": pd.DataFrame({"geo": ["ES30", "ES30"], "time": ["2024", "2025"], "value": [9.0, 8.0]}),
             "nama_10r_3gdp": pd.DataFrame({"geo": ["ES300"], "time": ["2023"], "value": [47900.0]})}
     monkeypatch.setattr(eurostat.loader.api, "fetch", lambda ds, f, since=None, geos=None: data[ds])

@@ -24,7 +24,7 @@ import geopandas as gpd
 import pytest
 from shapely.geometry import box
 
-from pycensus.clients.eustat import constants, geography, utils
+from pycensus.clients.eustat import constants, geography
 from pycensus.clients.eustat.eustat import loader
 from pycensus.clients.eustat.eustat.schema import SCHEMA
 

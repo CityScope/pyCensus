@@ -11,6 +11,7 @@ Counts = weighted workers (``n22``) x the published percentage.
     gdf = cbs_commute.load(aoi=aoi)          # GEOID, level, locality code, name, geometry, commuter counts
 """
 from __future__ import annotations
+from typing import Any
 
 import json
 import re
@@ -89,7 +90,7 @@ def national(cache_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     return res
 
 
-def load(aoi: Optional[gpd.GeoDataFrame] = None, level: str = "commute_area", cache_dir: Optional[str] = None, **_) -> gpd.GeoDataFrame:
+def load(aoi: Optional[gpd.GeoDataFrame] = None, level: str = "commute_area", cache_dir: Optional[str] = None, **_: Any) -> gpd.GeoDataFrame:
     """Commute modes of the 2022 census by statistical sub-quarter / locality, inside ``aoi``.
 
     Args:

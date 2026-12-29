@@ -90,7 +90,14 @@
     "state",
     "nation"
    ],
-   "country_column": "householdsRenter"
+   "country_column": "householdsRenter",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "rentBurdenPopulation",
@@ -118,7 +125,14 @@
     "state",
     "nation"
    ],
-   "country_column": "rentBurdenPopulation"
+   "country_column": "rentBurdenPopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "rentBurdened",
@@ -150,7 +164,14 @@
     "state",
     "nation"
    ],
-   "country_column": "rentBurdened"
+   "country_column": "rentBurdened",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "rentMedianGross",
@@ -178,7 +199,14 @@
     "state",
     "nation"
    ],
-   "country_column": "rentMedianGross"
+   "country_column": "rentMedianGross",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

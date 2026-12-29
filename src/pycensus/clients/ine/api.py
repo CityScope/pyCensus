@@ -11,21 +11,14 @@ Technical aspects:
     for every one of Spain's ~8,131 municipalities, three rows (Total /
     Hombres / Mujeres) each carrying that municipality's latest annual
     population figure and -- when queried with ``tip=AM`` -- a ``MetaData``
-    block that includes the municipality's real 5-digit INE code (verified
-    2026-08-19: ``GET
-    https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/29005?nult=1&tip=AM``
-    returns ``{"MetaData": [{"T3_Variable": "Municipios", "Codigo": "44001",
-    "Nombre": "Ababuj", ...}], "Data": [{"Anyo": 2025, "Valor": 73.0}]}``
-    -- and summing every municipality's "Total" value across the whole
-    country gives 47,385,107, which matches INE table 2915's "Total
-    Nacional" figure for 2021 exactly).
+    block that includes the municipality's real 5-digit INE code.
 
     No API key is required for this endpoint -- it is INE's own public read
     API, not a third-party service needing registration.
 
     Population *by census section* (see :func:`fetch_padron_secciones`
     below) comes from a different, real, keyless source -- per-province
-    PC-Axis/CSV files, not the Tempus3 JSON API -- verified 2026-08-20.
+    PC-Axis/CSV files, not the Tempus3 JSON API-20.
 
 Source:
     https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/29005
@@ -72,7 +65,7 @@ def fetch_padron_municipios(raw_cache_path: Optional[Path] = None, timeout: int 
         requests.HTTPError: If the INE API request fails.
     """
     if raw_cache_path is not None and raw_cache_path.exists():
-        payload = json.loads(raw_cache_path.read_text())
+        payload = json.loads(raw_cache_path.read_text(encoding="utf-8"))
     else:
         url = f"{TEMPUS_BASE_URL}/{PADRON_MUNICIPIOS_TABLE}"
         response = _ine_http.get(url, params={"nult": 1, "tip": "AM"}, timeout=timeout)
@@ -122,7 +115,7 @@ def _parse_padron_payload(payload: list) -> pd.DataFrame:
 # operation's "Por secciones censales" results page:
 # https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177012&menu=resultados&idp=1254734710990
 #
-# Verified live 2026-08-20: that page's "Por secciones censales" selector
+#: that page's "Por secciones censales" selector
 # points at PC-Axis file directories under
 # https://www.ine.es/dynt3/inebase/index.htm?type=pcaxis&path=/t20/e245/p07/a<YEAR>
 # with 2022 the most recent year published (the 2023+ dropdown options do

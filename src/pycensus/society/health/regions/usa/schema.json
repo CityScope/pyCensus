@@ -6,28 +6,56 @@
    "definition": "People with a disability.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "disability_universe": {
    "info": "Civilian noninstitutionalized population",
    "definition": "Civilian noninstitutionalized population (universe of the disability table).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "health_insurance_universe": {
    "info": "Civilian noninstitutionalized population",
    "definition": "Civilian noninstitutionalized population (universe of the health-insurance table).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "uninsuredPopulation": {
    "info": "People with no health insurance coverage",
    "definition": "People with no health insurance coverage.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

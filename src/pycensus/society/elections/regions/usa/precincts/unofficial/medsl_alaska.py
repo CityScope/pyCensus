@@ -9,6 +9,8 @@ join the district pool. The result is then calibrated to the FEC state total (``
 """
 
 from __future__ import annotations
+from typing import TYPE_CHECKING
+from typing import Optional, Union
 
 import re
 
@@ -18,6 +20,9 @@ import pandas as pd
 
 from pycensus.society.elections.common import default_elections_cache
 from pycensus.society.elections.regions.usa.precincts.unofficial import medsl
+
+if TYPE_CHECKING:
+    from pathlib import Path
 
 ATTRIBUTION = ("Precinct votes: MEDSL Precinct-Level Returns 2024 (doi:10.7910/DVN/NYTPDU), unofficial; Alaska's absentee, early, question and overseas ballots are reported "
                "per State House district and spread over that district's precincts in proportion to election-day votes. Polygons: Census Bureau 2020 voting districts.")
@@ -33,7 +38,7 @@ def _raw(cache_dir=None) -> pd.DataFrame:
     return d
 
 
-def load(state_fips: str = "02", cache_dir=None) -> gpd.GeoDataFrame:
+def load(state_fips: str = "02", cache_dir: Optional[Union[str, Path]] = None) -> gpd.GeoDataFrame:
     """Alaska 2024 presidential votes (MEDSL) on the state's voting districts, pooled votes spread by district.
 
     Args:

@@ -1,0 +1,38 @@
+{
+ "country": "spain",
+ "source": "all_trips",
+ "full_name": "Spanish cities: mode shares of all trips from the household mobility surveys printed in reports (metropolitan mobility observatory, Las Palmas de Gran Canaria, Balearic Islands)",
+ "url": "https://observatoriomovilidad.es/wp-content/uploads/2026/03/2025-Datos-2023-24.pdf",
+ "levels": [
+  "municipality"
+ ],
+ "features": [
+  {
+   "category": "commuting",
+   "feature_name": "share_transit",
+   "original_name": "Transporte público",
+   "info": "Share of trips by public transport",
+   "definition": "Share of all the trips (every purpose) made by public transport, household mobility survey of the city.",
+   "type": "share",
+   "unit": "",
+   "resampling_up": "weighted_mean",
+   "resampling_down": "copy",
+   "native_levels": [
+    "municipality"
+   ],
+   "measurement": "estimate",
+   "subtopic": "trips_by_mode",
+   "data_type": "survey",
+   "count": false,
+   "country_column": "transit_share",
+   "universe_note": "all trips: of the residents (Las Palmas, Balearic Islands) or made in the city (the observatory's cities)",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
+  }
+ ]
+}

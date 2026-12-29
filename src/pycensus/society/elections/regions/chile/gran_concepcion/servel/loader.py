@@ -24,6 +24,7 @@ NOT implemented (not found as bulk open data)
 """
 
 from __future__ import annotations
+from typing import Any
 
 import json
 import logging
@@ -79,7 +80,7 @@ def _geocode(locales: pd.DataFrame, raw: Path, online: bool = True) -> Dict[str,
     import requests
 
     cache_f = raw / "locales_geocoded.json"
-    cache = json.loads(cache_f.read_text()) if cache_f.exists() else {}
+    cache = json.loads(cache_f.read_text(encoding="utf-8")) if cache_f.exists() else {}
     for _, r in locales.iterrows():
         k = str(r["cod_local_votacion"])
         if k in cache or not online:
@@ -219,7 +220,7 @@ def load_all(scope: str = "national", census_geometry: Optional[Dict[str, gpd.Ge
     return run_pipeline(geom, counts, scope, e["year"], "chl", _census(census_geometry, aoi), worldpop_path, unit_label="local")
 
 
-def load(scope: str = "national", level: str = "manzana", **kw) -> pd.DataFrame:
+def load(scope: str = "national", level: str = "manzana", **kw: Any) -> pd.DataFrame:
     """Example: ``load("national", level="manzana", aoi=gdf)``; levels ``manzana``, ``zona``, ``h3``, ``local``.
 
     Args:

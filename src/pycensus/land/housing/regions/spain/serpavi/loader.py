@@ -3,7 +3,7 @@
 Technical aspects:
     Source: MIVAU bulk workbook (tax data, Modelo 100 + Catastro), one sheet per level ('Secciones censales', 'Distritos', 'Municipios',
     'Provincias', 'CCAA'); columns are ``<MEASURE>_<GROUP>_<YY>``. The server answered 403 to plain curl but serves the CDN file
-    (verified 2026-10-25, 71 MB) to browser-like headers (``_http.BROWSER_HEADERS``). Sections follow the INE 2021 census section code
+ to browser-like headers (``_http.BROWSER_HEADERS``). Sections follow the INE 2021 census section code
     (``CUSEC``, 10 digits), so GEOID matches ``spain.ine``/``censo2021``.
 
     Measures kept (monthly EUR/m2, rent per property, area, count): group VC = collective housing (flats; used for the headline value),

@@ -6,7 +6,42 @@
    "definition": "Dwellings/households with an automobile or light truck. Matches global_schema.json's carHouseholds ('households with at least one car or more').",
    "type": "count",
    "unit": "",
-   "global": "carHouseholds"
+   "global": "carHouseholds",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "carHouseholdsShare": {
+   "info": "Dwellings with a car or van",
+   "definition": "Dwellings with a car or van. INEGI PCN_VPH_AUTOM, survey estimate.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "noMotorVehicleHouseholds": {
+   "info": "Dwellings without car or motorcycle",
+   "definition": "Dwellings without car or motorcycle. INEGI VPH_NDACMM.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

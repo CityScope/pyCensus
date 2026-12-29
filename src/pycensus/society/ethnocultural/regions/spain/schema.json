@@ -6,91 +6,182 @@
    "definition": "Eustat municipal statistic 'bornElsewhereInSpainPopulation' (BDE table PX_010154_cepv1_ep16c.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "bornInEuskadiPopulation": {
    "info": "Eustat municipal statistic 'bornInEuskadiPopulation'",
    "definition": "Eustat municipal statistic 'bornInEuskadiPopulation' (BDE table PX_010154_cepv1_ep16c.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "foreignBornPopulation": {
    "info": "Residents born abroad",
    "definition": "Residents born abroad (SDC21 per.ppal table, ID_LUGAR_NAC_EXT_N1 category 'Extranjero'). Live-verified nationwide total 7,254,795 abroad + 40,146,003 in Spain = 47,400,798, consistent with the other per.ppal breakdowns.",
    "type": "count",
    "unit": "",
-   "global": "foreignBornPopulation"
+   "global": "foreignBornPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "foreignEU27Population": {
    "info": "Residents with the nationality of another EU27 country",
    "definition": "Residents with the nationality of another EU27 country. (Eustat, by census section, 2025-01-01.)",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "foreignOtherPopulation": {
    "info": "Residents with a non-EU27 foreign nationality",
    "definition": "Residents with a non-EU27 foreign nationality. (Eustat, by census section, 2025-01-01.)",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "nationalityAsiaOceaniaPopulation": {
    "info": "Eustat municipal statistic",
    "definition": "Eustat municipal statistic 'nationalityAsiaOceaniaPopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "nationalityEasternEuropePopulation": {
    "info": "Eustat municipal statistic",
    "definition": "Eustat municipal statistic 'nationalityEasternEuropePopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "nationalityMaghrebPopulation": {
    "info": "Eustat municipal statistic 'nationalityMaghrebPopulation'",
    "definition": "Eustat municipal statistic 'nationalityMaghrebPopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "nationalityOtherAfricaPopulation": {
    "info": "Eustat municipal statistic",
    "definition": "Eustat municipal statistic 'nationalityOtherAfricaPopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "nationalityOtherAmericaPopulation": {
    "info": "Eustat municipal statistic",
    "definition": "Eustat municipal statistic 'nationalityOtherAmericaPopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "nationalityOtherEuropePopulation": {
    "info": "Eustat municipal statistic",
    "definition": "Eustat municipal statistic 'nationalityOtherEuropePopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "nationalitySouthAmericaPopulation": {
    "info": "Eustat municipal statistic",
    "definition": "Eustat municipal statistic 'nationalitySouthAmericaPopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "nationalitySpainPopulation": {
    "info": "Eustat municipal statistic 'nationalitySpainPopulation'",
    "definition": "Eustat municipal statistic 'nationalitySpainPopulation' (BDE table PX_010154_cepv1_ep18.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  },
  "ethnoculturalMinority": {

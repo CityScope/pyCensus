@@ -90,7 +90,14 @@
     "state",
     "nation"
    ],
-   "country_column": "publicTransportCommuters"
+   "country_column": "publicTransportCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "walkCommuters",
@@ -119,7 +126,14 @@
     "state",
     "nation"
    ],
-   "country_column": "walkCommuters"
+   "country_column": "walkCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "bikeCommuters",
@@ -148,7 +162,14 @@
     "state",
     "nation"
    ],
-   "country_column": "bikeCommuters"
+   "country_column": "bikeCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "commutersNotWorkingFromHome",
@@ -176,7 +197,14 @@
     "state",
     "nation"
    ],
-   "country_column": "commutersNotWorkingFromHome"
+   "country_column": "commutersNotWorkingFromHome",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

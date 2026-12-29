@@ -7,6 +7,7 @@ split pro rata (ACS 1940-49 -> 50 % before 1945; German 1919-48 -> 26/30 before 
 assumed to start in 1900. Unknown-year dwellings are not part of the denominator (the shares of the known ones sum to 1).
 """
 from __future__ import annotations
+from typing import TYPE_CHECKING
 
 import json
 from functools import lru_cache
@@ -14,6 +15,9 @@ from pathlib import Path
 from typing import Dict, List, Optional, Sequence
 
 import numpy as np
+
+if TYPE_CHECKING:
+    import pandas as pd
 
 _FILE = Path(__file__).resolve().parent / "reference" / "year_built_bands.json"
 SHARE_NAMES = ("dwellings_built_before_1945_share", "dwellings_built_1945_1970_share", "dwellings_built_1970_2000_share", "dwellings_built_after_2000_share")
@@ -46,7 +50,7 @@ def band_fractions(first: Optional[int], last: Optional[int], edges: Sequence[in
     return np.array([max(0, min(b, hi) - max(a, lo)) / span for lo, hi in zip(cuts[:-1], cuts[1:])], dtype=float)
 
 
-def shares_from_bands(df, columns: Dict[str, Sequence[Optional[int]]], scale: float = 1.0) -> pd.DataFrame:
+def shares_from_bands(df: pd.DataFrame, columns: Dict[str, Sequence[Optional[int]]], scale: float = 1.0) -> pd.DataFrame:
     """`DataFrame` with the four `SHARE_NAMES` columns (NaN where no band has data); `scale` 100 gives percentages.
 
     Args:
@@ -70,7 +74,7 @@ def shares_from_bands(df, columns: Dict[str, Sequence[Optional[int]]], scale: fl
     return pd.DataFrame(out * scale, index=df.index, columns=list(SHARE_NAMES))
 
 
-def pick_source(columns) -> Optional[dict]:
+def pick_source(columns: Sequence[str]) -> Optional[dict]:
     """The first configured source with at least one band column in `columns`.
 
     Args:
@@ -83,7 +87,7 @@ def pick_source(columns) -> Optional[dict]:
     return None
 
 
-def add_year_built_shares(df, scale: Optional[float] = None):
+def add_year_built_shares(df: pd.DataFrame, scale: Optional[float] = None) -> pd.DataFrame:
     """Add the four share columns to `df` (in place) from the first source whose band columns are present; no-op when none or already present.
 
     Args:
@@ -109,7 +113,7 @@ def add_year_built_shares(df, scale: Optional[float] = None):
     return df
 
 
-def drop_intermediate_bands(df):
+def drop_intermediate_bands(df: pd.DataFrame) -> pd.DataFrame:
     """`df` without the raw band columns of `intermediate` sources once the four shares exist (map inputs only).
 
     Args:

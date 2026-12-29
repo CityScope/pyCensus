@@ -182,7 +182,7 @@ def load(
             code, or 5-digit municipality code, matching ``level``.
             Derived from ``aoi`` if omitted (``aoi`` is then required).
         level: Standard geometry level name. Uses the same real,
-            live-verified boundary levels as ``spain.ine.load``
+            verified boundary levels as ``spain.ine.load``
             (nation/autonomous_community/province/municipality/section),
             since both sources share :mod:`pycensus.clients.ine.geography`.
         year: Vintage year. SDC21's 2021 census is the only vintage

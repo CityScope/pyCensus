@@ -1,4 +1,4 @@
-"""Audit of every source of the package against the standards of docs/CONTRIBUTING_SOURCES.md, SCHEMAS.md, TRANSPORT_SOURCES.md and COLUMN_NAMES.md.
+"""Audit of every source of the package against the standards of CONTRIBUTING.md, SCHEMAS.md, TRANSPORT_SOURCES.md and COLUMN_NAMES.md.
 
     python tools/audit_standards.py                  # a summary per check
     python tools/audit_standards.py --details        # every finding
@@ -135,7 +135,7 @@ def findings() -> list:
             if "resampling_up" not in c or "resampling_down" not in c:
                 add("col_resampling", n)
             ty = c.get("type")
-            want = ty == "count" and not RELATIVE.search(n)
+            want = ty == "count" and (n.endswith("_votes") or not RELATIVE.search(n))   # "per" inside a party name
             if "count" not in c:
                 add("count_flag", f"{n}: no count flag (expected {str(want).lower()})")
             elif c["count"] is not want:

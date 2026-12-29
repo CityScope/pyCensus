@@ -9,12 +9,7 @@ Technical aspects:
 
         https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_{state}_cpv2020_csv.zip
 
-    (verified real 2026-08-19 -- see
-    :data:`pycensus.mexico.constants.CENSUS_2020_URLS`; several
-    superficially-plausible INEGI URLs return a ~2.3KB generic HTML "not
-    found" page with a 200 status instead of 404, so every URL used here
-    was confirmed with a real ``Content-Type: application/x-zip-compressed``
-    and non-trivial ``Content-Length``, not just a 200).
+.
 
     ITER mixes three grains of row in one file, keyed by
     ``ENTIDAD``/``MUN``/``LOC``:
@@ -37,7 +32,7 @@ Technical aspects:
 
         https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/ageb_manzana/ageb_mza_urbana_{state}_cpv2020_csv.zip
 
-    (verified real 2026-08-20 -- state "14" (Jalisco) returns a real
+    (state "14" (Jalisco) returns a real
     ``application/zip``-ish, ~15.9MB zip containing
     ``conjunto_de_datos/conjunto_de_datos_ageb_urbana_14_cpv2020.csv``, a
     real ~230-column, latin-1-encoded CSV with columns
@@ -237,7 +232,7 @@ def _read_resageburb(state: str, data_dir: Optional[str] = None) -> pd.DataFrame
     # column header. Decoded byte-for-byte as latin-1, the 3-byte UTF-8 BOM
     # (EF BB BF) becomes the 3 separate characters "ï»¿" prepended to
     # "ENTIDAD" -- NOT the single U+FEFF BOM codepoint a naive `.lstrip("﻿")`
-    # would expect (verified live 2026-08-20: states 16/18/32 have this
+    # would expect (: states 16/18/32 have this
     # prefix, state 14 doesn't). Because the BOM changes the literal column
     # name, passing `dtype={"ENTIDAD": str, ...}` to `read_csv` silently
     # fails to constrain that one column on affected files -- it's read
@@ -275,7 +270,7 @@ def fetch_block_totals(state: str, data_dir: Optional[str] = None) -> pd.DataFra
     """Fetch every block (manzana) row (``MZA!="000"``) from RESAGEBURB.
 
     Note:
-        Live-verified end-to-end against the real block boundary join
+        verified end-to-end against the real block boundary join
         2026-08-22 (see :mod:`pycensus.mexico.geography` module
         docstring for the match-rate/population cross-check evidence).
 

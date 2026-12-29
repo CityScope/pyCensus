@@ -6,28 +6,56 @@
    "definition": "dwellingsIndigenous (INE Censo 2024, block level.)",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "foreignBornPopulation": {
    "info": "Number of residents born outside the country in which the",
    "definition": "Number of residents born outside the country in which the geographic area is located. (INE Censo 2024, block level.)",
    "type": "count",
    "unit": "",
-   "global": "foreignBornPopulation"
+   "global": "foreignBornPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "ethnoculturalMinority": {
    "info": "Number of residents belonging to an ethnic, racial",
    "definition": "Number of residents belonging to an ethnic, racial, Indigenous, or other officially defined minority population category according to the country's census classification. (INE Censo 2024, block level.)",
    "type": "count",
    "unit": "",
-   "global": "ethnoculturalMinority"
+   "global": "ethnoculturalMinority",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religiousPopulation": {
    "info": "Number of residents reporting affiliation with any religion",
    "definition": "Number of residents reporting affiliation with any religion or religious denomination. (INE Censo 2024, block level.)",
    "type": "count",
    "unit": "",
-   "global": "religiousPopulation"
+   "global": "religiousPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

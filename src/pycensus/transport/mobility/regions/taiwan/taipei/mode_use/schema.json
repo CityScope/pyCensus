@@ -32,7 +32,14 @@
    "native_levels": [
     "district"
    ],
-   "country_column": "transit_commute_share"
+   "country_column": "transit_commute_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "commuting",
@@ -54,7 +61,14 @@
    "native_levels": [
     "district"
    ],
-   "country_column": "green_commute_share"
+   "country_column": "green_commute_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "commuting",
@@ -76,7 +90,14 @@
    "native_levels": [
     "district"
    ],
-   "country_column": "nonmotorised_commute_share"
+   "country_column": "nonmotorised_commute_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "commuting",
@@ -98,7 +119,14 @@
    "native_levels": [
     "district"
    ],
-   "country_column": "private_motorised_commute_share"
+   "country_column": "private_motorised_commute_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "commuting",
@@ -120,7 +148,14 @@
    "native_levels": [
     "district"
    ],
-   "country_column": "transit_trip_share"
+   "country_column": "transit_trip_share",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "commuting",
@@ -142,7 +177,14 @@
    "native_levels": [
     "district"
    ],
-   "country_column": "mrt_trip_share"
+   "country_column": "mrt_trip_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "commuting",
@@ -164,7 +206,14 @@
    "native_levels": [
     "district"
    ],
-   "country_column": "bus_trip_share"
+   "country_column": "bus_trip_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "commuting",
@@ -186,7 +235,14 @@
    "native_levels": [
     "district"
    ],
-   "country_column": "taxi_trip_share"
+   "country_column": "taxi_trip_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "commuting",
@@ -208,7 +264,14 @@
    "native_levels": [
     "district"
    ],
-   "country_column": "walk_trip_share"
+   "country_column": "walk_trip_share",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "commuting",
@@ -230,7 +293,14 @@
    "native_levels": [
     "district"
    ],
-   "country_column": "motorcycle_trip_share"
+   "country_column": "motorcycle_trip_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "commuting",
@@ -252,7 +322,14 @@
    "native_levels": [
     "district"
    ],
-   "country_column": "car_trip_share"
+   "country_column": "car_trip_share",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "commuting",
@@ -275,7 +352,14 @@
    "native_levels": [
     "district"
    ],
-   "country_column": "sample_out_yesterday"
+   "country_column": "sample_out_yesterday",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "commuting",
@@ -298,7 +382,14 @@
    "native_levels": [
     "district"
    ],
-   "country_column": "sample_commute_trips"
+   "country_column": "sample_commute_trips",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

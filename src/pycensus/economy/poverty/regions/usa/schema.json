@@ -6,21 +6,42 @@
    "definition": "Number of people with income below 100% of the poverty threshold.",
    "type": "count",
    "unit": "",
-   "global": "povertyPopulation"
+   "global": "povertyPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "povertyPopulation": {
-   "info": "Number of people whose income or economic resources are",
-   "definition": "Number of people whose income or economic resources are below the applicable official poverty threshold.",
+   "info": "Number of people whose poverty status is determined",
+   "definition": "Number of people whose poverty status is determined (the whole that povertyBelow100 is a part of).",
    "type": "count",
    "unit": "",
-   "global": "povertyPopulation"
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "snapHouseholds": {
    "info": "Households that received Food Stamps/SNAP in the past 12",
    "definition": "Households that received Food Stamps/SNAP in the past 12 months.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

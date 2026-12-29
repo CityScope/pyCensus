@@ -34,7 +34,14 @@
    "native_levels": [
     "wahlbezirk"
    ],
-   "country_column": "national_total_votes"
+   "country_column": "national_total_votes",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "elections",
@@ -58,6 +65,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -82,6 +96,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -107,7 +128,14 @@
     "wahlbezirk"
    ],
    "country_column": "national_turnout_rate",
-   "relative_to": "elec_national_2025_electors"
+   "relative_to": "elec_national_2025_electors",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -131,6 +159,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -155,6 +190,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -179,6 +221,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -203,6 +252,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -227,6 +283,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -251,6 +314,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -275,6 +345,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -299,6 +376,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -323,6 +407,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -348,7 +439,14 @@
     "wahlbezirk"
    ],
    "country_column": "national_left_block_share",
-   "relative_to": "elec_national_2025_total_votes"
+   "relative_to": "elec_national_2025_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -373,7 +471,14 @@
     "wahlbezirk"
    ],
    "country_column": "national_right_block_share",
-   "relative_to": "elec_national_2025_total_votes"
+   "relative_to": "elec_national_2025_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -398,7 +503,14 @@
     "wahlbezirk"
    ],
    "country_column": "national_other_share",
-   "relative_to": "elec_national_2025_total_votes"
+   "relative_to": "elec_national_2025_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -422,7 +534,14 @@
    "native_levels": [
     "wahlbezirk"
    ],
-   "relative_to": "elec_national_2025_total_votes"
+   "relative_to": "elec_national_2025_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -446,7 +565,14 @@
    "native_levels": [
     "wahlbezirk"
    ],
-   "relative_to": "elec_national_2025_total_votes"
+   "relative_to": "elec_national_2025_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -470,7 +596,14 @@
    "native_levels": [
     "wahlbezirk"
    ],
-   "relative_to": "elec_national_2025_total_votes"
+   "relative_to": "elec_national_2025_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -494,7 +627,14 @@
    "native_levels": [
     "wahlbezirk"
    ],
-   "relative_to": "elec_national_2025_total_votes"
+   "relative_to": "elec_national_2025_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -518,7 +658,14 @@
    "native_levels": [
     "wahlbezirk"
    ],
-   "relative_to": "elec_national_2025_total_votes"
+   "relative_to": "elec_national_2025_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -542,7 +689,14 @@
    "native_levels": [
     "wahlbezirk"
    ],
-   "relative_to": "elec_national_2025_total_votes"
+   "relative_to": "elec_national_2025_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -566,7 +720,14 @@
    "native_levels": [
     "wahlbezirk"
    ],
-   "relative_to": "elec_national_2025_total_votes"
+   "relative_to": "elec_national_2025_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -591,7 +752,14 @@
    "native_levels": [
     "wahlbezirk"
    ],
-   "country_column": "state_total_votes"
+   "country_column": "state_total_votes",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "elections",
@@ -615,6 +783,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -639,6 +814,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -664,7 +846,14 @@
     "wahlbezirk"
    ],
    "country_column": "state_turnout_rate",
-   "relative_to": "elec_state_2025_electors"
+   "relative_to": "elec_state_2025_electors",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -688,6 +877,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -712,6 +908,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -736,6 +939,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -760,6 +970,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -784,6 +1001,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -808,6 +1032,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -832,6 +1063,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -856,6 +1094,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -881,7 +1126,14 @@
     "wahlbezirk"
    ],
    "country_column": "state_left_block_share",
-   "relative_to": "elec_state_2025_total_votes"
+   "relative_to": "elec_state_2025_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -906,7 +1158,14 @@
     "wahlbezirk"
    ],
    "country_column": "state_right_block_share",
-   "relative_to": "elec_state_2025_total_votes"
+   "relative_to": "elec_state_2025_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -931,7 +1190,14 @@
     "wahlbezirk"
    ],
    "country_column": "state_other_share",
-   "relative_to": "elec_state_2025_total_votes"
+   "relative_to": "elec_state_2025_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -955,7 +1221,14 @@
    "native_levels": [
     "wahlbezirk"
    ],
-   "relative_to": "elec_state_2025_total_votes"
+   "relative_to": "elec_state_2025_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -979,7 +1252,14 @@
    "native_levels": [
     "wahlbezirk"
    ],
-   "relative_to": "elec_state_2025_total_votes"
+   "relative_to": "elec_state_2025_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1003,7 +1283,14 @@
    "native_levels": [
     "wahlbezirk"
    ],
-   "relative_to": "elec_state_2025_total_votes"
+   "relative_to": "elec_state_2025_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1027,7 +1314,14 @@
    "native_levels": [
     "wahlbezirk"
    ],
-   "relative_to": "elec_state_2025_total_votes"
+   "relative_to": "elec_state_2025_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1051,7 +1345,14 @@
    "native_levels": [
     "wahlbezirk"
    ],
-   "relative_to": "elec_state_2025_total_votes"
+   "relative_to": "elec_state_2025_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1075,7 +1376,14 @@
    "native_levels": [
     "wahlbezirk"
    ],
-   "relative_to": "elec_state_2025_total_votes"
+   "relative_to": "elec_state_2025_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1100,7 +1408,14 @@
    "native_levels": [
     "wahlbezirk"
    ],
-   "country_column": "municipal_total_votes"
+   "country_column": "municipal_total_votes",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "elections",
@@ -1124,6 +1439,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1148,6 +1470,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1173,7 +1502,14 @@
     "wahlbezirk"
    ],
    "country_column": "municipal_turnout_rate",
-   "relative_to": "elec_municipal_2024_electors"
+   "relative_to": "elec_municipal_2024_electors",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1197,6 +1533,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1221,6 +1564,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1245,6 +1595,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1269,6 +1626,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1293,6 +1657,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1317,6 +1688,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1341,6 +1719,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1365,6 +1750,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1389,6 +1781,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "wahlbezirk"
+   ],
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1414,7 +1813,14 @@
     "wahlbezirk"
    ],
    "country_column": "municipal_left_block_share",
-   "relative_to": "elec_municipal_2024_total_votes"
+   "relative_to": "elec_municipal_2024_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1439,7 +1845,14 @@
     "wahlbezirk"
    ],
    "country_column": "municipal_right_block_share",
-   "relative_to": "elec_municipal_2024_total_votes"
+   "relative_to": "elec_municipal_2024_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1464,7 +1877,14 @@
     "wahlbezirk"
    ],
    "country_column": "municipal_other_share",
-   "relative_to": "elec_municipal_2024_total_votes"
+   "relative_to": "elec_municipal_2024_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1488,7 +1908,14 @@
    "native_levels": [
     "wahlbezirk"
    ],
-   "relative_to": "elec_municipal_2024_total_votes"
+   "relative_to": "elec_municipal_2024_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1512,7 +1939,14 @@
    "native_levels": [
     "wahlbezirk"
    ],
-   "relative_to": "elec_municipal_2024_total_votes"
+   "relative_to": "elec_municipal_2024_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1536,7 +1970,14 @@
    "native_levels": [
     "wahlbezirk"
    ],
-   "relative_to": "elec_municipal_2024_total_votes"
+   "relative_to": "elec_municipal_2024_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1560,7 +2001,14 @@
    "native_levels": [
     "wahlbezirk"
    ],
-   "relative_to": "elec_municipal_2024_total_votes"
+   "relative_to": "elec_municipal_2024_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1584,7 +2032,14 @@
    "native_levels": [
     "wahlbezirk"
    ],
-   "relative_to": "elec_municipal_2024_total_votes"
+   "relative_to": "elec_municipal_2024_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1608,7 +2063,14 @@
    "native_levels": [
     "wahlbezirk"
    ],
-   "relative_to": "elec_municipal_2024_total_votes"
+   "relative_to": "elec_municipal_2024_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1632,7 +2094,14 @@
    "native_levels": [
     "wahlbezirk"
    ],
-   "relative_to": "elec_municipal_2024_total_votes"
+   "relative_to": "elec_municipal_2024_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   }
  ]
 }

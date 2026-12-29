@@ -80,7 +80,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "foreignBornPopulation"
+   "country_column": "foreignBornPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "migration",
@@ -109,7 +116,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "bornAbroadPopulation"
+   "country_column": "bornAbroadPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "migration",
@@ -141,7 +155,14 @@
    "partitions": [
     "de_origin_of_foreign_born"
    ],
-   "country_column": "bornEU27Population"
+   "country_column": "bornEU27Population",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "migration",
@@ -173,7 +194,14 @@
    "partitions": [
     "de_origin_of_foreign_born"
    ],
-   "country_column": "bornOtherEuropePopulation"
+   "country_column": "bornOtherEuropePopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "migration",
@@ -205,7 +233,14 @@
    "partitions": [
     "de_origin_of_foreign_born"
    ],
-   "country_column": "bornOtherWorldPopulation"
+   "country_column": "bornOtherWorldPopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -234,7 +269,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "populationRomanCatholic"
+   "country_column": "populationRomanCatholic",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -263,7 +305,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "populationProtestant"
+   "country_column": "populationProtestant",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -292,7 +341,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "populationOtherOrNoReligion"
+   "country_column": "populationOtherOrNoReligion",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

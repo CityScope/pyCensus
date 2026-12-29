@@ -12,6 +12,7 @@ Technical aspects:
     prefixed ``statcan_`` (it is Statistics Canada 2021 Census data).
 """
 from __future__ import annotations
+from typing import Any
 from pycensus.cache import get_data_dir
 
 import hashlib
@@ -155,7 +156,7 @@ def _da_table(canada_dir: str, dauids: list) -> tuple[list, dict]:
 
 
 def load(aoi: Optional[gpd.GeoDataFrame] = None, level: str = "neighbourhood", cache_dir: Optional[str] = None, data_dir: Optional[str] = None,
-         canada_dir: Optional[str] = None, **_ignored) -> gpd.GeoDataFrame:
+         canada_dir: Optional[str] = None, **_ignored: Any) -> gpd.GeoDataFrame:
     """Toronto neighbourhoods (or, with the Ontario Census Profile on disk, dissemination areas) with every schema characteristic.
 
     Args:

@@ -6,182 +6,364 @@
    "definition": "Labour force aged 15 years and over by class of worker including job permanency: All classes of workers.",
    "type": "count",
    "unit": "",
-   "country_column": "classWorkerAllClassesOfWorkers"
+   "country_column": "classWorkerAllClassesOfWorkers",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "classWorkerClassOfWorkerNotApplicable": {
    "info": "Labour force aged 15 years and over by class of worker",
    "definition": "Labour force aged 15 years and over by class of worker including job permanency: Class of worker - not applicable.",
    "type": "count",
    "unit": "",
-   "country_column": "classWorkerClassOfWorkerNotApplicable"
+   "country_column": "classWorkerClassOfWorkerNotApplicable",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "classWorkerEmployee": {
    "info": "Labour force aged 15 years and over by class of worker",
    "definition": "Labour force aged 15 years and over by class of worker including job permanency: Employee.",
    "type": "count",
    "unit": "",
-   "country_column": "classWorkerEmployee"
+   "country_column": "classWorkerEmployee",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "classWorkerSelfEmployed": {
    "info": "Labour force aged 15 years and over by class of worker",
    "definition": "Labour force aged 15 years and over by class of worker including job permanency: Self-employed.",
    "type": "count",
    "unit": "",
-   "country_column": "classWorkerSelfEmployed"
+   "country_column": "classWorkerSelfEmployed",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "class_worker_universe": {
    "info": "Total",
    "definition": "Total - Labour force aged 15 years and over by class of worker including job permanency: total (denominator).",
    "type": "count",
    "unit": "",
-   "country_column": "class_worker_universe"
+   "country_column": "class_worker_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "employedResidents": {
    "info": "Employed residents aged 15+",
    "definition": "Employed residents aged 15+. (2021 Census, City of Toronto neighbourhood profile.)",
    "type": "count",
    "unit": "",
-   "country_column": "employedResidents"
+   "country_column": "employedResidents",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "employmentRate": {
    "info": "Employment rate",
    "definition": "Employment rate (2021 Census, City of Toronto neighbourhood profile).",
    "type": "rate",
    "unit": "%",
-   "country_column": "employmentRate"
+   "country_column": "employmentRate",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   "industryAllIndustries": {
    "info": "Labour force aged 15 years and over by industry",
    "definition": "Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017: All industries.",
    "type": "count",
    "unit": "",
-   "country_column": "industryAllIndustries"
+   "country_column": "industryAllIndustries",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "industryIndustryNotApplicable": {
    "info": "Labour force aged 15 years and over by industry",
    "definition": "Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017: Industry - not applicable.",
    "type": "count",
    "unit": "",
-   "country_column": "industryIndustryNotApplicable"
+   "country_column": "industryIndustryNotApplicable",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "industry_universe": {
    "info": "Total",
    "definition": "Total - Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017: total (denominator).",
    "type": "count",
    "unit": "",
-   "country_column": "industry_universe"
+   "country_column": "industry_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "laborForce": {
    "info": "Labour force, aged 15+",
    "definition": "Labour force (employed + unemployed), aged 15+. (2021 Census, City of Toronto neighbourhood profile.)",
    "type": "count",
    "unit": "",
-   "country_column": "laborForce"
+   "country_column": "laborForce",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "labourEmployed": {
    "info": "Population aged 15 years and over by labour force status",
    "definition": "Population aged 15 years and over by labour force status: Employed.",
    "type": "count",
    "unit": "",
-   "country_column": "labourEmployed"
+   "country_column": "labourEmployed",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "labourInTheLabourForce": {
    "info": "Population aged 15 years and over by labour force status",
    "definition": "Population aged 15 years and over by labour force status: In the labour force.",
    "type": "count",
    "unit": "",
-   "country_column": "labourInTheLabourForce"
+   "country_column": "labourInTheLabourForce",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "labourNotInTheLabourForce": {
    "info": "Population aged 15 years and over by labour force status",
    "definition": "Population aged 15 years and over by labour force status: Not in the labour force.",
    "type": "count",
    "unit": "",
-   "country_column": "labourNotInTheLabourForce"
+   "country_column": "labourNotInTheLabourForce",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "labour_universe": {
    "info": "Total",
    "definition": "Total - Population aged 15 years and over by labour force status: total (denominator).",
    "type": "count",
    "unit": "",
-   "country_column": "labour_universe"
+   "country_column": "labour_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "labourUnemployed": {
    "info": "Population aged 15 years and over by labour force status",
    "definition": "Population aged 15 years and over by labour force status: Unemployed.",
    "type": "count",
    "unit": "",
-   "country_column": "labourUnemployed"
+   "country_column": "labourUnemployed",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "occupationAllOccupations": {
    "info": "Labour force aged 15 years and over by occupation",
    "definition": "Labour force aged 15 years and over by occupation - Broad category - National Occupational Classification (NOC) 2021: All occupations.",
    "type": "count",
    "unit": "",
-   "country_column": "occupationAllOccupations"
+   "country_column": "occupationAllOccupations",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "occupationOccupationNotApplicable": {
    "info": "Labour force aged 15 years and over by occupation",
    "definition": "Labour force aged 15 years and over by occupation - Broad category - National Occupational Classification (NOC) 2021: Occupation - not applicable.",
    "type": "count",
    "unit": "",
-   "country_column": "occupationOccupationNotApplicable"
+   "country_column": "occupationOccupationNotApplicable",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "occupation_universe": {
    "info": "Total",
    "definition": "Total - Labour force aged 15 years and over by occupation - Broad category - National Occupational Classification (NOC) 2021: total (denominator).",
    "type": "count",
    "unit": "",
-   "country_column": "occupation_universe"
+   "country_column": "occupation_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "participationRate": {
    "info": "Participation rate",
    "definition": "Participation rate (2021 Census, City of Toronto neighbourhood profile).",
    "type": "rate",
    "unit": "%",
-   "country_column": "participationRate"
+   "country_column": "participationRate",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   "placeOfWorkNoFixedWorkplaceAddress": {
    "info": "Place of work status for the employed labour force aged 15",
    "definition": "Place of work status for the employed labour force aged 15 years and over: No fixed workplace address.",
    "type": "count",
    "unit": "",
-   "country_column": "placeOfWorkNoFixedWorkplaceAddress"
+   "country_column": "placeOfWorkNoFixedWorkplaceAddress",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "place_of_work_universe": {
    "info": "Total",
    "definition": "Total - Place of work status for the employed labour force aged 15 years and over: total (denominator).",
    "type": "count",
    "unit": "",
-   "country_column": "place_of_work_universe"
+   "country_column": "place_of_work_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "placeOfWorkUsualPlaceOfWork": {
    "info": "Place of work status for the employed labour force aged 15",
    "definition": "Place of work status for the employed labour force aged 15 years and over: Usual place of work.",
    "type": "count",
    "unit": "",
-   "country_column": "placeOfWorkUsualPlaceOfWork"
+   "country_column": "placeOfWorkUsualPlaceOfWork",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "placeOfWorkWorkedOutsideCanada": {
    "info": "Place of work status for the employed labour force aged 15",
    "definition": "Place of work status for the employed labour force aged 15 years and over: Worked outside Canada.",
    "type": "count",
    "unit": "",
-   "country_column": "placeOfWorkWorkedOutsideCanada"
+   "country_column": "placeOfWorkWorkedOutsideCanada",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "unemployedResidents": {
    "info": "Unemployed residents aged 15+",
    "definition": "Unemployed residents aged 15+. (2021 Census, City of Toronto neighbourhood profile.)",
    "type": "count",
    "unit": "",
-   "country_column": "unemployedResidents"
+   "country_column": "unemployedResidents",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "unemploymentRate": {
    "info": "Unemployment rate",
    "definition": "Unemployment rate (2021 Census, City of Toronto neighbourhood profile).",
    "type": "rate",
    "unit": "%",
-   "country_column": "unemploymentRate"
+   "country_column": "unemploymentRate",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   }
  }
 }

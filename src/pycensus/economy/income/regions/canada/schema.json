@@ -1,243 +1,641 @@
 {
  "level": "group",
  "columns": {
-  "hhIncome100000AndOver": {
-   "info": "Household total income groups in 2020 for private households",
-   "definition": "Household total income groups in 2020 for private households: $100,000 and over.",
+  "bottomDecileIncomePopulation": {
+   "info": "Residents in the bottom income decile",
+   "definition": "Residents in the bottom income decile. In bottom decile | Adjusted after-tax economic family income decile group for the population in private households - 100% data.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
-  "hhIncome100000To124999": {
-   "info": "Household total income groups in 2020 for private households",
-   "definition": "Household total income groups in 2020 for private households: $100,000 to $124,999.",
+  "bottomHalfIncomePopulation": {
+   "info": "Residents in the bottom half of the income distribution",
+   "definition": "Residents in the bottom half of the income distribution. In bottom half of the distribution | Adjusted after-tax economic family income decile group for the population in private households - 100% data.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
-  "hhIncome10000To14999": {
-   "info": "Household total income groups in 2020 for private households",
-   "definition": "Household total income groups in 2020 for private households: $10,000 to $14,999.",
-   "type": "count",
-   "unit": "",
-   "global": null
+  "employmentIncomeShare": {
+   "info": "Employment income in total income",
+   "definition": "Employment income in total income. Employment income (%) | Employment income statistics in 2020 for the population aged 15 years and over in private households - 25% sample data.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
-  "hhIncome125000To149999": {
-   "info": "Household total income groups in 2020 for private households",
-   "definition": "Household total income groups in 2020 for private households: $125,000 to $149,999.",
-   "type": "count",
+  "giniIndex": {
+   "info": "Gini index of after-tax household income",
+   "definition": "Gini index of after-tax household income. Gini index on adjusted household after-tax income | Inequality measures for the population in private households - 100% data.",
+   "type": "mean",
    "unit": "",
-   "global": null
+   "global": "giniIndex",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric"
   },
-  "hhIncome150000To199999": {
-   "info": "Household total income groups in 2020 for private households",
-   "definition": "Household total income groups in 2020 for private households: $150,000 to $199,999.",
-   "type": "count",
+  "giniIndexTotalIncome": {
+   "info": "Gini index of total household income",
+   "definition": "Gini index of total household income. Gini index on adjusted household total income | Inequality measures for the population in private households - 100% data.",
+   "type": "mean",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric"
   },
-  "hhIncome15000To19999": {
-   "info": "Household total income groups in 2020 for private households",
-   "definition": "Household total income groups in 2020 for private households: $15,000 to $19,999.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "hhIncome200000AndOver": {
-   "info": "Household total income groups in 2020 for private households",
-   "definition": "Household total income groups in 2020 for private households: $200,000 and over.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "hhIncome20000To24999": {
-   "info": "Household total income groups in 2020 for private households",
-   "definition": "Household total income groups in 2020 for private households: $20,000 to $24,999.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "hhIncome25000To29999": {
-   "info": "Household total income groups in 2020 for private households",
-   "definition": "Household total income groups in 2020 for private households: $25,000 to $29,999.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "hhIncome30000To34999": {
-   "info": "Household total income groups in 2020 for private households",
-   "definition": "Household total income groups in 2020 for private households: $30,000 to $34,999.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "hhIncome35000To39999": {
-   "info": "Household total income groups in 2020 for private households",
-   "definition": "Household total income groups in 2020 for private households: $35,000 to $39,999.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "hhIncome40000To44999": {
-   "info": "Household total income groups in 2020 for private households",
-   "definition": "Household total income groups in 2020 for private households: $40,000 to $44,999.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "hhIncome45000To49999": {
-   "info": "Household total income groups in 2020 for private households",
-   "definition": "Household total income groups in 2020 for private households: $45,000 to $49,999.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "hhIncome50000To59999": {
-   "info": "Household total income groups in 2020 for private households",
-   "definition": "Household total income groups in 2020 for private households: $50,000 to $59,999.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "hhIncome5000To9999": {
-   "info": "Household total income groups in 2020 for private households",
-   "definition": "Household total income groups in 2020 for private households: $5,000 to $9,999.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "hhIncome60000To69999": {
-   "info": "Household total income groups in 2020 for private households",
-   "definition": "Household total income groups in 2020 for private households: $60,000 to $69,999.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "hhIncome70000To79999": {
-   "info": "Household total income groups in 2020 for private households",
-   "definition": "Household total income groups in 2020 for private households: $70,000 to $79,999.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "hhIncome80000To89999": {
-   "info": "Household total income groups in 2020 for private households",
-   "definition": "Household total income groups in 2020 for private households: $80,000 to $89,999.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "hhIncome90000To99999": {
-   "info": "Household total income groups in 2020 for private households",
-   "definition": "Household total income groups in 2020 for private households: $90,000 to $99,999.",
-   "type": "count",
-   "unit": "",
-   "global": null
+  "governmentTransfersIncomeShare": {
+   "info": "Government transfers in total income",
+   "definition": "Government transfers in total income. Government transfers (%) | Employment income statistics in 2020 for the population aged 15 years and over in private households - 25% sample data.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   "hh_income_universe": {
    "info": "Total",
    "definition": "Total - Household total income groups in 2020 for private households: total (denominator).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "hhIncome100000AndOver": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $100,000 and over.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "hhIncome100000To124999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $100,000 to $124,999.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "hhIncome10000To14999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $10,000 to $14,999.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "hhIncome125000To149999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $125,000 to $149,999.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "hhIncome150000To199999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $150,000 to $199,999.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "hhIncome15000To19999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $15,000 to $19,999.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "hhIncome200000AndOver": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $200,000 and over.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "hhIncome20000To24999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $20,000 to $24,999.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "hhIncome25000To29999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $25,000 to $29,999.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "hhIncome30000To34999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $30,000 to $34,999.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "hhIncome35000To39999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $35,000 to $39,999.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "hhIncome40000To44999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $40,000 to $44,999.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "hhIncome45000To49999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $45,000 to $49,999.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "hhIncome50000To59999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $50,000 to $59,999.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "hhIncome5000To9999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $5,000 to $9,999.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "hhIncome60000To69999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $60,000 to $69,999.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "hhIncome70000To79999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $70,000 to $79,999.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "hhIncome80000To89999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $80,000 to $89,999.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "hhIncome90000To99999": {
+   "info": "Household total income groups in 2020 for private households",
+   "definition": "Household total income groups in 2020 for private households: $90,000 to $99,999.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "hhIncomeUnder5000": {
    "info": "Household total income groups in 2020 for private households",
    "definition": "Household total income groups in 2020 for private households: Under $5,000.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "housingIndicatorTotalHouseholdsSpending30OrMoreOfIncomeOnShelterCostsOrNotSuitab": {
    "info": "Occupied private dwellings by housing indicators",
    "definition": "Occupied private dwellings by housing indicators: Total - Households 'spending 30% or more of income on shelter costs' or 'not suitable' or 'major repairs needed'.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "income_decile_universe": {
+   "info": "Residents in the income decile table",
+   "definition": "Residents in the income decile table. Total - Adjusted after-tax economic family income decile group for the population in private households - 100% data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "income_recipients": {
+   "info": "Residents aged 15 and over with an income",
+   "definition": "Residents aged 15 and over with an income. Number of total income recipients aged 15 years and over in private households in 2020 - 100% data | Income statistics in 2020 for the population aged 15 years and over in private households - 100% data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "incomeAftertaxAverageHousehold": {
+   "info": "Mean after-tax household income",
+   "definition": "Mean after-tax household income. Average after-tax income of household in 2020 ($) | Income statistics for private households - 25% sample data.",
+   "type": "mean",
+   "unit": "CAD",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   "incomeAftertaxAverageRecipients": {
    "info": "Average after-tax income in 2020 among recipients",
    "definition": "Average after-tax income in 2020 among recipients ($) (2021 Census).",
    "type": "mean",
    "unit": "CAD",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
+  },
+  "incomeAftertaxMedianHousehold": {
+   "info": "Median after-tax household income",
+   "definition": "Median after-tax household income. Median after-tax income of household in 2020 ($) | Income statistics for private households - 100% data.",
+   "type": "median",
+   "unit": "CAD",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   "incomeAftertaxMedianRecipients": {
    "info": "Median after-tax income in 2020 among recipients",
    "definition": "Median after-tax income in 2020 among recipients ($) (2021 Census).",
    "type": "median",
    "unit": "CAD",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   "incomeEmploymentAverageRecipients": {
    "info": "Average employment income in 2020 among recipients",
    "definition": "Average employment income in 2020 among recipients ($) (2021 Census).",
    "type": "mean",
    "unit": "CAD",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   "incomeEmploymentMedianRecipients": {
    "info": "Median employment income in 2020 among recipients",
    "definition": "Median employment income in 2020 among recipients ($) (2021 Census).",
    "type": "median",
    "unit": "CAD",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   "incomeMarketAverageRecipients": {
    "info": "Average market income in 2020 among recipients",
    "definition": "Average market income in 2020 among recipients ($) (2021 Census).",
    "type": "mean",
    "unit": "CAD",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   "incomeMarketMedianRecipients": {
    "info": "Median market income in 2020 among recipients",
    "definition": "Median market income in 2020  among recipients ($) (2021 Census).",
    "type": "median",
    "unit": "CAD",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   "incomeTotalAverageRecipients": {
    "info": "Average total income in 2020 among recipients",
    "definition": "Average total income in 2020 among recipients ($) (2021 Census).",
    "type": "mean",
    "unit": "CAD",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   "incomeTotalMedianRecipients": {
    "info": "Median total income in 2020 among recipients",
    "definition": "Median total income in 2020  among recipients ($) (2021 Census).",
    "type": "median",
    "unit": "CAD",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   "meanHouseholdIncome": {
    "info": "Average total household income in 2020, 2021 Census",
    "definition": "Average (mean) total household income in 2020, 2021 Census (25% sample data), Canadian dollars. Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = $48,800, DA 35203712 = $108,000, DA 35204196 = $89,000, DA 35201868 = $106,000.",
    "type": "mean",
    "unit": "$/year",
-   "global": "meanHouseholdIncome"
+   "global": "meanHouseholdIncome",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   "medianHouseholdIncome": {
    "info": "Median total household income in 2020, 2021 Census",
    "definition": "Median total household income in 2020, 2021 Census (25% sample data), Canadian dollars. Dissemination-area only, Ontario only (98-401-X2021006). Live-verified against 4 real Toronto DAs: DA 35204609 = $44,800, DA 35203712 = $98,000, DA 35204196 = $65,000, DA 35201868 = $89,000 -- DA 35204609's value exactly matches this same field spot-checked in a prior session.",
    "type": "median",
    "unit": "$/year",
-   "global": "medianHouseholdIncome"
+   "global": "medianHouseholdIncome",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   "ownerOfOwnerHouseholdsSpending30OrMoreOfItsIncomeOnShelterCosts": {
    "info": "Owner households in non-farm, non-reserve private dwellings",
    "definition": "Owner households in non-farm, non-reserve private dwellings: % of owner households spending 30% or more of its income on shelter costs.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "p90p10Ratio": {
+   "info": "P90/P10 ratio of after-tax household income",
+   "definition": "P90/P10 ratio of after-tax household income. P90/P10 ratio on adjusted household after-tax income | Inequality measures for the population in private households - 100% data.",
+   "type": "mean",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   "tenantOfTenantHouseholdsSpending30OrMoreOfItsIncomeOnShelterCosts": {
    "info": "Tenant households in non-farm, non-reserve private dwellings",
    "definition": "Tenant households in non-farm, non-reserve private dwellings: % of tenant households spending 30% or more of its income on shelter costs.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "topDecileIncomePopulation": {
+   "info": "Residents in the top income decile",
+   "definition": "Residents in the top income decile. In top decile | Adjusted after-tax economic family income decile group for the population in private households - 100% data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

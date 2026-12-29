@@ -13,6 +13,7 @@ The source keeps one cache per region, in which every request adds only the colu
     gdf = load_topics([pop, income], aoi=aoi, level="tract")              # one source request
 """
 from __future__ import annotations
+from typing import Any, Union
 
 import importlib
 import inspect
@@ -26,7 +27,7 @@ KEEP_ALWAYS = ("GEOID", "geometry", "year")
 
 
 def _features(schema_file: Path) -> list[str]:
-    j = json.loads(schema_file.read_text())
+    j = json.loads(schema_file.read_text(encoding="utf-8"))
     return [f["feature_name"] for f in (j["features"] if isinstance(j, dict) else j)]
 
 
@@ -45,7 +46,7 @@ class TopicView:
         self.function = function
         self.schema_file = Path(schema_file)
         self.features = _features(self.schema_file)
-        j = json.loads(self.schema_file.read_text())
+        j = json.loads(self.schema_file.read_text(encoding="utf-8"))
         self._source_features = set(j.get("source_features", [])) if isinstance(j, dict) else set()
 
     def client_function(self) -> Callable:
@@ -80,7 +81,7 @@ class TopicView:
         drop = [c for c in frame.columns if c not in KEEP_ALWAYS and (c in others or (prefix and c.startswith(prefix) and c[len(prefix):] in others))]
         return frame.drop(columns=drop)
 
-    def load(self, *args, year=None, **kwargs):
+    def load(self, *args: Any, year: Optional[Union[int, str, list]] = None, **kwargs: Any) -> Any:
         """Load the view's columns.
 
         Args:
@@ -118,7 +119,7 @@ def _one_year(view: TopicView, features: list[str], args, kwargs, year):
     return view.select(fn(*args, **kw), features)
 
 
-def load_topics(views: list, *args, year=None, **kwargs):
+def load_topics(views: list, *args: Any, year: Optional[Union[int, str, list]] = None, **kwargs: Any) -> Any:
     """Load the columns of several topic views with one request per source and year.
 
     Views of the same source are merged into one call with the union of their columns; views of different sources are loaded separately and joined on

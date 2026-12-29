@@ -166,6 +166,13 @@
    "count": true,
    "native_levels": [
     "county"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -187,6 +194,13 @@
    "count": true,
    "native_levels": [
     "county"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -208,6 +222,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "county"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -229,6 +250,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "county"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -250,6 +278,13 @@
    "count": false,
    "native_levels": [
     "county"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -271,6 +306,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "county"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -291,6 +333,13 @@
    "count": false,
    "native_levels": [
     "county"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -311,6 +360,13 @@
    "count": false,
    "native_levels": [
     "county"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -322,8 +378,8 @@
    "codes": [
     "C17002_001"
    ],
-   "info": "Number of people whose income or economic resources are",
-   "definition": "Number of people whose income or economic resources are below the applicable official poverty threshold.",
+   "info": "Number of people whose poverty status is determined",
+   "definition": "Number of people whose poverty status is determined (the whole that povertyBelow100 is a part of).",
    "type": "count",
    "unit": "",
    "resampling_up": "sum",
@@ -333,6 +389,13 @@
    "count": true,
    "native_levels": [
     "county"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -355,6 +418,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "county"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -376,6 +446,13 @@
    "count": true,
    "native_levels": [
     "county"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -397,6 +474,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "county"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -418,6 +502,13 @@
    "count": true,
    "native_levels": [
     "county"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -439,6 +530,13 @@
    "count": true,
    "native_levels": [
     "county"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -460,6 +558,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "county"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -481,6 +586,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "county"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -502,6 +614,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "county"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -523,6 +642,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "county"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -543,6 +669,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "county"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -565,6 +698,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "county"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -593,6 +733,13 @@
    "count": true,
    "native_levels": [
     "county"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -620,6 +767,13 @@
    "count": true,
    "native_levels": [
     "county"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -641,6 +795,13 @@
    "count": true,
    "native_levels": [
     "county"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -665,6 +826,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "county"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -685,6 +853,13 @@
    "count": false,
    "native_levels": [
     "county"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -706,6 +881,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "county"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -741,6 +923,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "county"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -763,6 +952,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "county"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -786,6 +982,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "county"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -810,6 +1013,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "county"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -831,6 +1041,13 @@
    "count": false,
    "native_levels": [
     "county"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -853,6 +1070,13 @@
    "count": true,
    "native_levels": [
     "tract"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -875,6 +1099,13 @@
    "count": true,
    "native_levels": [
     "county"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -897,6 +1128,13 @@
    "count": true,
    "native_levels": [
     "county"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -919,6 +1157,13 @@
    "count": true,
    "native_levels": [
     "county"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -940,6 +1185,13 @@
    "count": true,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -961,6 +1213,13 @@
    "count": true,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -983,6 +1242,13 @@
    "count": true,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1005,6 +1271,13 @@
    "count": true,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1027,6 +1300,13 @@
    "count": true,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1061,6 +1341,13 @@
    "count": true,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1093,6 +1380,13 @@
    "count": true,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1115,6 +1409,13 @@
    "count": true,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1137,6 +1438,13 @@
    "count": true,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1159,6 +1467,13 @@
    "count": true,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1181,6 +1496,13 @@
    "count": true,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1205,6 +1527,13 @@
    "count": true,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1227,6 +1556,13 @@
    "count": true,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1251,6 +1587,13 @@
    "count": true,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1272,6 +1615,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1293,6 +1643,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1314,6 +1671,13 @@
    "count": false,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1335,6 +1699,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1355,6 +1726,13 @@
    "count": false,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -1375,6 +1753,13 @@
    "count": false,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -1386,8 +1771,8 @@
    "codes": [
     "C17002_001"
    ],
-   "info": "Number of people whose income or economic resources are",
-   "definition": "Number of people whose income or economic resources are below the applicable official poverty threshold.",
+   "info": "Number of people whose poverty status is determined",
+   "definition": "Number of people whose poverty status is determined (the whole that povertyBelow100 is a part of).",
    "type": "count",
    "unit": "",
    "resampling_up": "sum",
@@ -1397,6 +1782,13 @@
    "count": true,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1419,6 +1811,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1440,6 +1839,13 @@
    "count": true,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1461,6 +1867,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1482,6 +1895,13 @@
    "count": true,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1503,6 +1923,13 @@
    "count": true,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1524,6 +1951,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1545,6 +1979,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1566,6 +2007,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1587,6 +2035,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1607,6 +2062,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1629,6 +2091,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1657,6 +2126,13 @@
    "count": true,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1684,6 +2160,13 @@
    "count": true,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1705,6 +2188,13 @@
    "count": true,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1729,6 +2219,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1749,6 +2246,13 @@
    "count": false,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1770,6 +2274,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1805,6 +2316,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1827,6 +2345,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1850,6 +2375,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1874,6 +2406,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1895,6 +2434,13 @@
    "count": false,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1917,6 +2463,13 @@
    "count": true,
    "native_levels": [
     "tract"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1939,6 +2492,13 @@
    "count": true,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1961,6 +2521,13 @@
    "count": true,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1983,6 +2550,13 @@
    "count": true,
    "native_levels": [
     "blockgroup"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2005,6 +2579,13 @@
    "count": true,
    "native_levels": [
     "block"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2028,6 +2609,13 @@
    "count": true,
    "native_levels": [
     "block"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2051,6 +2639,13 @@
    "count": true,
    "native_levels": [
     "block"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2074,6 +2669,13 @@
    "count": true,
    "native_levels": [
     "block"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2104,6 +2706,13 @@
    "count": true,
    "native_levels": [
     "block"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2152,6 +2761,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "block"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2186,6 +2802,13 @@
    "count": true,
    "native_levels": [
     "block"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2209,6 +2832,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "block"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2232,6 +2862,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "block"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2255,6 +2892,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "block"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2278,6 +2922,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "block"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2303,6 +2954,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "block"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2326,6 +2984,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "block"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2348,6 +3013,13 @@
    "count": false,
    "native_levels": [
     "block"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2371,6 +3043,13 @@
    "count": true,
    "native_levels": [
     "block"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2396,6 +3075,13 @@
    "count": true,
    "native_levels": [
     "block"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2415,6 +3101,13 @@
    "count": true,
    "native_levels": [
     "block"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2435,6 +3128,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "block"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2455,6 +3155,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "block"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2475,6 +3182,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "block"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2495,6 +3209,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "block"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2515,6 +3236,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "block"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2535,6 +3263,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "block"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2557,6 +3292,13 @@
    "count": true,
    "native_levels": [
     "block"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   }
  ],

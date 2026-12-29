@@ -11,6 +11,7 @@ Counts are expanded with the trip's factor; ``sampleCommuters`` keeps the survey
     imeplan_eod.load(aoi=aoi)           # + AGEB geometry (the survey's 2020 AGEBs, INEGI urban + rural AGEBs)
 """
 from __future__ import annotations
+from typing import Any
 
 import json
 from pathlib import Path
@@ -133,7 +134,7 @@ def boundaries(cache_dir: Optional[str] = None, data_dir: Optional[str] = None) 
 
 
 def load(aoi: Optional[gpd.GeoDataFrame] = None, level: str = "ageb", cache_dir: Optional[str] = None, data_dir: Optional[str] = None,
-         **_) -> gpd.GeoDataFrame:
+         **_: Any) -> gpd.GeoDataFrame:
     """Commuter counts with the AGEB polygons (:func:`boundaries`), inside ``aoi``.
 
     Args:

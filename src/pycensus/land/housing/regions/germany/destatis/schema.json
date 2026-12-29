@@ -80,7 +80,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "rentPerM2Mean"
+   "country_column": "rentPerM2Mean",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -108,7 +115,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "vacancyRate"
+   "country_column": "vacancyRate",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "category": "housing",
@@ -136,7 +150,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "buildings_built_universe"
+   "country_column": "buildings_built_universe",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -165,7 +186,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "buildingsBuiltBefore1919"
+   "country_column": "buildingsBuiltBefore1919",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -194,7 +222,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "buildingsBuilt1919To1948"
+   "country_column": "buildingsBuilt1919To1948",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -223,7 +258,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "buildingsBuilt1949To1978"
+   "country_column": "buildingsBuilt1949To1978",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -252,7 +294,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "buildingsBuilt1979To1990"
+   "country_column": "buildingsBuilt1979To1990",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -281,7 +330,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "buildingsBuilt1991To2000"
+   "country_column": "buildingsBuilt1991To2000",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -310,7 +366,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "buildingsBuilt2001To2010"
+   "country_column": "buildingsBuilt2001To2010",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -339,7 +402,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "buildingsBuilt2011To2019"
+   "country_column": "buildingsBuilt2011To2019",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -368,7 +438,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "buildingsBuilt2020OrLater"
+   "country_column": "buildingsBuilt2020OrLater",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -396,7 +473,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "homeSizeM2Mean"
+   "country_column": "homeSizeM2Mean",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

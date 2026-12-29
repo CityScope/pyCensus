@@ -79,7 +79,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "population"
+   "country_column": "population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -106,7 +113,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "malePopulation"
+   "country_column": "malePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -133,7 +147,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "femalePopulation"
+   "country_column": "femalePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -162,7 +183,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "under18Population"
+   "country_column": "under18Population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -191,7 +219,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "population18to29"
+   "country_column": "population18to29",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -220,7 +255,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "population30to49"
+   "country_column": "population30to49",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -249,7 +291,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "population50to64"
+   "country_column": "population50to64",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -278,7 +327,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "over65Population"
+   "country_column": "over65Population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -307,7 +363,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "adultPopulation"
+   "country_column": "adultPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "demographics",
@@ -335,7 +398,14 @@
     "bundesland",
     "nation"
    ],
-   "country_column": "ageMean"
+   "country_column": "ageMean",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

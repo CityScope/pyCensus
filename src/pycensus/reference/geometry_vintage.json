@@ -253,5 +253,441 @@
    "method": "none needed",
    "status": "verified"
   }
+ },
+ "ARM": {
+  "armstat_census2022": {
+   "native": "2022 communities",
+   "latest": "Overture divisions (current)",
+   "method": "7 merged communities added to the one that holds them",
+   "status": "unchecked"
+  }
+ },
+ "AZE": {
+  "azstat_population": {
+   "native": "current districts",
+   "latest": "Overture divisions (current)",
+   "method": "none",
+   "status": "unchecked"
+  },
+  "azstat_regions": {
+   "native": "current districts",
+   "latest": "Overture divisions (current)",
+   "method": "none",
+   "status": "unchecked"
+  }
+ },
+ "BEL": {
+  "census2021": {
+   "native": "statistical sectors of 2021",
+   "latest": "sectors of the regional services (2022 to 2026)",
+   "method": "joined by code; unmatched sectors logged, not resampled",
+   "status": "unchecked"
+  }
+ },
+ "CYP": {
+  "cystat_prices": {
+   "native": "districts",
+   "latest": "LAU 2024 (union of communities)",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "cystat_census2021": {
+   "native": "2021 municipalities and communities",
+   "latest": "LAU 2024",
+   "method": "none needed; all codes match",
+   "status": "unchecked"
+  }
+ },
+ "CZE": {
+  "csu_sldb2021": {
+   "native": "2021 municipalities and city districts",
+   "latest": "2021 municipalities and city districts",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "csu_grid2021": {
+   "native": "1 km cells",
+   "latest": "1 km cells",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "csu_zsj2021": {
+   "native": "2021 basic settlement units",
+   "latest": "2021 basic settlement units",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "csu_ps2025": {
+   "native": "2025 municipalities and city districts",
+   "latest": "2025 municipalities and city districts",
+   "method": "none needed",
+   "status": "verified"
+  }
+ },
+ "EST": {
+  "stat_ee_census2021": {
+   "native": "EHAK units of the census 2021",
+   "latest": "current EHAK",
+   "method": "none needed",
+   "status": "unchecked"
+  },
+  "elanikud2025": {
+   "native": "Tallinn city districts",
+   "latest": "current",
+   "method": "none needed",
+   "status": "unchecked"
+  }
+ },
+ "FIN": {
+  "statfi_paavo": {
+   "native": "postcode areas of the vintage",
+   "latest": "2026",
+   "method": "none needed",
+   "status": "unchecked"
+  },
+  "statfi_prices": {
+   "native": "postcode areas",
+   "latest": "2026",
+   "method": "none needed",
+   "status": "unchecked"
+  },
+  "hsl2023": {
+   "native": "municipalities",
+   "latest": "2026",
+   "method": "none needed",
+   "status": "unchecked"
+  }
+ },
+ "FRA": {
+  "insee_rp_iris": {
+   "native": "Iris of the 2023 census",
+   "latest": "Admin Express 2026",
+   "method": "joined by Iris code; unmatched codes not resampled",
+   "status": "unchecked"
+  },
+  "filosofi_grid": {
+   "native": "200 m squares",
+   "latest": "same",
+   "method": "none needed",
+   "status": "unchecked"
+  },
+  "bureaux_de_vote": {
+   "native": "polling districts of the Etalab polygon file",
+   "latest": "same",
+   "method": "none needed",
+   "status": "unchecked"
+  }
+ },
+ "GEO": {
+  "geostat_census2024": {
+   "native": "2024 municipalities",
+   "latest": "Overture divisions (current)",
+   "method": "none; joined by name",
+   "status": "unchecked"
+  }
+ },
+ "GRC": {
+  "elstat_census2021": {
+   "native": "2021 communities",
+   "latest": "LAU 2024",
+   "method": "none needed; all 6,135 codes match",
+   "status": "verified"
+  }
+ },
+ "HUN": {
+  "ksh_census2022": {
+   "native": "2022 settlements on GISCO LAU",
+   "latest": "2022 settlements on GISCO LAU",
+   "method": "none needed",
+   "status": "unchecked"
+  }
+ },
+ "ITA": {
+  "istat_sections2021": {
+   "native": "2021 sections",
+   "latest": "2021",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "agid_municipal": {
+   "native": "comuni of the publication",
+   "latest": "LAU 2024",
+   "method": "joined by ISTAT code; merged comuni not resampled",
+   "status": "unchecked"
+  },
+  "omi": {
+   "native": "OMI zones of the half-year",
+   "latest": "same",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "interno_europee2024": {
+   "native": "comuni of June 2024 (names)",
+   "latest": "LAU 2024",
+   "method": "matched by name; merged comuni missing",
+   "status": "verified"
+  },
+  "genova_od2016": {
+   "native": "zones of 2016",
+   "latest": "2016 zones",
+   "method": "not resampled",
+   "status": "unchecked"
+  },
+  "lombardia_od2016": {
+   "native": "zones of 2016",
+   "latest": "2021 sections",
+   "method": "not resampled",
+   "status": "unchecked"
+  }
+ },
+ "LVA": {
+  "csp_registers": {
+   "native": "neighbourhoods and municipalities 2026; dwellings on census 2021 units",
+   "latest": "2026",
+   "method": "none needed",
+   "status": "unchecked"
+  }
+ },
+ "LTU": {
+  "osp_census2021": {
+   "native": "1 km grid",
+   "latest": "grid",
+   "method": "none needed",
+   "status": "unchecked"
+  },
+  "osp_companies": {
+   "native": "250 m grid",
+   "latest": "grid",
+   "method": "none needed",
+   "status": "unchecked"
+  },
+  "osp_flat_sales": {
+   "native": "1 km grid",
+   "latest": "grid",
+   "method": "none needed",
+   "status": "unchecked"
+  }
+ },
+ "MDA": {
+  "nbs_rpl2024": {
+   "native": "2024 census on communes of 2016",
+   "latest": "2024 census on communes of 2016",
+   "method": "joined by names; not resampled",
+   "status": "unchecked"
+  }
+ },
+ "MCO": {
+  "imsee_census2025": {
+   "native": "8 districts of 2013",
+   "latest": "same",
+   "method": "none needed",
+   "status": "unchecked"
+  }
+ },
+ "NLD": {
+  "cbs_kwb": {
+   "native": "wijk/buurt 2024",
+   "latest": "2026",
+   "method": "boundaries of the data year; not resampled",
+   "status": "unchecked"
+  },
+  "cbs_grid100": {
+   "native": "100 m squares",
+   "latest": "same",
+   "method": "none needed",
+   "status": "unchecked"
+  }
+ },
+ "NOR": {
+  "ssb_grunnkrets": {
+   "native": "grunnkretser of the year",
+   "latest": "2026",
+   "method": "none needed",
+   "status": "unchecked"
+  },
+  "ssb_census2011": {
+   "native": "grunnkretser 2011",
+   "latest": "2026",
+   "method": "not resampled yet: built-area weights (pycensus.vintage.resample_to_latest) needed",
+   "status": "unchecked"
+  },
+  "ssb_grid": {
+   "native": "250 m grid",
+   "latest": "grid",
+   "method": "none needed",
+   "status": "unchecked"
+  },
+  "rvu2022": {
+   "native": "Oslo city districts",
+   "latest": "2026",
+   "method": "none needed",
+   "status": "unchecked"
+  }
+ },
+ "PRT": {
+  "ine_pt_sections2021": {
+   "native": "2021 sections (BGRI)",
+   "latest": "2021",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "ine_pt_subsections2021": {
+   "native": "2021 subsections (BGRI)",
+   "latest": "2021",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "ine_pt_parishes2021": {
+   "native": "2021 parishes",
+   "latest": "2021",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "ine_pt_local_income": {
+   "native": "2021 parishes",
+   "latest": "2021",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "ine_pt_jobs": {
+   "native": "2025 municipalities (CAOP 2025), INE codes of NUTS 2024",
+   "latest": "2025",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "ine_pt_prices": {
+   "native": "2025 parishes and municipalities (CAOP 2025)",
+   "latest": "2025",
+   "method": "none needed; not on the parish codes of the census",
+   "status": "verified"
+  }
+ },
+ "SVK": {
+  "susr_sodb2021": {
+   "native": "2021 municipalities and city districts",
+   "latest": "2021 municipalities and city districts",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "susr_grid2021": {
+   "native": "1 km cells",
+   "latest": "1 km cells",
+   "method": "none needed",
+   "status": "verified"
+  }
+ },
+ "SVN": {
+  "surs_sistat": {
+   "native": "current settlements and municipalities",
+   "latest": "current settlements and municipalities",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "surs_mobility": {
+   "native": "municipalities",
+   "latest": "municipalities",
+   "method": "none needed",
+   "status": "verified"
+  }
+ },
+ "SWE": {
+  "scb_deso": {
+   "native": "DeSO / RegSO 2025",
+   "latest": "2025",
+   "method": "none needed",
+   "status": "unchecked"
+  },
+  "scb_municipality": {
+   "native": "municipalities",
+   "latest": "2025",
+   "method": "none needed",
+   "status": "unchecked"
+  },
+  "rvu2025": {
+   "native": "municipalities (survey of 2025)",
+   "latest": "2025",
+   "method": "none needed",
+   "status": "unchecked"
+  }
+ },
+ "TUR": {
+  "kadikoy_mahalle": {
+   "native": "Kadikoy quarters (municipal shapefile)",
+   "latest": "same",
+   "method": "none",
+   "status": "unchecked"
+  }
+ },
+ "GBR": {
+  "ons_census2021": {
+   "native": "2021 output areas",
+   "latest": "2021",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "ons_census2011": {
+   "native": "2011 output areas",
+   "latest": "2021 output areas",
+   "method": "resample with built-area weights",
+   "status": "unchecked"
+  },
+  "nrs_census2022": {
+   "native": "2022 output areas",
+   "latest": "2022",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "nisra_census2021": {
+   "native": "2021 data zones",
+   "latest": "2021",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "voa_ctsop2025": {
+   "native": "2021 LSOA/MSOA",
+   "latest": "2021",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "ons_hpssa": {
+   "native": "2011 LSOA",
+   "latest": "2021 LSOA",
+   "method": "resample with built-area weights",
+   "status": "unchecked"
+  },
+  "ros_house_prices": {
+   "native": "2011 data zones",
+   "latest": "2022 output areas",
+   "method": "resample with built-area weights",
+   "status": "unchecked"
+  },
+  "simd2020": {
+   "native": "2011 data zones",
+   "latest": "2022 output areas",
+   "method": "resample with built-area weights",
+   "status": "unchecked"
+  }
+ },
+ "IRL": {
+  "cso_saps2022": {
+   "native": "2022 small areas",
+   "latest": "2022",
+   "method": "none needed",
+   "status": "verified"
+  },
+  "cso_saps2016": {
+   "native": "2016 small areas",
+   "latest": "2022 small areas",
+   "method": "resample with built-area weights",
+   "status": "unchecked"
+  }
+ },
+ "ISL": {
+  "hagstofa_census2021": {
+   "native": "2021 minor output areas",
+   "latest": "2021",
+   "method": "none needed",
+   "status": "verified"
+  }
  }
 }

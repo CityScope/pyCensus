@@ -370,7 +370,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "medianHouseholdIncome"
+   "country_column": "medianHouseholdIncome",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "category": "income",
@@ -395,7 +402,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "meanHouseholdIncome"
+   "country_column": "meanHouseholdIncome",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "category": "income",
@@ -420,7 +434,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "incomeTotalMedianRecipients"
+   "country_column": "incomeTotalMedianRecipients",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "category": "income",
@@ -445,7 +466,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "incomeTotalAverageRecipients"
+   "country_column": "incomeTotalAverageRecipients",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "category": "income",
@@ -470,7 +498,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "incomeAftertaxMedianRecipients"
+   "country_column": "incomeAftertaxMedianRecipients",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "category": "income",
@@ -495,7 +530,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "incomeAftertaxAverageRecipients"
+   "country_column": "incomeAftertaxAverageRecipients",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "category": "income",
@@ -520,7 +562,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "incomeMarketMedianRecipients"
+   "country_column": "incomeMarketMedianRecipients",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "category": "income",
@@ -545,7 +594,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "incomeMarketAverageRecipients"
+   "country_column": "incomeMarketAverageRecipients",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "category": "income",
@@ -570,7 +626,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "incomeEmploymentMedianRecipients"
+   "country_column": "incomeEmploymentMedianRecipients",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "category": "income",
@@ -595,7 +658,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "incomeEmploymentAverageRecipients"
+   "country_column": "incomeEmploymentAverageRecipients",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "category": "population",
@@ -620,7 +690,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hh_income_universe"
+   "country_column": "hh_income_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -646,7 +723,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhIncomeUnder5000"
+   "country_column": "hhIncomeUnder5000",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -672,7 +756,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhIncome5000To9999"
+   "country_column": "hhIncome5000To9999",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -698,7 +789,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhIncome10000To14999"
+   "country_column": "hhIncome10000To14999",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -724,7 +822,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhIncome15000To19999"
+   "country_column": "hhIncome15000To19999",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -750,7 +855,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhIncome20000To24999"
+   "country_column": "hhIncome20000To24999",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -776,7 +888,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhIncome25000To29999"
+   "country_column": "hhIncome25000To29999",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -802,7 +921,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhIncome30000To34999"
+   "country_column": "hhIncome30000To34999",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -828,7 +954,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhIncome35000To39999"
+   "country_column": "hhIncome35000To39999",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -854,7 +987,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhIncome40000To44999"
+   "country_column": "hhIncome40000To44999",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -880,7 +1020,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhIncome45000To49999"
+   "country_column": "hhIncome45000To49999",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -906,7 +1053,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhIncome50000To59999"
+   "country_column": "hhIncome50000To59999",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -932,7 +1086,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhIncome60000To69999"
+   "country_column": "hhIncome60000To69999",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -958,7 +1119,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhIncome70000To79999"
+   "country_column": "hhIncome70000To79999",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -984,7 +1152,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhIncome80000To89999"
+   "country_column": "hhIncome80000To89999",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1010,7 +1185,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhIncome90000To99999"
+   "country_column": "hhIncome90000To99999",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1036,7 +1218,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhIncome100000AndOver"
+   "country_column": "hhIncome100000AndOver",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1062,7 +1251,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhIncome100000To124999"
+   "country_column": "hhIncome100000To124999",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1088,7 +1284,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhIncome125000To149999"
+   "country_column": "hhIncome125000To149999",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1114,7 +1317,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhIncome150000To199999"
+   "country_column": "hhIncome150000To199999",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1140,7 +1350,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "hhIncome200000AndOver"
+   "country_column": "hhIncome200000AndOver",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1166,7 +1383,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "housingIndicatorTotalHouseholdsSpending30OrMoreOfIncomeOnShelterCostsOrNotSuitab"
+   "country_column": "housingIndicatorTotalHouseholdsSpending30OrMoreOfIncomeOnShelterCostsOrNotSuitab",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1192,7 +1416,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "ownerOfOwnerHouseholdsSpending30OrMoreOfItsIncomeOnShelterCosts"
+   "country_column": "ownerOfOwnerHouseholdsSpending30OrMoreOfItsIncomeOnShelterCosts",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1218,7 +1449,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "tenantOfTenantHouseholdsSpending30OrMoreOfItsIncomeOnShelterCosts"
+   "country_column": "tenantOfTenantHouseholdsSpending30OrMoreOfItsIncomeOnShelterCosts",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

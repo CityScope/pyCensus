@@ -371,7 +371,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "povertyPopulation"
+   "country_column": "povertyPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -396,7 +403,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "lim_at_universe"
+   "country_column": "lim_at_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -421,7 +435,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "lico_at_universe"
+   "country_column": "lico_at_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

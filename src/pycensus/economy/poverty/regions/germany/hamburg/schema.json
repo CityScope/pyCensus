@@ -6,14 +6,28 @@
    "definition": "Social dynamics class -1 (negative), 0 (stable), +1 (positive).",
    "type": "index",
    "unit": "",
-   "country_column": "socialDynamicsIndex"
+   "country_column": "socialDynamicsIndex",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "numeric",
+   "range": [
+    -1,
+    1
+   ]
   },
   "social_status_index": {
    "info": "Ordinal social status class of the small area",
    "definition": "Ordinal social status class of the small area (higher = better status).",
    "type": "index",
    "unit": "class",
-   "country_column": "social_status_index"
+   "country_column": "social_status_index",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   }
  }
 }

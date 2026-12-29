@@ -10,6 +10,8 @@ district keeps its total (the statewide total is exact).
 """
 
 from __future__ import annotations
+from typing import TYPE_CHECKING
+from typing import Optional, Union
 
 import re
 
@@ -17,6 +19,9 @@ import geopandas as gpd
 import pandas as pd
 
 from pycensus.society.elections.common import default_elections_cache, download
+
+if TYPE_CHECKING:
+    from pathlib import Path
 
 REPORT = "https://elections.delaware.gov/reports/GE2024.html"
 BOUNDS = ("https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Boundaries/DE_Political_Boundaries/FeatureServer/0/query"
@@ -40,7 +45,7 @@ def _report_rows(html: str, contest: str) -> pd.DataFrame:
     return pd.DataFrame(rows, columns=["rded", "party", "v"])
 
 
-def load(cache_dir=None) -> gpd.GeoDataFrame:
+def load(cache_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """Delaware official 2024 presidential results by precinct, joined to the official precinct polygons.
 
     Args:

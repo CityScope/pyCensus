@@ -103,7 +103,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "households"
+   "country_column": "households",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -131,7 +138,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "femaleHeadedHouseholds"
+   "country_column": "femaleHeadedHouseholds",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

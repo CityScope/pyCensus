@@ -8,11 +8,16 @@ are shared among the county's mapped precincts in proportion to their votes, so 
 """
 
 from __future__ import annotations
+from typing import TYPE_CHECKING
+from typing import Optional, Union
 
 import geopandas as gpd
 import pandas as pd
 
 from pycensus.society.elections.common import default_elections_cache, download
+
+if TYPE_CHECKING:
+    from pathlib import Path
 
 BASE = "https://statewidedatabase.org/pub/data/G24/state/"
 RESULTS = BASE + "state_g24_sov_data_by_g24_srprec.csv"
@@ -22,7 +27,7 @@ ATTRIBUTION = ("California Statewide Database (UC Berkeley Law, the state's redi
 FIPS = "06"
 
 
-def load(cache_dir=None) -> gpd.GeoDataFrame:
+def load(cache_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """California official 2024 presidential results by precinct, joined to the official precinct polygons.
 
     Args:

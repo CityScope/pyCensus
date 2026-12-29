@@ -87,7 +87,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "households"
+   "country_column": "households",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "householdSizeMean",
@@ -111,7 +118,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "householdSizeMean"
+   "country_column": "householdSizeMean",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "householdsOwnerRate",
@@ -135,7 +149,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "householdsOwnerRate"
+   "country_column": "householdsOwnerRate",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "feature_name": "householdsWithYoungChildrenRate",
@@ -159,7 +180,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "householdsWithYoungChildrenRate"
+   "country_column": "householdsWithYoungChildrenRate",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "feature_name": "householdsWithYoungAdultsRate",
@@ -183,7 +211,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "householdsWithYoungAdultsRate"
+   "country_column": "householdsWithYoungAdultsRate",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "feature_name": "householdsWithParkingRate",
@@ -207,7 +242,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "householdsWithParkingRate"
+   "country_column": "householdsWithParkingRate",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   }
  ]
 }

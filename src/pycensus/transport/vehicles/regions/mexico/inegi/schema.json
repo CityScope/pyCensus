@@ -104,7 +104,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "carHouseholds"
+   "country_column": "carHouseholds",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

@@ -60,7 +60,14 @@
     "state",
     "nation"
    ],
-   "country_column": "medianHouseholdIncome"
+   "country_column": "medianHouseholdIncome",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "feature_name": "incomeMeanCapita",
@@ -86,7 +93,14 @@
     "state",
     "nation"
    ],
-   "country_column": "incomeMeanCapita"
+   "country_column": "incomeMeanCapita",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   }
  ]
 }

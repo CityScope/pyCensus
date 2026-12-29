@@ -35,7 +35,7 @@ _DISTRICT_RE = re.compile(r"(\d{7})")
 
 def _district_cross(table: str, metric: str, variable: str, cache: Path) -> pd.DataFrame:
     if cache.exists():
-        payload = json.loads(cache.read_text())
+        payload = json.loads(cache.read_text(encoding="utf-8"))
     else:
         r = _ine_http.post(CENSO2021_API_URL, json={"tabla": table, "idioma": "ES", "metrica": [metric],
                           "variables": ["ID_RESIDENCIA_N4", variable]}, timeout=900)

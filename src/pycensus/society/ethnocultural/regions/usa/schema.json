@@ -6,21 +6,42 @@
    "definition": "Adherents as a share of the population",
    "type": "mean",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   "asianPopulation": {
    "info": "Number of residents identifying as Asian alone",
    "definition": "Number of residents identifying as Asian alone.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "blackPopulation": {
    "info": "Number of residents identifying as Black or African",
    "definition": "Number of residents identifying as Black or African American alone.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "buddhist_adherents": {
    "info": "Buddhist adherents",
@@ -28,14 +49,28 @@
    "type": "count",
    "unit": "persons",
    "subtopic": "religion",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "buddhist_share": {
    "info": "Buddhist adherents as a share of the population",
    "definition": "Buddhist adherents as a share of the population.",
    "type": "mean",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   "catholic_adherents": {
    "info": "Catholic adherents",
@@ -43,28 +78,56 @@
    "type": "count",
    "unit": "persons",
    "subtopic": "religion",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "catholic_share": {
    "info": "Catholic adherents as a share of the population",
    "definition": "Catholic adherents as a share of the population.",
    "type": "mean",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   "congregations_share": {
    "info": "Congregations per resident",
    "definition": "Congregations per resident (usrc_congregations / county population; multiply by 100,000 for the per-100k rate)",
    "type": "share",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   "foreignBornPopulation": {
    "info": "Number of people born outside the United States",
    "definition": "Number of people born outside the United States.",
    "type": "count",
    "unit": "",
-   "global": "foreignBornPopulation"
+   "global": "foreignBornPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "hindu_adherents": {
    "info": "Hindu adherents",
@@ -72,21 +135,42 @@
    "type": "count",
    "unit": "persons",
    "subtopic": "religion",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "hindu_share": {
    "info": "Hindu adherents as a share of the population",
    "definition": "Hindu adherents as a share of the population.",
    "type": "mean",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   "hispanicPopulation": {
    "info": "Number of residents of Hispanic or Latino origin",
    "definition": "Number of residents of Hispanic or Latino origin (of any race).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "jewish_adherents": {
    "info": "Jewish adherents",
@@ -94,35 +178,70 @@
    "type": "count",
    "unit": "persons",
    "subtopic": "religion",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "jewish_share": {
    "info": "Jewish adherents as a share of the population",
    "definition": "Jewish adherents as a share of the population.",
    "type": "mean",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   "ldsAdherents": {
    "info": "Latter-day Saints adherents",
    "definition": "Latter-day Saints adherents (2020 U.S. Religion Census).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "lds_share": {
    "info": "Latter-day Saints adherents as a share of the population",
    "definition": "Latter-day Saints adherents as a share of the population.",
    "type": "mean",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   "limitedEnglishHouseholds": {
    "info": "Households where all members 14+ speak a non-English",
    "definition": "Households where all members 14+ speak a non-English language and speak English less than very well (limited English).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "muslim_adherents": {
    "info": "Muslim adherents",
@@ -131,84 +250,168 @@
    "unit": "persons",
    "subtopic": "religion",
    "global_schema_name": "muslimPopulation",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "muslim_share": {
    "info": "Muslim adherents as a share of the population",
    "definition": "Muslim adherents as a share of the population.",
    "type": "mean",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   "nativePopulation": {
    "info": "Number of residents identifying as American Indian or",
    "definition": "Number of residents identifying as American Indian or Alaska Native alone.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "nativity_universe": {
    "info": "Total population",
    "definition": "Total population (universe of the citizenship table).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "naturalizedCitizenPopulation": {
    "info": "Naturalized US citizens",
    "definition": "Naturalized US citizens.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "nonCitizenPopulation": {
    "info": "Residents who are not US citizens",
    "definition": "Residents who are not US citizens.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "nondenominationalAdherents": {
    "info": "Non-denominational Christian adherents",
    "definition": "Non-denominational Christian adherents (2020 U.S. Religion Census).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "nondenominational_share": {
    "info": "Non-denominational Christian adherents as a share of the",
    "definition": "Non-denominational Christian adherents as a share of the population.",
    "type": "mean",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   "nonwhitePopulation": {
    "info": "Total population minus white population",
    "definition": "Total population minus white population (non-white population).",
    "type": "count",
    "unit": "",
-   "global": "ethnoculturalMinority"
+   "global": "ethnoculturalMinority",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "orthodoxChristianAdherents": {
    "info": "Orthodox Christian adherents",
    "definition": "Orthodox Christian adherents (2020 U.S. Religion Census).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "orthodoxChristian_share": {
    "info": "Orthodox Christian adherents as a share of the population",
    "definition": "Orthodox Christian adherents as a share of the population.",
    "type": "mean",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   "otherRacePopulation": {
    "info": "Number of residents identifying as Native Hawaiian/Other",
    "definition": "Number of residents identifying as Native Hawaiian/Other Pacific Islander alone, some other race alone, or two or more races.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religious_adherents": {
    "info": "Members counted by the religious congregations",
@@ -217,7 +420,14 @@
    "unit": "persons",
    "subtopic": "religion",
    "global_schema_name": "religiousPopulation",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "religious_congregations": {
    "info": "Number of religious congregations",
@@ -225,28 +435,56 @@
    "type": "count",
    "unit": "congregations",
    "subtopic": "religion",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "southernBaptistAdherents": {
    "info": "Southern Baptist adherents",
    "definition": "Southern Baptist adherents (2020 U.S. Religion Census).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "southernBaptist_share": {
    "info": "Southern Baptist adherents as a share of the population",
    "definition": "Southern Baptist adherents as a share of the population.",
    "type": "mean",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   "whitePopulation": {
    "info": "Number of residents identifying as White alone",
    "definition": "Number of residents identifying as White alone (not Hispanic or Latino origin questions notwithstanding).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  },
  "ethnoculturalMinority": {

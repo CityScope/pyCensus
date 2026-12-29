@@ -86,7 +86,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "employmentRate"
+   "country_column": "employmentRate",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "feature_name": "selfEmployedRate",
@@ -110,7 +117,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "selfEmployedRate"
+   "country_column": "selfEmployedRate",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "feature_name": "workOutsideLocalityRate",
@@ -134,7 +148,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "workOutsideLocalityRate"
+   "country_column": "workOutsideLocalityRate",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "feature_name": "laborForceParticipationRate",
@@ -158,7 +179,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "laborForceParticipationRate"
+   "country_column": "laborForceParticipationRate",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "feature_name": "workHoursMeanWeekly",
@@ -169,7 +197,7 @@
     "HrsWrkWk_avg"
    ],
    "info": "Average weekly work hours among employed residents",
-   "definition": "Average weekly work hours among employed residents. Verified live 2026-08-22: Beersheba (SETL_CODE=9000) HrsWrkWk_avg=38.2.",
+   "definition": "Average weekly work hours among employed residents.",
    "type": "mean",
    "unit": "hours/week",
    "resampling_up": "weighted_mean",
@@ -182,7 +210,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "workHoursMeanWeekly"
+   "country_column": "workHoursMeanWeekly",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   }
  ]
 }

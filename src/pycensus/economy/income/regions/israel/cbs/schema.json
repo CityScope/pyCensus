@@ -86,7 +86,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "employeesMedianAnnualWage"
+   "country_column": "employeesMedianAnnualWage",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "selfEmployedMedianAnnualWage",
@@ -97,7 +104,7 @@
     "SelfEmployedAnnual_medWage"
    ],
    "info": "Median annual wage for self-employed residents, NIS.",
-   "definition": "Median annual wage for self-employed residents, NIS. Verified live 2026-08-22: Beersheba (SETL_CODE=9000) SelfEmployedAnnual_medWage=69800.",
+   "definition": "Median annual wage for self-employed residents, NIS.",
    "type": "rate",
    "unit": "NIS/year",
    "resampling_up": "weighted_mean",
@@ -110,7 +117,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "selfEmployedMedianAnnualWage"
+   "country_column": "selfEmployedMedianAnnualWage",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "topWageDecileEmployeesRate",
@@ -134,7 +148,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "topWageDecileEmployeesRate"
+   "country_column": "topWageDecileEmployeesRate",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   }
  ]
 }

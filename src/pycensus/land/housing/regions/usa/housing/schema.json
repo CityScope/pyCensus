@@ -39,7 +39,14 @@
    "native_levels": [
     "tract"
    ],
-   "country_column": "home_value_median"
+   "country_column": "home_value_median",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -64,7 +71,14 @@
    "native_levels": [
     "tract"
    ],
-   "country_column": "rent_median"
+   "country_column": "rent_median",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -89,7 +103,14 @@
    "native_levels": [
     "tract"
    ],
-   "country_column": "rent_burden_median"
+   "country_column": "rent_burden_median",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "category": "housing",
@@ -114,7 +135,14 @@
    "native_levels": [
     "tract"
    ],
-   "country_column": "owner_share"
+   "country_column": "owner_share",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "housing",
@@ -139,7 +167,14 @@
    "native_levels": [
     "tract"
    ],
-   "country_column": "renter_share"
+   "country_column": "renter_share",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "housing",
@@ -164,7 +199,14 @@
    "native_levels": [
     "tract"
    ],
-   "country_column": "rent_burdened_share"
+   "country_column": "rent_burdened_share",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "housing",
@@ -189,7 +231,14 @@
    "native_levels": [
     "tract"
    ],
-   "country_column": "rooms_median"
+   "country_column": "rooms_median",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -214,7 +263,14 @@
    "native_levels": [
     "tract"
    ],
-   "country_column": "rent_per_room_mean"
+   "country_column": "rent_per_room_mean",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -239,7 +295,14 @@
    "native_levels": [
     "tract"
    ],
-   "country_column": "home_value_median_2016"
+   "country_column": "home_value_median_2016",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -264,7 +327,14 @@
    "native_levels": [
     "tract"
    ],
-   "country_column": "rent_median_2016"
+   "country_column": "rent_median_2016",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -289,7 +359,14 @@
    "native_levels": [
     "tract"
    ],
-   "country_column": "rent_burden_median_2016"
+   "country_column": "rent_burden_median_2016",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "category": "housing",
@@ -314,7 +391,14 @@
    "native_levels": [
     "tract"
    ],
-   "country_column": "owner_share_2016"
+   "country_column": "owner_share_2016",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "category": "housing",
@@ -339,7 +423,14 @@
    "native_levels": [
     "tract"
    ],
-   "country_column": "renter_share_2016"
+   "country_column": "renter_share_2016",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "category": "housing",
@@ -364,7 +455,14 @@
    "native_levels": [
     "tract"
    ],
-   "country_column": "rent_burdened_share_2016"
+   "country_column": "rent_burdened_share_2016",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "category": "housing",
@@ -389,7 +487,14 @@
    "native_levels": [
     "tract"
    ],
-   "country_column": "rooms_median_2016"
+   "country_column": "rooms_median_2016",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -414,7 +519,14 @@
    "native_levels": [
     "tract"
    ],
-   "country_column": "rent_per_room_mean_2016"
+   "country_column": "rent_per_room_mean_2016",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -439,7 +551,14 @@
    "native_levels": [
     "tract"
    ],
-   "country_column": "home_value_median_2000"
+   "country_column": "home_value_median_2000",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -464,7 +583,14 @@
    "native_levels": [
     "tract"
    ],
-   "country_column": "rent_median_2000"
+   "country_column": "rent_median_2000",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -489,7 +615,14 @@
    "native_levels": [
     "tract"
    ],
-   "country_column": "rent_burden_median_2000"
+   "country_column": "rent_burden_median_2000",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "category": "housing",
@@ -514,7 +647,14 @@
    "native_levels": [
     "tract"
    ],
-   "country_column": "owner_share_2000"
+   "country_column": "owner_share_2000",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "category": "housing",
@@ -539,7 +679,14 @@
    "native_levels": [
     "tract"
    ],
-   "country_column": "renter_share_2000"
+   "country_column": "renter_share_2000",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "category": "housing",
@@ -564,7 +711,14 @@
    "native_levels": [
     "tract"
    ],
-   "country_column": "rooms_median_2000"
+   "country_column": "rooms_median_2000",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -589,7 +743,14 @@
    "native_levels": [
     "tract"
    ],
-   "country_column": "rent_per_room_mean_2000"
+   "country_column": "rent_per_room_mean_2000",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -615,7 +776,14 @@
     "tract"
    ],
    "country_column": "house_price_index",
-   "accuracy_reason": "FHFA annual census-tract house price index: a repeat-sales index built from actual mortgage transactions (Fannie Mae and Freddie Mac), not from listings or assessments."
+   "accuracy_reason": "FHFA annual census-tract house price index: a repeat-sales index built from actual mortgage transactions (Fannie Mae and Freddie Mac), not from listings or assessments.",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -640,7 +808,14 @@
    "native_levels": [
     "zip5"
    ],
-   "country_column": "house_price_index_fhfa_zip"
+   "country_column": "house_price_index_fhfa_zip",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -666,7 +841,14 @@
     "tract"
    ],
    "country_column": "house_price_index_fhfa_2016",
-   "accuracy_reason": "FHFA annual census-tract house price index: a repeat-sales index built from actual mortgage transactions (Fannie Mae and Freddie Mac), not from listings or assessments."
+   "accuracy_reason": "FHFA annual census-tract house price index: a repeat-sales index built from actual mortgage transactions (Fannie Mae and Freddie Mac), not from listings or assessments.",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -691,7 +873,14 @@
    "native_levels": [
     "zip5"
    ],
-   "country_column": "house_price_index_fhfa_zip_2016"
+   "country_column": "house_price_index_fhfa_zip_2016",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -717,7 +906,14 @@
     "tract"
    ],
    "country_column": "house_price_index_fhfa_2006",
-   "accuracy_reason": "FHFA annual census-tract house price index: a repeat-sales index built from actual mortgage transactions (Fannie Mae and Freddie Mac), not from listings or assessments."
+   "accuracy_reason": "FHFA annual census-tract house price index: a repeat-sales index built from actual mortgage transactions (Fannie Mae and Freddie Mac), not from listings or assessments.",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -742,7 +938,14 @@
    "native_levels": [
     "zip5"
    ],
-   "country_column": "house_price_index_fhfa_zip_2006"
+   "country_column": "house_price_index_fhfa_zip_2006",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -768,7 +971,14 @@
     "tract"
    ],
    "country_column": "house_price_cagr_2016_2025_rate",
-   "accuracy_reason": "FHFA annual census-tract house price index: a repeat-sales index built from actual mortgage transactions (Fannie Mae and Freddie Mac), not from listings or assessments."
+   "accuracy_reason": "FHFA annual census-tract house price index: a repeat-sales index built from actual mortgage transactions (Fannie Mae and Freddie Mac), not from listings or assessments.",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -793,7 +1003,14 @@
    "native_levels": [
     "zip5"
    ],
-   "country_column": "hud_safmr_2br_rent_mean_FY2019"
+   "country_column": "hud_safmr_2br_rent_mean_FY2019",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -818,7 +1035,14 @@
    "native_levels": [
     "county"
    ],
-   "country_column": "hud_fmr_2br_county_rent_mean_FY2019"
+   "country_column": "hud_fmr_2br_county_rent_mean_FY2019",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -843,7 +1067,14 @@
    "native_levels": [
     "zip5"
    ],
-   "country_column": "hud_safmr_2br_rent_mean_FY2022"
+   "country_column": "hud_safmr_2br_rent_mean_FY2022",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -868,7 +1099,14 @@
    "native_levels": [
     "county"
    ],
-   "country_column": "hud_fmr_2br_county_rent_mean_FY2022"
+   "country_column": "hud_fmr_2br_county_rent_mean_FY2022",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -893,7 +1131,14 @@
    "native_levels": [
     "zip5"
    ],
-   "country_column": "hud_safmr_2br_rent_mean_FY2026"
+   "country_column": "hud_safmr_2br_rent_mean_FY2026",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -918,7 +1163,14 @@
    "native_levels": [
     "county"
    ],
-   "country_column": "hud_fmr_2br_county_rent_mean_FY2026"
+   "country_column": "hud_fmr_2br_county_rent_mean_FY2026",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -944,7 +1196,14 @@
     "tract"
    ],
    "country_column": "listing_price_per_m2",
-   "universe_note": "floor area of the listings (m2), not a column of this source"
+   "universe_note": "floor area of the listings (m2), not a column of this source",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -969,7 +1228,14 @@
    "native_levels": [
     "tract"
    ],
-   "country_column": "listing_median_area_m2"
+   "country_column": "listing_median_area_m2",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

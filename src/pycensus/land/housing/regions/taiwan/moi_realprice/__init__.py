@@ -2,17 +2,17 @@
 
 Source: https://plvr.land.moi.gov.tw/DownloadOpenData (data.gov.tw dataset 18703). Keyless quarterly zip batches,
 ``https://plvr.land.moi.gov.tw/DownloadSeason?season={roc}S{q}&type=zip&fileName=lvr_landcsv.zip`` (e.g. ``113S4``), each holding one CSV set per
-county letter (a=Taipei, f=New Taipei, ...) with ``_a`` = sales, ``_b`` = pre-sales, ``_c`` = rentals. Verified live: 101S3 (2012 Q3, earliest
+county letter (a=Taipei, f=New Taipei, ...) with ``_a`` = sales, ``_b`` = pre-sales, ``_c`` = rentals. verified: 101S3 (2012 Q3, earliest
 batch) through 115S2 exist. Rows carry district (鄉鎮市區) and an address; there is NO village code column, so the village is parsed from the address
 (``...區XX里...``) and matched to MOI RIS's village list (ODRP013 ``site_id`` + ``village`` -> 11-digit district_code). Only addresses that
 name a village are usable at village level (coverage is reported in ``n_village_matched``/share); district / county_city levels use every row.
 
 Metrics (residential = main use 住家用, building present, non-zero price; excludes related-party/special-note sales):
-  realPriceSaleM2   median NTD per m2 of building floor area (parking price/area removed when reported)
+  realPriceSaleM2 median NTD per m2 of building floor area (parking price/area removed when reported)
   realPricePresaleM2 same for pre-sales (預售屋)
-  realRentM2        median monthly rent, NTD per m2 of floor area
-  realPriceSaleCount / realPricePresaleCount / realRentCount   number of records (sum when aggregated)
-  realPriceSalePing  = realPriceSaleM2 * 3.3058  (NTD per ping)
+  realRentM2 median monthly rent, NTD per m2 of floor area
+  realPriceSaleCount / realPricePresaleCount / realRentCount number of records (sum when aggregated)
+  realPriceSalePing  = realPriceSaleM2 * 3.3058 (NTD per ping)
 """
 from __future__ import annotations
 from pycensus.cache import get_data_dir

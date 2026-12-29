@@ -40,6 +40,13 @@
    "native_levels": [
     "nuts3",
     "nuts2"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -70,6 +77,13 @@
    "native_levels": [
     "nuts3",
     "nuts2"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -102,6 +116,13 @@
    "native_levels": [
     "nuts3",
     "nuts2"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -136,6 +157,13 @@
    "native_levels": [
     "nuts3",
     "nuts2"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -170,6 +198,13 @@
    "native_levels": [
     "nuts3",
     "nuts2"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -203,6 +238,13 @@
    "native_levels": [
     "nuts3",
     "nuts2"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -233,6 +275,13 @@
    "native_levels": [
     "nuts3",
     "nuts2"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -267,6 +316,13 @@
    "native_levels": [
     "nuts3",
     "nuts2"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -300,6 +356,13 @@
    "native_levels": [
     "nuts3",
     "nuts2"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
    ]
   }
  ]

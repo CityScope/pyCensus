@@ -103,7 +103,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "dwellings"
+   "country_column": "dwellings",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -131,7 +138,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "occupiedDwellings"
+   "country_column": "occupiedDwellings",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -159,7 +173,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "dwellingsInternet"
+   "country_column": "dwellingsInternet",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -187,7 +208,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "dwellingsComputer"
+   "country_column": "dwellingsComputer",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -215,7 +243,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "dwellingsCellphone"
+   "country_column": "dwellingsCellphone",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -242,7 +277,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "particularDwellings"
+   "country_column": "particularDwellings",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -270,7 +312,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "vacantDwellings"
+   "country_column": "vacantDwellings",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -298,7 +347,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "temporaryUseDwellings"
+   "country_column": "temporaryUseDwellings",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -325,7 +381,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "occupantsPerDwellingMean"
+   "country_column": "occupantsPerDwellingMean",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -353,7 +416,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "dwellingsNoElectricity"
+   "country_column": "dwellingsNoElectricity",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -381,7 +451,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "dwellingsPipedWater"
+   "country_column": "dwellingsPipedWater",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -409,7 +486,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "dwellingsDrainage"
+   "country_column": "dwellingsDrainage",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -437,7 +521,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "dwellingsDirtFloor"
+   "country_column": "dwellingsDirtFloor",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -465,7 +556,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "dwellingsOneRoom"
+   "country_column": "dwellingsOneRoom",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -493,7 +591,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "dwellingsRefrigerator"
+   "country_column": "dwellingsRefrigerator",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -521,7 +626,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "dwellingsWashingMachine"
+   "country_column": "dwellingsWashingMachine",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -549,7 +661,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "dwellingsTelevision"
+   "country_column": "dwellingsTelevision",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -577,7 +696,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "dwellingsLandline"
+   "country_column": "dwellingsLandline",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -605,7 +731,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "dwellingsNoICT"
+   "country_column": "dwellingsNoICT",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

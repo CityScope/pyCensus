@@ -94,7 +94,14 @@
    "partitions": [
     "us_race_alone"
    ],
-   "country_column": "whitePopulation"
+   "country_column": "whitePopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -133,7 +140,14 @@
    "partitions": [
     "us_race_alone"
    ],
-   "country_column": "blackPopulation"
+   "country_column": "blackPopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -172,7 +186,14 @@
    "partitions": [
     "us_race_alone"
    ],
-   "country_column": "nativePopulation"
+   "country_column": "nativePopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -211,7 +232,14 @@
    "partitions": [
     "us_race_alone"
    ],
-   "country_column": "asianPopulation"
+   "country_column": "asianPopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -252,7 +280,14 @@
    "partitions": [
     "us_race_alone"
    ],
-   "country_column": "otherRacePopulation"
+   "country_column": "otherRacePopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -291,7 +326,14 @@
    "partitions": [
     "us_hispanic_origin_any_race"
    ],
-   "country_column": "hispanicPopulation"
+   "country_column": "hispanicPopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "raceEthnicity",
@@ -332,7 +374,14 @@
    "partitions": [
     "us_race_alone"
    ],
-   "country_column": "nonwhitePopulation"
+   "country_column": "nonwhitePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

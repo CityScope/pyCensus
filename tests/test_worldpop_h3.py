@@ -37,7 +37,7 @@ def test_worldpop_raster_to_h3_full_coverage_and_conservation(tmp_path):
     tif_path = str(tmp_path / "fake_worldpop.tif")
     arr, transform, nodata = _write_realistic_worldpop_tif(tif_path)
 
-    result = worldpop_raster_to_h3(tif_path, resolution=11, value_col="population")
+    result = worldpop_raster_to_h3(tif_path, resolution=11, value_col="population", max_workers=2)
 
     assert result.height > 0
     assert set(result.columns) == {"h3_cell", "population"}
@@ -55,14 +55,13 @@ def test_worldpop_raster_to_h3_full_coverage_and_conservation(tmp_path):
 
 def test_worldpop_raster_to_h3_density_bound(tmp_path):
     """Each output H3 cell's density falls within the min/max density of pixels it touches."""
-    import geopandas as gpd
     import shapely
     import h3 as h3lib
 
     tif_path = str(tmp_path / "fake_worldpop2.tif")
     arr, transform, nodata = _write_realistic_worldpop_tif(tif_path, seed=1, shape=(40, 40))
 
-    result = worldpop_raster_to_h3(tif_path, resolution=11, value_col="population")
+    result = worldpop_raster_to_h3(tif_path, resolution=11, value_col="population", max_workers=2)
 
     px_deg = transform.a
     pixel_area = px_deg * abs(transform.e)

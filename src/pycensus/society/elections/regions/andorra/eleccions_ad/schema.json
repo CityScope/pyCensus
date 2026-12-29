@@ -33,7 +33,14 @@
    "native_levels": [
     "parish"
    ],
-   "country_column": "national_total_votes"
+   "country_column": "national_total_votes",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "elections",
@@ -57,6 +64,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -81,6 +95,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -106,7 +127,14 @@
     "parish"
    ],
    "country_column": "national_turnout_rate",
-   "relative_to": "elec_national_2023_electors"
+   "relative_to": "elec_national_2023_electors",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -130,6 +158,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -154,6 +189,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -178,6 +220,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -202,6 +251,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -226,6 +282,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -250,6 +313,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -274,6 +344,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -298,6 +375,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -323,7 +407,14 @@
     "parish"
    ],
    "country_column": "national_left_block_share",
-   "relative_to": "elec_national_2023_total_votes"
+   "relative_to": "elec_national_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -348,7 +439,14 @@
     "parish"
    ],
    "country_column": "national_right_block_share",
-   "relative_to": "elec_national_2023_total_votes"
+   "relative_to": "elec_national_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -373,7 +471,14 @@
     "parish"
    ],
    "country_column": "national_other_share",
-   "relative_to": "elec_national_2023_total_votes"
+   "relative_to": "elec_national_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -397,7 +502,14 @@
    "native_levels": [
     "parish"
    ],
-   "relative_to": "elec_national_2023_total_votes"
+   "relative_to": "elec_national_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -421,7 +533,14 @@
    "native_levels": [
     "parish"
    ],
-   "relative_to": "elec_national_2023_total_votes"
+   "relative_to": "elec_national_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -445,7 +564,14 @@
    "native_levels": [
     "parish"
    ],
-   "relative_to": "elec_national_2023_total_votes"
+   "relative_to": "elec_national_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -469,7 +595,14 @@
    "native_levels": [
     "parish"
    ],
-   "relative_to": "elec_national_2023_total_votes"
+   "relative_to": "elec_national_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -493,7 +626,14 @@
    "native_levels": [
     "parish"
    ],
-   "relative_to": "elec_national_2023_total_votes"
+   "relative_to": "elec_national_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -517,7 +657,14 @@
    "native_levels": [
     "parish"
    ],
-   "relative_to": "elec_national_2023_total_votes"
+   "relative_to": "elec_national_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -542,7 +689,14 @@
    "native_levels": [
     "parish"
    ],
-   "country_column": "municipal_total_votes"
+   "country_column": "municipal_total_votes",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "elections",
@@ -566,6 +720,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -590,6 +751,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -615,7 +783,14 @@
     "parish"
    ],
    "country_column": "municipal_turnout_rate",
-   "relative_to": "elec_municipal_2023_electors"
+   "relative_to": "elec_municipal_2023_electors",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -639,6 +814,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -663,6 +845,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -687,6 +876,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -711,6 +907,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -731,9 +934,16 @@
    "subtopic": "results",
    "measurement": "count",
    "data_type": "real",
-   "count": false,
+   "count": true,
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -758,6 +968,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -778,9 +995,16 @@
    "subtopic": "results",
    "measurement": "count",
    "data_type": "real",
-   "count": false,
+   "count": true,
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -805,6 +1029,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -829,6 +1060,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -853,6 +1091,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -877,6 +1122,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -901,6 +1153,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -921,9 +1180,16 @@
    "subtopic": "results",
    "measurement": "count",
    "data_type": "real",
-   "count": false,
+   "count": true,
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -948,6 +1214,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -968,9 +1241,16 @@
    "subtopic": "results",
    "measurement": "count",
    "data_type": "real",
-   "count": false,
+   "count": true,
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -995,6 +1275,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "parish"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1020,7 +1307,14 @@
     "parish"
    ],
    "country_column": "municipal_left_block_share",
-   "relative_to": "elec_municipal_2023_total_votes"
+   "relative_to": "elec_municipal_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1045,7 +1339,14 @@
     "parish"
    ],
    "country_column": "municipal_right_block_share",
-   "relative_to": "elec_municipal_2023_total_votes"
+   "relative_to": "elec_municipal_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1070,7 +1371,14 @@
     "parish"
    ],
    "country_column": "municipal_other_share",
-   "relative_to": "elec_municipal_2023_total_votes"
+   "relative_to": "elec_municipal_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1094,7 +1402,14 @@
    "native_levels": [
     "parish"
    ],
-   "relative_to": "elec_municipal_2023_total_votes"
+   "relative_to": "elec_municipal_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1118,7 +1433,14 @@
    "native_levels": [
     "parish"
    ],
-   "relative_to": "elec_municipal_2023_total_votes"
+   "relative_to": "elec_municipal_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1142,7 +1464,14 @@
    "native_levels": [
     "parish"
    ],
-   "relative_to": "elec_municipal_2023_total_votes"
+   "relative_to": "elec_municipal_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1166,7 +1495,14 @@
    "native_levels": [
     "parish"
    ],
-   "relative_to": "elec_municipal_2023_total_votes"
+   "relative_to": "elec_municipal_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1190,7 +1526,14 @@
    "native_levels": [
     "parish"
    ],
-   "relative_to": "elec_municipal_2023_total_votes"
+   "relative_to": "elec_municipal_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1214,7 +1557,14 @@
    "native_levels": [
     "parish"
    ],
-   "relative_to": "elec_municipal_2023_total_votes"
+   "relative_to": "elec_municipal_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1238,7 +1588,14 @@
    "native_levels": [
     "parish"
    ],
-   "relative_to": "elec_municipal_2023_total_votes"
+   "relative_to": "elec_municipal_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1262,7 +1619,14 @@
    "native_levels": [
     "parish"
    ],
-   "relative_to": "elec_municipal_2023_total_votes"
+   "relative_to": "elec_municipal_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1286,7 +1650,14 @@
    "native_levels": [
     "parish"
    ],
-   "relative_to": "elec_municipal_2023_total_votes"
+   "relative_to": "elec_municipal_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1310,7 +1681,14 @@
    "native_levels": [
     "parish"
    ],
-   "relative_to": "elec_municipal_2023_total_votes"
+   "relative_to": "elec_municipal_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1334,7 +1712,14 @@
    "native_levels": [
     "parish"
    ],
-   "relative_to": "elec_municipal_2023_total_votes"
+   "relative_to": "elec_municipal_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1358,7 +1743,14 @@
    "native_levels": [
     "parish"
    ],
-   "relative_to": "elec_municipal_2023_total_votes"
+   "relative_to": "elec_municipal_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1382,7 +1774,14 @@
    "native_levels": [
     "parish"
    ],
-   "relative_to": "elec_municipal_2023_total_votes"
+   "relative_to": "elec_municipal_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -1406,7 +1805,14 @@
    "native_levels": [
     "parish"
    ],
-   "relative_to": "elec_municipal_2023_total_votes"
+   "relative_to": "elec_municipal_2023_total_votes",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   }
  ]
 }

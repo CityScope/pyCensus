@@ -6,6 +6,7 @@ Technical aspects:
 """
 
 from __future__ import annotations
+from typing import Sequence
 
 from typing import Optional
 
@@ -114,7 +115,7 @@ def subdistrict_code(subdistrict: str) -> str:
                      f"Please use the 2-digit CBS code.")
 
 
-def locality_code(locality) -> str:
+def locality_code(locality: str) -> str:
     """Normalize a locality name or code to its CBS ``SETL_CODE``/``CR_LAMAS`` code.
 
     A numeric code (``int`` or a digit-only ``str``) is passed through
@@ -158,7 +159,7 @@ def locality_code(locality) -> str:
     return str(int(features[0]["attributes"]["SETL_CODE"]))
 
 
-def pick_geoid_column(columns) -> Optional[str]:
+def pick_geoid_column(columns: Sequence[str]) -> Optional[str]:
     """Pick the most specific GEOID-like column present.
 
     Args:

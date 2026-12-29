@@ -11,11 +11,16 @@ study; units without a legacy counterpart (a handful of water or split units) ar
     ct_crosswalk.to_legacy(df, "GEOID", "tract")  # df with GEOID renamed (rows of CT only; other states untouched)
 """
 from __future__ import annotations
+from typing import Any
 
 from pathlib import Path
 from typing import Optional
 
 import pandas as pd
+from typing import TypeVar
+
+Frame = TypeVar("Frame", bound=Any)  # pandas or polars frame, returned as given
+
 
 NEW_YEAR = 2023     # TIGER vintage with the planning regions
 OLD_YEAR = 2021     # last TIGER vintage with the legacy counties
@@ -63,7 +68,7 @@ def new_to_legacy(level: str = "blockgroup", cache_dir: Optional[str] = None) ->
     return s
 
 
-def to_legacy(df, col: str = "GEOID", level: str = "blockgroup", cache_dir: Optional[str] = None):
+def to_legacy(df: Frame, col: str = "GEOID", level: str = "blockgroup", cache_dir: Optional[str] = None) -> Frame:
     """Rename the Connecticut rows of ``df[col]`` from planning-region to legacy GEOIDs and drop the Connecticut rows without a legacy unit; other states are untouched.
 
     Works on pandas and polars frames.

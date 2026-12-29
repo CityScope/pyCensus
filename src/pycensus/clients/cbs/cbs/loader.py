@@ -5,8 +5,7 @@ Technical aspects:
     possible from pyCensus' parquet cache (:mod:`pycensus.cache`), fetching
     only the logical columns actually missing, per region (here: per CBS
     locality). Attribute data comes from a real, live, unauthenticated
-    ArcGIS FeatureServer query (:data:`pycensus.israel.constants.CENSUS_SETL_2022_URL`,
-    verified 2026-08-19), boundary data from
+    ArcGIS FeatureServer query, boundary data from
     :func:`pycensus.israel.geography.load_boundaries`.
 
     Both ``locality`` and ``statistical_area`` have a real, verified
@@ -22,7 +21,7 @@ Technical aspects:
     ``statistical_area`` via :mod:`geohierarchy` instead, which is how
     every other pyCensus source handles resampling across levels).
 
-    Investigated 2026-08-22 and confirmed **not** to exist: any real,
+ and confirmed **not** to exist: any real,
     live-queryable geography finer than ``statistical_area`` with actual
     population/demographic data. Both CBS's own ArcGIS org
     (JcXY3lLZni6BK4El) and the general municipal-GIS org
@@ -39,16 +38,6 @@ Technical aspects:
     (``STAT11``/``YISHUV_STAT11``), not the 2022 vintage used everywhere
     else in this module, and no verified crosswalk between the two
     vintages was found, so it isn't wired in.)
-
-    2026-08-22: added 11 new fields (age-by-sex medians, labour-force
-    participation, work hours, self-employed wage, top-wage-decile share,
-    household composition by age of resident, children-born, household
-    parking) after confirming they're real columns on both the locality
-    (``census_2022_setl_all_2021``) and statistical-area (``מפקד_2022``)
-    ArcGIS layers -- verified live for Be'er Sheva (SETL_CODE=9000) and one
-    of its statistical areas (YISHUV_STAT_2022=90000111); see
-    ``tests/test_israel.py``'s ``test_real_cbs_new_fields_for_beersheba_locality``/
-    ``test_real_cbs_new_fields_present_at_statistical_area_level``.
 
 Source:
     CBS Census 2022 (via CBS's own hosted ArcGIS layers):
@@ -144,6 +133,70 @@ def _localities_for(aoi: Optional[gpd.GeoDataFrame], localities: Optional[Union[
     return geography.localities_in_aoi(aoi)
 
 
+def _derive_counts(result: gpd.GeoDataFrame) -> gpd.GeoDataFrame:
+    """Turn CBS rates, sex ratio and class codes into population counts (class code columns dropped)."""
+    # CBS has no foreign-born count: derived as Foreign_pcnt of the "population" field.
+    if "cbs_foreignBornPopulation" in result.columns:
+        rate = pd.to_numeric(result.get("cbs_foreignResidentRate"), errors="coerce")
+        pop = pd.to_numeric(result.get("cbs_population"), errors="coerce")
+        result["cbs_foreignBornPopulation"] = (rate / 100.0 * pop).round()
+    # 65+ and male / female residents from the same population (age65_pcnt; sexRatio = males per 100 females) -- exact reconstructions.
+    _pop = pd.to_numeric(result.get("cbs_population"), errors="coerce")
+    if "cbs_over65Population" in result.columns:
+        result["cbs_over65Population"] = (pd.to_numeric(result.get("cbs_populationShare65plus"), errors="coerce") / 100.0 * _pop).round()
+    if "cbs_malePopulation" in result.columns or "cbs_femalePopulation" in result.columns:
+        _r = pd.to_numeric(result.get("cbs_sexRatio"), errors="coerce")
+        result["cbs_malePopulation"] = (_pop * _r / (100.0 + _r)).round()
+        result["cbs_femalePopulation"] = (_pop * 100.0 / (100.0 + _r)).round()
+
+    # Religion population columns -- CBS reports religion as a single
+    # per-area dominant-religion classification code (1=Jewish, 2=Muslim,
+    # 3=Christian, 5=Druze, 6=Other, see
+    # "religionCode"'s definition in cbs_schema.json), not a population
+    # breakdown. Reconstruct real per-religion population counts the same
+    # way foreignBornPopulation is derived above, then drop the raw code
+    # column -- a bare 1-6 category is meaningless once resampled/summed,
+    # unlike these derived counts.
+    if "cbs_religionCode" in result.columns:
+        code = pd.to_numeric(result["cbs_religionCode"], errors="coerce")
+        pop = pd.to_numeric(result.get("cbs_population"), errors="coerce")
+        for col, religion_code in (
+            ("cbs_jewishPopulation", 1),
+            ("cbs_muslimPopulation", 2),
+            ("cbs_christianPopulation", 3),
+            ("cbs_druzePopulation", 5),
+            ("cbs_otherReligionPopulation", 6),
+        ):
+            if col in result.columns:
+                # 0 where the area's classification is known and different;
+                # NaN (not 0) where the classification itself is missing --
+                # an unclassified area's religion breakdown is unknown, not
+                # zero, so it must not silently zero out downstream sums.
+                result[col] = pop.where(code == religion_code, 0.0).where(code.notna(), np.nan)
+        result = result.drop(columns=["cbs_religionCode"])
+
+    # Religious-observance ("degree of religiosity") population columns --
+    # same shape as the religion columns above, from CBS's per-area
+    # secular/traditional/religious/Haredi classification code
+    # ("religiosityCode"/`hh_MidatDatiyut`: real
+    # variation across Beersheba's statistical areas -- 51 secular / 15
+    # traditional / 1 religious / 16 unclassified of 83).
+    if "cbs_religiosityCode" in result.columns:
+        code = pd.to_numeric(result["cbs_religiosityCode"], errors="coerce")
+        pop = pd.to_numeric(result.get("cbs_population"), errors="coerce")
+        for col, religiosity_code in (
+            ("cbs_secularPopulation", 1),
+            ("cbs_traditionalReligiosityPopulation", 2),
+            ("cbs_religiousObservantPopulation", 3),
+            ("cbs_haredimPopulation", 4),
+            ("cbs_otherReligiosityPopulation", 6),
+        ):
+            if col in result.columns:
+                result[col] = pop.where(code == religiosity_code, 0.0).where(code.notna(), np.nan)
+        result = result.drop(columns=["cbs_religiosityCode"])
+    return result
+
+
 def load(
     aoi: Optional[gpd.GeoDataFrame] = None,
     localities: Optional[Union[str, List[str]]] = None,
@@ -155,37 +208,24 @@ def load(
     cache: bool = True,
     data_dir: Optional[str] = None,
 ) -> gpd.GeoDataFrame:
-    """Load CBS Census 2022 locality-level data as a common-schema GeoDataFrame.
+    """Load CBS 2022 locality or statistical-area data.
 
     Args:
-        aoi: Area of interest. Used to auto-detect which localities to
-            load if ``localities``/``regions`` isn't given, and to clip
-            the final result.
-        localities: Locality name(s) or CBS/LAMAS code(s) to load (see
-            :func:`pycensus.israel.utils.locality_code`). Derived from
-            ``aoi`` if omitted (``aoi`` is then required).
-        regions: Alias for ``localities``, kept for interface parity with
-            other pyCensus sources.
-        level: Standard geometry level name. ``"locality"`` and
-            ``"statistical_area"`` have real attribute sources wired up
-            (see module docstring); anything else raises.
-        year: Vintage year, or ``"latest"``. Only 2022 is available.
-        api_key: Not used -- every source wired up here is public and
-            unauthenticated (verified 2026-08-19).
-        cache_dir: Root of pyCensus' parquet cache. Defaults to
-            :func:`pycensus.cache.default_cache_dir`.
-        cache: If ``False``, bypass the cache entirely -- always fetch
-            fresh and don't persist the result.
-        data_dir: Not used (kept for interface parity).
+        aoi: Area of interest; finds the localities and filters the result.
+        localities: Locality names or CBS codes.
+        regions: Alias of ``localities``.
+        level: ``"locality"`` or ``"statistical_area"``.
+        year: ``"latest"`` (2022).
+        api_key: Unused.
+        cache_dir: pyCensus cache root.
+        cache: False bypasses the cache.
+        data_dir: Unused.
 
     Returns:
-        GeoDataFrame with ``GEOID``, geometry, and one ``cbs_``-prefixed
-        column per logical column in :data:`pycensus.israel.cbs.schema.SCHEMA`.
+        GeoDataFrame with ``GEOID``, geometry and the data columns under canonical names.
 
     Raises:
-        ValueError: If neither ``localities``/``regions`` nor ``aoi`` is
-            given, or ``level`` resolves to something outside
-            :data:`IMPLEMENTED_LEVELS`.
+        ValueError: No area given, or an unimplemented level.
     """
     level = _resolve_level(level, "israel")
     if level not in IMPLEMENTED_LEVELS:
@@ -230,70 +270,7 @@ def load(
 
     result = gpd.GeoDataFrame(pd.concat(region_frames, ignore_index=True), geometry="geometry", crs=4326)
 
-    # foreignBornPopulation has no native CBS ArcGIS field (empty "codes"
-    # in cbs_schema.json) -- derived here as
-    # round(Foreign_pcnt/100 * pop_approx) since Foreign_pcnt is verified
-    # relative_to the same population field wired as "population" (see
-    # cbs_schema.json's foreignBornPopulation entry for the live
-    # verification). Only computed where both inputs are real (non-NaN).
-    if "cbs_foreignBornPopulation" in result.columns:
-        rate = pd.to_numeric(result.get("cbs_foreignResidentRate"), errors="coerce")
-        pop = pd.to_numeric(result.get("cbs_population"), errors="coerce")
-        result["cbs_foreignBornPopulation"] = (rate / 100.0 * pop).round()
-    # 65+ and male / female residents from the same population (age65_pcnt; sexRatio = males per 100 females) -- exact reconstructions.
-    _pop = pd.to_numeric(result.get("cbs_population"), errors="coerce")
-    if "cbs_over65Population" in result.columns:
-        result["cbs_over65Population"] = (pd.to_numeric(result.get("cbs_populationShare65plus"), errors="coerce") / 100.0 * _pop).round()
-    if "cbs_malePopulation" in result.columns or "cbs_femalePopulation" in result.columns:
-        _r = pd.to_numeric(result.get("cbs_sexRatio"), errors="coerce")
-        result["cbs_malePopulation"] = (_pop * _r / (100.0 + _r)).round()
-        result["cbs_femalePopulation"] = (_pop * 100.0 / (100.0 + _r)).round()
-
-    # Religion population columns -- CBS reports religion as a single
-    # per-area dominant-religion classification code (1=Jewish, 2=Muslim,
-    # 3=Christian, 5=Druze, 6=Other; live-verified 2026-08-25, see
-    # "religionCode"'s definition in cbs_schema.json), not a population
-    # breakdown. Reconstruct real per-religion population counts the same
-    # way foreignBornPopulation is derived above, then drop the raw code
-    # column -- a bare 1-6 category is meaningless once resampled/summed,
-    # unlike these derived counts.
-    if "cbs_religionCode" in result.columns:
-        code = pd.to_numeric(result["cbs_religionCode"], errors="coerce")
-        pop = pd.to_numeric(result.get("cbs_population"), errors="coerce")
-        for col, religion_code in (
-            ("cbs_jewishPopulation", 1),
-            ("cbs_muslimPopulation", 2),
-            ("cbs_christianPopulation", 3),
-            ("cbs_druzePopulation", 5),
-            ("cbs_otherReligionPopulation", 6),
-        ):
-            if col in result.columns:
-                # 0 where the area's classification is known and different;
-                # NaN (not 0) where the classification itself is missing --
-                # an unclassified area's religion breakdown is unknown, not
-                # zero, so it must not silently zero out downstream sums.
-                result[col] = pop.where(code == religion_code, 0.0).where(code.notna(), np.nan)
-        result = result.drop(columns=["cbs_religionCode"])
-
-    # Religious-observance ("degree of religiosity") population columns --
-    # same shape as the religion columns above, from CBS's per-area
-    # secular/traditional/religious/Haredi classification code
-    # ("religiosityCode"/`hh_MidatDatiyut`, live-verified 2026-08-25: real
-    # variation across Beersheba's statistical areas -- 51 secular / 15
-    # traditional / 1 religious / 16 unclassified of 83).
-    if "cbs_religiosityCode" in result.columns:
-        code = pd.to_numeric(result["cbs_religiosityCode"], errors="coerce")
-        pop = pd.to_numeric(result.get("cbs_population"), errors="coerce")
-        for col, religiosity_code in (
-            ("cbs_secularPopulation", 1),
-            ("cbs_traditionalReligiosityPopulation", 2),
-            ("cbs_religiousObservantPopulation", 3),
-            ("cbs_haredimPopulation", 4),
-            ("cbs_otherReligiosityPopulation", 6),
-        ):
-            if col in result.columns:
-                result[col] = pop.where(code == religiosity_code, 0.0).where(code.notna(), np.nan)
-        result = result.drop(columns=["cbs_religiosityCode"])
+    result = _derive_counts(result)
 
     if aoi is not None:
         result = result[result.intersects(aoi.to_crs(4326).union_all())].reset_index(drop=True)

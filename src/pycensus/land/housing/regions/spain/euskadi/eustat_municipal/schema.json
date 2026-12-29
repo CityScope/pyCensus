@@ -79,7 +79,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "dwellingsOwned"
+   "country_column": "dwellingsOwned",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -104,7 +111,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "dwellingsRented"
+   "country_column": "dwellingsRented",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

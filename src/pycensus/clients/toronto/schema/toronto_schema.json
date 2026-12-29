@@ -30,6 +30,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -52,6 +59,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -74,6 +88,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -97,6 +118,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -118,6 +146,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -139,6 +174,13 @@
    "count": false,
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -160,6 +202,13 @@
    "count": false,
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -182,6 +231,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -204,6 +260,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -226,6 +289,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -249,6 +319,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -277,6 +354,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -299,6 +383,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -321,6 +412,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -343,6 +441,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -365,6 +470,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -387,6 +499,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -409,6 +528,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -431,6 +557,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -453,6 +586,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -475,6 +615,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -497,6 +644,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -519,6 +673,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -540,6 +701,13 @@
    "count": false,
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -561,6 +729,13 @@
    "count": false,
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -582,6 +757,13 @@
    "count": false,
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -603,6 +785,13 @@
    "count": false,
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -624,6 +813,13 @@
    "count": false,
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -645,6 +841,13 @@
    "count": false,
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -666,6 +869,13 @@
    "count": false,
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -687,6 +897,13 @@
    "count": false,
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -708,6 +925,13 @@
    "count": false,
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -729,6 +953,13 @@
    "count": false,
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -750,6 +981,13 @@
    "count": false,
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -771,6 +1009,13 @@
    "count": false,
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -792,6 +1037,13 @@
    "count": false,
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -813,6 +1065,13 @@
    "count": false,
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -834,6 +1093,13 @@
    "count": false,
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -855,6 +1121,13 @@
    "count": false,
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -876,6 +1149,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -898,6 +1178,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -920,6 +1207,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -942,6 +1236,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -964,6 +1265,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -986,6 +1294,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1008,6 +1323,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1030,6 +1352,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1052,6 +1381,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1074,6 +1410,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1096,6 +1439,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1118,6 +1468,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1140,6 +1497,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1162,6 +1526,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1184,6 +1555,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1206,6 +1584,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1228,6 +1613,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1250,6 +1642,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1272,6 +1671,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1294,6 +1700,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1316,6 +1729,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1338,6 +1758,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1359,6 +1786,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1381,6 +1815,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1403,6 +1844,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1425,6 +1873,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1447,6 +1902,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1469,6 +1931,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1491,6 +1960,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1513,6 +1989,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1535,6 +2018,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1556,6 +2046,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1578,6 +2075,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1600,6 +2104,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1622,6 +2133,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1644,6 +2162,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1666,6 +2191,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1688,6 +2220,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1710,6 +2249,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1732,6 +2278,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1754,6 +2307,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1776,6 +2336,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1798,6 +2365,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1820,6 +2394,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1841,6 +2422,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1863,6 +2451,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1885,6 +2480,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1907,6 +2509,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1928,6 +2537,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1950,6 +2566,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1972,6 +2595,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1994,6 +2624,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2015,6 +2652,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2037,6 +2681,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2059,6 +2710,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2081,6 +2739,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2103,6 +2768,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2125,6 +2797,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2147,6 +2826,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2169,6 +2855,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2191,6 +2884,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2212,6 +2912,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2234,6 +2941,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2256,6 +2970,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2278,6 +2999,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2300,6 +3028,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2322,6 +3057,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2343,6 +3085,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2365,6 +3114,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2387,6 +3143,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2409,6 +3172,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2431,6 +3201,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2453,6 +3230,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2475,6 +3259,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2497,6 +3288,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2519,6 +3317,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2541,6 +3346,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2563,6 +3375,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2584,6 +3403,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2606,6 +3432,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2628,6 +3461,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2650,6 +3490,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2672,6 +3519,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2694,6 +3548,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2716,6 +3577,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2738,6 +3606,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2760,6 +3635,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2782,6 +3664,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2804,6 +3693,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2826,6 +3722,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2848,6 +3751,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2870,6 +3780,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2892,6 +3809,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2914,6 +3838,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2936,6 +3867,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2958,6 +3896,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2980,6 +3925,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3002,6 +3954,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3024,6 +3983,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3045,6 +4011,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3067,6 +4040,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3089,6 +4069,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3111,6 +4098,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3132,6 +4126,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3154,6 +4155,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3176,6 +4184,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3197,6 +4212,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3219,6 +4241,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3241,6 +4270,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3263,6 +4299,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3285,6 +4328,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3307,6 +4357,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3328,6 +4385,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3350,6 +4414,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3372,6 +4443,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3393,6 +4471,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3415,6 +4500,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3437,6 +4529,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3459,6 +4558,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3481,6 +4587,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3503,6 +4616,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3525,6 +4645,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3547,6 +4674,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3569,6 +4703,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3590,6 +4731,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3612,6 +4760,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3634,6 +4789,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3655,6 +4817,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3677,6 +4846,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3699,6 +4875,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3720,6 +4903,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3742,6 +4932,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3764,6 +4961,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3786,6 +4990,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3808,6 +5019,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3830,6 +5048,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3852,6 +5077,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3874,6 +5106,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3895,6 +5134,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3917,6 +5163,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3939,6 +5192,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3961,6 +5221,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3983,6 +5250,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4005,6 +5279,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4026,6 +5307,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4048,6 +5336,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4070,6 +5365,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4092,6 +5394,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4114,6 +5423,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4135,6 +5451,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4157,6 +5480,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4179,6 +5509,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4201,6 +5538,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4223,6 +5567,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4245,6 +5596,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4267,6 +5625,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4289,6 +5654,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4311,6 +5683,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4332,6 +5711,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4354,6 +5740,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4376,6 +5769,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4398,6 +5798,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4419,6 +5826,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4441,6 +5855,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4463,6 +5884,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4485,6 +5913,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4507,6 +5942,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4529,6 +5971,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4551,6 +6000,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4573,6 +6029,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4595,6 +6058,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4617,6 +6087,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4639,6 +6116,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4661,6 +6145,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4683,6 +6174,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4705,6 +6203,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4727,6 +6232,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4748,6 +6260,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4770,6 +6289,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4792,6 +6318,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4813,6 +6346,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4835,6 +6375,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4857,6 +6404,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4879,6 +6433,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4901,6 +6462,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4923,6 +6491,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4945,6 +6520,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4967,6 +6549,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -4989,6 +6578,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5011,6 +6607,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5033,6 +6636,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5055,6 +6665,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5077,6 +6694,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5099,6 +6723,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5121,6 +6752,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5143,6 +6781,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5165,6 +6810,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5187,6 +6839,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5209,6 +6868,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5231,6 +6897,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5253,6 +6926,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5275,6 +6955,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5297,6 +6984,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5319,6 +7013,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5341,6 +7042,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5362,6 +7070,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5384,6 +7099,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5406,6 +7128,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5428,6 +7157,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5450,6 +7186,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5471,6 +7214,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5493,6 +7243,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5515,6 +7272,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5537,6 +7301,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5559,6 +7330,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5580,6 +7358,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5602,6 +7387,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5624,6 +7416,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5646,6 +7445,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5668,6 +7474,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5689,6 +7502,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5711,6 +7531,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5733,6 +7560,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5755,6 +7589,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5777,6 +7618,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5798,6 +7646,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5820,6 +7675,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5842,6 +7704,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5864,6 +7733,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5886,6 +7762,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5907,6 +7790,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5929,6 +7819,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5951,6 +7848,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5973,6 +7877,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -5995,6 +7906,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6017,6 +7935,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6039,6 +7964,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6061,6 +7993,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6083,6 +8022,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6105,6 +8051,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6127,6 +8080,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6149,6 +8109,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6171,6 +8138,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6193,6 +8167,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6214,6 +8195,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6236,6 +8224,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6258,6 +8253,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6280,6 +8282,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6302,6 +8311,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6324,6 +8340,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6346,6 +8369,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6368,6 +8398,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6390,6 +8427,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6412,6 +8456,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6434,6 +8485,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6456,6 +8514,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6478,6 +8543,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6500,6 +8572,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6521,6 +8600,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6543,6 +8629,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6565,6 +8658,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6586,6 +8686,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6608,6 +8715,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6630,6 +8744,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6651,6 +8772,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6673,6 +8801,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6695,6 +8830,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6717,6 +8859,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6739,6 +8888,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6760,6 +8916,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6782,6 +8945,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6804,6 +8974,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6826,6 +9003,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6848,6 +9032,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6869,6 +9060,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6891,6 +9089,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6913,6 +9118,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6935,6 +9147,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6957,6 +9176,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -6979,6 +9205,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -7001,6 +9234,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -7023,6 +9263,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -7044,6 +9291,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -7066,6 +9320,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -7088,6 +9349,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -7110,6 +9378,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -7132,6 +9407,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -7154,6 +9436,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -7175,6 +9464,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -7197,6 +9493,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -7219,6 +9522,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -7241,6 +9551,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -7263,6 +9580,13 @@
    "resampling_weight": "built_area",
    "native_levels": [
     "neighbourhood"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   }
  ]

@@ -40,28 +40,14 @@ Currently implemented:
 """
 
 from pycensus import cache, census, levels
-from pycensus.land import cadaster  # noqa: E402
 from pycensus.accessors import ColumnView
 from pycensus.api_keys import resolve_api_key
 from pycensus.schema import ColumnDef, ColumnSchema
 
-# Real regression fixed 2026-08-25: this used to also eagerly import
-# `USA`/`euskadi`/`germany`/`israel`/`mexico`/`spain` as direct submodules
-# of `pycensus` -- that flat layout was superseded by `pycensus.clients.*`
-# (every real country loader lives there now: `pycensus.clients.us_census`,
-# `pycensus.clients.cbs.cbs`, ...), and those top-level directories no
-# longer exist on disk. Importing them here unconditionally meant ANY bare
-# `import pycensus` crashed with a circular-import `ImportError` the moment
-# something (e.g. `code.city_core`) imported `pycensus.clients.us_census...`
-# before `pycensus/__init__.py` had finished running. `countries` needs no
-# explicit import here -- `pycensus.clients.X` imports work as a normal
-# subpackage regardless, and nothing in real, current code reads
-# `pycensus.USA`/`pycensus.mexico`/etc. as a pre-imported attribute (only
-# some now-stale test files under `tests/` still do, pre-existing breakage
-# unrelated to this fix).
+# Country loaders (pycensus.clients.*) are not imported here: doing so caused
+# circular imports for code that imports one of them first.
 __all__ = [
     "census",
-    "cadaster",
     "ColumnView",
     "ColumnSchema",
     "ColumnDef",

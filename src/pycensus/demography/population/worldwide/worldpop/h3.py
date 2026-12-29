@@ -51,15 +51,9 @@ def worldpop_raster_to_h3(
 ) -> pl.DataFrame:
     """Area-weighted, mass-conserving resample of a WorldPop GeoTIFF onto an H3 grid.
 
-    Delegates to :func:`geohierarchy.raster_resample.raster_to_h3_tiled`
-    (not the older single-shot :func:`~geohierarchy.raster_resample.raster_to_h3`)
-    so the source GeoTIFF is never read into memory in one piece -- each
-    H3-resolution-5 tile's worker opens `tif_path` itself and reads only
-    its own small windowed slice. This is what avoids the OOM kills seen
-    live on Boston/Beersheba (2026-08-30, killed past a 20GB cgroup cap
-    during this exact join) without needing a larger memory budget: peak
-    memory is bounded by one tile, not by the whole city's raster + H3
-    grid + spatial index all at once.
+    Uses :func:`geohierarchy.raster_resample.raster_to_h3_tiled`: each tile's
+    worker reads only its own raster window, so peak memory is bounded by one
+    tile rather than the whole raster, grid and index.
 
     Args:
         tif_path: Path to a (optionally AOI-clipped, e.g. via
@@ -107,29 +101,9 @@ def worldpop_raster_to_h3_fast(
 ) -> pl.DataFrame:
     """Fast (point-based, not exact-overlay) resample of a WorldPop GeoTIFF onto an H3 grid.
 
-    2026-09-04, explicit user spec: replaces the expensive per-pixel
-    polygon-overlay `worldpop_raster_to_h3` above (real geometric
-    intersection, ~65-70s on even a small metro's population raster at
-    H3 res 11) with a much faster point/pixel-based method --
-    `geohierarchy.raster_resample.raster_to_h3_auto` (see its docstring
-    for the full algorithm and correctness argument: density conversion +
-    nearest-cell mean, OR H3-centroid raster sampling when H3 cells are
-    smaller than the raster's own pixels, either way followed by a global
-    mass-conservation rescale). Benchmarked live on Concepcion's real
-    (AOI-masked) population raster: ~270x faster at H3 res 9 (0.07s vs
-    64s) and still much faster at the harder res-11 case (~4s vs 65-70s,
-    after fixing an initial `rasterio.sample()` per-point bottleneck),
-    with totals matching the exact method to within ~0.07% (floating-point
-    + approximation noise, not a systematic bias -- the global rescale
-    step keeps the total exact by construction).
-
-    Kept as a SEPARATE function from `worldpop_raster_to_h3` (not a
-    replacement) so that function's own dedicated regression tests
-    (`test_worldpop_h3.py`'s exact-conservation and pixel-level
-    density-bound assertions, which specifically characterize the exact
-    overlay method's behavior) stay meaningful and continue to pass
-    unchanged. Real usage (`city_science_network`'s `h3_population.py`)
-    calls this fast function instead.
+    Much faster than :func:`worldpop_raster_to_h3`: uses
+    `geohierarchy.raster_resample.raster_to_h3_auto` (cell mean of pixel
+    density or centroid sampling, then a global rescale that keeps the total).
 
     Args:
         tif_path: Path to a (optionally AOI-clipped/masked) single-band

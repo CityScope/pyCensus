@@ -25,6 +25,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -48,6 +55,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -71,6 +85,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -95,6 +116,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -120,6 +148,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -145,6 +180,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -170,6 +212,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -195,6 +244,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -220,6 +276,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -245,6 +308,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -270,6 +340,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -295,6 +372,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -320,6 +404,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -345,6 +436,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -370,6 +468,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -395,6 +500,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -420,6 +532,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -445,6 +564,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -470,6 +596,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -495,6 +628,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -520,6 +660,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -545,6 +692,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -570,6 +724,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -595,6 +756,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -619,6 +787,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -643,6 +818,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -667,6 +849,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -691,6 +880,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -715,6 +911,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -740,6 +943,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -765,6 +975,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -790,6 +1007,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -815,6 +1039,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -840,6 +1071,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -865,6 +1103,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -890,6 +1135,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -915,6 +1167,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -939,6 +1198,13 @@
     "kreis",
     "bundesland",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   }
  ],

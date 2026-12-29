@@ -23,6 +23,7 @@ Counts, not shares, are resampled; shares (0-1) are intensive.
 """
 
 from __future__ import annotations
+from typing import Any
 
 import json
 import logging
@@ -455,7 +456,7 @@ def finalize(counts: pd.DataFrame, scope: str, year: int, parties: Optional[List
     return out
 
 
-def finalize_all(unit_counts: pd.DataFrame, h3_counts: pd.DataFrame, census_counts: Optional[pd.DataFrame], scope: str, year: int):
+def finalize_all(unit_counts: pd.DataFrame, h3_counts: pd.DataFrame, census_counts: Optional[pd.DataFrame], scope: str, year: int) -> Any:
     """Same party list for every geography (selected on the study-area totals).
 
     Args:

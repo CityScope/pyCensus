@@ -44,7 +44,14 @@
     "territory",
     "autonomous_community"
    ],
-   "country_column": "population"
+   "country_column": "population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -71,7 +78,14 @@
     "territory",
     "autonomous_community"
    ],
-   "country_column": "areaKm2"
+   "country_column": "areaKm2",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -99,7 +113,14 @@
     "territory",
     "autonomous_community"
    ],
-   "country_column": "populationDensity"
+   "country_column": "populationDensity",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

@@ -25,7 +25,14 @@
    "data_type": "survey",
    "count": false,
    "country_column": "transit_share",
-   "universe_note": "weekday trips of the residents"
+   "universe_note": "weekday trips of the residents",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   }
  ]
 }

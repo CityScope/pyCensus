@@ -7,7 +7,28 @@
    "type": "share",
    "unit": "0-1",
    "global_schema_name": "elec_national_left_share",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
+  },
+  "national_left_block_votes": {
+   "info": "Votes of the left candidate",
+   "definition": "Votes of the left candidate. President, 2 June 2024; blank and null votes are not valid votes.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "national_other_share": {
    "info": "Share of valid votes won by all other parties",
@@ -15,7 +36,42 @@
    "type": "share",
    "unit": "0-1",
    "global_schema_name": "elec_national_other_share",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
+  },
+  "national_other_votes": {
+   "info": "Votes of the other candidates",
+   "definition": "Votes of the other candidates. President, 2 June 2024; blank and null votes are not valid votes.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "national_registered_voters": {
+   "info": "Voters on the electoral roll",
+   "definition": "Voters on the electoral roll. President, 2 June 2024; blank and null votes are not valid votes.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "national_right_block_share": {
    "info": "Share of valid votes won by right / centre-right parties",
@@ -23,7 +79,28 @@
    "type": "share",
    "unit": "0-1",
    "global_schema_name": "elec_national_right_share",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
+  },
+  "national_right_block_votes": {
+   "info": "Votes of the right candidate",
+   "definition": "Votes of the right candidate. President, 2 June 2024; blank and null votes are not valid votes.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "national_total_votes": {
    "info": "Valid votes cast",
@@ -31,7 +108,14 @@
    "type": "count",
    "unit": "votes",
    "global_schema_name": "elec_national_total_votes",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "national_turnout_rate": {
    "info": "Ballots cast divided by registered electors",
@@ -39,7 +123,28 @@
    "type": "rate",
    "unit": "0-1",
    "global_schema_name": "elec_national_turnout_rate",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
+  },
+  "national_voters": {
+   "info": "Ballots cast, null ones included",
+   "definition": "Ballots cast, null ones included. President, 2 June 2024; blank and null votes are not valid votes.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

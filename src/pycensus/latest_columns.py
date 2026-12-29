@@ -13,9 +13,15 @@ Rules (`latest_column_filter`):
   * `protect` (iterable of regexes) names columns never dropped.
 """
 from __future__ import annotations
+from typing import TYPE_CHECKING
+from typing import Union
 
 import re
 from typing import Dict, Iterable, List, Optional, Sequence, Tuple
+
+if TYPE_CHECKING:
+    from pathlib import Path
+    import pandas as pd
 
 _TOKEN = re.compile(r"_?(?:(?<=_)|(?<=FY)|^)((?:19|20)\d{2})(?:M(\d{2}))?(?![0-9])")
 _ELEC = re.compile(r"^(?P<pre>(?:[A-Za-z0-9]+_)?)elec_(?P<scope>national|state|municipal)_(?P<year>(?:19|20)\d{2})(?P<var>[A-Za-z]*)_(?P<metric>.+)$")
@@ -129,7 +135,7 @@ def _major_parties(groups, max_parties, min_share):
     return keep
 
 
-def minor_party_columns(frame, max_parties: int = 4, min_share: float = 0.05) -> set:
+def minor_party_columns(frame: pd.DataFrame, max_parties: int = 4, min_share: float = 0.05) -> set:
     """Party columns to drop, judged on `frame` (the finest one).
 
     Majority is judged nationwide AND within every region (state / autonomous community): a party is kept when it is among the
@@ -159,7 +165,7 @@ def minor_party_columns(frame, max_parties: int = 4, min_share: float = 0.05) ->
     return drop
 
 
-def drop_historic_columns(df, protect: Sequence[str] = (), report: Optional[dict] = None):
+def drop_historic_columns(df: pd.DataFrame, protect: Sequence[str] = (), report: Optional[dict] = None) -> pd.DataFrame:
     """`df` without the historic variants (a new frame; `report["dropped"]` gets the dropped names).
 
     Args:
@@ -173,7 +179,7 @@ def drop_historic_columns(df, protect: Sequence[str] = (), report: Optional[dict
     return df.drop(columns=list(dropped)) if dropped else df
 
 
-def filter_map_frames(groups: Dict[str, dict], protect: Sequence[str] = (), report_path=None) -> dict:
+def filter_map_frames(groups: Dict[str, dict], protect: Sequence[str] = (), report_path: Optional[Union[str, Path]] = None) -> dict:
     """Drop historic variants from every frame of `groups` (`{"h3": {res: df}, "census": {level: df}, ...}`, dicts modified in place).
 
     Returns (and writes to `report_path` as JSON when given) `{"<group>/<key>": {"dropped": {col: reason}}}`; stored parquet files are untouched.
@@ -219,7 +225,7 @@ def filter_map_frames(groups: Dict[str, dict], protect: Sequence[str] = (), repo
 MAP_INPUT_FRAME_DICTS = ("h3_by_resolution", "census_by_level", "special_levels", "stats_by_area")
 
 
-def filter_map_inputs(inputs: dict, protect: Sequence[str] = (), report_path=None, add_globals: bool = True) -> dict:
+def filter_map_inputs(inputs: dict, protect: Sequence[str] = (), report_path: Optional[Union[str, Path]] = None, add_globals: bool = True) -> dict:
     """`build_city_map(**inputs)`-shaped dict: add the period-free global columns, then drop historic variants (frames replaced in place).
     Returns the report `{"<dict>/<key>": {"dropped": {...}}}` (also written to `report_path`).
 

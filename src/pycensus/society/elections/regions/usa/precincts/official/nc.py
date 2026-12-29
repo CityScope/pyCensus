@@ -7,6 +7,8 @@ the election, EPSG:2264). Votes of non-real precincts are shared among the count
 """
 
 from __future__ import annotations
+from typing import TYPE_CHECKING
+from typing import Optional, Union
 
 import zipfile
 
@@ -15,6 +17,9 @@ import pandas as pd
 
 from pycensus.society.elections.common import default_elections_cache, download
 
+if TYPE_CHECKING:
+    from pathlib import Path
+
 BASE = "https://s3.amazonaws.com/dl.ncsbe.gov"
 RESULTS = BASE + "/ENRS/2024_11_05/results_pct_20241105.zip"
 BOUNDS = BASE + "/PrecinctMaps/SBE_PRECINCTS_20240723.zip"
@@ -22,7 +27,7 @@ ATTRIBUTION = "North Carolina State Board of Elections: official 2024 general el
 FIPS = "37"
 
 
-def load(cache_dir=None) -> gpd.GeoDataFrame:
+def load(cache_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """North Carolina official 2024 presidential results by precinct, joined to the official precinct polygons.
 
     Args:

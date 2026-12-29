@@ -6,84 +6,168 @@
    "definition": "Commuters by the Mi Macro bus rapid transit (Macrobus, Mi Macro Periferico).",
    "type": "count",
    "unit": "persons",
-   "country_column": "brtCommuters"
+   "country_column": "brtCommuters",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "busCommuters": {
    "info": "Commuters by bus, SITREN feeder line, suburban service or",
    "definition": "Commuters by bus, SITREN feeder line, suburban service or shared taxi.",
    "type": "count",
    "unit": "persons",
-   "country_column": "busCommuters"
+   "country_column": "busCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "commuters_bike": {
    "info": "Workers commuting mainly by bicycle",
    "definition": "Workers commuting mainly by bicycle.",
    "type": "count",
    "unit": "people",
-   "country_column": "commuters_bike"
+   "country_column": "commuters_bike",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "commuters_car": {
    "info": "Workers commuting mainly by car",
    "definition": "Workers commuting mainly by car.",
    "type": "count",
    "unit": "people",
-   "country_column": "commuters_car"
+   "country_column": "commuters_car",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "commuters_public_transport": {
    "info": "Workers commuting mainly by public transport",
    "definition": "Workers commuting mainly by public transport.",
    "type": "count",
    "unit": "people",
-   "country_column": "commuters_public_transport"
+   "country_column": "commuters_public_transport",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "commuters_total": {
    "info": "Workers with a reported main means of transport to work",
    "definition": "Workers with a reported main means of transport to work.",
    "type": "count",
    "unit": "people",
-   "country_column": "commuters_total"
+   "country_column": "commuters_total",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "commuters_walk": {
    "info": "Workers commuting mainly on foot",
    "definition": "Workers commuting mainly on foot.",
    "type": "count",
    "unit": "people",
-   "country_column": "commuters_walk"
+   "country_column": "commuters_walk",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "employerShuttleCommuters": {
    "info": "Commuters in transport organised by the employer",
    "definition": "Commuters in transport organised by the employer.",
    "type": "count",
    "unit": "persons",
-   "country_column": "employerShuttleCommuters"
+   "country_column": "employerShuttleCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "motorcycleCommuters": {
    "info": "Commuters by motorcycle",
    "definition": "Commuters by motorcycle.",
    "type": "count",
    "unit": "persons",
-   "country_column": "motorcycleCommuters"
+   "country_column": "motorcycleCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "otherModeCommuters": {
    "info": "Commuters by taxi, ride-hailing, motorcycle taxi, school",
    "definition": "Commuters by taxi, ride-hailing, motorcycle taxi, school transport or informal transport.",
    "type": "count",
    "unit": "persons",
-   "country_column": "otherModeCommuters"
+   "country_column": "otherModeCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "railCommuters": {
    "info": "Commuters by the light rail",
    "definition": "Commuters by the light rail (Tren Ligero lines 1-4).",
    "type": "count",
    "unit": "persons",
-   "country_column": "railCommuters"
+   "country_column": "railCommuters",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "sampleCommuters": {
    "info": "Surveyed persons with at least one work trip",
    "definition": "Surveyed persons with at least one work trip (not expanded): the sample behind the shares.",
    "type": "count",
    "unit": "persons",
-   "country_column": "sampleCommuters"
+   "country_column": "sampleCommuters",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

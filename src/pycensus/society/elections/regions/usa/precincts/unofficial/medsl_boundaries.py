@@ -7,6 +7,8 @@ the precincts of the same county in proportion to their votes, so every county k
 """
 
 from __future__ import annotations
+from typing import TYPE_CHECKING
+from typing import Optional, Union
 
 import io
 
@@ -15,6 +17,9 @@ import numpy as np
 import requests
 
 from pycensus.society.elections.regions.usa.precincts.unofficial import medsl
+
+if TYPE_CHECKING:
+    from pathlib import Path
 
 OK_SERVICE = "https://map11.incog.org/arcgis11wa/rest/services/PCT_OK_State/MapServer/0/query"
 ATTRIBUTION = {
@@ -38,7 +43,7 @@ def _ok_polygons(cache_dir=None) -> gpd.GeoDataFrame:
     return g
 
 
-def load(state_fips: str, cache_dir=None) -> gpd.GeoDataFrame:
+def load(state_fips: str, cache_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """MEDSL 2024 presidential votes joined to official precinct polygons (Oklahoma only), per-county totals kept.
 
     Args:

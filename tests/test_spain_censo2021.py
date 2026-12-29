@@ -173,6 +173,7 @@ class TestLoader:
         monkeypatch.setattr(loader_mod.geography, "load_boundaries", fake_boundaries)
         monkeypatch.setattr(loader_mod.geography, "_municipality_codes_in_region", lambda region, muns: ["28001", "28002"])
 
+    @pytest.mark.network
     def test_load_municipality_level_sums_sections(self, tmp_path):
         gdf = loader.load(regions="28", level="municipality", cache_dir=str(tmp_path), data_dir=str(tmp_path))
         assert gdf["households"].sum() == 100.0

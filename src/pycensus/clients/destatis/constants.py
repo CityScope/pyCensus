@@ -46,7 +46,7 @@ STATE_AGS: Dict[str, str] = {
 }
 
 # Each state's GISCO NUTS1 code -- read off a live GISCO NUTS 2021 response
-# on 2026-08-19 (see tests/test_germany.py for the specific spot-checks
+# (see tests/test_germany.py for the specific spot-checks
 # regression-guarded: HH->DE6, BE->DE3, BY->DE2).
 STATE_NUTS1: Dict[str, str] = {
     "BW": "DE1", "BY": "DE2", "BE": "DE3", "BB": "DE4", "HB": "DE5",
@@ -83,7 +83,7 @@ GENESIS_USERNAME_ENV = "DESTATIS_GENESIS_USERNAME"
 GENESIS_PASSWORD_KEY = "destatis_genesis_password"
 GENESIS_PASSWORD_ENV = "DESTATIS_GENESIS_PASSWORD"
 
-# Verified live 2026-08-21: the old "www-genesis.destatis.de" host
+#: the old "www-genesis.destatis.de" host
 # 307-redirects to "genesis.destatis.de" (no "www-" prefix), which is the
 # real current host for the RESTful/JSON web service. Per GENESIS'
 # "Anwenderdokumentation Webservice/API" v5.1 (01.06.2026,
@@ -93,19 +93,19 @@ GENESIS_PASSWORD_ENV = "DESTATIS_GENESIS_PASSWORD"
 # itself ("genesisWS/rest/2020") is unchanged.
 GENESIS_BASE_URL = "https://genesis.destatis.de/genesisWS/rest/2020"
 
-# Real statistic/table/variable codes confirmed live on 2026-08-21 via
+# Real statistic/table/variable codes via
 # GENESIS' find/find, catalogue/tables2statistic, catalogue/variables2statistic,
 # and data/table APIs (real authenticated responses, not the GAST guest
 # account) -- see pycensus.germany.destatis.README for the exact
 # commands/responses. Statistic 12411 ("Fortschreibung des
 # Bevoelkerungsstandes") is real; its real value variable is "BEVSTD"
 # ("Bevoelkerungsstand"), not "BEVZ01" ("Bevoelkerung (Zensus)") -- BEVZ01
-# is a real GENESIS variable name (found via find/find on 2026-08-19) but
+# is a real GENESIS variable name but
 # belongs to the separate Zensus2022 database (ergebnisse.zensus2022.de),
 # not GENESIS-Online's public statistic 12411
 # (catalogue/tables2variable?name=BEVZ01 returns "no objects" on
 # GENESIS-Online). BEVSTD is the code actually present under statistic
-# 12411's real tables and live-verified against real published figures:
+# 12411's real tables and verified against real published figures:
 # Germany total 31.12.2022 = 83,118,501 (table 12411-0001), Bavaria
 # 31.12.2022 = 13,105,221 (table 12411-0010), Munich (kreisfreie Stadt)
 # 31.12.2022 = 1,490,516 (table 12411-0015) -- all match Destatis'
@@ -114,13 +114,13 @@ GENESIS_POPULATION_STATISTIC = "12411"
 GENESIS_POPULATION_VARIABLE = "BEVSTD"
 
 # Real table codes under statistic 12411, one per geography level, found
-# live via catalogue/tables2statistic on 2026-08-21 and confirmed to
+# live via catalogue/tables2statistic and confirmed to
 # return real population data via data/table (see module docstring above).
 # "kreis" (12411-0015, "Bevoelkerung: Kreise, Stichtag") returns rows
 # keyed by 5-digit AGS (Amtlicher Gemeindeschluessel) codes, which do not
 # match `geography.py`'s NUTS3 GEOID codes without a crosswalk -- see
 # destatis/crosswalk.py (wired into destatis/loader.py._fetch_missing,
-# live-verified 2026-08-22: 400/400 GENESIS district rows matched).
+#: 400/400 GENESIS district rows matched).
 GENESIS_POPULATION_TABLES = {
     "nation": "12411-0001",
     "bundesland": "12411-0010",
@@ -129,7 +129,7 @@ GENESIS_POPULATION_TABLES = {
 
 # Real sex-breakdown table codes under statistic 12411 (same "Bevoelkerung,
 # Stichtag, Geschlecht" family as GENESIS_POPULATION_TABLES, one extra
-# dimension). Live-verified 2026-08-22 via data/table: nation
+# dimension). via data/table: nation
 # male=40,919,705 / female=42,198,796 / total=83,118,501 (matches the
 # already-verified nation population total exactly); state Hamburg
 # male=894,537 / female=938,138 / total=1,832,675; district Hamburg
@@ -146,7 +146,7 @@ GENESIS_SEX_TABLES = {
 # Real Auslaenderzentralregister (AZR)-derived foreign-population table,
 # statistic 12521 ("Auslaenderstatistik") -- an entirely separate GENESIS
 # statistic family from 12411's population-register data above. Live-
-# verified 2026-08-23 via catalogue/tables2statistic on statistic 12521:
+# via catalogue/tables2statistic on statistic 12521:
 # only nation/state/district ("Kreise") tables exist in the real catalogue
 # (30 real table codes listed for 12521, none mention "Gemeinde") -- no
 # Gemeinde-level table exists for this statistic, unlike population. Table

@@ -33,7 +33,14 @@
    "native_levels": [
     "county"
    ],
-   "country_column": "religious_congregations"
+   "country_column": "religious_congregations",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -59,7 +66,14 @@
    "native_levels": [
     "county"
    ],
-   "country_column": "religious_adherents"
+   "country_column": "religious_adherents",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -85,7 +99,14 @@
    "native_levels": [
     "county"
    ],
-   "country_column": "congregations_share"
+   "country_column": "congregations_share",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -111,7 +132,14 @@
     "county"
    ],
    "country_column": "adherents_share",
-   "relative_to": "population"
+   "relative_to": "population",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -137,7 +165,14 @@
    "native_levels": [
     "county"
    ],
-   "country_column": "catholic_adherents"
+   "country_column": "catholic_adherents",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -163,7 +198,14 @@
     "county"
    ],
    "country_column": "catholic_share",
-   "relative_to": "catholicAdherents"
+   "relative_to": "catholicAdherents",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -189,7 +231,14 @@
    "native_levels": [
     "county"
    ],
-   "country_column": "nondenominationalAdherents"
+   "country_column": "nondenominationalAdherents",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -215,7 +264,14 @@
     "county"
    ],
    "country_column": "nondenominational_share",
-   "relative_to": "nondenominationalAdherents"
+   "relative_to": "nondenominationalAdherents",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -241,7 +297,14 @@
    "native_levels": [
     "county"
    ],
-   "country_column": "southernBaptistAdherents"
+   "country_column": "southernBaptistAdherents",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -267,7 +330,14 @@
     "county"
    ],
    "country_column": "southernBaptist_share",
-   "relative_to": "southernBaptistAdherents"
+   "relative_to": "southernBaptistAdherents",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -293,7 +363,14 @@
    "native_levels": [
     "county"
    ],
-   "country_column": "ldsAdherents"
+   "country_column": "ldsAdherents",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -319,7 +396,14 @@
     "county"
    ],
    "country_column": "lds_share",
-   "relative_to": "ldsAdherents"
+   "relative_to": "ldsAdherents",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -345,7 +429,14 @@
    "native_levels": [
     "county"
    ],
-   "country_column": "muslim_adherents"
+   "country_column": "muslim_adherents",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -371,7 +462,14 @@
     "county"
    ],
    "country_column": "muslim_share",
-   "relative_to": "muslimAdherents"
+   "relative_to": "muslimAdherents",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -397,7 +495,14 @@
    "native_levels": [
     "county"
    ],
-   "country_column": "jewish_adherents"
+   "country_column": "jewish_adherents",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -423,7 +528,14 @@
     "county"
    ],
    "country_column": "jewish_share",
-   "relative_to": "jewishAdherents"
+   "relative_to": "jewishAdherents",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -449,7 +561,14 @@
    "native_levels": [
     "county"
    ],
-   "country_column": "hindu_adherents"
+   "country_column": "hindu_adherents",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -475,7 +594,14 @@
     "county"
    ],
    "country_column": "hindu_share",
-   "relative_to": "hinduAdherents"
+   "relative_to": "hinduAdherents",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -501,7 +627,14 @@
    "native_levels": [
     "county"
    ],
-   "country_column": "buddhist_adherents"
+   "country_column": "buddhist_adherents",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -527,7 +660,14 @@
     "county"
    ],
    "country_column": "buddhist_share",
-   "relative_to": "buddhistAdherents"
+   "relative_to": "buddhistAdherents",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -553,7 +693,14 @@
    "native_levels": [
     "county"
    ],
-   "country_column": "orthodoxChristianAdherents"
+   "country_column": "orthodoxChristianAdherents",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -579,7 +726,14 @@
     "county"
    ],
    "country_column": "orthodoxChristian_share",
-   "relative_to": "orthodoxChristianAdherents"
+   "relative_to": "orthodoxChristianAdherents",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

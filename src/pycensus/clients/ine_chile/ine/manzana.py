@@ -6,6 +6,7 @@ whose layers ``Manzanas_CPV24`` (urban blocks) and ``Entidades_CPV24`` (rural en
 ``<data_dir>/raw/censo2024/``. Replaces the Censo 2017 "Microdatos Manzana" source (no education, labour, commute or tenure variables).
 """
 from __future__ import annotations
+from typing import Any
 from pycensus.cache import get_data_dir
 
 import zipfile
@@ -43,7 +44,7 @@ SUMS = {
     "laborForce": ["n_ocupado", "n_desocupado"],
     "ownerHouseholds": ["n_tenencia_propia_pagada", "n_tenencia_propia_pagandose"],
     "renterHouseholds": ["n_tenencia_arrendada_contrato", "n_tenencia_arrendada_sin_contrato"],
-    "motorizedCommuters": ["n_transporte_auto", "n_transporte_publico", "n_transporte_motocicleta"],
+    "motorizedCommuters": ["n_transporte_auto", "n_transporte_motocicleta"],
 }
 
 
@@ -71,7 +72,7 @@ def _gpkg(data_dir: Optional[str], region: str = "08") -> Path:
     return found[0] if found else gp
 
 
-def load(aoi: Optional[gpd.GeoDataFrame] = None, data_dir: Optional[str] = None, region: str = "08", **_ignored) -> gpd.GeoDataFrame:
+def load(aoi: Optional[gpd.GeoDataFrame] = None, data_dir: Optional[str] = None, region: str = "08", **_ignored: Any) -> gpd.GeoDataFrame:
     """Blocks (manzanas) and rural entities intersecting ``aoi`` with the count fields in `FIELDS`/`SUMS` (GEOID = MANZENT code), EPSG:4326.
 
     Args:

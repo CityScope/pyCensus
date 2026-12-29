@@ -60,7 +60,14 @@
     "parish",
     "nation"
    ],
-   "country_column": "buildingCount"
+   "country_column": "buildingCount",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

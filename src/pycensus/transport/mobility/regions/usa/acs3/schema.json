@@ -60,7 +60,14 @@
     "state",
     "nation"
    ],
-   "country_column": "commutersNotWorkingFromHome"
+   "country_column": "commutersNotWorkingFromHome",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

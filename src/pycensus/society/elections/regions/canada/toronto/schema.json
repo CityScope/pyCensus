@@ -7,7 +7,14 @@
    "type": "share",
    "unit": "0-1",
    "global_schema_name": "elec_municipal_left_share",
-   "country_column": "municipal_left_block_share"
+   "country_column": "municipal_left_block_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "municipal_other_share": {
    "info": "Share of valid votes won by all other parties",
@@ -15,7 +22,14 @@
    "type": "share",
    "unit": "0-1",
    "global_schema_name": "elec_municipal_other_share",
-   "country_column": "municipal_other_share"
+   "country_column": "municipal_other_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "municipal_right_block_share": {
    "info": "Share of valid votes won by right / centre-right parties",
@@ -23,7 +37,14 @@
    "type": "share",
    "unit": "0-1",
    "global_schema_name": "elec_municipal_right_share",
-   "country_column": "municipal_right_block_share"
+   "country_column": "municipal_right_block_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "municipal_total_votes": {
    "info": "Valid votes cast",
@@ -31,7 +52,14 @@
    "type": "count",
    "unit": "votes",
    "global_schema_name": "elec_municipal_total_votes",
-   "country_column": "municipal_total_votes"
+   "country_column": "municipal_total_votes",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "municipal_turnout_rate": {
    "info": "Ballots cast divided by registered electors",
@@ -39,7 +67,14 @@
    "type": "rate",
    "unit": "0-1",
    "global_schema_name": "elec_municipal_turnout_rate",
-   "country_column": "municipal_turnout_rate"
+   "country_column": "municipal_turnout_rate",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "national_left_block_share": {
    "info": "Share of valid votes won by left / centre-left parties",
@@ -47,7 +82,14 @@
    "type": "share",
    "unit": "0-1",
    "global_schema_name": "elec_national_left_share",
-   "country_column": "national_left_block_share"
+   "country_column": "national_left_block_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "national_other_share": {
    "info": "Share of valid votes won by all other parties",
@@ -55,7 +97,14 @@
    "type": "share",
    "unit": "0-1",
    "global_schema_name": "elec_national_other_share",
-   "country_column": "national_other_share"
+   "country_column": "national_other_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "national_right_block_share": {
    "info": "Share of valid votes won by right / centre-right parties",
@@ -63,7 +112,14 @@
    "type": "share",
    "unit": "0-1",
    "global_schema_name": "elec_national_right_share",
-   "country_column": "national_right_block_share"
+   "country_column": "national_right_block_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "national_total_votes": {
    "info": "Valid votes cast",
@@ -71,7 +127,14 @@
    "type": "count",
    "unit": "votes",
    "global_schema_name": "elec_national_total_votes",
-   "country_column": "national_total_votes"
+   "country_column": "national_total_votes",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "national_turnout_rate": {
    "info": "Ballots cast divided by registered electors",
@@ -79,7 +142,14 @@
    "type": "rate",
    "unit": "0-1",
    "global_schema_name": "elec_national_turnout_rate",
-   "country_column": "national_turnout_rate"
+   "country_column": "national_turnout_rate",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "state_left_block_share": {
    "info": "Share of valid votes won by left / centre-left parties",
@@ -87,7 +157,14 @@
    "type": "share",
    "unit": "0-1",
    "global_schema_name": "elec_state_left_share",
-   "country_column": "state_left_block_share"
+   "country_column": "state_left_block_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "state_other_share": {
    "info": "Share of valid votes won by all other parties",
@@ -95,7 +172,14 @@
    "type": "share",
    "unit": "0-1",
    "global_schema_name": "elec_state_other_share",
-   "country_column": "state_other_share"
+   "country_column": "state_other_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "state_right_block_share": {
    "info": "Share of valid votes won by right / centre-right parties",
@@ -103,7 +187,14 @@
    "type": "share",
    "unit": "0-1",
    "global_schema_name": "elec_state_right_share",
-   "country_column": "state_right_block_share"
+   "country_column": "state_right_block_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "state_total_votes": {
    "info": "Valid votes cast",
@@ -111,7 +202,14 @@
    "type": "count",
    "unit": "votes",
    "global_schema_name": "elec_state_total_votes",
-   "country_column": "state_total_votes"
+   "country_column": "state_total_votes",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

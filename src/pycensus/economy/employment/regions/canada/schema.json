@@ -1,194 +1,915 @@
 {
  "level": "group",
  "columns": {
+  "class_worker_universe": {
+   "info": "Total",
+   "definition": "Total - Labour force aged 15 years and over by class of worker including job permanency: total (denominator).",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
   "classWorkerAllClassesOfWorkers": {
    "info": "Labour force aged 15 years and over by class of worker",
    "definition": "Labour force aged 15 years and over by class of worker including job permanency: All classes of workers.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "classWorkerClassOfWorkerNotApplicable": {
    "info": "Labour force aged 15 years and over by class of worker",
    "definition": "Labour force aged 15 years and over by class of worker including job permanency: Class of worker - not applicable.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "classWorkerEmployee": {
    "info": "Labour force aged 15 years and over by class of worker",
    "definition": "Labour force aged 15 years and over by class of worker including job permanency: Employee.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "classWorkerSelfEmployed": {
    "info": "Labour force aged 15 years and over by class of worker",
    "definition": "Labour force aged 15 years and over by class of worker including job permanency: Self-employed.",
    "type": "count",
    "unit": "",
-   "global": null
-  },
-  "class_worker_universe": {
-   "info": "Total",
-   "definition": "Total - Labour force aged 15 years and over by class of worker including job permanency: total (denominator).",
-   "type": "count",
-   "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "employedResidents": {
    "info": "Employed residents aged 15+",
    "definition": "Employed residents aged 15+. (2021 Census, City of Toronto neighbourhood profile.)",
    "type": "count",
    "unit": "",
-   "global": "employedResidents"
+   "global": "employedResidents",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "employmentRate": {
    "info": "Employment rate",
    "definition": "Employment rate (2021 Census, City of Toronto neighbourhood profile).",
    "type": "rate",
    "unit": "%",
-   "global": "employmentRate"
+   "global": "employmentRate",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
-  "industryAllIndustries": {
-   "info": "Labour force aged 15 years and over by industry",
-   "definition": "Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017: All industries.",
+  "fullYearFullTimeWorkers": {
+   "info": "Residents who worked full year, full time",
+   "definition": "Residents who worked full year, full time. Worked full year full time | Population aged 15 years and over by work activity during the reference year - 25% sample data.",
    "type": "count",
    "unit": "",
-   "global": null
-  },
-  "industryIndustryNotApplicable": {
-   "info": "Labour force aged 15 years and over by industry",
-   "definition": "Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017: Industry - not applicable.",
-   "type": "count",
-   "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "industry_universe": {
    "info": "Total",
    "definition": "Total - Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017: total (denominator).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
-  "jobsTotal": {
-   "info": "Real workplace-located jobs count -- Canada's analog to the",
-   "definition": "Real workplace-located jobs count -- Canada's analog to the USA's LODES WAC total-jobs field (see pycensus.clients.statcan.constants.WORKPLACE_JOBS_PID's docstring for the full live verification). Census-subdivision level, all of Canada (not Ontario-only). Sourced from PID 98-10-0459 ('Commuting flow from geography of residence to geography of work'), summed over every residence CSD for each workplace CSD. Live-verified 2026-08-23: Toronto (CSDUID 3520005) = 753,185; Montreal (2466023) = 649,595; Calgary (4806016) = 370,125; Ottawa (3506008) = 272,920; national sum 10,680,335 is within ~1.5% of the companion table 98-10-0456's own published national 'Usual place of work' total (10,846,770), consistent with StatCan's routine small-cell random rounding. IMPORTANT CAVEAT: this measure EXCLUDES workers who worked from home or had no fixed workplace address (a large share in the pandemic-affected 2021 Census), so it materially UNDER-counts true total jobs-by-workplace compared to a complete LODES-style jobs census -- do not treat as directly comparable to usa_lodes_wac_jobsTotal without accounting for this gap.",
+  "industryAccommodationFood": {
+   "info": "Workers in accommodation and food services",
+   "definition": "Workers in accommodation and food services. 72 Accommodation and food services | Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017 - 25% sample data.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "industryAdministrativeSupport": {
+   "info": "Workers in administrative and support services",
+   "definition": "Workers in administrative and support services. 56 Administrative and support, waste management and remediation services | Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "industryAgriculture": {
+   "info": "Workers in agriculture, forestry, fishing",
+   "definition": "Workers in agriculture, forestry, fishing. 11 Agriculture, forestry, fishing and hunting | Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "industryAllIndustries": {
+   "info": "Labour force aged 15 years and over by industry",
+   "definition": "Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017: All industries.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "industryArtsRecreation": {
+   "info": "Workers in arts, entertainment and recreation",
+   "definition": "Workers in arts, entertainment and recreation. 71 Arts, entertainment and recreation | Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "industryConstruction": {
+   "info": "Workers in construction",
+   "definition": "Workers in construction. 23 Construction | Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "industryEducation": {
+   "info": "Workers in educational services",
+   "definition": "Workers in educational services. 61 Educational services | Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "industryFinanceInsurance": {
+   "info": "Workers in finance and insurance",
+   "definition": "Workers in finance and insurance. 52 Finance and insurance | Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "industryHealthSocial": {
+   "info": "Workers in health care and social assistance",
+   "definition": "Workers in health care and social assistance. 62 Health care and social assistance | Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "industryIndustryNotApplicable": {
+   "info": "Labour force aged 15 years and over by industry",
+   "definition": "Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017: Industry - not applicable.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "industryInformationCulture": {
+   "info": "Workers in information and cultural industries",
+   "definition": "Workers in information and cultural industries. 51 Information and cultural industries | Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "industryManagement": {
+   "info": "Workers in management of companies",
+   "definition": "Workers in management of companies. 55 Management of companies and enterprises | Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "industryManufacturing": {
+   "info": "Workers in manufacturing",
+   "definition": "Workers in manufacturing. 31-33 Manufacturing | Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "industryMining": {
+   "info": "Workers in mining, quarrying, oil and gas",
+   "definition": "Workers in mining, quarrying, oil and gas. 21 Mining, quarrying, and oil and gas extraction | Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "industryOtherServices": {
+   "info": "Workers in other services",
+   "definition": "Workers in other services. 81 Other services (except public administration) | Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "industryProfessionalServices": {
+   "info": "Workers in professional and technical services",
+   "definition": "Workers in professional and technical services. 54 Professional, scientific and technical services | Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "industryPublicAdministration": {
+   "info": "Workers in public administration",
+   "definition": "Workers in public administration. 91 Public administration | Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "industryRealEstate": {
+   "info": "Workers in real estate, rental and leasing",
+   "definition": "Workers in real estate, rental and leasing. 53 Real estate and rental and leasing | Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "industryRetail": {
+   "info": "Workers in retail trade",
+   "definition": "Workers in retail trade. 44-45 Retail trade | Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "industryTransportWarehousing": {
+   "info": "Workers in transportation and warehousing",
+   "definition": "Workers in transportation and warehousing. 48-49 Transportation and warehousing | Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "industryUtilities": {
+   "info": "Workers in utilities",
+   "definition": "Workers in utilities. 22 Utilities | Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "industryWholesale": {
+   "info": "Workers in wholesale trade",
+   "definition": "Workers in wholesale trade. 41 Wholesale trade | Labour force aged 15 years and over by industry - Sectors - North American Industry Classification System (NAICS) 2017 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "jobsAtHome": {
+   "info": "Workers who work at home here",
+   "definition": "Workers who work at home here. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "jobsBachelorOrHigher": {
+   "info": "Workers here with a bachelor's degree or higher",
+   "definition": "Workers here with a bachelor's degree or higher. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "jobsFemale": {
+   "info": "Women whose workplace is here",
+   "definition": "Women whose workplace is here. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "jobsNoCertificate": {
+   "info": "Workers here without a certificate or diploma",
+   "definition": "Workers here without a certificate or diploma. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "jobsTotal": {
+   "info": "Jobs located in the area, by usual place of work. Workers who work from home or without a fixed workplace are not counted.",
+   "definition": "Jobs located in the area, by usual place of work. Workers who work from home or without a fixed workplace are not counted.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "jobsUsualPlace": {
+   "info": "Workers with a usual workplace here",
+   "definition": "Workers with a usual workplace here. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "laborForce": {
    "info": "Labour force, aged 15+",
    "definition": "Labour force (employed + unemployed), aged 15+. (2021 Census, City of Toronto neighbourhood profile.)",
    "type": "count",
    "unit": "",
-   "global": "laborForce"
-  },
-  "labourEmployed": {
-   "info": "Population aged 15 years and over by labour force status",
-   "definition": "Population aged 15 years and over by labour force status: Employed.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "labourInTheLabourForce": {
-   "info": "Population aged 15 years and over by labour force status",
-   "definition": "Population aged 15 years and over by labour force status: In the labour force.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "labourNotInTheLabourForce": {
-   "info": "Population aged 15 years and over by labour force status",
-   "definition": "Population aged 15 years and over by labour force status: Not in the labour force.",
-   "type": "count",
-   "unit": "",
-   "global": null
+   "global": "laborForce",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "labour_universe": {
    "info": "Total",
    "definition": "Total - Population aged 15 years and over by labour force status: total (denominator).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "labourEmployed": {
+   "info": "Population aged 15 years and over by labour force status",
+   "definition": "Population aged 15 years and over by labour force status: Employed.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "labourInTheLabourForce": {
+   "info": "Population aged 15 years and over by labour force status",
+   "definition": "Population aged 15 years and over by labour force status: In the labour force.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "labourNotInTheLabourForce": {
+   "info": "Population aged 15 years and over by labour force status",
+   "definition": "Population aged 15 years and over by labour force status: Not in the labour force.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "labourUnemployed": {
    "info": "Population aged 15 years and over by labour force status",
    "definition": "Population aged 15 years and over by labour force status: Unemployed.",
    "type": "count",
    "unit": "",
-   "global": null
-  },
-  "occupationAllOccupations": {
-   "info": "Labour force aged 15 years and over by occupation",
-   "definition": "Labour force aged 15 years and over by occupation - Broad category - National Occupational Classification (NOC) 2021: All occupations.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "occupationOccupationNotApplicable": {
-   "info": "Labour force aged 15 years and over by occupation",
-   "definition": "Labour force aged 15 years and over by occupation - Broad category - National Occupational Classification (NOC) 2021: Occupation - not applicable.",
-   "type": "count",
-   "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "occupation_universe": {
    "info": "Total",
    "definition": "Total - Labour force aged 15 years and over by occupation - Broad category - National Occupational Classification (NOC) 2021: total (denominator).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "occupationAllOccupations": {
+   "info": "Labour force aged 15 years and over by occupation",
+   "definition": "Labour force aged 15 years and over by occupation - Broad category - National Occupational Classification (NOC) 2021: All occupations.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "occupationArtsSport": {
+   "info": "Art, culture, recreation and sport occupations",
+   "definition": "Art, culture, recreation and sport occupations. 5 Occupations in art, culture, recreation and sport | Labour force aged 15 years and over by occupation - Broad category - National Occupational Classification (NOC) 2021 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "occupationBusiness": {
+   "info": "Business, finance and administration occupations",
+   "definition": "Business, finance and administration occupations. 1 Business, finance and administration occupations | Labour force aged 15 years and over by occupation - Broad category - National Occupational Classification (NOC) 2021 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "occupationEducationSocial": {
+   "info": "Education, law, social and government occupations",
+   "definition": "Education, law, social and government occupations. 4 Occupations in education, law and social, community and government services | Labour force aged 15 years and over by occupation - Broad category - National Occupational Classification (NOC) 2021 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "occupationHealth": {
+   "info": "Health occupations",
+   "definition": "Health occupations. 3 Health occupations | Labour force aged 15 years and over by occupation - Broad category - National Occupational Classification (NOC) 2021 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "occupationManagement": {
+   "info": "Legislative and senior management occupations",
+   "definition": "Legislative and senior management occupations. 0 Legislative and senior management occupations | Labour force aged 15 years and over by occupation - Broad category - National Occupational Classification (NOC) 2021 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "occupationManufacturing": {
+   "info": "Manufacturing and utilities occupations",
+   "definition": "Manufacturing and utilities occupations. 9 Occupations in manufacturing and utilities | Labour force aged 15 years and over by occupation - Broad category - National Occupational Classification (NOC) 2021 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "occupationNaturalResources": {
+   "info": "Natural resources and agriculture occupations",
+   "definition": "Natural resources and agriculture occupations. 8 Natural resources, agriculture and related production occupations | Labour force aged 15 years and over by occupation - Broad category - National Occupational Classification (NOC) 2021 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "occupationOccupationNotApplicable": {
+   "info": "Labour force aged 15 years and over by occupation",
+   "definition": "Labour force aged 15 years and over by occupation - Broad category - National Occupational Classification (NOC) 2021: Occupation - not applicable.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "occupationSalesService": {
+   "info": "Sales and service occupations",
+   "definition": "Sales and service occupations. 6 Sales and service occupations | Labour force aged 15 years and over by occupation - Broad category - National Occupational Classification (NOC) 2021 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "occupationScience": {
+   "info": "Natural and applied sciences occupations",
+   "definition": "Natural and applied sciences occupations. 2 Natural and applied sciences and related occupations | Labour force aged 15 years and over by occupation - Broad category - National Occupational Classification (NOC) 2021 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "occupationTradesTransport": {
+   "info": "Trades, transport and equipment occupations",
+   "definition": "Trades, transport and equipment occupations. 7 Trades, transport and equipment operators and related occupations | Labour force aged 15 years and over by occupation - Broad category - National Occupational Classification (NOC) 2021 - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "participationRate": {
    "info": "Participation rate",
    "definition": "Participation rate (2021 Census, City of Toronto neighbourhood profile).",
    "type": "rate",
    "unit": "%",
-   "global": null
-  },
-  "placeOfWorkNoFixedWorkplaceAddress": {
-   "info": "Place of work status for the employed labour force aged 15",
-   "definition": "Place of work status for the employed labour force aged 15 years and over: No fixed workplace address.",
-   "type": "count",
-   "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   "place_of_work_universe": {
    "info": "Total",
    "definition": "Total - Place of work status for the employed labour force aged 15 years and over: total (denominator).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "placeOfWorkNoFixedWorkplaceAddress": {
+   "info": "Place of work status for the employed labour force aged 15",
+   "definition": "Place of work status for the employed labour force aged 15 years and over: No fixed workplace address.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "placeOfWorkUsualPlaceOfWork": {
    "info": "Place of work status for the employed labour force aged 15",
    "definition": "Place of work status for the employed labour force aged 15 years and over: Usual place of work.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "placeOfWorkWorkedOutsideCanada": {
    "info": "Place of work status for the employed labour force aged 15",
    "definition": "Place of work status for the employed labour force aged 15 years and over: Worked outside Canada.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "temporaryEmployees": {
+   "info": "Employees in a temporary position",
+   "definition": "Employees in a temporary position. Temporary position | Labour force aged 15 years and over by class of worker including job permanency - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "unemployedResidents": {
    "info": "Unemployed residents aged 15+",
    "definition": "Unemployed residents aged 15+. (2021 Census, City of Toronto neighbourhood profile.)",
    "type": "count",
    "unit": "",
-   "global": "unemployedResidents"
+   "global": "unemployedResidents",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "unemploymentRate": {
    "info": "Unemployment rate",
    "definition": "Unemployment rate (2021 Census, City of Toronto neighbourhood profile).",
    "type": "rate",
    "unit": "%",
-   "global": "unemploymentRate"
+   "global": "unemploymentRate",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "work_activity_universe": {
+   "info": "Residents aged 15 and over in the work activity table",
+   "definition": "Residents aged 15 and over in the work activity table. Total - Population aged 15 years and over by work activity during the reference year - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

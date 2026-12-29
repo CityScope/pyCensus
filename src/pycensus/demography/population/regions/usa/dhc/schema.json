@@ -91,7 +91,14 @@
     "state",
     "nation"
    ],
-   "country_column": "population"
+   "country_column": "population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -127,7 +134,14 @@
     "state",
     "nation"
    ],
-   "country_column": "malePopulation"
+   "country_column": "malePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -163,7 +177,14 @@
     "state",
     "nation"
    ],
-   "country_column": "femalePopulation"
+   "country_column": "femalePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -206,7 +227,14 @@
     "state",
     "nation"
    ],
-   "country_column": "under18Population"
+   "country_column": "under18Population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -267,7 +295,14 @@
     "state",
     "nation"
    ],
-   "country_column": "age18to64Population"
+   "country_column": "age18to64Population",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -314,7 +349,14 @@
     "state",
     "nation"
    ],
-   "country_column": "over65Population"
+   "country_column": "over65Population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "urbanPopulation",
@@ -350,7 +392,14 @@
     "state",
     "nation"
    ],
-   "country_column": "urbanPopulation"
+   "country_column": "urbanPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

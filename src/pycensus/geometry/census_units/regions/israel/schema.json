@@ -1,6 +1,7 @@
 {
   "level": "group",
   "country": "israel",
+  "iso": ["IL", "ISR"],
   "info": "Geometry levels of Israel.",
   "levels": {
     "nation": {

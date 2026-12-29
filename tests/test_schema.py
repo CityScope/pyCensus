@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import pytest
 
 from geohierarchy.aggregation import Mean, Sum
 from pycensus.schema import ColumnDef, ColumnSchema

@@ -90,7 +90,14 @@
     "state",
     "nation"
    ],
-   "country_column": "povertyPopulation"
+   "country_column": "povertyPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "povertyBelow100",
@@ -120,7 +127,14 @@
     "state",
     "nation"
    ],
-   "country_column": "povertyBelow100"
+   "country_column": "povertyBelow100",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

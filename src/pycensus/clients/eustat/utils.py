@@ -1,6 +1,7 @@
 """Small stateless helpers for Euskadi census."""
 
 from __future__ import annotations
+from typing import Sequence
 from typing import Optional
 
 
@@ -97,7 +98,7 @@ def comarca_code(comarca: str) -> str:
     raise ValueError(f"Comarca code lookup not implemented for: '{comarca}'. Please use the 3-digit code.")
 
 
-def pick_geoid_column(columns) -> Optional[str]:
+def pick_geoid_column(columns: Sequence[str]) -> Optional[str]:
     """Pick the most specific GEOID-like column present.
 
     Args:

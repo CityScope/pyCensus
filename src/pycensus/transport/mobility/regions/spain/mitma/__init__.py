@@ -78,6 +78,37 @@ def load_sections(year: int = 2024, dates: Optional[Iterable[str]] = None, cache
     return out.reindex(sec.values).set_axis(sec.index)
 
 
+def district_flows(year: int = 2024, dates: Optional[Iterable[str]] = None, cache_dir: Optional[str] = None) -> pd.DataFrame:
+    """Trips that start at home, between MITMA districts, all modes, mean of the dates.
+
+    Args:
+        year: Survey year.
+        dates: Days averaged (``YYYYMMDD``); ``None`` = the defaults.
+        cache_dir: Cache folder; ``None`` = the pycensus cache.
+
+    Returns:
+        ``origin, destination, band`` (published distance band, km), ``trips, trip_km`` per day.
+    """
+    import polars as pl
+
+    dates = tuple(dates or DEFAULT_DATES[year])
+    root = Path(cache_dir or default_cache_dir()) / "spain_mitma"
+    text = {c: pl.Utf8 for c in ("origen", "destino", "distancia", "actividad_origen")}
+    parts = []
+    for d in dates:
+        t = pl.scan_csv(download(DAY.format(ym=f"{d[:4]}-{d[4:6]}", ymd=d), root / f"{d}.csv.gz"), separator="|", schema_overrides={**text, "viajes": pl.Float64, "viajes_km": pl.Float64}, ignore_errors=True)
+        parts.append(t.filter(pl.col("actividad_origen") == "casa").group_by("origen", "destino", "distancia").agg(pl.col("viajes").sum(), pl.col("viajes_km").sum()).collect(engine="streaming"))
+    t = pl.concat(parts).group_by("origen", "destino", "distancia").agg(pl.col("viajes").sum() / len(dates), pl.col("viajes_km").sum() / len(dates)).sort("origen", "destino", "distancia")
+    return t.rename({"origen": "origin", "destino": "destination", "distancia": "band", "viajes": "trips", "viajes_km": "trip_km"}).to_pandas()
+
+
+def section_districts(cache_dir: Optional[str] = None) -> dict:
+    """MITMA district of every INE census section, INE district and municipality: ``{"section": Series, "district": Series, "municipality": Series}`` (an INE district or municipality split
+    between several takes the first)."""
+    rel = pd.read_csv(download(REL, Path(cache_dir or default_cache_dir()) / "spain_mitma" / "relacion.csv"), sep="|", dtype=str).dropna(subset=["distrito_mitma"])
+    return {n: rel.drop_duplicates(c).set_index(c)["distrito_mitma"] for n, c in (("section", "seccion_ine"), ("district", "distrito_ine"), ("municipality", "municipio_ine"))}
+
+
 COMMUTE = BASE + "/estudios_completos/por-distritos/movilidad_obligada/meses-completos/{ym}_Movilidad_obligada_distritos.csv.gz"
 # `recurrencia` (methodology report v8, 4.3.6): number of the 14 typical days of the month on which a person makes a trip origin -> destination,
 # counted separately for EVERY origin-destination pair. A person with several regular destinations appears once per pair, so counts are

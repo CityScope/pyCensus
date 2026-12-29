@@ -10,7 +10,7 @@ Technical aspects:
 from __future__ import annotations
 
 
-def region_code(region) -> str:
+def region_code(region: str) -> str:
     """Normalize a region name or CUT code (padded or not) to a canonical 2-digit code.
 
     Args:
@@ -42,7 +42,7 @@ def region_code(region) -> str:
     raise ValueError(f"Unknown Chile region: '{region}'")
 
 
-def region_api_code(region) -> str:
+def region_api_code(region: str) -> str:
     """Return the unpadded numeric-string form INE's ArcGIS service stores in REGION.
 
     Args:

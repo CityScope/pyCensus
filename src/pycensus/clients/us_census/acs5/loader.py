@@ -57,7 +57,7 @@ def _fetch_missing(
 
     raw = api.fetch_variables("acs/acs5", year, level, state, codes, api_key, counties=[county] if county else None)
     exprs = [
-        # 2026-11-15: a column whose codes are ALL null (a table the API does not publish at this level, e.g. B05002 nativity below the
+        # a column whose codes are ALL null (a table the API does not publish at this level, e.g. B05002 nativity below the
         # tract) stays null; polars' sum_horizontal(ignore_nulls=True) returned 0 there, which showed as a real zero count on every block group
         pl.when(pl.all_horizontal([pl.col(_acs_code(c)).cast(pl.Float64, strict=False).is_null() for c in col.codes]))
         .then(None)

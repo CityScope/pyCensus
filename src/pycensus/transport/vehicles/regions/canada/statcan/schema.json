@@ -64,7 +64,14 @@
     "municipality",
     "province"
    ],
-   "country_column": "carCommuters"
+   "country_column": "carCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

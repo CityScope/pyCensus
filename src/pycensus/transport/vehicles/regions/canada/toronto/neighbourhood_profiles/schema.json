@@ -371,7 +371,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "carCommuters"
+   "country_column": "carCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -397,7 +404,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "commuteModeCarTruckOrVan"
+   "country_column": "commuteModeCarTruckOrVan",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -423,7 +437,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "commuteModeCarTruckOrVanAsADriver"
+   "country_column": "commuteModeCarTruckOrVanAsADriver",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -449,7 +470,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "commuteModeCarTruckOrVanAsAPassenger"
+   "country_column": "commuteModeCarTruckOrVanAsAPassenger",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

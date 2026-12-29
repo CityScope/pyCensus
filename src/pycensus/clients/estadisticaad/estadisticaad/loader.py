@@ -1,40 +1,14 @@
-"""Loader for Andorra's Departament d'Estadistica population-by-locality table.
+"""Loader for Andorra's Departament d'Estadistica tables.
 
 Technical aspects:
-    Real data, verified live 2026-08-20 -- see :mod:`pycensus.andorra.api`
-    module docstring for the exact URLs and how they were found (the
-    estadistica.ad dataset-browser portal is Esri ArcGIS Hub, and its
-    search API lists this as a real, public, keyless FeatureServer item
-    titled "Poblacio 2010-2025").
+    The population table is per locality (``parroquia`` names its parish, one
+    ``pob_<year>`` column per year); it is fetched once and summed by parish.
+    The source spells one parish ``"Sant Julà de Lòria"``, mapped by
+    ``PARISH_NAME_ALIASES`` so its population is not dropped.
 
-    The source table is per-locality ("poble"), not per-parish: each of the
-    44 real localities carries a ``parroquia`` attribute naming its parish,
-    and one ``pob_<year>`` integer column per published year. This loader
-    fetches the whole table once (44 rows, one request) and sums
-    ``pob_<year>`` grouped by parish to build parish-level population --
-    the same locality-sum-to-region pattern as
-    :mod:`pycensus.mexico.inegi.loader`'s municipality aggregation.
-
-    One real data quirk, verified live rather than guessed: this source
-    spells one parish's name without the "i" (``"Sant Julà de Lòria"``
-    instead of the correct ``"Sant Julià de Lòria"``) -- handled by
-    :data:`pycensus.andorra.constants.PARISH_NAME_ALIASES` rather than
-    silently dropping that parish's population.
-
-    Cross-check performed 2026-08-20: nationwide ``pob_2023`` (summed
-    across all 44 localities) is exactly 85,101 -- matching Diari
-    d'Andorra's reporting of the Departament d'Estadistica's own published
-    31-Dec-2023 population figure.
-
-    Extended 2026-08-23 with two more real, keyless, live-verified
-    parish-level sources: building-footprint counts (``buildingCount``,
-    single vintage year 2019, from the "Edificis 2019" FeatureServer) and
-    active-business counts (``activeBusinessCount``, a live current-state
-    snapshot, from the "REE_Ubicacio" business register FeatureServer).
-    Neither carries a real historical year axis, so both are fetched fresh
-    regardless of the requested ``year`` -- see
-    :mod:`pycensus.andorra.api` module docstring for the exact URLs and
-    verification numbers.
+    ``buildingCount`` (2019 only) and ``activeBusinessCount`` (current
+    snapshot) have no year axis and ignore the requested ``year``. See
+    :mod:`pycensus.andorra.api` for the URLs.
 
 Source:
     https://sig.govern.ad/server/rest/services/Hosted/Poblaci%C3%B3_2010_2021/FeatureServer/0

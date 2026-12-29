@@ -71,7 +71,14 @@
     "district",
     "nation"
    ],
-   "country_column": "ethnoculturalMinority"
+   "country_column": "ethnoculturalMinority",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -98,7 +105,14 @@
     "district",
     "nation"
    ],
-   "country_column": "templesRate"
+   "country_column": "templesRate",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -125,7 +139,14 @@
     "district",
     "nation"
    ],
-   "country_column": "buddhistTemplesRate"
+   "country_column": "buddhistTemplesRate",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -152,7 +173,14 @@
     "district",
     "nation"
    ],
-   "country_column": "taoistTemplesRate"
+   "country_column": "taoistTemplesRate",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -179,7 +207,14 @@
     "district",
     "nation"
    ],
-   "country_column": "yiguandaoTemplesRate"
+   "country_column": "yiguandaoTemplesRate",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

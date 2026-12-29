@@ -61,7 +61,14 @@
     "state",
     "nation"
    ],
-   "country_column": "laborForce"
+   "country_column": "laborForce",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "unemployedResidents",
@@ -88,7 +95,14 @@
     "state",
     "nation"
    ],
-   "country_column": "unemployedResidents"
+   "country_column": "unemployedResidents",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "workers",
@@ -114,7 +128,14 @@
     "state",
     "nation"
    ],
-   "country_column": "workers"
+   "country_column": "workers",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

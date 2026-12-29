@@ -1,17 +1,91 @@
 site_name: pyCensus
-site_description: Census and building data in one shared schema
 site_url: https://cityscope.github.io/pyCensus/
+site_description: "Census data of many countries in one schema."
 repo_url: https://github.com/CityScope/pyCensus
-docs_dir: docs
+repo_name: CityScope/pyCensus
+edit_uri: edit/main/docs/
 exclude_docs: |
   gen_api.py
+  requirements.txt
+  *.local.md
+
 theme:
   name: material
+  custom_dir: overrides
+  font:
+    text: Inter
+    code: JetBrains Mono
+  favicon: assets/favicon.svg
+  icon:
+    repo: fontawesome/brands/github
+    logo: material/account-group-outline
+  palette:
+    scheme: default
+    primary: white
+    accent: red
   features:
+    - navigation.tabs
     - navigation.sections
+    - navigation.indexes
     - navigation.top
-    - content.code.copy
+    - navigation.footer
+    - toc.follow
     - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets:
+      base_path: ["."]
+      check_paths: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra:
+  accent: "#9A3B5B"
+  api:
+    package: pycensus
+    src: src
+    skip_views: true
+    topics:
+      Data topics: [census, demography, economy, society, transport, land, geometry]
+      Sources: [clients]
+      Statistics: [stats]
+      Schema and columns: [accessors, canonical, compose, derived_columns, ethnocultural, global_names, latest_columns, naming, published_shares, resolve, schema, topic_view, universe, year_built, year_resolution]
+      Geography: [levels, raster_to_h3, remainder, resample, vintage]
+      Utilities: [api_keys, cache, documents, i18n]
+
 plugins:
   - search
   - gen-files:
@@ -20,43 +94,64 @@ plugins:
   - literate-nav:
       nav_file: SUMMARY.md
   - mkdocs-jupyter:
+      include: ["*.ipynb"]
       include_source: true
       ignore_h1_titles: true
   - mkdocstrings:
       handlers:
         python:
           paths: [src]
+          inventories:
+            - https://docs.python.org/3/objects.inv
           options:
             docstring_style: google
+            docstring_section_style: table
             docstring_options:
-              warn_missing_types: false   # parameters are described in words; a type annotation is not required
-            show_source: false
+              warn_missing_types: false
+              warn_unknown_params: false
             show_root_heading: false
-            members_order: source
-            filters: ["!^_"]
+            show_root_full_path: false
+            show_symbol_type_heading: true
+            show_symbol_type_toc: true
+            show_source: true
+            show_signature_annotations: true
+            separate_signature: true
+            signature_crossrefs: true
             merge_init_into_class: true
-            show_if_no_docstring: false
-markdown_extensions:
-  - admonition
-  - tables
-  - toc:
-      permalink: true
-  - pymdownx.superfences
-  - pymdownx.highlight
+            members_order: source
+            summary: true
+            filters: ["!^_"]
+            heading_level: 2
+
 nav:
   - Home: index.md
-  - Guides:
-      - "Schemas: where each one lives": SCHEMAS.md
-      - "Topics, sources and column names (interactive)": FIGURES.md
-      - "Adding a source (downloader)": CONTRIBUTING_SOURCES.md
-      - "Transport and mobility sources": TRANSPORT_SOURCES.md
-      - "Column names, duplicate sources and comparison levels": COLUMN_NAMES.md
-      - "Guide for an AI agent: census for a new city or country": AGENT_GUIDE_NEW_CITY_OR_COUNTRY.md
-      - "Global census columns": GLOBAL_CENSUS_COLUMNS.md
+  - Getting started:
+      - Installation: getting-started/installation.md
+      - Quickstart: getting-started/quickstart.md
+  - User guide:
+      - Schemas: SCHEMAS.md
+      - Topics, sources and columns: FIGURES.md
+      - Column names and duplicates: COLUMN_NAMES.md
+      - Geometry levels: GEOMETRY_LEVELS.md
+      - Global census columns: GLOBAL_CENSUS_COLUMNS.md
+      - Transport and mobility sources: TRANSPORT_SOURCES.md
+      - New city or country (AI agents): AGENT_GUIDE_NEW_CITY_OR_COUNTRY.md
+      - Countries: countries/
+  - How it works:
+      - theory/index.md
+      - Census geography: theory/census-geography.md
+      - Counts, shares, universes: theory/counts-shares.md
+      - Rates and densities: theory/rates-densities.md
+      - Harmonisation: theory/harmonisation.md
+      - Gridded population: theory/gridded-population.md
+      - Correlation: theory/correlation.md
+      - Local relations: theory/gwr.md
+      - Pitfalls: theory/pitfalls.md
   - Examples:
-      - examples/quickstart.ipynb
-      - examples/countries_quickstart.ipynb
-      - examples/stats_quickstart.ipynb
-  - API reference:
-      - Overview: reference.md
-      - Modules: api/
+      - "Cambridge: map": examples/cambridge_map.md
+      - "Cambridge: census layers and statistics": examples/cambridge_census.ipynb
+      - Census of other countries: examples/other_countries.ipynb
+      - Statistics of census tables: examples/statistics.ipynb
+  - API reference: api/
+  - References: theory/references.md
+  - Contributing: https://github.com/CityScope/pyCensus/blob/main/CONTRIBUTING.md

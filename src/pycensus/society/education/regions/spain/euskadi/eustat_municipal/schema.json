@@ -80,7 +80,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "educationPrimaryOrLessPopulation"
+   "country_column": "educationPrimaryOrLessPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "education",
@@ -106,7 +113,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "educationSecondaryPopulation"
+   "country_column": "educationSecondaryPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "education",
@@ -132,7 +146,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "educationOtherTertiaryPopulation"
+   "country_column": "educationOtherTertiaryPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "education",
@@ -158,7 +179,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "educationUniversityPopulation"
+   "country_column": "educationUniversityPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

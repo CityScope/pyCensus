@@ -70,7 +70,14 @@
     "district",
     "nation"
    ],
-   "country_column": "meanHouseholdIncome"
+   "country_column": "meanHouseholdIncome",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "category": "income",
@@ -97,7 +104,14 @@
     "district",
     "nation"
    ],
-   "country_column": "medianHouseholdIncome"
+   "country_column": "medianHouseholdIncome",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "category": "income",
@@ -124,7 +138,14 @@
     "district",
     "nation"
    ],
-   "country_column": "incomeFirstQuartile"
+   "country_column": "incomeFirstQuartile",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "category": "income",
@@ -151,7 +172,14 @@
     "district",
     "nation"
    ],
-   "country_column": "incomeThirdQuartile"
+   "country_column": "incomeThirdQuartile",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   }
  ]
 }

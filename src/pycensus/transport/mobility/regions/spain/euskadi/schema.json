@@ -6,56 +6,112 @@
    "definition": "Trips by motorcycle.",
    "type": "count",
    "unit": "trips",
-   "country_column": "motorcycleTrips"
+   "country_column": "motorcycleTrips",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "multimodalTrips": {
    "info": "Trips combining modes",
    "definition": "Trips combining modes.",
    "type": "count",
    "unit": "trips",
-   "country_column": "multimodalTrips"
+   "country_column": "multimodalTrips",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "otherTrips": {
    "info": "Other modes",
    "definition": "Other modes.",
    "type": "count",
    "unit": "trips",
-   "country_column": "otherTrips"
+   "country_column": "otherTrips",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "trips_bike": {
    "info": "Weekday trips by bicycle",
    "definition": "Weekday trips by bicycle.",
    "type": "count",
    "unit": "trips",
-   "country_column": "trips_bike"
+   "country_column": "trips_bike",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "trips_car": {
    "info": "Weekday trips by car",
    "definition": "Weekday trips by car.",
    "type": "count",
    "unit": "trips",
-   "country_column": "trips_car"
+   "country_column": "trips_car",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "trips_public_transport": {
    "info": "Weekday trips by public transport",
    "definition": "Weekday trips by public transport.",
    "type": "count",
    "unit": "trips",
-   "country_column": "trips_public_transport"
+   "country_column": "trips_public_transport",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "trips_total": {
    "info": "Weekday trips starting in the zone",
    "definition": "Weekday trips starting in the zone.",
    "type": "count",
    "unit": "trips",
-   "country_column": "trips_total"
+   "country_column": "trips_total",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "trips_walk": {
    "info": "Weekday trips on foot",
    "definition": "Weekday trips on foot.",
    "type": "count",
    "unit": "trips",
-   "country_column": "trips_walk"
+   "country_column": "trips_walk",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

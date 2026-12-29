@@ -26,11 +26,10 @@ import zipfile
 
 import geopandas as gpd
 import openpyxl
-import pandas as pd
 import pytest
 from shapely.geometry import Point, box
 
-from pycensus.clients.destatis import constants, geography, utils
+from pycensus.clients.destatis import geography
 from pycensus.economy.employment.regions.germany.ba import loader
 from pycensus.economy.employment.regions.germany.ba.schema import SCHEMA
 

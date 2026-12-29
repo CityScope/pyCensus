@@ -371,7 +371,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "publicTransportCommuters"
+   "country_column": "publicTransportCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "transport",
@@ -397,7 +404,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "walkCommuters"
+   "country_column": "walkCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "transport",
@@ -423,7 +437,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "bikeCommuters"
+   "country_column": "bikeCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -449,7 +470,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "placeOfWorkWorkedAtHome"
+   "country_column": "placeOfWorkWorkedAtHome",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -474,7 +502,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "commute_mode_universe"
+   "country_column": "commute_mode_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -500,7 +535,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "commuteModePublicTransit"
+   "country_column": "commuteModePublicTransit",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -526,7 +568,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "commuteModeWalked"
+   "country_column": "commuteModeWalked",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -552,7 +601,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "commuteModeBicycle"
+   "country_column": "commuteModeBicycle",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -578,7 +634,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "commuteModeOtherMethod"
+   "country_column": "commuteModeOtherMethod",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -603,7 +666,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "commute_time_universe"
+   "country_column": "commute_time_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -629,7 +699,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "commuteTimeLessThan15Minutes"
+   "country_column": "commuteTimeLessThan15Minutes",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -655,7 +732,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "commuteTime15To29Minutes"
+   "country_column": "commuteTime15To29Minutes",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -681,7 +765,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "commuteTime30To44Minutes"
+   "country_column": "commuteTime30To44Minutes",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -707,7 +798,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "commuteTime45To59Minutes"
+   "country_column": "commuteTime45To59Minutes",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -733,7 +831,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "commuteTime60MinutesAndOver"
+   "country_column": "commuteTime60MinutesAndOver",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -758,7 +863,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "commute_dest_universe"
+   "country_column": "commute_dest_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -784,7 +896,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "commuteDestCommuteWithinCensusSubdivisionCSDOfResidence"
+   "country_column": "commuteDestCommuteWithinCensusSubdivisionCSDOfResidence",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -810,7 +929,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "commuteDestCommuteToADifferentCensusSubdivisionCSDWithinCensusDivisionCDOfReside"
+   "country_column": "commuteDestCommuteToADifferentCensusSubdivisionCSDWithinCensusDivisionCDOfReside",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -836,7 +962,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "commuteDestCommuteToADifferentCensusSubdivisionCSDAndCensusDivisionCDWithinProvi"
+   "country_column": "commuteDestCommuteToADifferentCensusSubdivisionCSDAndCensusDivisionCDWithinProvi",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -862,7 +995,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "commuteDestCommuteToADifferentProvinceOrTerritory"
+   "country_column": "commuteDestCommuteToADifferentProvinceOrTerritory",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

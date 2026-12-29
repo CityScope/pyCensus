@@ -8,7 +8,14 @@
    "unit": "",
    "measurement": "estimate",
    "count": false,
-   "country_column": "transit_share"
+   "country_column": "transit_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   }
  }
 }

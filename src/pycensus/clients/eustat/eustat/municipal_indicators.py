@@ -23,11 +23,10 @@ Technical aspects:
     - **establishments** (``eustat_establishments``): table
       ``PX_200163_cdirae_est04b.px`` ("Establecimientos en la C.A. de
       Euskadi por municipio y CNAE-2009. 2008-2025"), ``CNAE-2009="0"``
-      (Total, all sectors), most recent available ``periodo``. Verified
-      live 2026-08-25: Donostia/San Sebastian (``municipio="20069"``) =
+      (Total, all sectors), most recent available ``periodo``.: Donostia/San Sebastian (``municipio="20069"``) =
       18,037 establishments for ``periodo="2025"`` -- matches the figure
       already recorded in ``euskadi/api.py``'s own module docstring
-      (verified independently there 2026-08-20). Full coverage: all 89
+. Full coverage: all 89
       Gipuzkoa municipalities have a real value, no population threshold.
 
     - **birthsPeriod2021_2025** (``eustat_birthsPeriod2021_2025``): table
@@ -37,7 +36,7 @@ Technical aspects:
       maternal-age cohorts), ``periodo="20212025"`` (the most recent
       closed 5-year window). This is a cumulative 5-year count, not an
       annual rate -- named accordingly rather than implying an annual
-      figure. Verified live 2026-08-25: Donostia = 5,530 live births
+      figure.: Donostia = 5,530 live births
       2021-2025 (~1,106/yr for a ~188k population -- a plausible crude
       birth rate of ~5.9/1000). Full coverage, no population threshold.
 
@@ -45,8 +44,7 @@ Technical aspects:
       ``PX_010303_cmnp_edef31.px`` ("Defunciones de la C.A. de Euskadi por
       municipio, sexo, quinquenio de nacimiento y periodo"), ``sexo="10"``
       (Total, both sexes), ``quinquenio de nacimiento="100"`` (Total, all
-      birth-year cohorts), ``periodo="20212025"``. Verified live
-      2026-08-25: Donostia = 10,413 deaths 2021-2025 (~2,083/yr, ~11.1/1000
+      birth-year cohorts), ``periodo="20212025"``.: Donostia = 10,413 deaths 2021-2025 (~2,083/yr, ~11.1/1000
       -- plausible for an aging Basque coastal city, higher than the crude
       birth rate above, consistent with Spain's well-documented population
       aging). Full coverage, no population threshold.
@@ -82,8 +80,8 @@ ESTABLISHMENTS_TABLE = "PX_200163_cdirae_est04b.px"
 BIRTHS_TABLE = "PX_010302_cmnp_enac51.px"
 DEATHS_TABLE = "PX_010303_cmnp_edef31.px"
 
-# Most recent real vintage confirmed available for each table (2026-08-25 --
-# see this module's docstring for the live-verified Donostia numbers at
+# Most recent real vintage confirmed available for each table (
+# see this module's docstring for the verified Donostia numbers at
 # these exact vintages).
 ESTABLISHMENTS_PERIOD = "2025"
 BIRTHS_DEATHS_PERIOD = "20212025"
@@ -186,8 +184,7 @@ def load_municipal_indicators(region: Optional[str] = "20") -> pd.DataFrame:
     Returns:
         DataFrame with ``GEOID`` and ``eustat_establishments``,
         ``eustat_birthsPeriod2021_2025``, ``eustat_deathsPeriod2021_2025``
-        columns (each real, independently live-verified -- see module
-        docstring).
+        columns.
     """
     establishments = fetch_establishments().rename("eustat_establishments")
     births = fetch_births().rename("eustat_birthsPeriod2021_2025")

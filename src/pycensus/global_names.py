@@ -8,12 +8,17 @@ and the twin column that keeps the original meaning of a column the global name 
 whose name already equals the global name is NOT handled here (the pipelines rename it to the bare global name, so there is only one column).
 """
 from __future__ import annotations
+from typing import TYPE_CHECKING
+from typing import Sequence
 
 import json
 import re
 from functools import lru_cache
 from pathlib import Path
 from typing import Dict
+
+if TYPE_CHECKING:
+    import pandas as pd
 
 _ROOT = Path(__file__).resolve().parent
 _GLOBAL = _ROOT / "census" / "global_schema.json"
@@ -55,7 +60,7 @@ def _latest_patterns() -> Dict[str, list]:
     return {f["feature_name"]: f["latest_patterns"] for f in _read(_GLOBAL) if f.get("latest_patterns")}
 
 
-def latest_equivalents(columns) -> Dict[str, str]:
+def latest_equivalents(columns: Sequence[str]) -> Dict[str, str]:
     """`{global feature: local column}` for the period-carrying columns (latest election per scope, latest-period housing columns).
 
     Patterns come from the ``latest_patterns`` of the global schema: ordered regexes per global name; the first regex with matches wins and the
@@ -82,7 +87,7 @@ def latest_equivalents(columns) -> Dict[str, str]:
     return out
 
 
-def add_global_names(df):
+def add_global_names(df: pd.DataFrame) -> pd.DataFrame:
     """`df` (pandas / geopandas) with the global-named twin of every equivalent local column present (values copied), plus the
     period-free global names (`elec_national_left_share`, `rent_per_m2_mean`, ...) of the LATEST period of each local family.
 

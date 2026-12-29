@@ -70,7 +70,14 @@
     "district",
     "nation"
    ],
-   "country_column": "population"
+   "country_column": "population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -98,7 +105,14 @@
     "district",
     "nation"
    ],
-   "country_column": "malePopulation"
+   "country_column": "malePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -126,7 +140,14 @@
     "district",
     "nation"
    ],
-   "country_column": "femalePopulation"
+   "country_column": "femalePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -154,7 +175,14 @@
     "district",
     "nation"
    ],
-   "country_column": "under18Population"
+   "country_column": "under18Population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -182,7 +210,14 @@
     "district",
     "nation"
    ],
-   "country_column": "adultPopulation"
+   "country_column": "adultPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -210,7 +245,14 @@
     "district",
     "nation"
    ],
-   "country_column": "over65Population"
+   "country_column": "over65Population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -237,7 +279,14 @@
     "district",
     "nation"
    ],
-   "country_column": "medianAge"
+   "country_column": "medianAge",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -265,7 +314,14 @@
     "district",
     "nation"
    ],
-   "country_column": "population15plus"
+   "country_column": "population15plus",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -293,7 +349,14 @@
     "district",
     "nation"
    ],
-   "country_column": "births"
+   "country_column": "births",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -321,7 +384,14 @@
     "district",
     "nation"
    ],
-   "country_column": "deaths"
+   "country_column": "deaths",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -349,7 +419,14 @@
     "district",
     "nation"
    ],
-   "country_column": "marriages"
+   "country_column": "marriages",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

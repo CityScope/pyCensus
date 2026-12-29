@@ -11,6 +11,8 @@ district survey, :mod:`taipei_mode_use`). The report is downloaded once into ``<
     shuangbei_commute.load()      # + the zone polygons (districts dissolved)
 """
 from __future__ import annotations
+from typing import TYPE_CHECKING
+from typing import Any
 
 import re
 import subprocess
@@ -18,6 +20,9 @@ from pathlib import Path
 from typing import Optional
 
 import pandas as pd
+
+if TYPE_CHECKING:
+    import geopandas as gpd
 
 URL = ("https://www-ws.gov.taipei/Download.ashx?icon=.pdf&n=MTAyMDMtOTnlubTlpKfoh7rljJflnLDljYAo6ZuZ5YyX5biCKTE15q2y5Lul5LiK5bGF5rCR6YCa5Yuk6YCa5a245Z6L5oWL5YiG5p6QLnBkZg%3D%3D"
        "&u=LzAwMS9VcGxvYWQvMzkwL3JlbGZpbGUvNDMyNzMvODA5ODE5OS9hYmU3ZWU1NC1jZGE5LTRlODctOTcxYS1iYTJiODZkMzM2OWQucGRm")
@@ -97,7 +102,7 @@ def table(cache_dir: Optional[str] = None) -> pd.DataFrame:
     return parse(_text(cache_dir))
 
 
-def load(cache_dir: Optional[str] = None, data_dir: Optional[str] = None, **_) -> gpd.GeoDataFrame:
+def load(cache_dir: Optional[str] = None, data_dir: Optional[str] = None, **_: Any) -> gpd.GeoDataFrame:
     """The 13 traffic zones with their shares; polygons = member districts dissolved.
 
     Args:

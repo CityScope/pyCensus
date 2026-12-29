@@ -1,66 +1,17 @@
 """API client for Taiwan's Ministry of the Interior household-registration statistics.
 
 Technical aspects:
-    Taiwan's Ministry of the Interior, Department of Household Registration
-    (內政部戶政司, "MOI/RIS") publishes real, public, keyless open-data
-    endpoints under ``https://www.ris.gov.tw/rs-opendata/api/v1/datastore/``.
-    Full endpoint catalog (Swagger/OpenAPI JSON) verified live 2026-08-20 at
-    https://www.ris.gov.tw/rs-opendata/api/Main/docs/v1 -- 80 dataset codes
-    (``ODRP001``..``ODRP118``), each fetched as
-    ``GET .../datastore/{code}/{yyymm}`` (ROC year-month, e.g. ``"11407"``
-    == 2025-07), paginated (``?page=N``).
+    Keyless open data under ``https://www.ris.gov.tw/rs-opendata/api/v1/datastore/``
+    (catalogue: https://www.ris.gov.tw/rs-opendata/api/Main/docs/v1), fetched as
+    ``GET .../datastore/{code}/{yyymm}`` (ROC year-month, ``"11407"`` ==
+    2025-07), paginated with ``?page=N``. Village (村里) rows are used:
 
-    ``ODRP013`` ("現住人口數按性別、身分" -- resident population by sex and
-    indigenous status), queried at village (村里) granularity, is the
-    dataset actually used here. Verified live 2026-08-20:
-    ``GET https://www.ris.gov.tw/rs-opendata/api/v1/datastore/ODRP013/11407``
-    returns JSON with ``responseData`` rows shaped like
-    ``{"statistic_yyymm": "11407", "district_code": "65000010001",
-    "site_id": "新北市板橋區", "village": "留侯里", "people_total": "1634",
-    "people_total_m": "778", "naborigine_total_m": "776",
-    "aborigine_plain_total_m": "2", "aborigine_mountain_total_m": "0",
-    "people_total_f": "856", ...}``
-    (4 pages, 7749 village rows total for month 11407 == 2025-07). The
-    ``naborigine_total_*``/``aborigine_plain_total_*``/
-    ``aborigine_mountain_total_*`` fields sum back to ``people_total_*``
-    exactly (verified on the sample row above: 776+2+0 == 778) -- indigenous
-    population (原住民, the sum of the two ``aborigine_*`` fields) is real
-    Taiwan government data, not derived/estimated: Taipei City summed to
-    18,978 indigenous residents and Hualien County (well known for its
-    large indigenous population) summed to 94,452 -- both plausible against
-    real, well-documented regional indigenous population figures (verified
-    2026-08-22).
+    - ``ODRP013``: population by sex and indigenous status
+      (``people_total[_m|_f]``; indigenous = the two ``aborigine_*`` fields).
+    - ``ODRP014``: ``household_no`` and single-year ages
+      ``people_age_000_m``..``people_age_100up_m``/``_f``.
 
-    ``district_code`` is an 11-digit code: the first 5 digits are the
-    county/city (縣市) code, the next 3 are the district (鄉鎮市區) code,
-    and the last 3 are the village (村里) code within that district --
-    verified by aggregating every row's ``people_total`` by its first-5-
-    digit prefix and cross-checking two real, independently known totals:
-    Taipei City (prefix ``"63000"``) summed to 2,451,007 (matches Taipei's
-    well-documented ~2.45-2.5M population) and New Taipei City (prefix
-    ``"65000"``) summed to 4,047,802 (matches its well-documented ~4.0M
-    population); the nationwide total summed to 23,337,936, matching
-    Taiwan's well-documented ~23.4M population.
-
-    ``ODRP014`` ("村里戶數、單一年齡人口" -- village households and
-    single-year-age population) is a separate, real MOI RIS dataset at the
-    same village granularity, keyed by the same ``district_code``. Verified
-    live 2026-08-22: ``GET .../datastore/ODRP014/11407`` returns rows with
-    a real ``household_no`` field plus 101 single-year age columns
-    (``people_age_000_m``..``people_age_100up_m``/``_f`` -- the top bucket
-    is literally named ``100up``, not ``100``, since MOI top-codes ages
-    100+ into it). Summed by ``district_code`` prefix, Taipei City's
-    ``household_no`` totals 1,080,732 households and New Taipei City's
-    totals 1,779,411 -- both plausible against real, well-documented
-    household counts for those cities (verified 2026-08-22).
-    ``household_no`` feeds :mod:`pycensus.clients.moi.moi.loader`'s
-    ``households`` feature; the 202 age columns feed its
-    ``under18Population``/``adultPopulation``/``over65Population``/
-    ``medianAge`` features (see that module's docstring for the
-    aggregation approach and live verification, including Taipei City's
-    real, checkable 23.7% over-65 share).
-
-    No API key is required -- this is MOI's own public read API.
+    ``district_code`` has 11 digits: county/city (5), district (3), village (3).
 
 Source:
     https://www.ris.gov.tw/rs-opendata/api/Main/docs/v1
@@ -82,19 +33,19 @@ RIS_OPENDATA_BASE_URL = "https://www.ris.gov.tw/rs-opendata/api/v1/datastore"
 
 # ODRP013: "現住人口數按性別、身分分" (resident population by sex and
 # indigenous status), village granularity, with the newer 11-digit
-# district_code -- see module docstring for the live-verified shape.
+# district_code -- see module docstring for the verified shape.
 RESIDENT_POPULATION_DATASET = "ODRP013"
 
 # ODRP014: "村里戶數、單一年齡人口" (village households and single-year-age
 # population), same village granularity and district_code join key -- see
-# module docstring for the live-verified shape (household_no field).
+# module docstring for the verified shape (household_no field).
 VILLAGE_HOUSEHOLDS_DATASET = "ODRP014"
 
 
 def _fetch_paginated(dataset: str, yyymm: str, raw_cache_path: Optional[Path], timeout: int) -> list:
     """Shared pagination loop for any MOI RIS ``.../datastore/{dataset}/{yyymm}`` endpoint."""
     if raw_cache_path is not None and raw_cache_path.exists():
-        return json.loads(raw_cache_path.read_text())
+        return json.loads(raw_cache_path.read_text(encoding="utf-8"))
 
     pages = []
     page = 1
@@ -181,7 +132,7 @@ def fetch_resident_population(
 
 
 # ODRP014's 101 single-year-age buckets: "000".."099" then a top-coded
-# "100up" bucket (verified live 2026-08-22 -- the field is literally named
+# "100up" bucket ( -- the field is literally named
 # ``people_age_100up_m``/``_f``, not ``people_age_100_*``; MOI top-codes
 # resident ages at 100+ into this one bucket). Each bucket has an ``_m``
 # and ``_f`` column.
@@ -197,8 +148,7 @@ def fetch_village_households(
 
     ``district_code``, ``household_no``, and all 202 real single-year-age
     columns (``people_age_000_m``..``people_age_100up_f``, see
-    :data:`AGE_BUCKET_SUFFIXES`) are numerically parsed. Verified live
-    2026-08-22 against ``GET .../datastore/ODRP014/11407``: each row has
+    :data:`AGE_BUCKET_SUFFIXES`) are numerically parsed. against ``GET .../datastore/ODRP014/11407``: each row has
     exactly 210 fields (5 identifying/total fields + household_no + 202
     age fields + statistic_yyymm), and every row's 202 age columns sum
     exactly to that row's ``people_total`` from ODRP013 (cross-checked for

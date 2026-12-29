@@ -10,7 +10,7 @@ Technical aspects:
 
     :func:`load_dataset` does the same for any Eurostat table and filters (not only the curated ones).
 
-    Verified live 2026-11-17: Comunidad de Madrid (ES30) household disposable income 21,900 PPS per person (2022),
+: Comunidad de Madrid (ES30) household disposable income 21,900 PPS per person (2022),
     unemployment 9.0 % (2024), passenger cars 614 per 1,000 (2024); Madrid NUTS 3 (ES300) GDP 47,900 PPS per person
     (2024).
 
@@ -23,6 +23,7 @@ from typing import Dict, Iterable, List, Optional, Union
 import geopandas as gpd
 import pandas as pd
 
+from pygeofeatures.clients import gisco
 from pycensus.clients.eurostat import constants, geography
 from pycensus.clients.eurostat._schema import schema_json
 from pycensus.clients.eurostat.eurostat import api
@@ -60,7 +61,7 @@ def load_dataset(dataset: str, filters: Dict[str, str], nuts_level: int, countri
     Returns:
         GeoDataFrame ``GEOID, country, name (region name), <name>, <name>_year, geometry`` (EPSG:4326).
     """
-    regions = geography.nuts(nuts_level, countries, NUTS_YEAR, data_dir).rename(columns={"name": "region_name"})
+    regions = gisco.nuts(nuts_level, countries, NUTS_YEAR, data_dir).rename(columns={"name": "region_name"})
     df = api.fetch(dataset, filters, since=year or since, geos=regions["GEOID"].tolist())
     if year:
         df = df[df["time"].str[:4] == str(year)]
@@ -95,7 +96,7 @@ def load(countries: Union[str, Iterable[str]], features: Optional[List[str]] = N
     too_fine = [f for f in feats if tab[f]["nuts_level"] > level]
     if too_fine:
         raise ValueError(f"{too_fine} are published at a finer level than NUTS {level}")
-    out = geography.nuts(level, countries, NUTS_YEAR, data_dir).rename(columns={"name": "region_name"})
+    out = gisco.nuts(level, countries, NUTS_YEAR, data_dir).rename(columns={"name": "region_name"})
     for f in feats:
         t = tab[f]
         part = load_dataset(t["dataset"], t["filters"], t["nuts_level"], countries, f, t["scale"], year, data_dir=data_dir)

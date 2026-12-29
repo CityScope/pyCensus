@@ -13,6 +13,7 @@ other modes, whose files carry no counts; the distance is ``legs_km / legs`` for
 midpoint when both ends are in the same zone and the bin is closed). Speeds are door to door of the stage as the study measures it.
 """
 from __future__ import annotations
+from typing import TYPE_CHECKING
 
 import re
 from pathlib import Path
@@ -24,6 +25,9 @@ import pandas as pd
 from pycensus.cache import default_cache_dir
 from pycensus.clients.ine._http import download
 from pycensus.transport.mobility.regions.spain.speeds import summarise
+
+if TYPE_CHECKING:
+    import geopandas as gpd
 
 BASE = "https://movilidad-opendata.mitma.es"
 TT = BASE + "/estudios_completos/tiempos%20de%20viaje"
@@ -58,7 +62,7 @@ def available_dates(cache_dir: Optional[str] = None) -> list:
     return sorted(set(re.findall(r"etapas_duracion/(\d{8})_etapas\.csv\.gz", feed(cache_dir))))
 
 
-def zones(cache_dir: Optional[str] = None):
+def zones(cache_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """GeoDataFrame of the travel-time zones (``ID``, ``lon``, ``lat`` of the centroid, geometry in EPSG:4326).
 
     Args:
@@ -116,7 +120,7 @@ def _all_modes_frame(date: str, z: pd.DataFrame, cache_dir: Optional[str], day_t
     s["hours"] = s["duration"]
     s["weight"] = 1.0
     s["bin"] = s["route_distance"]
-    return s[["mode", "bin", "km", "hours", "weight"]]
+    return s[["mode", "bin", "km", "hours", "weight", "origin_zone", "destination_zone"]]
 
 
 def _road_frame(date: str, cache_dir: Optional[str], day_types: Optional[Iterable[str]] = None) -> pd.DataFrame:
@@ -125,7 +129,7 @@ def _road_frame(date: str, cache_dir: Optional[str], day_types: Optional[Iterabl
         s = s[s["dia_tipo"].isin(list(day_types))]
     s = s[s["legs"] > 0].copy()
     s["km"] = s["legs_km"] / s["legs"]
-    return pd.DataFrame({"mode": s["mode"], "bin": s["route_distance"], "km": s["km"], "hours": s["duration"], "weight": s["legs"]})
+    return pd.DataFrame({"mode": s["mode"], "bin": s["route_distance"], "km": s["km"], "hours": s["duration"], "weight": s["legs"], "origin_zone": s["origin_zone"], "destination_zone": s["destination_zone"]})
 
 
 def _mode_codes(modes: Optional[Iterable[str]]) -> Optional[set]:
@@ -214,3 +218,75 @@ def speed_by_distance(dates: Optional[Iterable[str]] = None, cache_dir: Optional
     f = f.assign(mode="all")
     r = summarise(f, "mode", "km", "hours", "weight", bin_col="bin", min_hours=MIN_HOURS)
     return r[["bin", "median_kmh"]]
+
+
+#: bins in which the study tells the modes apart (it identifies modes for trips over 5 km only)
+MODE_BINS = ("5-10", "10-50", ">50")
+
+
+def stats(by: str = "mode_bin", dates: Optional[Iterable[str]] = None, cache_dir: Optional[str] = None, day_types: Optional[Iterable[str]] = WORKING, modes: Optional[Iterable[str]] = None, bins: Optional[Iterable[str]] = None) -> pd.DataFrame:
+    """Median distance, time and speed of the stages, for all modes together, per mode, per distance bin, or per mode and bin.
+
+    Args:
+        by: ``all`` (one row), ``mode``, ``bin`` or ``mode_bin``.
+        dates: Days to read (see ``by_mode_distance``).
+        cache_dir: Cache folder.
+        day_types: ``WORKING`` (default), ``WEEKEND`` or other ``dia_tipo`` values; None = all.
+        modes: Only these modes (names or codes); None = all.
+        bins: Only these distance bins; None = all.
+
+    Returns:
+        Columns ``mode`` and ``bin`` (``all`` where not split), ``segments``, ``trips_per_day`` (road only), ``median_km``, ``median_hours``, ``median_kmh``. The medians weigh road
+        stages by their trips and the other modes' stages once each (their files carry no counts).
+    """
+    if by not in ("all", "mode", "bin", "mode_bin"):
+        raise ValueError("by must be all, mode, bin or mode_bin")
+    ds, f = _frames(dates, day_types, cache_dir, modes, bins)
+    f = f.assign(mode=f["mode"].map(MODES).fillna(f["mode"]) if "mode" in by else "all", bin=f["bin"] if "bin" in by else "all")
+    r = summarise(f, "mode", "km", "hours", "weight", bin_col="bin", min_hours=MIN_HOURS)
+    r["trips_per_day"] = np.where(r["mode"] == "road", r["trips"] / len(ds), np.nan)
+    r["bin"] = r["bin"].astype(str)
+    return r.rename(columns={"rows": "segments"})[["mode", "bin", "segments", "trips_per_day", "median_km", "median_hours", "median_kmh"]].reset_index(drop=True)
+
+
+def mode_shares(by: str = "origin_zone", dates: Optional[Iterable[str]] = None, cache_dir: Optional[str] = None, day_types: Optional[Iterable[str]] = WORKING, bins: Iterable[str] = MODE_BINS, trips_per_segment: Optional[float] = None) -> pd.DataFrame:
+    """Share of each mode among the trips of the files, per zone of origin (or ``all``), for the trips the study can tell the modes of (over 5 km).
+
+    The road file counts trips (``legs``); the files of the other modes do not, so a segment of rail, air or sea stands for an unknown number of trips. The shares are made with
+    ``trips_per_segment`` trips per non-road segment: ``None`` takes the mean number of trips of a road segment in the same distance bin (the same privacy threshold applies to
+    every segment, so this is the best guess the data allow); ``1.0`` counts a segment as one trip (a lower bound for the non-road modes).
+
+    Args:
+        by: ``origin_zone`` (the zone ids of ``zones()``) or ``all``.
+        dates: Days to read (see ``by_mode_distance``).
+        cache_dir: Cache folder.
+        day_types: ``WORKING`` (default), ``WEEKEND`` ...; None = all.
+        bins: Distance bins counted (``MODE_BINS``: the trips over 5 km, the only ones whose mode the study identifies).
+        trips_per_segment: Trips a non-road segment stands for (see above).
+
+    Returns:
+        One row per zone: ``road_trips`` (counted), ``segments_<mode>`` and the shares ``share_road``, ``share_conventional_rail``, ``share_high_speed_rail``, ``share_rail`` (both rails),
+        ``share_air``, ``share_maritime``, ``share_undetermined``, plus ``trips_equivalent`` (the denominator). A share of all trips of the place it is not: the short trips
+        (walking, local bus) are absent from the files, so it is a share of the trips over 5 km, and a bus cannot be told from a car except between autonomous communities.
+    """
+    ds, f = _frames(dates, day_types, cache_dir, None, list(bins))
+    road = f["mode"] == "C"
+    k = ({b: g["weight"].mean() for b, g in f[road].groupby("bin")} if trips_per_segment is None else {b: float(trips_per_segment) for b in f["bin"].unique()})
+    f = f.assign(trips=np.where(road, f["weight"], f["bin"].map(k).fillna(1.0)), code=f["mode"].map(MODES).fillna(f["mode"]))
+    keys = ["origin_zone"] if by == "origin_zone" else []
+    if not keys:
+        f = f.assign(all="all"); keys = ["all"]
+    t = f.pivot_table(index=keys, columns="code", values="trips", aggfunc="sum", fill_value=0.0)
+    seg = f.pivot_table(index=keys, columns="code", values="trips", aggfunc="size", fill_value=0)
+    out = pd.DataFrame(index=t.index)
+    for name in MODES.values():
+        out[name] = t[name] if name in t else 0.0
+    tot = out.sum(axis=1)
+    res = pd.DataFrame({"road_trips": f[road].groupby(keys)["weight"].sum().reindex(t.index).fillna(0.0) / len(ds)})
+    for name in MODES.values():
+        res["segments_" + name] = (seg[name] if name in seg else 0)
+    for name in MODES.values():
+        res["share_" + name] = out[name] / tot
+    res["share_rail"] = res["share_conventional_rail"] + res["share_high_speed_rail"]
+    res["trips_equivalent"] = tot / len(ds)
+    return res

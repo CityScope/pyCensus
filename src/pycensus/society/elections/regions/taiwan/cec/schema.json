@@ -33,7 +33,14 @@
     "village",
     "district"
    ],
-   "country_column": "national_total_votes"
+   "country_column": "national_total_votes",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "elections",
@@ -60,7 +67,14 @@
     "village",
     "district"
    ],
-   "country_column": "national_turnout_rate"
+   "country_column": "national_turnout_rate",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -87,7 +101,14 @@
     "village",
     "district"
    ],
-   "country_column": "national_left_block_share"
+   "country_column": "national_left_block_share",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -114,7 +135,14 @@
     "village",
     "district"
    ],
-   "country_column": "national_right_block_share"
+   "country_column": "national_right_block_share",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -141,7 +169,14 @@
     "village",
     "district"
    ],
-   "country_column": "national_other_share"
+   "country_column": "national_other_share",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -167,6 +202,13 @@
    "native_levels": [
     "village",
     "district"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -193,6 +235,13 @@
    "native_levels": [
     "village",
     "district"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -219,6 +268,13 @@
    "native_levels": [
     "village",
     "district"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -245,7 +301,14 @@
     "village",
     "district"
    ],
-   "country_column": "national_total_votes"
+   "country_column": "national_total_votes",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "elections",
@@ -272,7 +335,14 @@
     "village",
     "district"
    ],
-   "country_column": "national_turnout_rate"
+   "country_column": "national_turnout_rate",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -299,7 +369,14 @@
     "village",
     "district"
    ],
-   "country_column": "national_left_block_share"
+   "country_column": "national_left_block_share",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -326,7 +403,14 @@
     "village",
     "district"
    ],
-   "country_column": "national_right_block_share"
+   "country_column": "national_right_block_share",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -353,7 +437,14 @@
     "village",
     "district"
    ],
-   "country_column": "national_other_share"
+   "country_column": "national_other_share",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -379,6 +470,13 @@
    "native_levels": [
     "village",
     "district"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -405,6 +503,13 @@
    "native_levels": [
     "village",
     "district"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -431,6 +536,13 @@
    "native_levels": [
     "village",
     "district"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -457,7 +569,14 @@
     "village",
     "district"
    ],
-   "country_column": "municipal_total_votes"
+   "country_column": "municipal_total_votes",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "elections",
@@ -484,7 +603,14 @@
     "village",
     "district"
    ],
-   "country_column": "municipal_turnout_rate"
+   "country_column": "municipal_turnout_rate",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -511,7 +637,14 @@
     "village",
     "district"
    ],
-   "country_column": "municipal_left_block_share"
+   "country_column": "municipal_left_block_share",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -538,7 +671,14 @@
     "village",
     "district"
    ],
-   "country_column": "municipal_right_block_share"
+   "country_column": "municipal_right_block_share",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -565,7 +705,14 @@
     "village",
     "district"
    ],
-   "country_column": "municipal_other_share"
+   "country_column": "municipal_other_share",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -591,6 +738,13 @@
    "native_levels": [
     "village",
     "district"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -617,6 +771,13 @@
    "native_levels": [
     "village",
     "district"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -643,6 +804,13 @@
    "native_levels": [
     "village",
     "district"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -669,7 +837,14 @@
     "village",
     "district"
    ],
-   "country_column": "municipal_total_votes"
+   "country_column": "municipal_total_votes",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "elections",
@@ -696,7 +871,14 @@
     "village",
     "district"
    ],
-   "country_column": "municipal_turnout_rate"
+   "country_column": "municipal_turnout_rate",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -723,7 +905,14 @@
     "village",
     "district"
    ],
-   "country_column": "municipal_left_block_share"
+   "country_column": "municipal_left_block_share",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -750,7 +939,14 @@
     "village",
     "district"
    ],
-   "country_column": "municipal_right_block_share"
+   "country_column": "municipal_right_block_share",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -777,7 +973,14 @@
     "village",
     "district"
    ],
-   "country_column": "municipal_other_share"
+   "country_column": "municipal_other_share",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -803,6 +1006,13 @@
    "native_levels": [
     "village",
     "district"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -829,6 +1039,13 @@
    "native_levels": [
     "village",
     "district"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -855,6 +1072,13 @@
    "native_levels": [
     "village",
     "district"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -881,6 +1105,13 @@
    "native_levels": [
     "village",
     "district"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   }
  ]

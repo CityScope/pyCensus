@@ -1,6 +1,6 @@
 """Spanish election results at census-section level (Congreso 2023, Municipales 2023, Parlamento Vasco 2024) + H3 res-8 versions.
 
-Sources (verified live 2026-10-25):
+Sources:
   Ministerio del Interior, Infoelectoral "Area de descargas" (public JSON API used by the page itself; Basic-auth credentials are the public ones
   embedded in ``descargas.js``): ``https://infoelectoral.interior.gob.es/min/archivos/extraccion?tipoConvocatoria=<2|4>&idConvocatoria=<YYYYMM>``.
   Files ``02202307_MESA.zip`` (Congreso 23-07-2023) and ``04202305_MESA.zip`` (Municipales 28-05-2023): fixed-width ``03`` candidacies,
@@ -15,6 +15,8 @@ Parties: candidacies are merged by the *national accumulation head* (cols 227-23
   are one party; Basque 2024 uses the party name. Bloc JSON: ``blocs.json``. Columns: see :mod:`pycensus.society.elections.frame`.
 """
 from __future__ import annotations
+from typing import TYPE_CHECKING
+from typing import Sequence, Union
 from pycensus.cache import get_data_dir
 
 import io
@@ -28,6 +30,9 @@ import requests
 
 from pycensus.society.elections.frame import build_frame, h3_weights, load_blocs, order_columns, to_h3
 from pycensus.clients.ine import _http
+
+if TYPE_CHECKING:
+    import geopandas as gpd
 
 API = "https://infoelectoral.interior.gob.es/min/"
 AUTH = ("apiInfoelectoral", "apiInfoelectoralPro")
@@ -177,7 +182,7 @@ def load_election(scope: str, year: int, level: str = "section", provinces: Opti
     return out
 
 
-def load_congreso_2023(level: str="section", provinces=None, data_dir=None):
+def load_congreso_2023(level: str="section", provinces: Optional[Sequence[str]] = None, data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """Congreso election 2023 (see :func:`load_election`).
 
     Args:
@@ -189,7 +194,7 @@ def load_congreso_2023(level: str="section", provinces=None, data_dir=None):
         The election frame.
     """
     return load_election("national", 2023, level, provinces, data_dir)
-def load_municipal_2023(level: str="section", provinces=None, data_dir=None):
+def load_municipal_2023(level: str="section", provinces: Optional[Sequence[str]] = None, data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """Municipal elections 2023 (see :func:`load_election`).
 
     Args:
@@ -201,7 +206,7 @@ def load_municipal_2023(level: str="section", provinces=None, data_dir=None):
         The election frame.
     """
     return load_election("municipal", 2023, level, provinces, data_dir)
-def load_parlamento_vasco_2024(level: str="section", provinces=("01", "20", "48"), data_dir=None):
+def load_parlamento_vasco_2024(level: str="section", provinces: Sequence[str] = ("01", "20", "48"), data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """Basque Parliament election 2024 (see :func:`load_election`).
 
     Args:

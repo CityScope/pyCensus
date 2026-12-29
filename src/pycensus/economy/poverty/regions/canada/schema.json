@@ -6,21 +6,140 @@
    "definition": "Total - LICO low-income status in 2020 for the population in private households to whom the low-income concept is applicable: total (denominator).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "licoAtPopulation": {
+   "info": "Residents in low income (LICO-AT)",
+   "definition": "Residents in low income (LICO-AT). In low income based on the Low-income cut-offs, after tax (LICO-AT) | LICO low-income status in 2020 for the population in private households to whom the low-income concept is applicable - 100% data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "lim_adults_universe": {
+   "info": "Residents aged 18 to 64 in the LIM-AT table",
+   "definition": "Residents aged 18 to 64 in the LIM-AT table. 18 to 64 years | LIM low-income status in 2020 for the population in private households - 100% data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "lim_at_universe": {
    "info": "Total",
    "definition": "Total - LIM low-income status in 2020 for the population in private households: total (denominator).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "lim_children_universe": {
+   "info": "Children under 18 in the LIM-AT table",
+   "definition": "Children under 18 in the LIM-AT table. 0 to 17 years | LIM low-income status in 2020 for the population in private households - 100% data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "lim_elderly_universe": {
+   "info": "Residents aged 65 and over in the LIM-AT table",
+   "definition": "Residents aged 65 and over in the LIM-AT table. 65 years and over | LIM low-income status in 2020 for the population in private households - 100% data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "povertyAdultPopulation": {
+   "info": "Residents aged 18 to 64 in low income (LIM-AT)",
+   "definition": "Residents aged 18 to 64 in low income (LIM-AT). 18 to 64 years | LIM low-income status in 2020 for the population in private households - 100% data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "povertyChildPopulation": {
+   "info": "Children under 18 in low income (LIM-AT)",
+   "definition": "Children under 18 in low income (LIM-AT). 0 to 17 years | LIM low-income status in 2020 for the population in private households - 100% data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "povertyElderlyPopulation": {
+   "info": "Residents aged 65 and over in low income (LIM-AT)",
+   "definition": "Residents aged 65 and over in low income (LIM-AT). 65 years and over | LIM low-income status in 2020 for the population in private households - 100% data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "povertyPopulation": {
    "info": "People in low income",
    "definition": "People in low income (LIM-AT). (2021 Census, City of Toronto neighbourhood profile.)",
    "type": "count",
    "unit": "",
-   "global": "povertyPopulation"
+   "global": "povertyPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

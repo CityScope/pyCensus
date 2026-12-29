@@ -12,6 +12,7 @@ Modes are grouped as car (private car, driver or passenger, company and rental c
 (Cercanias and other Renfe), other. ``transit`` = bus + metro + rail. The duration of a trip is the survey's arrival time minus its start time.
 """
 from __future__ import annotations
+from typing import TYPE_CHECKING
 
 from pathlib import Path
 from typing import Optional
@@ -21,7 +22,11 @@ import pandas as pd
 
 from pycensus.cache import default_cache_dir
 from pycensus.clients.ine._http import download
+from pycensus.documents import excel_columns
 from pycensus.transport.mobility.regions.spain.speeds import summarise
+
+if TYPE_CHECKING:
+    import geopandas as gpd
 
 ITEMS = {"trips": "6afd4db8175d4902ada0803f08ccf50e", "households": "d9e8c48ae6a1474faa34083239007307"}
 URL = "https://www.arcgis.com/sharing/rest/content/items/{id}/data"
@@ -53,8 +58,8 @@ def trips(cache_dir: Optional[str] = None) -> pd.DataFrame:
     Args:
         cache_dir: Cache folder; None = the pycensus cache.
     """
-    v = pd.read_excel(_file("trips", cache_dir), sheet_name="VIAJES")
-    h = pd.read_excel(_file("households", cache_dir), sheet_name="HOGARES", usecols=["ID_HOGAR", "ZT1259", "NOMMUNI"])
+    v = excel_columns(_file("trips", cache_dir), "VIAJES", ["ID_HOGAR", "MODO_PRIORITARIO", "DISTANCIA_VIAJE", "VDESHORAFIN", "VORIHORAINI", WEIGHT, "VORIZT1259", "VDESZT1259"]).to_pandas()
+    h = excel_columns(_file("households", cache_dir), "HOGARES", ["ID_HOGAR", "ZT1259", "NOMMUNI"]).to_pandas()
     out = pd.DataFrame({
         "household": v["ID_HOGAR"], "mode": v["MODO_PRIORITARIO"].map(MODE_OF_CODE).fillna("car"), "km": v["DISTANCIA_VIAJE"],
         "hours": ((_hours(v["VDESHORAFIN"]) - _hours(v["VORIHORAINI"])) % (24 * 60)) / 60.0, "weight": v[WEIGHT],
@@ -94,7 +99,7 @@ def mode_shares(by: str = "zone", cache_dir: Optional[str] = None) -> pd.DataFra
     return out
 
 
-def zones(cache_dir: Optional[str] = None):
+def zones(cache_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """The 1,259 transport-zone polygons of the survey (CRTM ``ZonificacionZT1259``), in WGS84.
 
     Args:
@@ -116,7 +121,7 @@ def zones(cache_dir: Optional[str] = None):
     return gpd.GeoDataFrame({"zone": g["ZT1259"].astype(str), "code": g["CD_ZT1259"]}, geometry=g.geometry, crs=4326)
 
 
-def mode_shares_geo(cache_dir: Optional[str] = None):
+def mode_shares_geo(cache_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     """The mode shares of the residents of each zone (``mode_shares(by="zone")``) on the zone polygons; zones without surveyed trips have NaN shares.
 
     Args:

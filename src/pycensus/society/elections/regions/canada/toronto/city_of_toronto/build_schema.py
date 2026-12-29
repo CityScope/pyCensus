@@ -1,5 +1,7 @@
 # -*- coding: utf-8 -*-
 """Regenerate ``schema.json`` by running every election (needs data access)."""
+from __future__ import annotations
+from typing import Any, Optional, Union
 
 from pathlib import Path
 
@@ -9,7 +11,7 @@ from pycensus.society.elections.regions.canada.toronto.city_of_toronto.loader im
 SCOPE_DESC = {"national": "45th federal general election 2025", "state": "Ontario general election 2025", "municipal": "Toronto municipal election 2022 (mayor)"}
 
 
-def build(census_geometry=None, out=None):
+def build(census_geometry: Any = None, out: Optional[Path] = None) -> Path:
     """Write the Canada (Toronto) elections schema JSON from the columns the loaders produce.
 
     Args:

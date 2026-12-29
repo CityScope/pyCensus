@@ -2,7 +2,7 @@
 
 Technical aspects:
     ``https://www.ine.es/jaxiT3/files/t/es/csv_bd/<id>.csv?nocab=1`` (tab separated, Spanish number format: '.' thousands, ',' decimals).
-    Verified 2026-10-25:
+:
       * 39363  Viviendas turisticas (VTE, official INE experimental statistic from portal data, NOT Airbnb microdata): dwellings and places
         by municipality, semi-annual (2026M05, 2025M11, ...). 31 MB. Rows keyed 'NNNNN Name' in the 'Municipios' column.
       * 39366  Share of tourist dwellings over census dwellings, by municipality.

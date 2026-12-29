@@ -2,7 +2,7 @@
 
 Technical aspects:
     Boundaries come from Eurostat/GISCO's LAU (Local Administrative Units)
-    dataset, verified 2026-08-19:
+    dataset:
     https://gisco-services.ec.europa.eu/distribution/v2/lau/download/ref-lau-2021-01m.geojson.zip
     (~106 MB zip containing every EU/EFTA/candidate country's municipalities
     at 1:1,000,000 resolution; contains 8,131 Spanish features whose
@@ -24,7 +24,7 @@ Technical aspects:
     documented at
     https://www.ine.es/geoserver/ogc/features/v1/collections?f=text/html
     and https://www.ine.es/geoserver/www/guias/OGC_API_Feature_Seccionado.pdf
-    -- verified 2026-08-20 with a live request:
+ with a live request:
     ``GET https://www.ine.es/geoserver/ogc/features/v1/collections/WMS_INE_SECCIONES_G01:Secciones_2025/items?filter=CPRO='20' AND TIPO='SECCIONADO'&filter-lang=cql-text&f=json&limit=2000``
     returned 544 real MultiPolygon features for Gipuzkoa (province code
     "20"), each carrying a real ``CUSEC`` 10-digit code (``CPRO`` 2 +
@@ -57,6 +57,7 @@ Source:
 from __future__ import annotations
 from pycensus.cache import get_data_dir
 
+import functools
 import zipfile
 from pathlib import Path
 from typing import List, Optional, Union
@@ -76,8 +77,8 @@ LAU_ZIP_URL = (
 LAU_MEMBER_NAME = "LAU_RG_01M_2021_4326.geojson"
 
 # INE's OGC API Features service, census-section ("Secciones censales")
-# collection -- verified live 2026-08-20 (see module docstring).
-# 2026-11-13: the section boundaries are those of the year of the section population (INE Padron by section, 2022 vintage), not the latest
+# collection (see module docstring).
+# the section boundaries are those of the year of the section population (INE Padron by section, 2022 vintage), not the latest
 # (2025): sections split or created after 2022 have no 2022 data (they were dropped, leaving holes: 457 sections / 2,493 km2 in Spain,
 # e.g. Urbanizacion Huerta de Monroy in Albacete) while 2022 sections redrawn later lost their population. 2022 covers every populated
 # Madrid section code (2021: 22 missing). Override with PYCENSUS_ES_SECTIONS_YEAR.
@@ -265,6 +266,33 @@ def _load_spain_sections_for_province(province_code: str, data_dir: Optional[str
     return gdf
 
 
+@functools.lru_cache(maxsize=4)
+def _whole_country(level: str, data_dir: Optional[str]) -> gpd.GeoDataFrame:
+    """Every province or autonomous community, dissolved from the municipalities (kept in memory: many loaders ask which ones an area touches)."""
+    of_province = {p: ac for ac, provs in constants.AUTONOMOUS_COMMUNITY_PROVINCES.items() for p in provs}
+    muns = _load_spain_municipalities(data_dir)
+    key = muns["GEOID"].str[:2]
+    if level == "autonomous_community":
+        key = key.map(of_province)
+    # only the geometry and the group: the municipality code would otherwise survive the dissolve as a second GEOID column
+    parts = muns[["geometry"]].assign(_key=key).dropna(subset=["_key"])
+    return parts.dissolve(by="_key").reset_index().rename(columns={"_key": "GEOID"})[["GEOID", "geometry"]]
+
+
+@functools.lru_cache(maxsize=8)
+def _section_layers(provinces: tuple, data_year: int, data_dir: Optional[str]):
+    """Sections of ``data_year``, the latest ones and the ids that kept their shape (several tables of one year share them; do not modify)."""
+    from pycensus import vintage
+
+    def layer(year):
+        g = pd.concat([_load_spain_sections_for_province(p, data_dir, year=year) for p in provinces], ignore_index=True)
+        g = gpd.GeoDataFrame(g[["GEOID", "geometry"]], geometry="geometry", crs=4326)
+        return g.assign(GEOID=g["GEOID"].astype(str))
+
+    old, new = layer(data_year), layer(LATEST_SECTIONS_YEAR)
+    return old, new, vintage._unchanged(old, new, "GEOID", 0.95)
+
+
 def _province_codes_in_region(region: str) -> List[str]:
     """Resolve ``region`` (AC code or province code) to a list of province codes.
 
@@ -363,14 +391,7 @@ def load_boundaries(
             dissolved = sel.dissolve()
             dissolved["GEOID"] = prov_code
         else:
-            # Drop the original per-municipality GEOID before dissolving --
-            # dissolve()'s default aggfunc="first" would otherwise carry it
-            # through, and reset_index().rename() would then produce two
-            # columns both named "GEOID" (the surviving municipality code
-            # and the renamed province-group key), silently breaking any
-            # code that reads `gdf["GEOID"]` expecting a Series.
-            grouped = muns[["geometry"]].assign(_prov=prov_series)
-            dissolved = grouped.dissolve(by="_prov").reset_index().rename(columns={"_prov": "GEOID"})
+            return _whole_country("province", data_dir).copy()
         return dissolved[["GEOID", "geometry"]].reset_index(drop=True)
 
     if level == "autonomous_community":
@@ -383,19 +404,7 @@ def load_boundaries(
             dissolved = sel.dissolve()
             dissolved["GEOID"] = ac_code
         else:
-            prov_to_ac = {
-                p: ac for ac, provs in constants.AUTONOMOUS_COMMUNITY_PROVINCES.items() for p in provs
-            }
-            muns_ac["_ac"] = muns_ac["_prov"].map(prov_to_ac)
-            muns_ac = muns_ac.dropna(subset=["_ac"])
-            # See the "province" branch above for why the original
-            # per-municipality GEOID must be dropped before dissolving.
-            dissolved = (
-                muns_ac[["geometry", "_ac"]]
-                .dissolve(by="_ac")
-                .reset_index()
-                .rename(columns={"_ac": "GEOID"})
-            )
+            return _whole_country("autonomous_community", data_dir).copy()
         return dissolved[["GEOID", "geometry"]].reset_index(drop=True)
 
     if level == "nation":
@@ -414,14 +423,8 @@ def _municipality_codes_in_region(region: str, muns: gpd.GeoDataFrame) -> List[s
     AC code but La Coruña as a province code), so a bare 2-digit string is
     genuinely ambiguous. This must try autonomous-community resolution
     first, matching :func:`pycensus.spain.ine.loader.load`'s
-    ``region_codes`` resolution order -- those two functions previously
-    disagreed (this one tried province first), so a valid AC code like
-    "15"/"16" coming from :func:`states_in_aoi` silently resolved to the
-    wrong province's municipalities instead of raising or matching, with no
-    error (verified live: this caused ``loader.load(aoi=<Gipuzkoa AOI>,
-    level="municipality")`` to return 0 rows because AC code "16" (País
-    Vasco) got resolved as province code "16" (Cuenca), nowhere near the
-    AOI).
+    ``region_codes`` resolution order; otherwise an AC code silently resolves
+    to another province's municipalities.
     """
     if isinstance(region, str) and len(region) == 5 and region.isdigit():
         return [region]
@@ -549,14 +552,11 @@ def align_sections(values: pd.DataFrame, data_year: int, data_dir: Optional[str]
     if int(data_year) == LATEST_SECTIONS_YEAR or "GEOID" not in values.columns or values.empty:
         return values
     try:
-        provinces = sorted(values["GEOID"].astype(str).str[:2].unique())
-        old = pd.concat([_load_spain_sections_for_province(p, data_dir, year=data_year) for p in provinces], ignore_index=True)
-        new = pd.concat([_load_spain_sections_for_province(p, data_dir, year=LATEST_SECTIONS_YEAR) for p in provinces], ignore_index=True)
-        old = gpd.GeoDataFrame(old[["GEOID", "geometry"]], geometry="geometry", crs=4326)
-        new = gpd.GeoDataFrame(new[["GEOID", "geometry"]], geometry="geometry", crs=4326)
+        provinces = tuple(sorted(values["GEOID"].astype(str).str[:2].unique()))
+        old, new, same = _section_layers(provinces, int(data_year), data_dir)
         num = [c for c in values.columns if c != "GEOID" and pd.api.types.is_numeric_dtype(values[c])]
         counts, means = (num, []) if all_counts else vintage.split_columns(num)
-        out, rep = vintage.to_latest(values, old, new, counts, means, mean_weight if mean_weight in values.columns else None)
+        out, rep = vintage.to_latest(values, old, new, counts, means, mean_weight if mean_weight in values.columns else None, unchanged=same)
         other = [c for c in values.columns if c not in out.columns]
         return out.merge(values[["GEOID", *other]].drop_duplicates("GEOID"), on="GEOID", how="left") if other else out
     except Exception as exc:                                  # offline / year not published: keep the values on their own codes

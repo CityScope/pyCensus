@@ -6,147 +6,602 @@
    "definition": "Employed labour force whose main mode of commuting is bicycle, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: all 4 spot-checked Toronto DAs report 0 -- consistent with real, low-count DA-level bicycle-commute cells rather than a data-loading bug (each DA's total employed labour force is only in the tens to low hundreds).",
    "type": "count",
    "unit": "",
-   "global": "bikeCommuters"
-  },
-  "commuteDestCommuteToADifferentCensusSubdivisionCSDAndCensusDivisionCDWithinProvi": {
-   "info": "Commuting destination for the employed labour force aged 15",
-   "definition": "Commuting destination for the employed labour force aged 15 years and over with a usual place of work: Commute to a different census subdivision (CSD) and census division (CD) within province or territory of residence.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "commuteDestCommuteToADifferentCensusSubdivisionCSDWithinCensusDivisionCDOfReside": {
-   "info": "Commuting destination for the employed labour force aged 15",
-   "definition": "Commuting destination for the employed labour force aged 15 years and over with a usual place of work: Commute to a different census subdivision (CSD) within census division (CD) of residence.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "commuteDestCommuteToADifferentProvinceOrTerritory": {
-   "info": "Commuting destination for the employed labour force aged 15",
-   "definition": "Commuting destination for the employed labour force aged 15 years and over with a usual place of work: Commute to a different province or territory.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "commuteDestCommuteWithinCensusSubdivisionCSDOfResidence": {
-   "info": "Commuting destination for the employed labour force aged 15",
-   "definition": "Commuting destination for the employed labour force aged 15 years and over with a usual place of work: Commute within census subdivision (CSD) of residence.",
-   "type": "count",
-   "unit": "",
-   "global": null
+   "global": "bikeCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "commute_dest_universe": {
    "info": "Total",
    "definition": "Total - Commuting destination for the employed labour force aged 15 years and over with a usual place of work: total (denominator).",
    "type": "count",
    "unit": "",
-   "global": null
-  },
-  "commuteModeBicycle": {
-   "info": "Main mode of commuting for the employed labour force aged",
-   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Bicycle.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "commuteModeOtherMethod": {
-   "info": "Main mode of commuting for the employed labour force aged",
-   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Other method.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "commuteModePublicTransit": {
-   "info": "Main mode of commuting for the employed labour force aged",
-   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Public transit.",
-   "type": "count",
-   "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "commute_mode_universe": {
    "info": "Total",
    "definition": "Total - Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: total (denominator).",
    "type": "count",
    "unit": "",
-   "global": null
-  },
-  "commuteModeWalked": {
-   "info": "Main mode of commuting for the employed labour force aged",
-   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Walked.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "commuteTime15To29Minutes": {
-   "info": "Commuting duration for the employed labour force aged 15",
-   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: 15 to 29 minutes.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "commuteTime30To44Minutes": {
-   "info": "Commuting duration for the employed labour force aged 15",
-   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: 30 to 44 minutes.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "commuteTime45To59Minutes": {
-   "info": "Commuting duration for the employed labour force aged 15",
-   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: 45 to 59 minutes.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "commuteTime60MinutesAndOver": {
-   "info": "Commuting duration for the employed labour force aged 15",
-   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: 60 minutes and over.",
-   "type": "count",
-   "unit": "",
-   "global": null
-  },
-  "commuteTimeLessThan15Minutes": {
-   "info": "Commuting duration for the employed labour force aged 15",
-   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Less than 15 minutes.",
-   "type": "count",
-   "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "commute_time_universe": {
    "info": "Total",
    "definition": "Total - Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: total (denominator).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
-  "commuteTotalPopulation": {
-   "info": "Denominator for the X Commuters fields",
-   "definition": "Denominator for the X Commuters fields: employed labour force aged 15+ with a usual place of work or no fixed workplace address, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006).",
+  "commuteDestCommuteToADifferentCensusSubdivisionCSDAndCensusDivisionCDWithinProvi": {
+   "info": "Commuting destination for the employed labour force aged 15",
+   "definition": "Commuting destination for the employed labour force aged 15 years and over with a usual place of work: Commute to a different census subdivision (CSD) and census division (CD) within province or territory of residence.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "commuteDestCommuteToADifferentCensusSubdivisionCSDWithinCensusDivisionCDOfReside": {
+   "info": "Commuting destination for the employed labour force aged 15",
+   "definition": "Commuting destination for the employed labour force aged 15 years and over with a usual place of work: Commute to a different census subdivision (CSD) within census division (CD) of residence.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "commuteDestCommuteToADifferentProvinceOrTerritory": {
+   "info": "Commuting destination for the employed labour force aged 15",
+   "definition": "Commuting destination for the employed labour force aged 15 years and over with a usual place of work: Commute to a different province or territory.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "commuteDestCommuteWithinCensusSubdivisionCSDOfResidence": {
+   "info": "Commuting destination for the employed labour force aged 15",
+   "definition": "Commuting destination for the employed labour force aged 15 years and over with a usual place of work: Commute within census subdivision (CSD) of residence.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "commuteModeBicycle": {
+   "info": "Main mode of commuting for the employed labour force aged",
+   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Bicycle.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "commuteModeOtherMethod": {
+   "info": "Main mode of commuting for the employed labour force aged",
+   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Other method.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "commuteModePublicTransit": {
+   "info": "Main mode of commuting for the employed labour force aged",
+   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Public transit.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "commuteModeWalked": {
+   "info": "Main mode of commuting for the employed labour force aged",
+   "definition": "Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Walked.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "commuteTime15To29Minutes": {
+   "info": "Commuting duration for the employed labour force aged 15",
+   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: 15 to 29 minutes.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "commuteTime30To44Minutes": {
+   "info": "Commuting duration for the employed labour force aged 15",
+   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: 30 to 44 minutes.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "commuteTime45To59Minutes": {
+   "info": "Commuting duration for the employed labour force aged 15",
+   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: 45 to 59 minutes.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "commuteTime60MinutesAndOver": {
+   "info": "Commuting duration for the employed labour force aged 15",
+   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: 60 minutes and over.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "commuteTimeLessThan15Minutes": {
+   "info": "Commuting duration for the employed labour force aged 15",
+   "definition": "Commuting duration for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address: Less than 15 minutes.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "commuteTotalPopulation": {
+   "info": "Employed residents with a usual workplace or no fixed workplace.",
+   "definition": "Employed residents with a usual workplace or no fixed workplace.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "leave_time_universe": {
+   "info": "Workers in the table of time leaving for work",
+   "definition": "Workers in the table of time leaving for work. Total - Time leaving for work for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "leaveTime12To5": {
+   "info": "Workers who leave between 12:00 and 4:59",
+   "definition": "Workers who leave between 12:00 and 4:59. Between 12 p.m. and 4:59 a.m. | Time leaving for work for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "leaveTime5To6": {
+   "info": "Workers who leave between 5:00 and 5:59",
+   "definition": "Workers who leave between 5:00 and 5:59. Between 5 a.m. and 5:59 a.m. | Time leaving for work for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "leaveTime6To7": {
+   "info": "Workers who leave between 6:00 and 6:59",
+   "definition": "Workers who leave between 6:00 and 6:59. Between 6 a.m. and 6:59 a.m. | Time leaving for work for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "leaveTime7To8": {
+   "info": "Workers who leave between 7:00 and 7:59",
+   "definition": "Workers who leave between 7:00 and 7:59. Between 7 a.m. and 7:59 a.m. | Time leaving for work for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "leaveTime8To9": {
+   "info": "Workers who leave between 8:00 and 8:59",
+   "definition": "Workers who leave between 8:00 and 8:59. Between 8 a.m. and 8:59 a.m. | Time leaving for work for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "leaveTime9To12": {
+   "info": "Workers who leave between 9:00 and 11:59",
+   "definition": "Workers who leave between 9:00 and 11:59. Between 9 a.m. and 11:59 a.m. | Time leaving for work for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address - 25% sample data.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "placeOfWorkWorkedAtHome": {
    "info": "Place of work status for the employed labour force aged 15",
    "definition": "Place of work status for the employed labour force aged 15 years and over: Worked at home.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "publicTransportCommuters": {
    "info": "Employed labour force whose main mode of commuting is",
    "definition": "Employed labour force whose main mode of commuting is public transit, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = 40, DA 35203712 = 0, DA 35204196 = 30, DA 35201868 = 65.",
    "type": "count",
    "unit": "",
-   "global": "publicTransportCommuters"
+   "global": "publicTransportCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "walkCommuters": {
    "info": "Employed labour force whose main mode of commuting is",
    "definition": "Employed labour force whose main mode of commuting is walking, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006). Live-verified: DA 35204609 = 10, DA 35203712 = 0, DA 35204196 = 10, DA 35201868 = 10.",
    "type": "count",
    "unit": "",
-   "global": "walkCommuters"
+   "global": "walkCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "workplace_commuters_universe": {
+   "info": "Workers who commute to a workplace here",
+   "definition": "Workers who commute to a workplace here. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "workplaceBikeCommuters": {
+   "info": "Workers here who cycle to work",
+   "definition": "Workers here who cycle to work. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "workplaceBusCommuters": {
+   "info": "Workers here who commute by bus",
+   "definition": "Workers here who commute by bus. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "workplaceCarCommuters": {
+   "info": "Workers here who commute by car, truck or van",
+   "definition": "Workers here who commute by car, truck or van. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "workplaceCarDriverCommuters": {
+   "info": "Workers here who drive a car, truck or van",
+   "definition": "Workers here who drive a car, truck or van. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "workplaceCarPassengerCommuters": {
+   "info": "Workers here who commute as car passengers",
+   "definition": "Workers here who commute as car passengers. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "workplaceCommuteTimeMean": {
+   "info": "Mean commute of the workers here",
+   "definition": "Mean commute of the workers here. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
+   "type": "mean",
+   "unit": "min",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "workplaceFerryCommuters": {
+   "info": "Workers here who commute by passenger ferry",
+   "definition": "Workers here who commute by passenger ferry. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "workplaceLightRailTrainCommuters": {
+   "info": "Workers here who commute by light rail, tram or train",
+   "definition": "Workers here who commute by light rail, tram or train. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "workplaceMotorcycleCommuters": {
+   "info": "Workers here who commute by motorcycle or scooter",
+   "definition": "Workers here who commute by motorcycle or scooter. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "workplaceOtherModeCommuters": {
+   "info": "Workers here who commute by another mode",
+   "definition": "Workers here who commute by another mode. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "workplacePublicTransportCommuters": {
+   "info": "Workers here who commute by public transit",
+   "definition": "Workers here who commute by public transit. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "workplaceSubwayCommuters": {
+   "info": "Workers here who commute by subway or elevated rail",
+   "definition": "Workers here who commute by subway or elevated rail. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "workplaceTransitCommuteTimeMean": {
+   "info": "Mean commute of the transit commuters here",
+   "definition": "Mean commute of the transit commuters here. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
+   "type": "mean",
+   "unit": "min",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "workplaceWalkCommuters": {
+   "info": "Workers here who walk to work",
+   "definition": "Workers here who walk to work. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

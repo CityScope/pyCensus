@@ -87,7 +87,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "population"
+   "country_column": "population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "populationChangeSince2008",
@@ -112,7 +119,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "populationChangeSince2008"
+   "country_column": "populationChangeSince2008",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "feature_name": "sexRatio",
@@ -136,7 +150,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "sexRatio"
+   "country_column": "sexRatio",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "ageMedian",
@@ -160,7 +181,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "ageMedian"
+   "country_column": "ageMedian",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "populationShare019",
@@ -184,7 +212,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "populationShare019"
+   "country_column": "populationShare019",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "feature_name": "populationShare2064",
@@ -208,7 +243,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "populationShare2064"
+   "country_column": "populationShare2064",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "feature_name": "populationShare65plus",
@@ -232,7 +274,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "populationShare65plus"
+   "country_column": "populationShare65plus",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "feature_name": "dependencyRatio",
@@ -256,7 +305,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "dependencyRatio"
+   "country_column": "dependencyRatio",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "ageMedianMale",
@@ -267,7 +323,7 @@
     "m_age_median"
    ],
    "info": "Median age of male residents",
-   "definition": "Median age of male residents. Verified live 2026-08-22: Beersheba (SETL_CODE=9000) m_age_median=32.",
+   "definition": "Median age of male residents.",
    "type": "rate",
    "unit": "years",
    "resampling_up": "weighted_mean",
@@ -280,7 +336,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "ageMedianMale"
+   "country_column": "ageMedianMale",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "ageMedianFemale",
@@ -291,7 +354,7 @@
     "w_age_median"
    ],
    "info": "Median age of female residents",
-   "definition": "Median age of female residents. Verified live 2026-08-22: Beersheba (SETL_CODE=9000) w_age_median=35.",
+   "definition": "Median age of female residents.",
    "type": "rate",
    "unit": "years",
    "resampling_up": "weighted_mean",
@@ -304,7 +367,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "ageMedianFemale"
+   "country_column": "ageMedianFemale",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -328,7 +398,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "over65Population"
+   "country_column": "over65Population",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -352,7 +429,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "malePopulation"
+   "country_column": "malePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -376,7 +460,14 @@
    "native_levels": [
     "locality"
    ],
-   "country_column": "femalePopulation"
+   "country_column": "femalePopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

@@ -24,6 +24,7 @@ import pandas as pd
 import pygris
 import pygris.utils
 
+from pygeofeatures.clients.tiger import retry_years
 from pycensus.levels import resolve as _resolve_level
 from pycensus.clients.us_census import constants, utils
 
@@ -48,7 +49,7 @@ def _erase_water_tolerant(gdf: gpd.GeoDataFrame, year: int) -> gpd.GeoDataFrame:
 
     pygris aborts the whole call if any one nearby county's TIGER areawater
     zip is unreadable (e.g. a county without water ships an empty stub, such
-    as CA's Mono 06051), which used to fail every county around it. Here
+    as CA's Mono 06051). Here
     that county simply contributes no water to erase.
     """
     import logging
@@ -71,54 +72,6 @@ def _erase_water_tolerant(gdf: gpd.GeoDataFrame, year: int) -> gpd.GeoDataFrame:
     all_water["water_rank"] = all_water.AWATER.rank(pct=True)
     water = all_water.query("water_rank >= 0.75")
     return gdf.overlay(water, how="difference")
-
-
-def _retry_tiger(fetch, attempts: int = 3):
-    """Call a pygris fetch, discarding truncated cached TIGER zips and retrying on failure.
-
-    A single bad Census response leaves a tiny stub zip in /tmp that pygris
-    then keeps reusing, which used to fail every later county of the state.
-    """
-    import glob
-    import os
-    import tempfile
-    import time
-
-    last = None
-    for attempt in range(attempts):
-        try:
-            return fetch()
-        except Exception as exc:  # pyogrio DataSourceError, HTTP errors, ...
-            last = exc
-            for path in glob.glob(os.path.join(tempfile.gettempdir(), "tl_*.zip")):
-                try:
-                    if os.path.getsize(path) < 1024:
-                        os.remove(path)
-                except OSError:
-                    pass
-            time.sleep(5 * (attempt + 1))
-    raise last
-
-
-def _retry_tiger_years(fetch_for_year, year: int):
-    """`_retry_tiger` for `year`, then (if Census keeps rejecting it) for the adjacent vintages.
-
-    Census occasionally serves a permanent "Request Rejected" stub for one
-    state/year file (seen: ND blocks 2023) while neighbouring vintages are
-    fine; the 2020-census block/tract geometries are the same across them.
-    """
-    last = None
-    for y in (year, year + 1, year - 1):
-        try:
-            gdf = _retry_tiger(lambda: fetch_for_year(y), attempts=2)
-            if y != year:
-                import logging
-
-                logging.getLogger(__name__).warning(f"TIGER {year} unavailable; used {y} instead")
-            return gdf
-        except Exception as exc:
-            last = exc
-    raise last
 
 
 def load_boundaries(
@@ -173,12 +126,12 @@ def load_boundaries(
     elif level == "core_based_statistical_area":
         # metropolitan / micropolitan areas are published as one national layer (no `state` kwarg); keep those that touch the requested state's
         # counties' states via the state's own boundary, so a per-state caller gets the areas that intersect it
-        all_cbsa = _retry_tiger_years(lambda y: func(year=y, cache=False), year).to_crs(4326)
+        all_cbsa = retry_years(lambda y: func(year=y, cache=False), year).to_crs(4326)
         st = constants.GEOMETRY_FUNCS["state"](year=year, cache=False).to_crs(4326)
         st = st[st["STUSPS"] == utils.state_abbr(state)]
         gdf = all_cbsa[all_cbsa.intersects(st.union_all())]
     else:
-        gdf = _retry_tiger_years(lambda y: func(state=utils.state_abbr(state), year=y, cache=False), year).to_crs(4326)
+        gdf = retry_years(lambda y: func(state=utils.state_abbr(state), year=y, cache=False), year).to_crs(4326)
 
     if erase_water:
         gdf = _erase_water_tolerant(gdf, year)

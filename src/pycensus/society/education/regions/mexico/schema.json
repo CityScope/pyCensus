@@ -1,47 +1,201 @@
 {
  "level": "group",
  "columns": {
+  "atSchool15to17Population": {
+   "info": "Residents aged 15 to 17 who attend school",
+   "definition": "Residents aged 15 to 17 who attend school. INEGI P15A17A.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "atSchool18to24Population": {
+   "info": "Residents aged 18 to 24 who attend school",
+   "definition": "Residents aged 18 to 24 who attend school. INEGI P18A24A.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "basicEducationShare15plus": {
+   "info": "Residents aged 15+ with basic education",
+   "definition": "Residents aged 15+ with basic education. INEGI PCN_P15YM_EB, survey estimate.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
   "educationMeanGrade": {
    "info": "Mean grade of schooling completed",
    "definition": "Mean grade of schooling completed (population 15+).",
    "type": "mean",
    "unit": "grade",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   "educationPostBasicPopulation": {
    "info": "Population aged 18+ with post-basic education",
    "definition": "Population aged 18+ with post-basic education (upper secondary or higher).",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "educationPrimaryOrLessPopulation": {
    "info": "Population 15+ with at most primary education",
    "definition": "Population 15+ with at most primary education (no schooling + primary incomplete + primary complete). Global schema educationPrimaryOrLessPopulation.",
    "type": "count",
    "unit": "",
-   "global": "educationPrimaryOrLessPopulation"
+   "global": "educationPrimaryOrLessPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "educationSecondaryPopulation": {
    "info": "Population 15+ whose highest level is lower secondary",
    "definition": "Population 15+ whose highest level is lower secondary (incomplete + complete). Global schema educationSecondaryPopulation.",
    "type": "count",
    "unit": "",
-   "global": "educationSecondaryPopulation"
+   "global": "educationSecondaryPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "higherEducationShare15plus": {
+   "info": "Residents aged 15+ with higher education",
+   "definition": "Residents aged 15+ with higher education. INEGI PCN_P15YM_ES, survey estimate.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   "illiteratePopulation15plus": {
    "info": "Population aged 15+ who is illiterate",
    "definition": "Population aged 15+ who is illiterate.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "illiterateShare15plus": {
+   "info": "Illiterate residents aged 15 and over",
+   "definition": "Illiterate residents aged 15 and over. INEGI PCN_P15YM_AN, survey estimate.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   "noSchoolingPopulation15plus": {
    "info": "Population aged 15+ with no schooling",
    "definition": "Population aged 15+ with no schooling.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "noSchoolingShare15plus": {
+   "info": "Residents aged 15 and over without schooling",
+   "definition": "Residents aged 15 and over without schooling. INEGI PCN_P15YM_SE, survey estimate.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "notAtSchool6to14Population": {
+   "info": "Residents aged 6 to 14 who do not attend school",
+   "definition": "Residents aged 6 to 14 who do not attend school. INEGI P6A11_NOA + P12A14NOA.",
+   "type": "count",
+   "unit": "",
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
+  },
+  "upperSecondaryShare15plus": {
+   "info": "Residents aged 15+ with upper secondary education",
+   "definition": "Residents aged 15+ with upper secondary education. INEGI PCN_P15YM_EMS, survey estimate.",
+   "type": "percentage",
+   "unit": "%",
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   }
  }
 }

@@ -1,5 +1,6 @@
 """Browser-like HTTP helper shared by the Spain loaders that hit ministry sites (some answer 403 to curl's default User-Agent)."""
 from __future__ import annotations
+from typing import Any
 
 from pathlib import Path
 from typing import Optional
@@ -38,11 +39,11 @@ def ca_bundle(cache_dir: Optional[str] = None) -> str:
         out.parent.mkdir(parents=True, exist_ok=True)
         der = requests.get(FNMT_INTERMEDIATE, timeout=60).content
         pem = ssl.DER_cert_to_PEM_cert(der) if not der.startswith(b"-----BEGIN") else der.decode()
-        out.write_text(Path(certifi.where()).read_text() + "\n" + pem)
+        out.write_text(Path(certifi.where()).read_text(encoding="utf-8") + "\n" + pem)
     return str(out)
 
 
-def get(url: str, **kwargs):
+def get(url: str, **kwargs: Any) -> requests.Response:
     """``requests.get`` that retries with :func:`ca_bundle` when the certificate chain of the server cannot be verified (ine.es).
 
     Args:
@@ -60,7 +61,7 @@ def get(url: str, **kwargs):
         return requests.get(url, **{**kwargs, "verify": ca_bundle()})
 
 
-def post(url: str, **kwargs):
+def post(url: str, **kwargs: Any) -> requests.Response:
     """``requests.post`` with the same certificate fallback as :func:`get`."""
     try:
         return requests.post(url, **kwargs)

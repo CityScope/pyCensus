@@ -25,7 +25,14 @@
    "data_type": "survey",
    "count": false,
    "country_column": "transit_share",
-   "universe_note": "persons 16+ who travel to work or study"
+   "universe_note": "persons 16+ who travel to work or study",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   }
  ]
 }

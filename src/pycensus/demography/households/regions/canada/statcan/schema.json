@@ -65,7 +65,14 @@
     "municipality",
     "province"
    ],
-   "country_column": "households"
+   "country_column": "households",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -76,8 +83,8 @@
    "codes": [
     "Average household size"
    ],
-   "info": "Average number of persons per private household, 2021 Census",
-   "definition": "Average number of persons per private household, 2021 Census (100% data). Dissemination-area only, Ontario only, from catalogue 98-401-X2021006 (Census Profile comprehensive bulk CSV, real per-province download GEONO=006_Ontario, verified live 2026-08-23). Live-verified against 4 real Toronto DAs: DA 35204609 (downtown core) = 1.9, DA 35203712 (Scarborough) = 3, DA 35204196 (North York) = 2.1, DA 35201868 (Etobicoke) = 3.4.",
+   "info": "Average number of persons per private household.",
+   "definition": "Average number of persons per private household.",
    "type": "mean",
    "unit": "persons/household",
    "resampling_up": "weighted_mean",
@@ -94,7 +101,14 @@
     "municipality",
     "province"
    ],
-   "country_column": "householdSizeMean"
+   "country_column": "householdSizeMean",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -124,7 +138,14 @@
     "municipality",
     "province"
    ],
-   "country_column": "ownerHouseholds"
+   "country_column": "ownerHouseholds",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

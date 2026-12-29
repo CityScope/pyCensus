@@ -45,8 +45,8 @@
    "codes": [
     "Total - Main mode of commuting for the employed labour force aged 15 years and over with a usual place of work or no fixed workplace address - 25% sample data"
    ],
-   "info": "Denominator for the X Commuters fields",
-   "definition": "Denominator for the X Commuters fields: employed labour force aged 15+ with a usual place of work or no fixed workplace address, 2021 Census (25% sample data). Dissemination-area only, Ontario only (98-401-X2021006).",
+   "info": "Employed residents with a usual workplace or no fixed workplace.",
+   "definition": "Employed residents with a usual workplace or no fixed workplace.",
    "type": "count",
    "unit": "",
    "resampling_up": "sum",
@@ -63,7 +63,14 @@
     "municipality",
     "province"
    ],
-   "country_column": "commuteTotalPopulation"
+   "country_column": "commuteTotalPopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "transport",
@@ -93,7 +100,14 @@
     "municipality",
     "province"
    ],
-   "country_column": "publicTransportCommuters"
+   "country_column": "publicTransportCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "transport",
@@ -123,7 +137,14 @@
     "municipality",
     "province"
    ],
-   "country_column": "walkCommuters"
+   "country_column": "walkCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "transport",
@@ -153,7 +174,14 @@
     "municipality",
     "province"
    ],
-   "country_column": "bikeCommuters"
+   "country_column": "bikeCommuters",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

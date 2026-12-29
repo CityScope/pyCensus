@@ -6,7 +6,14 @@
    "definition": "Share of residents age 25+ holding an academic degree/certificate.",
    "type": "rate",
    "unit": "%",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   }
  }
 }

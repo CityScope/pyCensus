@@ -6,14 +6,28 @@
    "definition": "Eustat municipal statistic 'dwellingsOwned' (BDE table PX_122404_cemv_viv09a.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
    "type": "count",
    "unit": "",
-   "country_column": "dwellingsOwned"
+   "country_column": "dwellingsOwned",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "dwellingsRented": {
    "info": "Eustat municipal statistic 'dwellingsRented'",
    "definition": "Eustat municipal statistic 'dwellingsRented' (BDE table PX_122404_cemv_viv09a.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
    "type": "count",
    "unit": "",
-   "country_column": "dwellingsRented"
+   "country_column": "dwellingsRented",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

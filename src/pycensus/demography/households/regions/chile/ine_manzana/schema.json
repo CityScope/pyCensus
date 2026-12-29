@@ -78,7 +78,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "households"
+   "country_column": "households",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -104,7 +111,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "singlePersonHouseholds"
+   "country_column": "singlePersonHouseholds",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -131,7 +145,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "ownerHouseholds"
+   "country_column": "ownerHouseholds",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

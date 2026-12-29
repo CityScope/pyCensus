@@ -30,6 +30,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -59,6 +66,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -88,6 +102,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -117,6 +138,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -145,6 +173,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -174,6 +209,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -202,6 +244,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -230,6 +279,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -258,6 +314,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -269,8 +332,8 @@
    "codes": [
     "C17002_001"
    ],
-   "info": "Number of people whose income or economic resources are",
-   "definition": "Number of people whose income or economic resources are below the applicable official poverty threshold.",
+   "info": "Number of people whose poverty status is determined",
+   "definition": "Number of people whose poverty status is determined (the whole that povertyBelow100 is a part of).",
    "type": "count",
    "unit": "",
    "resampling_up": "sum",
@@ -287,6 +350,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -317,6 +387,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -346,6 +423,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -375,6 +459,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -403,6 +494,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -432,6 +530,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -461,6 +566,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -490,6 +602,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -519,6 +638,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -547,6 +673,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -577,6 +710,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -605,6 +745,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -637,6 +784,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -665,6 +819,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -694,6 +855,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -722,6 +890,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -765,6 +940,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -797,6 +979,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -827,6 +1016,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -858,6 +1054,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -889,6 +1092,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -920,6 +1130,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -955,6 +1172,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -985,6 +1209,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1014,6 +1245,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1043,6 +1281,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1071,6 +1316,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -1101,6 +1353,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1133,6 +1392,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1167,6 +1433,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1199,6 +1472,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1231,6 +1511,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1261,6 +1548,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1291,6 +1585,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1321,6 +1622,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1351,6 +1659,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1381,6 +1696,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1411,6 +1733,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1442,6 +1771,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1473,6 +1809,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1504,6 +1847,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1535,6 +1885,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1566,6 +1923,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1596,6 +1960,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1626,6 +1997,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1656,6 +2034,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1686,6 +2071,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1716,6 +2108,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1746,6 +2145,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1776,6 +2182,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1806,6 +2219,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1836,6 +2256,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1866,6 +2293,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1896,6 +2330,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1926,6 +2367,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -1964,6 +2412,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2000,6 +2455,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2028,6 +2490,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2057,6 +2526,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2085,6 +2561,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2114,6 +2597,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2143,6 +2633,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2172,6 +2669,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2203,6 +2707,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2232,6 +2743,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2262,6 +2780,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2291,6 +2816,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2319,6 +2851,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2347,6 +2886,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2375,6 +2921,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
    ]
   },
   {
@@ -2403,6 +2956,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2431,6 +2991,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2460,6 +3027,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2489,6 +3063,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2518,6 +3099,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2547,6 +3135,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2576,6 +3171,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2605,6 +3207,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2637,6 +3246,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2665,6 +3281,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2694,6 +3317,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2721,6 +3351,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2760,6 +3397,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2787,6 +3431,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2832,6 +3483,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2859,6 +3517,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2887,6 +3552,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2915,6 +3587,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2944,6 +3623,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -2973,6 +3659,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3002,6 +3695,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3031,6 +3731,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3062,6 +3769,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3092,6 +3806,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3120,6 +3841,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -3148,6 +3876,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
    ]
   },
   {
@@ -3176,6 +3911,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3204,6 +3946,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3232,6 +3981,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3260,6 +4016,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3288,6 +4051,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3316,6 +4086,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3344,6 +4121,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3372,6 +4156,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3400,6 +4191,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3428,6 +4226,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3456,6 +4261,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3484,6 +4296,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3512,6 +4331,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3541,6 +4367,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3571,6 +4404,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3601,6 +4441,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3631,6 +4478,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3661,6 +4515,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3691,6 +4552,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3721,6 +4589,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3751,6 +4626,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3781,6 +4663,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3811,6 +4700,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -3841,6 +4737,13 @@
     "division",
     "state",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   }
  ],

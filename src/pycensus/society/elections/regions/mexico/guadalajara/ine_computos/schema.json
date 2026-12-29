@@ -34,7 +34,14 @@
     "seccion",
     "ageb"
    ],
-   "country_column": "national_total_votes"
+   "country_column": "national_total_votes",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "elections",
@@ -61,7 +68,14 @@
     "ageb"
    ],
    "country_column": "national_turnout_rate",
-   "universe_note": "registered electors (not a column of this source)"
+   "universe_note": "registered electors (not a column of this source)",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -88,7 +102,14 @@
     "ageb"
    ],
    "country_column": "national_left_block_share",
-   "relative_to": "elec_national_2024_total_votes"
+   "relative_to": "elec_national_2024_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -115,7 +136,14 @@
     "ageb"
    ],
    "country_column": "national_right_block_share",
-   "relative_to": "elec_national_2024_total_votes"
+   "relative_to": "elec_national_2024_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -142,7 +170,14 @@
     "ageb"
    ],
    "country_column": "national_other_share",
-   "relative_to": "elec_national_2024_total_votes"
+   "relative_to": "elec_national_2024_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -168,7 +203,14 @@
     "seccion",
     "ageb"
    ],
-   "relative_to": "elec_national_2024_total_votes"
+   "relative_to": "elec_national_2024_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -194,7 +236,14 @@
     "seccion",
     "ageb"
    ],
-   "relative_to": "elec_national_2024_total_votes"
+   "relative_to": "elec_national_2024_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "elections",
@@ -220,7 +269,14 @@
     "seccion",
     "ageb"
    ],
-   "relative_to": "elec_national_2024_total_votes"
+   "relative_to": "elec_national_2024_total_votes",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   }
  ]
 }

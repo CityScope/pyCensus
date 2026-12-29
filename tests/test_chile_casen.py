@@ -26,9 +26,8 @@ import io
 
 import geopandas as gpd
 import openpyxl
-import pandas as pd
 import pytest
-from shapely.geometry import box, mapping
+from shapely.geometry import box
 
 from pycensus.economy.poverty.regions.chile.casen import api, loader
 from pycensus.economy.poverty.regions.chile.casen.schema import SCHEMA

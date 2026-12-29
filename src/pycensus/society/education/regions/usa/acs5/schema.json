@@ -224,7 +224,14 @@
     "state",
     "nation"
    ],
-   "country_column": "educationLessThanHs"
+   "country_column": "educationLessThanHs",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "educationBachelorsPlus",
@@ -260,7 +267,14 @@
     "state",
     "nation"
    ],
-   "country_column": "educationBachelorsPlus"
+   "country_column": "educationBachelorsPlus",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "educationHighSchool",
@@ -294,7 +308,14 @@
     "state",
     "nation"
    ],
-   "country_column": "educationHighSchool"
+   "country_column": "educationHighSchool",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "educationSomeCollege",
@@ -329,7 +350,14 @@
     "state",
     "nation"
    ],
-   "country_column": "educationSomeCollege"
+   "country_column": "educationSomeCollege",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "education",
@@ -363,7 +391,14 @@
     "state",
     "nation"
    ],
-   "country_column": "educationBachelorsDegree"
+   "country_column": "educationBachelorsDegree",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "education",
@@ -397,7 +432,14 @@
     "state",
     "nation"
    ],
-   "country_column": "educationMastersDegree"
+   "country_column": "educationMastersDegree",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "education",
@@ -431,7 +473,14 @@
     "state",
     "nation"
    ],
-   "country_column": "educationProfessionalDegree"
+   "country_column": "educationProfessionalDegree",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "education",
@@ -465,7 +514,14 @@
     "state",
     "nation"
    ],
-   "country_column": "educationDoctorateDegree"
+   "country_column": "educationDoctorateDegree",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

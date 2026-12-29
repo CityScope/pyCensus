@@ -12,7 +12,7 @@ _COUNT_NAME = re.compile(r"(population|households|units|workers|commuters|jobs|i
 
 
 def _schema() -> dict:
-    return {f["feature_name"]: f for f in json.loads(SCHEMA.read_text())}
+    return {f["feature_name"]: f for f in json.loads(SCHEMA.read_text(encoding="utf-8"))}
 
 
 def ratio_columns(df: pd.DataFrame, columns: list[str], denominators: dict[str, str] | None = None, default_denominator: str = "population") -> pd.DataFrame:

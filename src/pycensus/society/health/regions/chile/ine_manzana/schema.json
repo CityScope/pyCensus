@@ -79,7 +79,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "disabledPopulation"
+   "country_column": "disabledPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

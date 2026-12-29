@@ -52,7 +52,14 @@
     "autonomous_community",
     "nation"
    ],
-   "country_column": "laborForce"
+   "country_column": "laborForce",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

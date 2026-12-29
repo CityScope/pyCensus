@@ -32,7 +32,14 @@
    "native_levels": [
     "auzoa"
    ],
-   "country_column": "trips_total"
+   "country_column": "trips_total",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "commuting",
@@ -55,7 +62,14 @@
    "native_levels": [
     "auzoa"
    ],
-   "country_column": "trips_public_transport"
+   "country_column": "trips_public_transport",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "commuting",
@@ -78,7 +92,14 @@
    "native_levels": [
     "auzoa"
    ],
-   "country_column": "trips_walk"
+   "country_column": "trips_walk",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "commuting",
@@ -101,7 +122,14 @@
    "native_levels": [
     "auzoa"
    ],
-   "country_column": "trips_bike"
+   "country_column": "trips_bike",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "commuting",
@@ -124,7 +152,14 @@
    "native_levels": [
     "auzoa"
    ],
-   "country_column": "trips_car"
+   "country_column": "trips_car",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "commuting",
@@ -147,7 +182,14 @@
    "native_levels": [
     "auzoa"
    ],
-   "country_column": "motorcycleTrips"
+   "country_column": "motorcycleTrips",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "commuting",
@@ -170,7 +212,14 @@
    "native_levels": [
     "auzoa"
    ],
-   "country_column": "multimodalTrips"
+   "country_column": "multimodalTrips",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "commuting",
@@ -193,7 +242,14 @@
     "publicTransportTrips",
     "tripsTotal"
    ],
-   "universe_note": "trips"
+   "universe_note": "trips",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   }
  ]
 }

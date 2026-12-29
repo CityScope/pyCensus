@@ -12,23 +12,8 @@ Technical aspects:
     single token string, resolved here as ``(token, "")`` by
     :func:`resolve_genesis_credentials`.
 
-    Verified live 2026-08-21: the token currently configured in
-    ``api_keys.json`` DOES authenticate and DOES retrieve real data, once
-    two things are fixed relative to the 2026-08-20 attempt: (1) the
-    current host (above, no "www-" prefix -- the old host's REST path had
-    started 307/302-redirecting to a generic "announcement" page, which is
-    what made this look like a dead endpoint rather than a URL staleness
-    issue), and (2) per GENESIS' real spec ("Zugangsdaten: Felder im
-    HTTP-Header"), ``username``/``password`` must be sent as literal HTTP
-    request headers, not as fields in the POST body -- the 2026-08-20
-    attempt only tried body fields, HTTP Basic Auth, and a bearer header,
-    never a plain ``username``/``password`` header pair, which is the one
-    shape GENESIS actually documents and accepts. A real
-    ``helloworld/logincheck`` call with the configured token as the
-    ``username`` header (no password) returned
-    ``{"Status":"Sie wurden erfolgreich an- und abgemeldet! ...",
-    "Username":"<token>"}`` -- a real successful login, not the GAST
-    guest-account rejection.
+    ``username``/``password`` must be sent as HTTP request headers, not as
+    body fields, basic auth or bearer token.
 """
 
 from __future__ import annotations
@@ -92,9 +77,7 @@ def resolve_genesis_credentials(
         f"'{constants.GENESIS_TOKEN_KEY}' in pyCensus/api_keys.json (or the "
         f"{constants.GENESIS_TOKEN_ENV} env var), or a real username/password pair under "
         f"'{constants.GENESIS_USERNAME_KEY}'/'{constants.GENESIS_PASSWORD_KEY}'. Register an "
-        "account at https://www.destatis.de/EN/Service/OpenData/api-webservice.html. Note: the "
-        "token currently in api_keys.json was verified live (2026-08-20) to not authenticate "
-        "for real data endpoints -- see pycensus.germany.destatis.README."
+        "account at https://www.destatis.de/EN/Service/OpenData/api-webservice.html."
     )
 
 
@@ -104,8 +87,7 @@ def _post(namespace: str, endpoint: str, params: dict, api_key: Optional[str] = 
     Per GENESIS' real spec ("2.1.3 Authentifizierung": "Zugangsdaten: Felder
     im HTTP-Header. Weitere Parameter: Felder im Request-Body."),
     credentials go in HTTP request headers, not the POST body -- everything
-    else goes in the URL-encoded body. This is the piece the earlier
-    (2026-08-20) verification attempt missed; see this module's docstring.
+    else goes in the URL-encoded body.
 
     Raises:
         GenesisCredentialsError: If no credentials are configured.
@@ -140,7 +122,7 @@ def fetch_table(
         area: GENESIS ``area`` parameter (``"all"``/``"Alle"`` for the full
             table).
         startyear: First ``Stichtag``/``Jahr`` column to return; equal to
-            ``endyear`` restricts to a single year -- verified live to return a
+            ``endyear`` restricts to a single year -- verified to return a
             single-year column instead of the table's full multi-year matrix.
         endyear: Last ``Stichtag``/``Jahr`` column to return (see ``startyear``).
         regionalvariable: The table's regional dimension code (e.g.

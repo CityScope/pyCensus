@@ -9,6 +9,8 @@ all 533 precincts equal the official report, and Hawaii, where the statewide tot
 """
 
 from __future__ import annotations
+from typing import TYPE_CHECKING
+from typing import Optional, Union
 
 import json
 
@@ -16,6 +18,9 @@ import pandas as pd
 import requests
 
 from pycensus.society.elections.common import default_elections_cache, download
+
+if TYPE_CHECKING:
+    from pathlib import Path
 
 DATASET = "doi:10.7910/DVN/NYTPDU"
 API = "https://dataverse.harvard.edu/api"
@@ -32,10 +37,10 @@ def _files(cache_dir=None) -> dict:
     if not idx.is_file():
         d = requests.get(f"{API}/datasets/:persistentId/", params={"persistentId": DATASET}, headers={"User-Agent": "pycensus"}, timeout=120).json()
         idx.write_text(json.dumps({f["label"]: f["dataFile"]["id"] for f in d["data"]["latestVersion"]["files"]}))
-    return json.loads(idx.read_text())
+    return json.loads(idx.read_text(encoding="utf-8"))
 
 
-def load_president(state_abbr: str, cache_dir=None) -> pd.DataFrame:
+def load_president(state_abbr: str, cache_dir: Optional[str] = None) -> pd.DataFrame:
     """Presidential votes by (county_fips, precinct): columns ``county_fips``, ``precinct``, ``votes_dem``, ``votes_rep``, ``votes_total``.
 
     Args:

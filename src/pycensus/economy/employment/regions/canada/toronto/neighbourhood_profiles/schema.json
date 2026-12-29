@@ -371,7 +371,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "laborForce"
+   "country_column": "laborForce",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -397,7 +404,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "employedResidents"
+   "country_column": "employedResidents",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -423,7 +437,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "unemployedResidents"
+   "country_column": "unemployedResidents",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -448,7 +469,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "participationRate"
+   "country_column": "participationRate",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "category": "population",
@@ -473,7 +501,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "employmentRate"
+   "country_column": "employmentRate",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "category": "population",
@@ -498,7 +533,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "unemploymentRate"
+   "country_column": "unemploymentRate",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "category": "population",
@@ -523,7 +565,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "labour_universe"
+   "country_column": "labour_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -549,7 +598,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "labourInTheLabourForce"
+   "country_column": "labourInTheLabourForce",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -575,7 +631,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "labourEmployed"
+   "country_column": "labourEmployed",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -601,7 +664,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "labourUnemployed"
+   "country_column": "labourUnemployed",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -627,7 +697,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "labourNotInTheLabourForce"
+   "country_column": "labourNotInTheLabourForce",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -652,7 +729,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "occupation_universe"
+   "country_column": "occupation_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -678,7 +762,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "occupationOccupationNotApplicable"
+   "country_column": "occupationOccupationNotApplicable",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -704,7 +795,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "occupationAllOccupations"
+   "country_column": "occupationAllOccupations",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -729,7 +827,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "industry_universe"
+   "country_column": "industry_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -755,7 +860,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "industryIndustryNotApplicable"
+   "country_column": "industryIndustryNotApplicable",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -781,7 +893,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "industryAllIndustries"
+   "country_column": "industryAllIndustries",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -806,7 +925,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "class_worker_universe"
+   "country_column": "class_worker_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -832,7 +958,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "classWorkerClassOfWorkerNotApplicable"
+   "country_column": "classWorkerClassOfWorkerNotApplicable",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -858,7 +991,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "classWorkerAllClassesOfWorkers"
+   "country_column": "classWorkerAllClassesOfWorkers",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -884,7 +1024,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "classWorkerEmployee"
+   "country_column": "classWorkerEmployee",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -910,7 +1057,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "classWorkerSelfEmployed"
+   "country_column": "classWorkerSelfEmployed",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -935,7 +1089,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "place_of_work_universe"
+   "country_column": "place_of_work_universe",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -961,7 +1122,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "placeOfWorkWorkedOutsideCanada"
+   "country_column": "placeOfWorkWorkedOutsideCanada",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -987,7 +1155,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "placeOfWorkNoFixedWorkplaceAddress"
+   "country_column": "placeOfWorkNoFixedWorkplaceAddress",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -1013,7 +1188,14 @@
    "native_levels": [
     "neighbourhood"
    ],
-   "country_column": "placeOfWorkUsualPlaceOfWork"
+   "country_column": "placeOfWorkUsualPlaceOfWork",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

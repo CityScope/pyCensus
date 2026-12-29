@@ -104,7 +104,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "motorcycleHouseholds"
+   "country_column": "motorcycleHouseholds",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "transport",
@@ -132,7 +139,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "bicycleHouseholds"
+   "country_column": "bicycleHouseholds",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

@@ -11,7 +11,14 @@
   "resampling_weight": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -26,7 +33,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -41,7 +55,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -56,7 +77,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -71,7 +99,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -86,7 +121,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -101,7 +143,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -116,7 +165,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -131,7 +187,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -146,7 +209,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -163,7 +233,14 @@
   "count": false,
   "children": {
    "demography/population": "ageMedian"
-  }
+  },
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -178,7 +255,14 @@
   "relative_to": "households",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "education",
@@ -193,7 +277,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "education",
@@ -211,7 +302,14 @@
   "count": true,
   "children": {
    "society/education": "educationLessThanHs"
-  }
+  },
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "education",
@@ -229,7 +327,14 @@
   "count": true,
   "children": {
    "society/education": "educationHighSchool"
-  }
+  },
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "education",
@@ -247,7 +352,14 @@
   "count": true,
   "children": {
    "society/education": "educationBachelorsPlus"
-  }
+  },
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "education",
@@ -265,7 +377,14 @@
   "count": true,
   "children": {
    "society/education": "educationSomeCollege"
-  }
+  },
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "employment",
@@ -280,7 +399,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "employment",
@@ -295,7 +421,14 @@
   "relative_to": "workingAgePopulation",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "employment",
@@ -313,7 +446,14 @@
   "count": true,
   "children": {
    "economy/employment": "employedPopulation16plus"
-  }
+  },
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "employment",
@@ -328,7 +468,14 @@
   "relative_to": "laborForce",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "employment",
@@ -342,7 +489,14 @@
   "resampling_weight": "built_area",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -357,7 +511,14 @@
   "relative_to": "employedResidents",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -372,7 +533,14 @@
   "relative_to": "employedResidents",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -387,7 +555,14 @@
   "relative_to": "employedResidents",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -402,7 +577,14 @@
   "relative_to": "employedResidents",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -417,7 +599,14 @@
   "relative_to": "employedResidents",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -432,7 +621,14 @@
   "relative_to": "households",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -447,7 +643,14 @@
   "relative_to": "households",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -462,7 +665,14 @@
   "relative_to": "households",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -477,7 +687,14 @@
   "relative_to": "households",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "income",
@@ -491,7 +708,14 @@
   "resampling_weight": "households",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   null,
+   null
+  ]
  },
  {
   "category": "income",
@@ -505,7 +729,14 @@
   "resampling_weight": "households",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   null,
+   null
+  ]
  },
  {
   "category": "income",
@@ -523,7 +754,14 @@
   "count": true,
   "children": {
    "economy/poverty": "povertyBelow100"
-  }
+  },
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "migration",
@@ -541,7 +779,14 @@
   "count": true,
   "children": {
    "society/ethnocultural": "bornAbroadPopulation"
-  }
+  },
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "raceEthinicity",
@@ -563,7 +808,14 @@
   "originals": {
    "moi": "indigenousPopulation",
    "inegi": "indigenousLanguageSpeakers"
-  }
+  },
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "religion",
@@ -578,7 +830,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "religion",
@@ -593,7 +852,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "combined",
@@ -607,7 +873,14 @@
   "resampling_weight": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "elections",
@@ -625,6 +898,13 @@
   "latest_patterns": [
    "elec_national_(?:19|20)\\d\\d[A-Za-z]*_left_share",
    "(?:19|20)\\d\\d_president_democrat_share"
+  ],
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
   ]
  },
  {
@@ -643,6 +923,13 @@
   "latest_patterns": [
    "elec_national_(?:19|20)\\d\\d[A-Za-z]*_right_share",
    "(?:19|20)\\d\\d_president_republican_share"
+  ],
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
   ]
  },
  {
@@ -660,6 +947,13 @@
   "count": false,
   "latest_patterns": [
    "elec_national_(?:19|20)\\d\\d[A-Za-z]*_other_share"
+  ],
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
   ]
  },
  {
@@ -677,6 +971,13 @@
   "count": false,
   "latest_patterns": [
    "elec_national_(?:19|20)\\d\\d[A-Za-z]*_turnout_rate"
+  ],
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
   ]
  },
  {
@@ -695,6 +996,13 @@
   "latest_patterns": [
    "elec_national_(?:19|20)\\d\\d[A-Za-z]*_total_votes",
    "(?:19|20)\\d\\d_president_total_votes"
+  ],
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
   ]
  },
  {
@@ -713,6 +1021,13 @@
   "latest_patterns": [
    "elec_state_(?:19|20)\\d\\d[A-Za-z]*_left_share",
    "(?:19|20)\\d\\d_senate_democrat_share"
+  ],
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
   ]
  },
  {
@@ -731,6 +1046,13 @@
   "latest_patterns": [
    "elec_state_(?:19|20)\\d\\d[A-Za-z]*_right_share",
    "(?:19|20)\\d\\d_senate_republican_share"
+  ],
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
   ]
  },
  {
@@ -748,6 +1070,13 @@
   "count": false,
   "latest_patterns": [
    "elec_state_(?:19|20)\\d\\d[A-Za-z]*_other_share"
+  ],
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
   ]
  },
  {
@@ -765,6 +1094,13 @@
   "count": false,
   "latest_patterns": [
    "elec_state_(?:19|20)\\d\\d[A-Za-z]*_turnout_rate"
+  ],
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
   ]
  },
  {
@@ -783,6 +1119,13 @@
   "latest_patterns": [
    "elec_state_(?:19|20)\\d\\d[A-Za-z]*_total_votes",
    "(?:19|20)\\d\\d_senate_total_votes"
+  ],
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
   ]
  },
  {
@@ -800,6 +1143,13 @@
   "count": false,
   "latest_patterns": [
    "elec_municipal_(?:19|20)\\d\\d[A-Za-z]*_left_share"
+  ],
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
   ]
  },
  {
@@ -817,6 +1167,13 @@
   "count": false,
   "latest_patterns": [
    "elec_municipal_(?:19|20)\\d\\d[A-Za-z]*_right_share"
+  ],
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
   ]
  },
  {
@@ -834,6 +1191,13 @@
   "count": false,
   "latest_patterns": [
    "elec_municipal_(?:19|20)\\d\\d[A-Za-z]*_other_share"
+  ],
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
   ]
  },
  {
@@ -851,6 +1215,13 @@
   "count": false,
   "latest_patterns": [
    "elec_municipal_(?:19|20)\\d\\d[A-Za-z]*_turnout_rate"
+  ],
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
   ]
  },
  {
@@ -868,6 +1239,13 @@
   "count": true,
   "latest_patterns": [
    "elec_municipal_(?:19|20)\\d\\d[A-Za-z]*_total_votes"
+  ],
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
   ]
  },
  {
@@ -889,6 +1267,13 @@
   "latest_patterns": [
    "ine_eustat_dwellingAvgUsefulArea",
    "ine_serpavi_area_m2_median_vc_(?:19|20)\\d\\d"
+  ],
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
   ]
  },
  {
@@ -912,6 +1297,13 @@
    "ine_emal_rent_m2_(?:19|20)\\d\\d",
    "moi_realRentM2_(?:19|20)\\d\\d",
    "destatis_rentPerM2Mean"
+  ],
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
   ]
  },
  {
@@ -930,6 +1322,13 @@
   "latest_patterns": [
    "ine_valor_tasado_total_eur_m2_(?:19|20)\\d\\d",
    "moi_realPriceSaleM2_(?:19|20)\\d\\d"
+  ],
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
   ]
  },
  {
@@ -953,6 +1352,13 @@
    "ine_emal_rent_monthly_(?:19|20)\\d\\d",
    "(?:ushs_)?rent_median(?:_(?:19|20)\\d\\d)?",
    "acs5_rentMedianGross"
+  ],
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
   ]
  },
  {
@@ -974,13 +1380,20 @@
   "latest_patterns": [
    "(?:ushs_)?home_value_median(?:_(?:19|20)\\d\\d)?",
    "acs5_homeValueMedian"
+  ],
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
   ]
  },
  {
   "category": "housing",
   "feature_name": "dwellings_built_before_1945_share",
   "info": "Share of dwellings built before 1945",
-  "definition": "Share (0-1) of dwellings built before 1945. Aggregated from each source's own construction-period bands by `pycensus.year_built` (uniform distribution of the dwellings over the years of each band, bin edges 1945 / 1970 / 2000, bins [..1944], [1945..1969], [1970..1999], [2000..]; a band straddling an edge is split pro rata to its years, e.g. US ACS 1940-49 is split 50/50 at 1945, Germany 1919-48 26/30 before 1945, Spain 1961-70 9/10 before 1970; open-ended oldest bands are assumed to start in 1900). Dwellings of unknown year are excluded from the denominator. Native level and band source per country: US ACS5 B25034 (tract/block group, dwellings); Spain Census 2021 year-built groups (district-native, dwellings; Catastro buildings as fallback, section-native, buildings); Germany Zensus 2022 100 m grid 'Gebaeude nach Baujahr' (buildings, bands 1919/1948/1978/1990/2000/2010/2019); Canada StatCan 2021 period of construction (dissemination area / Toronto neighbourhood, occupied private dwellings, bands <=1960/1961-80/-90/-2000/..). Not available: Mexico, Chile, Israel, Taiwan, Andorra, Euskadi (mean age only).",
+  "definition": "Share of dwellings built before 1945.",
   "type": "mean",
   "unit": "share",
   "resampling_up": "weighted_mean",
@@ -988,13 +1401,20 @@
   "resampling_weight": "households",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
+  ]
  },
  {
   "category": "housing",
   "feature_name": "dwellings_built_1945_1970_share",
   "info": "Share of dwellings built from 1945 to 1969",
-  "definition": "Share (0-1) of dwellings built from 1945 to 1969. Aggregated from each source's own construction-period bands by `pycensus.year_built` (uniform distribution of the dwellings over the years of each band, bin edges 1945 / 1970 / 2000, bins [..1944], [1945..1969], [1970..1999], [2000..]; a band straddling an edge is split pro rata to its years, e.g. US ACS 1940-49 is split 50/50 at 1945, Germany 1919-48 26/30 before 1945, Spain 1961-70 9/10 before 1970; open-ended oldest bands are assumed to start in 1900). Dwellings of unknown year are excluded from the denominator. Native level and band source per country: US ACS5 B25034 (tract/block group, dwellings); Spain Census 2021 year-built groups (district-native, dwellings; Catastro buildings as fallback, section-native, buildings); Germany Zensus 2022 100 m grid 'Gebaeude nach Baujahr' (buildings, bands 1919/1948/1978/1990/2000/2010/2019); Canada StatCan 2021 period of construction (dissemination area / Toronto neighbourhood, occupied private dwellings, bands <=1960/1961-80/-90/-2000/..). Not available: Mexico, Chile, Israel, Taiwan, Andorra, Euskadi (mean age only).",
+  "definition": "Share of dwellings built from 1945 to 1969.",
   "type": "mean",
   "unit": "share",
   "resampling_up": "weighted_mean",
@@ -1002,13 +1422,20 @@
   "resampling_weight": "households",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
+  ]
  },
  {
   "category": "housing",
   "feature_name": "dwellings_built_1970_2000_share",
   "info": "Share of dwellings built from 1970 to 1999",
-  "definition": "Share (0-1) of dwellings built from 1970 to 1999. Aggregated from each source's own construction-period bands by `pycensus.year_built` (uniform distribution of the dwellings over the years of each band, bin edges 1945 / 1970 / 2000, bins [..1944], [1945..1969], [1970..1999], [2000..]; a band straddling an edge is split pro rata to its years, e.g. US ACS 1940-49 is split 50/50 at 1945, Germany 1919-48 26/30 before 1945, Spain 1961-70 9/10 before 1970; open-ended oldest bands are assumed to start in 1900). Dwellings of unknown year are excluded from the denominator. Native level and band source per country: US ACS5 B25034 (tract/block group, dwellings); Spain Census 2021 year-built groups (district-native, dwellings; Catastro buildings as fallback, section-native, buildings); Germany Zensus 2022 100 m grid 'Gebaeude nach Baujahr' (buildings, bands 1919/1948/1978/1990/2000/2010/2019); Canada StatCan 2021 period of construction (dissemination area / Toronto neighbourhood, occupied private dwellings, bands <=1960/1961-80/-90/-2000/..). Not available: Mexico, Chile, Israel, Taiwan, Andorra, Euskadi (mean age only).",
+  "definition": "Share of dwellings built from 1970 to 1999.",
   "type": "mean",
   "unit": "share",
   "resampling_up": "weighted_mean",
@@ -1016,13 +1443,20 @@
   "resampling_weight": "households",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
+  ]
  },
  {
   "category": "housing",
   "feature_name": "dwellings_built_after_2000_share",
   "info": "Share of dwellings built in 2000 or later",
-  "definition": "Share (0-1) of dwellings built in 2000 or later. Aggregated from each source's own construction-period bands by `pycensus.year_built` (uniform distribution of the dwellings over the years of each band, bin edges 1945 / 1970 / 2000, bins [..1944], [1945..1969], [1970..1999], [2000..]; a band straddling an edge is split pro rata to its years, e.g. US ACS 1940-49 is split 50/50 at 1945, Germany 1919-48 26/30 before 1945, Spain 1961-70 9/10 before 1970; open-ended oldest bands are assumed to start in 1900). Dwellings of unknown year are excluded from the denominator. Native level and band source per country: US ACS5 B25034 (tract/block group, dwellings); Spain Census 2021 year-built groups (district-native, dwellings; Catastro buildings as fallback, section-native, buildings); Germany Zensus 2022 100 m grid 'Gebaeude nach Baujahr' (buildings, bands 1919/1948/1978/1990/2000/2010/2019); Canada StatCan 2021 period of construction (dissemination area / Toronto neighbourhood, occupied private dwellings, bands <=1960/1961-80/-90/-2000/..). Not available: Mexico, Chile, Israel, Taiwan, Andorra, Euskadi (mean age only).",
+  "definition": "Share of dwellings built in 2000 or later.",
   "type": "mean",
   "unit": "share",
   "resampling_up": "weighted_mean",
@@ -1030,7 +1464,14 @@
   "resampling_weight": "households",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
+  ]
  },
  {
   "category": "housing",
@@ -1043,7 +1484,14 @@
   "resampling_down": "weighted_divide",
   "resampling_weight": "households",
   "relative_to": "households",
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "housing",
@@ -1056,7 +1504,14 @@
   "resampling_down": "weighted_divide",
   "resampling_weight": "households",
   "relative_to": "households",
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "housing",
@@ -1069,7 +1524,14 @@
   "resampling_down": "weighted_divide",
   "resampling_weight": "households",
   "relative_to": "households",
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "housing",
@@ -1085,7 +1547,14 @@
   "count": true,
   "children": {
    "demography/households": "households1Person"
-  }
+  },
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -1097,7 +1566,14 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "count": false,
-  "resampling_weight": "built_area"
+  "resampling_weight": "built_area",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -1109,7 +1585,14 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "count": false,
-  "resampling_weight": "built_area"
+  "resampling_weight": "built_area",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -1121,7 +1604,14 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "count": false,
-  "resampling_weight": "built_area"
+  "resampling_weight": "built_area",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -1133,7 +1623,14 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "count": false,
-  "resampling_weight": "built_area"
+  "resampling_weight": "built_area",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   null,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -1145,7 +1642,14 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "count": false,
-  "resampling_weight": "built_area"
+  "resampling_weight": "built_area",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   null,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -1157,7 +1661,14 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "count": false,
-  "resampling_weight": "built_area"
+  "resampling_weight": "built_area",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -1169,7 +1680,14 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "count": false,
-  "resampling_weight": "built_area"
+  "resampling_weight": "built_area",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -1181,7 +1699,14 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "count": false,
-  "resampling_weight": "built_area"
+  "resampling_weight": "built_area",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -1193,7 +1718,14 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "count": false,
-  "resampling_weight": "built_area"
+  "resampling_weight": "built_area",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -1205,7 +1737,14 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "count": false,
-  "resampling_weight": "built_area"
+  "resampling_weight": "built_area",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -1218,7 +1757,14 @@
   "resampling_down": "weighted_divide",
   "resampling_weight": "employedResidents",
   "relative_to": "employedResidents",
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "income",
@@ -1230,7 +1776,14 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "count": false,
-  "resampling_weight": "built_area"
+  "resampling_weight": "built_area",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   null,
+   null
+  ]
  },
  {
   "category": "income",
@@ -1242,7 +1795,10 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "count": false,
-  "resampling_weight": "built_area"
+  "resampling_weight": "built_area",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric"
  },
  {
   "category": "income",
@@ -1255,7 +1811,14 @@
   "resampling_down": "weighted_divide",
   "resampling_weight": "households",
   "relative_to": "households",
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "religion",
@@ -1268,7 +1831,14 @@
   "resampling_down": "weighted_divide",
   "resampling_weight": "population",
   "relative_to": "population",
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "religion",
@@ -1281,7 +1851,14 @@
   "resampling_down": "weighted_divide",
   "resampling_weight": "population",
   "relative_to": "population",
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "religion",
@@ -1294,7 +1871,14 @@
   "resampling_down": "weighted_divide",
   "resampling_weight": "population",
   "relative_to": "population",
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "raceEthinicity",
@@ -1307,7 +1891,14 @@
   "resampling_down": "weighted_divide",
   "resampling_weight": "population",
   "relative_to": "population",
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "employment",
@@ -1320,7 +1911,14 @@
   "resampling_down": "weighted_divide",
   "resampling_weight": "employedResidents",
   "relative_to": "employedResidents",
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "employment",
@@ -1333,7 +1931,14 @@
   "resampling_down": "weighted_divide",
   "resampling_weight": "employedResidents",
   "relative_to": "employedResidents",
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -1346,7 +1951,14 @@
   "resampling_down": "weighted_divide",
   "resampling_weight": "population",
   "relative_to": "population",
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -1359,7 +1971,14 @@
   "resampling_down": "weighted_divide",
   "resampling_weight": "population",
   "relative_to": "population",
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "income",
@@ -1371,7 +1990,14 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "count": false,
-  "resampling_weight": "built_area"
+  "resampling_weight": "built_area",
+  "scope": "global",
+  "dtype": "int",
+  "kind": "numeric",
+  "range": [
+   1,
+   4
+  ]
  },
  {
   "category": "income",
@@ -1383,7 +2009,14 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "count": false,
-  "resampling_weight": "built_area"
+  "resampling_weight": "built_area",
+  "scope": "global",
+  "dtype": "int",
+  "kind": "numeric",
+  "range": [
+   -1,
+   1
+  ]
  },
  {
   "category": "income",
@@ -1395,7 +2028,14 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "count": false,
-  "resampling_weight": "built_area"
+  "resampling_weight": "built_area",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   null,
+   null
+  ]
  },
  {
   "category": "buildings",
@@ -1412,7 +2052,14 @@
   "count": true,
   "children": {
    "demography/population": "buildingCount"
-  }
+  },
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "buildings",
@@ -1429,7 +2076,14 @@
   "count": true,
   "children": {
    "land/housing": "buildings_built_universe"
-  }
+  },
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "buildings",
@@ -1443,7 +2097,14 @@
   "resampling_weight": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "buildings",
@@ -1460,7 +2121,14 @@
   "count": true,
   "children": {
    "demography/population": "buildingFootprintArea"
-  }
+  },
+  "scope": "global",
+  "dtype": "float",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "buildings",
@@ -1477,7 +2145,14 @@
   "count": true,
   "children": {
    "demography/population": "builtFloorArea"
-  }
+  },
+  "scope": "global",
+  "dtype": "float",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "buildings",
@@ -1491,7 +2166,14 @@
   "resampling_weight": "builtFloorArea",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "buildings",
@@ -1508,7 +2190,14 @@
   "count": false,
   "children": {
    "demography/population": "buildingHeightMedian"
-  }
+  },
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "buildings",
@@ -1522,7 +2211,14 @@
   "resampling_weight": "buildingCount",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "ratio",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "populationEstimates",
@@ -1536,7 +2232,14 @@
   "resampling_down": "weighted_divide",
   "resampling_weight": "population",
   "constant_total": true,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "populationEstimates",
@@ -1550,7 +2253,14 @@
   "resampling_down": "weighted_divide",
   "resampling_weight": "population",
   "constant_total": true,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "populationEstimates",
@@ -1564,7 +2274,14 @@
   "resampling_down": "weighted_divide",
   "resampling_weight": "population",
   "constant_total": true,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "populationEstimates",
@@ -1578,7 +2295,14 @@
   "resampling_down": "recompute",
   "resampling_weight": "population",
   "constant_total": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "ratio",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "populationEstimates",
@@ -1592,7 +2316,14 @@
   "resampling_down": "recompute",
   "resampling_weight": "population",
   "constant_total": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "ratio",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "populationEstimates",
@@ -1609,7 +2340,14 @@
   "count": true,
   "children": {
    "demography/population": "builtSurfacePopulation"
-  }
+  },
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "populationEstimates",
@@ -1626,7 +2364,14 @@
   "count": true,
   "children": {
    "demography/population": "population_overestimation_vs_census"
-  }
+  },
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "populationEstimates",
@@ -1643,7 +2388,14 @@
   "count": true,
   "children": {
    "demography/population": "population_underestimation_vs_census"
-  }
+  },
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "populationEstimates",
@@ -1660,7 +2412,14 @@
   "count": false,
   "children": {
    "demography/population": "overestimation_share"
-  }
+  },
+  "scope": "global",
+  "dtype": "float",
+  "kind": "ratio",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "populationEstimates",
@@ -1677,7 +2436,14 @@
   "count": false,
   "children": {
    "demography/population": "underestimation_share"
-  }
+  },
+  "scope": "global",
+  "dtype": "float",
+  "kind": "ratio",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -1692,7 +2458,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -1707,7 +2480,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "migration",
@@ -1722,7 +2502,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "migration",
@@ -1737,7 +2524,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "migration",
@@ -1752,7 +2546,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "migration",
@@ -1767,7 +2568,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "migration",
@@ -1782,7 +2590,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "migration",
@@ -1797,7 +2612,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "geography",
@@ -1811,7 +2633,14 @@
   "resampling_weight": "built_area",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -1825,7 +2654,14 @@
   "resampling_weight": "built_area",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "income",
@@ -1839,7 +2675,14 @@
   "resampling_weight": "population",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "income",
@@ -1853,7 +2696,14 @@
   "resampling_weight": "population",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   null,
+   null
+  ]
  },
  {
   "category": "employment",
@@ -1867,7 +2717,14 @@
   "resampling_weight": "population",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
+  ]
  },
  {
   "category": "employment",
@@ -1881,7 +2738,14 @@
   "resampling_weight": "population",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
+  ]
  },
  {
   "category": "income",
@@ -1895,7 +2759,14 @@
   "resampling_weight": "population",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
+  ]
  },
  {
   "category": "education",
@@ -1909,7 +2780,14 @@
   "resampling_weight": "population",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
+  ]
  },
  {
   "category": "transport",
@@ -1923,7 +2801,14 @@
   "resampling_weight": "population",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "ratio",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -1935,7 +2820,14 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "resampling_weight": "population",
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -1947,7 +2839,14 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "resampling_weight": "population",
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -1959,7 +2858,14 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "resampling_weight": "jobs",
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -1971,7 +2877,14 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "resampling_weight": "population",
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "ratio",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "geography",
@@ -1985,7 +2898,14 @@
   "resampling_weight": "population",
   "constant_total": false,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "geography",
@@ -1999,7 +2919,14 @@
   "resampling_weight": "population",
   "constant_total": false,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "geography",
@@ -2013,7 +2940,14 @@
   "resampling_weight": "population",
   "constant_total": false,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -2025,7 +2959,14 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "count": false,
-  "resampling_weight": "population"
+  "resampling_weight": "population",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
+  ]
  },
  {
   "category": "transport",
@@ -2037,7 +2978,14 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "count": false,
-  "resampling_weight": "population"
+  "resampling_weight": "population",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -2049,7 +2997,14 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "count": false,
-  "resampling_weight": "population"
+  "resampling_weight": "population",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -2061,7 +3016,14 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "count": false,
-  "resampling_weight": "population"
+  "resampling_weight": "population",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
+  ]
  },
  {
   "category": "transport",
@@ -2073,7 +3035,14 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "count": false,
-  "resampling_weight": "population"
+  "resampling_weight": "population",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -2085,7 +3054,14 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "count": false,
-  "resampling_weight": "population"
+  "resampling_weight": "population",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -2097,7 +3073,14 @@
   "feature_name": "nNodes1km",
   "info": "Street intersections within 1 km network distance, best node of the cell",
   "definition": "Number of street nodes with at least 3 edges within 1 km network distance of the node. The value of a cell is the largest value among the street nodes inside it (the nearest node within 100 m for a cell with none); a coarser unit is the population-weighted mean of its cells. Computed with UrbanAccessAnalyzer (centrality) from the OpenStreetMap walking network.",
-  "unit": "nodes"
+  "unit": "nodes",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -2109,7 +3092,14 @@
   "feature_name": "streetLength_per_km2_radius_1km",
   "info": "Street length per km2 within 1 km network distance",
   "definition": "streetLength1km divided by the area of the circle of 1 km radius (km of street per km2). Coarser units: population-weighted mean of the cells.",
-  "unit": "km/km2"
+  "unit": "km/km2",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -2121,7 +3111,14 @@
   "feature_name": "nNodes_per_km2_radius_1km",
   "info": "Street intersections per km2 within 1 km network distance",
   "definition": "nNodes1km divided by the area of the circle of 1 km radius (intersections per km2). Coarser units: population-weighted mean of the cells.",
-  "unit": "1/km2"
+  "unit": "1/km2",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -2133,7 +3130,14 @@
   "feature_name": "nNodes3km",
   "info": "Street intersections within 3 km network distance, best node of the cell",
   "definition": "Number of street nodes with at least 3 edges within 3 km network distance of the node. The value of a cell is the largest value among the street nodes inside it (the nearest node within 100 m for a cell with none); a coarser unit is the population-weighted mean of its cells. Computed with UrbanAccessAnalyzer (centrality) from the OpenStreetMap walking network.",
-  "unit": "nodes"
+  "unit": "nodes",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -2145,7 +3149,14 @@
   "feature_name": "streetLength_per_km2_radius_3km",
   "info": "Street length per km2 within 3 km network distance",
   "definition": "streetLength3km divided by the area of the circle of 3 km radius (km of street per km2). Coarser units: population-weighted mean of the cells.",
-  "unit": "km/km2"
+  "unit": "km/km2",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -2157,7 +3168,14 @@
   "feature_name": "nNodes_per_km2_radius_3km",
   "info": "Street intersections per km2 within 3 km network distance",
   "definition": "nNodes3km divided by the area of the circle of 3 km radius (intersections per km2). Coarser units: population-weighted mean of the cells.",
-  "unit": "1/km2"
+  "unit": "1/km2",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "transport",
@@ -2169,17 +3187,31 @@
   "resampling_up": "weighted_mean",
   "resampling_down": "weighted_mean",
   "count": false,
-  "resampling_weight": "population"
+  "resampling_weight": "population",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
+  ]
  },
  {
   "category": "households",
   "feature_name": "householdSizeMean",
-  "info": "Average number of persons per private household, 2021 Census",
-  "definition": "Average number of persons per private household, 2021 Census (100% data). Dissemination-area only, Ontario only, from catalogue 98-401-X2021006 (Census Profile comprehensive bulk CSV, real per-province download GEONO=006_Ontario, verified live 2026-08-23). Live-verified against 4 real Toronto DAs: DA 35204609 (downtown core) = 1.9, DA 35203712 (Scarborough) = 3, DA 35204196 (North York) = 2.1, DA 35201868 (Etobicoke) = 3.4.",
+  "info": "Average number of persons per private household.",
+  "definition": "Average number of persons per private household.",
   "type": "mean",
   "unit": "persons/household",
   "resampling_up": "weighted_mean",
-  "resampling_down": "weighted_mean"
+  "resampling_down": "weighted_mean",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "ratio",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "households",
@@ -2189,7 +3221,14 @@
   "type": "count",
   "unit": "",
   "resampling_up": "sum",
-  "resampling_down": "weighted_divide"
+  "resampling_down": "weighted_divide",
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "households",
@@ -2199,7 +3238,14 @@
   "type": "count",
   "unit": "",
   "resampling_up": "sum",
-  "resampling_down": "weighted_divide"
+  "resampling_down": "weighted_divide",
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -2209,7 +3255,14 @@
   "type": "mean",
   "unit": "",
   "resampling_up": "weighted_mean",
-  "resampling_down": "weighted_mean"
+  "resampling_down": "weighted_mean",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -2219,7 +3272,14 @@
   "type": "count",
   "unit": "",
   "resampling_up": "sum",
-  "resampling_down": "weighted_divide"
+  "resampling_down": "weighted_divide",
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -2229,7 +3289,14 @@
   "type": "count",
   "unit": "",
   "resampling_up": "sum",
-  "resampling_down": "weighted_divide"
+  "resampling_down": "weighted_divide",
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -2239,7 +3306,14 @@
   "type": "count",
   "unit": "",
   "resampling_up": "sum",
-  "resampling_down": "weighted_divide"
+  "resampling_down": "weighted_divide",
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -2249,7 +3323,14 @@
   "type": "count",
   "unit": "",
   "resampling_up": "sum",
-  "resampling_down": "weighted_divide"
+  "resampling_down": "weighted_divide",
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "employment",
@@ -2259,7 +3340,14 @@
   "type": "rate",
   "unit": "%",
   "resampling_up": "weighted_mean",
-  "resampling_down": "weighted_mean"
+  "resampling_down": "weighted_mean",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   100
+  ]
  },
  {
   "category": "employment",
@@ -2269,7 +3357,14 @@
   "type": "count",
   "unit": "jobs",
   "resampling_up": "sum",
-  "resampling_down": "weighted_divide"
+  "resampling_down": "weighted_divide",
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "mobility",
@@ -2279,7 +3374,14 @@
   "type": "percentage",
   "unit": "%",
   "resampling_up": "weighted_mean",
-  "resampling_down": "weighted_mean"
+  "resampling_down": "weighted_mean",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   100
+  ]
  },
  {
   "category": "mobility",
@@ -2289,7 +3391,14 @@
   "type": "count",
   "unit": "persons",
   "resampling_up": "sum",
-  "resampling_down": "weighted_divide"
+  "resampling_down": "weighted_divide",
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "mobility",
@@ -2299,7 +3408,14 @@
   "type": "count",
   "unit": "persons",
   "resampling_up": "sum",
-  "resampling_down": "weighted_divide"
+  "resampling_down": "weighted_divide",
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "mobility",
@@ -2309,7 +3425,14 @@
   "type": "percentage",
   "unit": "%",
   "resampling_up": "weighted_mean",
-  "resampling_down": "weighted_mean"
+  "resampling_down": "weighted_mean",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   100
+  ]
  },
  {
   "category": "mobility",
@@ -2319,7 +3442,14 @@
   "type": "percentage",
   "unit": "%",
   "resampling_up": "weighted_mean",
-  "resampling_down": "weighted_mean"
+  "resampling_down": "weighted_mean",
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   100
+  ]
  },
  {
   "category": "population",
@@ -2334,7 +3464,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "buildings",
@@ -2348,7 +3485,14 @@
   "resampling_weight": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "buildings",
@@ -2362,7 +3506,14 @@
   "resampling_weight": "built_area",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "buildings",
@@ -2376,7 +3527,14 @@
   "resampling_weight": "builtFloorArea",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "buildings",
@@ -2390,7 +3548,14 @@
   "resampling_weight": "built_area",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "populationEstimates",
@@ -2404,7 +3569,14 @@
   "resampling_down": "weighted_divide",
   "resampling_weight": "population",
   "constant_total": true,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -2419,7 +3591,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -2434,7 +3613,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -2449,7 +3635,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "populationEstimates",
@@ -2463,7 +3656,14 @@
   "resampling_down": "recompute",
   "resampling_weight": "population",
   "constant_total": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "ratio",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -2477,7 +3677,14 @@
   "resampling_weight": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "populationEstimates",
@@ -2491,7 +3698,14 @@
   "resampling_down": "weighted_divide",
   "resampling_weight": "population",
   "constant_total": true,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "populationEstimates",
@@ -2505,7 +3719,14 @@
   "resampling_down": "weighted_divide",
   "resampling_weight": "population",
   "constant_total": true,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -2520,7 +3741,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "populationEstimates",
@@ -2534,7 +3762,14 @@
   "resampling_down": "recompute",
   "resampling_weight": "population",
   "constant_total": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "ratio",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -2549,7 +3784,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -2563,7 +3805,14 @@
   "resampling_weight": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -2578,7 +3827,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -2593,7 +3849,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -2608,7 +3871,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -2623,7 +3893,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -2638,7 +3915,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "geography",
@@ -2652,7 +3936,14 @@
   "resampling_weight": "built_area",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -2666,7 +3957,14 @@
   "resampling_weight": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -2680,7 +3978,14 @@
   "resampling_weight": "built_area",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "population",
@@ -2694,7 +3999,14 @@
   "resampling_weight": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "geography",
@@ -2708,7 +4020,14 @@
   "resampling_weight": "built_area",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "migration",
@@ -2723,7 +4042,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "migration",
@@ -2738,7 +4064,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "migration",
@@ -2753,7 +4086,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "education",
@@ -2767,7 +4107,14 @@
   "resampling_weight": "population",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
+  ]
  },
  {
   "category": "migration",
@@ -2782,7 +4129,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "migration",
@@ -2797,7 +4151,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "migration",
@@ -2812,7 +4173,14 @@
   "relative_to": "population",
   "constant_total": true,
   "constant_density": false,
-  "count": true
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "migration",
@@ -2830,7 +4198,14 @@
   "count": true,
   "children": {
    "society/ethnocultural": "bornAbroadPopulation"
-  }
+  },
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "income",
@@ -2844,7 +4219,14 @@
   "resampling_weight": "population",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
+  ]
  },
  {
   "category": "income",
@@ -2858,7 +4240,14 @@
   "resampling_weight": "population",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "income",
@@ -2872,7 +4261,14 @@
   "resampling_weight": "population",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "numeric",
+  "range": [
+   null,
+   null
+  ]
  },
  {
   "category": "employment",
@@ -2890,7 +4286,14 @@
   "count": true,
   "children": {
    "economy/employment": "employedPopulation16plus"
-  }
+  },
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  },
  {
   "category": "employment",
@@ -2904,7 +4307,14 @@
   "resampling_weight": "population",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
+  ]
  },
  {
   "category": "employment",
@@ -2918,7 +4328,14 @@
   "resampling_weight": "population",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
+  ]
  },
  {
   "category": "transport",
@@ -2932,6 +4349,1107 @@
   "resampling_weight": "population",
   "constant_total": false,
   "constant_density": false,
-  "count": false
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "ratio",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "geography",
+  "feature_name": "unbuildable_share",
+  "info": "Share of the unit's area that cannot take housing",
+  "definition": "Share of the unit's area covered by public parks, water bodies, protected areas or forest (farmland counts as buildable). The sum of the four kinds without overlap.",
+  "type": "share",
+  "unit": "",
+  "constant_density": false,
+  "resampling_up": "weighted_mean",
+  "resampling_down": "weighted_mean",
+  "resampling_weight": "built_area",
+  "constant_total": false,
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
+  ]
+ },
+ {
+  "category": "geography",
+  "feature_name": "park_share",
+  "info": "Share of the unit's area that is public park",
+  "definition": "Share of the unit's area covered by public parks and recreation grounds.",
+  "type": "share",
+  "unit": "",
+  "constant_density": false,
+  "resampling_up": "weighted_mean",
+  "resampling_down": "weighted_mean",
+  "resampling_weight": "built_area",
+  "constant_total": false,
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
+  ]
+ },
+ {
+  "category": "geography",
+  "feature_name": "water_share",
+  "info": "Share of the unit's area that is water",
+  "definition": "Share of the unit's area covered by water bodies.",
+  "type": "share",
+  "unit": "",
+  "constant_density": false,
+  "resampling_up": "weighted_mean",
+  "resampling_down": "weighted_mean",
+  "resampling_weight": "built_area",
+  "constant_total": false,
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
+  ]
+ },
+ {
+  "category": "geography",
+  "feature_name": "sea_share",
+  "info": "Share of the unit's area that is sea",
+  "definition": "Share of the unit's area covered by the sea.",
+  "type": "share",
+  "unit": "",
+  "constant_density": false,
+  "resampling_up": "weighted_mean",
+  "resampling_down": "weighted_mean",
+  "resampling_weight": "built_area",
+  "constant_total": false,
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
+  ]
+ },
+ {
+  "category": "geography",
+  "feature_name": "protected_share",
+  "info": "Share of the unit's area that is protected land",
+  "definition": "Share of the unit's area inside protected areas (national parks, nature reserves).",
+  "type": "share",
+  "unit": "",
+  "constant_density": false,
+  "resampling_up": "weighted_mean",
+  "resampling_down": "weighted_mean",
+  "resampling_weight": "built_area",
+  "constant_total": false,
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
+  ]
+ },
+ {
+  "category": "geography",
+  "feature_name": "forest_share",
+  "info": "Share of the unit's area that is forest",
+  "definition": "Share of the unit's area covered by forest and woodland.",
+  "type": "share",
+  "unit": "",
+  "constant_density": false,
+  "resampling_up": "weighted_mean",
+  "resampling_down": "weighted_mean",
+  "resampling_weight": "built_area",
+  "constant_total": false,
+  "count": false,
+  "scope": "global",
+  "dtype": "float",
+  "kind": "share",
+  "range": [
+   0,
+   1
+  ]
+ },
+ {
+  "category": "population",
+  "feature_name": "age0To4Years",
+  "info": "Residents aged 0 to 4",
+  "definition": "Residents aged 0 to 4.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "population",
+  "feature_name": "age5To9Years",
+  "info": "Residents aged 5 to 9",
+  "definition": "Residents aged 5 to 9.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "population",
+  "feature_name": "age10To14Years",
+  "info": "Residents aged 10 to 14",
+  "definition": "Residents aged 10 to 14.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "population",
+  "feature_name": "age15To19Years",
+  "info": "Residents aged 15 to 19",
+  "definition": "Residents aged 15 to 19.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "population",
+  "feature_name": "age20To24Years",
+  "info": "Residents aged 20 to 24",
+  "definition": "Residents aged 20 to 24.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "population",
+  "feature_name": "age25To29Years",
+  "info": "Residents aged 25 to 29",
+  "definition": "Residents aged 25 to 29.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "population",
+  "feature_name": "age30To34Years",
+  "info": "Residents aged 30 to 34",
+  "definition": "Residents aged 30 to 34.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "population",
+  "feature_name": "age35To39Years",
+  "info": "Residents aged 35 to 39",
+  "definition": "Residents aged 35 to 39.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "population",
+  "feature_name": "age40To44Years",
+  "info": "Residents aged 40 to 44",
+  "definition": "Residents aged 40 to 44.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "population",
+  "feature_name": "age45To49Years",
+  "info": "Residents aged 45 to 49",
+  "definition": "Residents aged 45 to 49.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "population",
+  "feature_name": "age50To54Years",
+  "info": "Residents aged 50 to 54",
+  "definition": "Residents aged 50 to 54.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "population",
+  "feature_name": "age55To59Years",
+  "info": "Residents aged 55 to 59",
+  "definition": "Residents aged 55 to 59.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "population",
+  "feature_name": "age60To64Years",
+  "info": "Residents aged 60 to 64",
+  "definition": "Residents aged 60 to 64.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "population",
+  "feature_name": "age65To69Years",
+  "info": "Residents aged 65 to 69",
+  "definition": "Residents aged 65 to 69.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "population",
+  "feature_name": "age70To74Years",
+  "info": "Residents aged 70 to 74",
+  "definition": "Residents aged 70 to 74.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "population",
+  "feature_name": "age75To79Years",
+  "info": "Residents aged 75 to 79",
+  "definition": "Residents aged 75 to 79.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "population",
+  "feature_name": "age80To84Years",
+  "info": "Residents aged 80 to 84",
+  "definition": "Residents aged 80 to 84.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "population",
+  "feature_name": "age75YearsAndOver",
+  "info": "Residents aged 75 and over",
+  "definition": "Residents aged 75 and over.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "population",
+  "feature_name": "age80YearsAndOver",
+  "info": "Residents aged 80 and over",
+  "definition": "Residents aged 80 and over.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "population",
+  "feature_name": "age85YearsAndOver",
+  "info": "Residents aged 85 and over",
+  "definition": "Residents aged 85 and over.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "population",
+  "feature_name": "ruralPopulation",
+  "info": "Residents of rural settlements",
+  "definition": "Residents of rural settlements.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "households",
+  "feature_name": "householdPopulation",
+  "info": "Residents who live in a household",
+  "definition": "Residents who live in a household.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "households",
+  "feature_name": "households3Persons",
+  "info": "Three-person households",
+  "definition": "Three-person households.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "households",
+  "relative_to": "households",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "households",
+  "feature_name": "households4Persons",
+  "info": "Four-person households",
+  "definition": "Four-person households.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "households",
+  "relative_to": "households",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "households",
+  "feature_name": "households5Persons",
+  "info": "Five-person households",
+  "definition": "Five-person households.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "households",
+  "relative_to": "households",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "households",
+  "feature_name": "households5PlusPersons",
+  "info": "Households of five or more persons",
+  "definition": "Households of five or more persons.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "households",
+  "relative_to": "households",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "transport",
+  "feature_name": "noCarHouseholds",
+  "info": "Households without a car",
+  "definition": "Households without a car.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "households",
+  "relative_to": "households",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "transport",
+  "feature_name": "oneCarHouseholds",
+  "info": "Households with one car",
+  "definition": "Households with one car.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "households",
+  "relative_to": "households",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "housing",
+  "feature_name": "occupiedDwellings",
+  "info": "Dwellings with residents",
+  "definition": "Dwellings with residents.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "households",
+  "relative_to": "dwellings",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "housing",
+  "feature_name": "unoccupiedDwellings",
+  "info": "Dwellings without residents (vacant, secondary or not in use)",
+  "definition": "Dwellings without residents (vacant, secondary or not in use).",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "households",
+  "relative_to": "dwellings",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "housing",
+  "feature_name": "vacantDwellings",
+  "info": "Vacant dwellings (no residents, not a second home)",
+  "definition": "Vacant dwellings (no residents, not a second home).",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "households",
+  "relative_to": "dwellings",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "housing",
+  "feature_name": "ownerOccupiedDwellings",
+  "info": "Dwellings occupied by their owner",
+  "definition": "Dwellings occupied by their owner.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "households",
+  "relative_to": "dwellings",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "housing",
+  "feature_name": "rentedDwellings",
+  "info": "Rented dwellings",
+  "definition": "Rented dwellings.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "households",
+  "relative_to": "dwellings",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "migration",
+  "feature_name": "foreignCitizenPopulation",
+  "info": "Residents without the citizenship of the country",
+  "definition": "Residents without the citizenship of the country.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "education",
+  "feature_name": "educationHigherPopulation",
+  "info": "Residents with higher education of any kind (the ages follow the source)",
+  "definition": "Residents with higher education of any kind (the ages follow the source).",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "educationUniversePopulation",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "education",
+  "feature_name": "educationUnknownPopulation",
+  "info": "Residents whose education is not known",
+  "definition": "Residents whose education is not known.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "educationUniversePopulation",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "transport",
+  "feature_name": "busCommuters",
+  "info": "Employed residents who travel to work mainly by bus or coach",
+  "definition": "Employed residents who travel to work mainly by bus or coach.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "employedResidents",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "transport",
+  "feature_name": "trainCommuters",
+  "info": "Employed residents who travel to work mainly by train",
+  "definition": "Employed residents who travel to work mainly by train.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "employedResidents",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "transport",
+  "feature_name": "carDriverCommuters",
+  "info": "Employed residents who drive a car or van to work",
+  "definition": "Employed residents who drive a car or van to work.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "employedResidents",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "transport",
+  "feature_name": "carPassengerCommuters",
+  "info": "Employed residents who travel to work as car passengers",
+  "definition": "Employed residents who travel to work as car passengers.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "employedResidents",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "religion",
+  "feature_name": "catholicPopulation",
+  "info": "Catholic residents",
+  "definition": "Catholic residents.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "religion",
+  "feature_name": "orthodoxPopulation",
+  "info": "Orthodox residents",
+  "definition": "Orthodox residents.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "religion",
+  "feature_name": "jewishPopulation",
+  "info": "Jewish residents",
+  "definition": "Jewish residents.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
+ },
+ {
+  "category": "religion",
+  "feature_name": "protestantPopulation",
+  "info": "Protestant residents",
+  "definition": "Protestant residents.",
+  "type": "count",
+  "unit": "",
+  "resampling_up": "sum",
+  "resampling_down": "weighted_divide",
+  "resampling_weight": "population",
+  "relative_to": "population",
+  "constant_total": true,
+  "constant_density": false,
+  "count": true,
+  "scope": "global",
+  "dtype": "int",
+  "kind": "count",
+  "range": [
+   0,
+   null
+  ]
  }
 ]

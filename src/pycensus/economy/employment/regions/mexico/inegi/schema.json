@@ -104,7 +104,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "laborForce"
+   "country_column": "laborForce",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -132,7 +139,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "employedResidents"
+   "country_column": "employedResidents",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -160,7 +174,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "unemployedResidents"
+   "country_column": "unemployedResidents",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "employment",
@@ -188,7 +209,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "economicallyInactivePopulation"
+   "country_column": "economicallyInactivePopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

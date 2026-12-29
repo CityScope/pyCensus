@@ -35,7 +35,7 @@ Technical aspects:
           national figure for years). All verified 2026-08-23.
     Boundary geometry (:mod:`pycensus.clients.moi.geography`) is
     implemented for ``county_city``/``district`` (geoBoundaries.org) and
-    ``village`` (OSM Overpass, ``nat_ref`` == MOI's own district_code,
+    ``village`` (OpenStreetMap, ``nat_ref`` == MOI's own district_code,
     verified live against MOI's own village list on every fetch -- see
     that module's docstring). Every real, catalogued NLSC boundary
     download (https://data.gov.tw/dataset/7442, .../7441, .../7438) still
@@ -50,6 +50,7 @@ from __future__ import annotations
 
 import pandas as pd
 import pytest
+import requests
 
 from pycensus.clients.moi import constants, geography, utils
 from pycensus.clients.moi.moi import loader
@@ -131,7 +132,7 @@ class TestGeography:
         # downloads are blocked by TGOS (HTTP 403). county_city uses
         # geoBoundaries.org's real Taiwan ADM1 layer, district uses its
         # real ADM2 layer matched to MOI's district_code join key, and
-        # village uses OSM Overpass admin_level=9 relations whose nat_ref
+        # village uses OSM admin_level=9 relations whose nat_ref
         # tag IS MOI's district_code directly (verified live against MOI's
         # own village list on every fetch).
         assert geography.IMPLEMENTED_LEVELS == ("county_city", "district", "village")
@@ -141,51 +142,11 @@ class TestGeography:
             geography.load_boundaries("nation")
 
     def test_load_boundaries_village_without_region_raises(self):
-        # Village geometry is fetched per county/city (Overpass has no
+        # Village geometry is fetched per county/city (there is no
         # single national download) -- an explicit region is required to
         # resolve which county to query.
         with pytest.raises(ValueError):
             geography.load_boundaries("village")
-
-    def test_assemble_multipolygon_simple_square(self):
-        # A single closed 5-point ring (first == last point), one "outer"
-        # member -- the simplest real OSM multipolygon shape.
-        members = [
-            {
-                "role": "outer",
-                "geometry": [
-                    {"lon": 0.0, "lat": 0.0},
-                    {"lon": 1.0, "lat": 0.0},
-                    {"lon": 1.0, "lat": 1.0},
-                    {"lon": 0.0, "lat": 1.0},
-                    {"lon": 0.0, "lat": 0.0},
-                ],
-            }
-        ]
-        poly = geography._assemble_multipolygon(members)
-        assert poly is not None
-        assert not poly.is_empty
-        assert poly.area == pytest.approx(1.0)
-
-    def test_assemble_multipolygon_with_hole(self):
-        outer = [
-            {"lon": 0.0, "lat": 0.0},
-            {"lon": 10.0, "lat": 0.0},
-            {"lon": 10.0, "lat": 10.0},
-            {"lon": 0.0, "lat": 10.0},
-            {"lon": 0.0, "lat": 0.0},
-        ]
-        inner = [
-            {"lon": 4.0, "lat": 4.0},
-            {"lon": 6.0, "lat": 4.0},
-            {"lon": 6.0, "lat": 6.0},
-            {"lon": 4.0, "lat": 6.0},
-            {"lon": 4.0, "lat": 4.0},
-        ]
-        members = [{"role": "outer", "geometry": outer}, {"role": "inner", "geometry": inner}]
-        poly = geography._assemble_multipolygon(members)
-        assert poly is not None
-        assert poly.area == pytest.approx(100.0 - 4.0)
 
     def test_load_village_boundaries_verifies_against_moi_and_raises_below_threshold(
         self, tmp_path, monkeypatch
@@ -194,32 +155,11 @@ class TestGeography:
         enough, load_village_boundaries must raise rather than silently
         returning unverified geometry (mirrors Mexico's block-level
         anti-fabrication check)."""
-        import json as _json
+        import geopandas as gpd
+        from shapely.geometry import box
 
-        from shapely.geometry import Point
-
-        fake_payload = {
-            "elements": [
-                {
-                    "tags": {"nat_ref": "99999010001"},
-                    "members": [
-                        {
-                            "role": "outer",
-                            "geometry": [
-                                {"lon": 0.0, "lat": 0.0},
-                                {"lon": 1.0, "lat": 0.0},
-                                {"lon": 1.0, "lat": 1.0},
-                                {"lon": 0.0, "lat": 1.0},
-                                {"lon": 0.0, "lat": 0.0},
-                            ],
-                        }
-                    ],
-                }
-            ]
-        }
-        raw_dir = tmp_path / "raw" / "overpass"
-        raw_dir.mkdir(parents=True)
-        (raw_dir / "99999.json").write_text(_json.dumps(fake_payload))
+        fake = gpd.GeoDataFrame({"GEOID": ["99999010001"]}, geometry=[box(0, 0, 1, 1)], crs=4326)
+        monkeypatch.setattr(geography, "_village_areas", lambda county_code: fake)
 
         fake_moi = pd.DataFrame(
             {"district_code": ["99999010001", "99999010002", "99999010003"]}
@@ -394,6 +334,7 @@ class TestFetchMissing:
         monkeypatch.setattr(api_mod, "fetch_village_households", lambda yyymm, raw_cache_path=None, timeout=60: _fake_households())
         monkeypatch.setattr(loader.api, "fetch_village_households", lambda yyymm, raw_cache_path=None, timeout=60: _fake_households())
 
+    @pytest.mark.network
     def test_fetch_missing_county_city(self, tmp_path):
         cols = [SCHEMA.prefixed(n) for n in SCHEMA.columns]
         df = loader._fetch_missing(cols, "county_city", "63000", "11407", str(tmp_path))
@@ -403,6 +344,20 @@ class TestFetchMissing:
         assert df["moi_femalePopulation"].iloc[0] == 1530.0
         assert df["moi_households"].iloc[0] == 1050.0
         assert df["moi_ethnoculturalMinority"].iloc[0] == 8.0
+
+    def test_failed_optional_downloads_are_skipped(self, tmp_path, monkeypatch):
+        def fail(*args, **kwargs):
+            raise requests.ConnectionError
+
+        def missing(*args, **kwargs):
+            raise ValueError
+
+        for name in ("fetch_county_temples", "fetch_village_income"):
+            monkeypatch.setattr(loader.api, name, fail)
+        for name in ("fetch_village_education", "fetch_village_household_types", "fetch_village_year_dynamics"):
+            monkeypatch.setattr(loader.api, name, missing)
+        df = loader._fetch_all_villages("11406", str(tmp_path))
+        assert df["people_total"].sum() == 8000.0
 
 
 class TestLoad:
@@ -428,6 +383,7 @@ class TestLoad:
         with pytest.raises(ValueError):
             loader.load(regions="TW", level="nation", cache_dir=str(tmp_path), data_dir=str(tmp_path))
 
+    @pytest.mark.network
     def test_load_district_level_with_real_geometry(self, tmp_path):
         """District-level load() end-to-end with mocked population but the
         real, live-downloaded geoBoundaries ADM2 geometry (network call not
@@ -492,9 +448,8 @@ def test_real_moi_households_and_indigenous_population_match_published_totals():
 
 @pytest.mark.network
 def test_real_osm_village_boundaries_match_moi_for_taipei(tmp_path):
-    """Hits the live OSM Overpass API and live MOI RIS API. Verifies the
-    exact 1:1 nat_ref match documented in constants.OVERPASS_API_URL's
-    docstring: Taipei City's 456 OSM admin_level=9 relations' nat_ref set
+    """Reads the OpenStreetMap extract of Taiwan (downloaded if missing) and hits the live MOI RIS API. Verifies the
+    exact 1:1 nat_ref match documented in clients/moi/constants.py: Taipei City's 456 OSM admin_level=9 relations' nat_ref set
     should equal MOI's own 456 unique village district_codes for "63000",
     and the geometry-joined population total should reproduce Taipei's
     well-documented ~2.45M population exactly (same total as the
@@ -656,6 +611,7 @@ class TestFetchMissingAgeFields:
             loader.api, "fetch_village_households", lambda yyymm, raw_cache_path=None, timeout=60: _fake_households_with_ages()
         )
 
+    @pytest.mark.network
     def test_fetch_missing_age_fields_county_city(self, tmp_path):
         cols = [SCHEMA.prefixed(n) for n in SCHEMA.columns]
         df = loader._fetch_missing(cols, "county_city", "63000", "11407", str(tmp_path))

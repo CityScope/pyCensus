@@ -6,28 +6,56 @@
    "definition": "Residents 15+ with junior-college studies or incomplete university-level studies. Global schema educationOtherTertiaryPopulation.",
    "type": "count",
    "unit": "",
-   "global": "educationOtherTertiaryPopulation"
+   "global": "educationOtherTertiaryPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "educationPrimaryOrLessPopulation": {
    "info": "Residents 15+ whose highest education is primary school or",
    "definition": "Residents 15+ whose highest education is primary school or less (illiterate, self-taught, primary). Global schema educationPrimaryOrLessPopulation.",
    "type": "count",
    "unit": "",
-   "global": "educationPrimaryOrLessPopulation"
+   "global": "educationPrimaryOrLessPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "educationSecondaryPopulation": {
    "info": "Residents 15+ whose highest education is junior or senior",
    "definition": "Residents 15+ whose highest education is junior or senior high school (incl. vocational). Global schema educationSecondaryPopulation.",
    "type": "count",
    "unit": "",
-   "global": "educationSecondaryPopulation"
+   "global": "educationSecondaryPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "educationUniversityPopulation": {
    "info": "Residents 15+ with a completed bachelor, master or doctorate",
    "definition": "Residents 15+ with a completed bachelor, master or doctorate. Global schema educationUniversityPopulation.",
    "type": "count",
    "unit": "",
-   "global": "educationUniversityPopulation"
+   "global": "educationUniversityPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

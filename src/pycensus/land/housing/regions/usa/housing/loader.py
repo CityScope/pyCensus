@@ -88,7 +88,7 @@ def _census_json(url: str, params: dict, data_dir, name: str) -> pd.DataFrame:
         r = requests.get(url, params={**params, "key": resolve_api_key("us_census", "US_CENSUS_API_KEY")}, timeout=300)
         r.raise_for_status()
         path.write_text(r.text)
-    rows = json.loads(path.read_text())
+    rows = json.loads(path.read_text(encoding="utf-8"))
     return pd.DataFrame(rows[1:], columns=rows[0])
 
 

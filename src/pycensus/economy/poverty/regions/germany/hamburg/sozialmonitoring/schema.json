@@ -23,7 +23,14 @@
    "country_column": "social_status_index",
    "unit": "index",
    "resampling_up": "weighted_mean",
-   "resampling_down": "weighted_mean"
+   "resampling_down": "weighted_mean",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "numeric",
+   "range": [
+    1,
+    4
+   ]
   },
   {
    "category": "poverty",
@@ -45,7 +52,14 @@
    "country_column": "socialDynamicsIndex",
    "unit": "index",
    "resampling_up": "weighted_mean",
-   "resampling_down": "weighted_mean"
+   "resampling_down": "weighted_mean",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "numeric",
+   "range": [
+    -1,
+    1
+   ]
   }
  ]
 }

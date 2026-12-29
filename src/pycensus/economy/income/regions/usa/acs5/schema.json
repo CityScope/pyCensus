@@ -209,7 +209,14 @@
     "state",
     "nation"
    ],
-   "country_column": "medianHouseholdIncome"
+   "country_column": "medianHouseholdIncome",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "feature_name": "incomeMeanCapita",
@@ -241,7 +248,14 @@
     "state",
     "nation"
    ],
-   "country_column": "incomeMeanCapita"
+   "country_column": "incomeMeanCapita",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "category": "income",
@@ -273,7 +287,14 @@
     "state",
     "nation"
    ],
-   "country_column": "incomeGini"
+   "country_column": "incomeGini",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    1
+   ]
   },
   {
    "category": "income",
@@ -307,7 +328,14 @@
     "state",
     "nation"
    ],
-   "country_column": "incomeHouseholdsUnder10k"
+   "country_column": "incomeHouseholdsUnder10k",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "income",
@@ -343,7 +371,14 @@
     "state",
     "nation"
    ],
-   "country_column": "incomeHouseholds10kTo25k"
+   "country_column": "incomeHouseholds10kTo25k",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "income",
@@ -381,7 +416,14 @@
     "state",
     "nation"
    ],
-   "country_column": "incomeHouseholds25kTo50k"
+   "country_column": "incomeHouseholds25kTo50k",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "income",
@@ -417,7 +459,14 @@
     "state",
     "nation"
    ],
-   "country_column": "incomeHouseholds50kTo100k"
+   "country_column": "incomeHouseholds50kTo100k",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "income",
@@ -453,7 +502,14 @@
     "state",
     "nation"
    ],
-   "country_column": "incomeHouseholds100kTo200k"
+   "country_column": "incomeHouseholds100kTo200k",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "income",
@@ -487,7 +543,14 @@
     "state",
     "nation"
    ],
-   "country_column": "incomeHouseholds200kPlus"
+   "country_column": "incomeHouseholds200kPlus",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "earningsMedianWorkers",
@@ -519,7 +582,14 @@
     "state",
     "nation"
    ],
-   "country_column": "earningsMedianWorkers"
+   "country_column": "earningsMedianWorkers",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   },
   {
    "feature_name": "familyIncomeMedian",
@@ -551,7 +621,14 @@
     "state",
     "nation"
    ],
-   "country_column": "familyIncomeMedian"
+   "country_column": "familyIncomeMedian",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    null,
+    null
+   ]
   }
  ]
 }

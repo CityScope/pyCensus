@@ -17,7 +17,7 @@ docs/build/
 # Python egg files
 *.egg-info/
 dist/
-build/
+/build/
 
 # Test / lint caches
 .pytest_cache/
@@ -46,8 +46,10 @@ build/
 **/api_keys.json
 !src/pycensus/api_keys.py
 
-examples/
-!examples/boston_census.ipynb
+examples/*
+!examples/cambridge*
+!examples/other_countries.ipynb
+!examples/statistics.ipynb
 
 api_keys.json
 
@@ -68,6 +70,7 @@ tests/fixtures/canada_census_profile_Ontario_sample.zip
 *.geoparquet
 *.gpkg
 *.geojson
+!src/pycensus/**/data/*.geojson
 *.shp
 *.shx
 *.dbf
@@ -150,3 +153,6 @@ CLAUDE.local.md
 
 # generated documentation site
 site/
+
+# hand-made data over 1 MB: kept outside the repository
+/additional_data/

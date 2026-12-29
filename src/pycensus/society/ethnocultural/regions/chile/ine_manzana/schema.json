@@ -79,7 +79,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "foreignBornPopulation"
+   "country_column": "foreignBornPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "raceEthinicity",
@@ -105,7 +112,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "ethnoculturalMinority"
+   "country_column": "ethnoculturalMinority",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -131,7 +145,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "religiousPopulation"
+   "country_column": "religiousPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -156,7 +177,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "dwellingsIndigenous"
+   "country_column": "dwellingsIndigenous",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

@@ -104,7 +104,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "ethnoculturalMinority"
+   "country_column": "ethnoculturalMinority",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -132,7 +139,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "populationCatholic"
+   "country_column": "populationCatholic",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -160,7 +174,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "populationEvangelicalProtestant"
+   "country_column": "populationEvangelicalProtestant",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -188,7 +209,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "populationOtherReligion"
+   "country_column": "populationOtherReligion",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -216,7 +244,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "populationNoReligion"
+   "country_column": "populationNoReligion",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "religion",
@@ -246,7 +281,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "religiousPopulation"
+   "country_column": "religiousPopulation",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "migration",
@@ -274,7 +316,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "bornInEntityPopulation"
+   "country_column": "bornInEntityPopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "migration",
@@ -302,7 +351,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "bornInOtherEntityPopulation"
+   "country_column": "bornInOtherEntityPopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "raceEthinicity",
@@ -330,7 +386,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "indigenousHouseholdPopulation"
+   "country_column": "indigenousHouseholdPopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "raceEthinicity",
@@ -358,7 +421,14 @@
     "municipality",
     "state"
    ],
-   "country_column": "afroMexicanPopulation"
+   "country_column": "afroMexicanPopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

@@ -146,6 +146,22 @@ def _fetch_missing(missing_prefixed: List[str], level: str, region: str, data_di
     return result
 
 
+def _region_code(r: str) -> str:
+    """Normalise a region to a municipality, province or autonomous community code."""
+    if isinstance(r, str) and len(r) == 5 and r.isdigit():
+        return r
+    if isinstance(r, str) and r.lower().startswith("prov") and r[4:].isdigit():   # explicit province token (see utils.province_code)
+        return r.lower()
+    for to_code in (utils.autonomous_community_code, utils.province_code):
+        try:
+            return to_code(r)
+        except ValueError:
+            pass
+    if isinstance(r, str) and len(r) == 2 and r.isdigit():
+        return r
+    raise ValueError(f"Cannot resolve region: '{r}'")
+
+
 def load(
     aoi: Optional[gpd.GeoDataFrame] = None,
     regions: Optional[Union[str, List[str]]] = None,
@@ -156,42 +172,25 @@ def load(
     cache: bool = True,
     data_dir: Optional[str] = None,
 ) -> gpd.GeoDataFrame:
-    """Load INE's Padron municipal population data as a common-schema GeoDataFrame.
+    """Load INE Padron population data.
 
     Args:
-        aoi: Area of interest. Used to auto-detect ``regions`` if not given,
-            and to clip the final result.
-        regions: Region code(s) -- autonomous community code, province code,
-            or 5-digit municipality code, matching ``level``. Derived from
-            ``aoi`` if omitted (``aoi`` is then required).
-        level: Standard geometry level name. Spain supports ``nation``,
-            ``autonomous_community``, ``province``, ``municipality``,
-            ``section`` directly; other standard levels fall back via :func:`pycensus.levels.resolve`.
-            ``blockgroup`` -> ``section``). ``district``/``block`` are not
-            implemented (see :mod:`pycensus.spain.geography`). ``section``
-            population comes from a different, per-province INE source
-            (2022 vintage) than municipality+ (2025 vintage) -- see
-            :mod:`pycensus.spain.api` module docstring.
-        year: Vintage year, or ``"latest"``. INE's Padron API always
-            returns its single latest published year (2025 as of this
-            module's implementation) -- ``year`` is accepted for interface
-            parity but not otherwise used to select a vintage.
-        api_key: Not used -- INE's Padron Tempus API requires no API key.
-        cache_dir: Root of pyCensus' parquet cache. Defaults to
-            :func:`pycensus.cache.default_cache_dir`.
-        cache: If ``False``, bypass the parquet cache entirely.
-        data_dir: Root directory for raw INE/GISCO downloads (separate from
-            ``cache_dir``). Defaults to
-            :data:`pycensus.spain.constants.DEFAULT_DATA_DIR`.
+        aoi: Area of interest; finds ``regions`` if omitted and filters the result.
+        regions: Autonomous community, province or 5-digit municipality codes.
+        level: ``nation``, ``autonomous_community``, ``province``, ``municipality``,
+            ``section`` or one resolving to them.
+        year: Accepted but unused: INE serves its latest year.
+        api_key: Unused.
+        cache_dir: pyCensus cache root.
+        cache: False bypasses the cache.
+        data_dir: Folder of the raw downloads.
 
     Returns:
-        GeoDataFrame with ``GEOID``, geometry, and one ``ine_``-prefixed
-        column per logical column in :data:`pycensus.spain.ine.schema.SCHEMA`.
+        GeoDataFrame with ``GEOID``, geometry and the data columns under canonical names.
 
     Raises:
-        ValueError: If neither ``regions`` nor ``aoi`` is given.
-        NotImplementedError: If ``level`` resolves to a level without a
-            real boundary source (see :mod:`pycensus.spain.geography`).
+        ValueError: Neither ``regions`` nor ``aoi``, or an unknown region.
+        NotImplementedError: A level without boundaries.
     """
     level = _resolve_level(level, "spain")
 
@@ -201,29 +200,7 @@ def load(
         regions = geography.states_in_aoi(aoi, data_dir=data_dir)
     elif isinstance(regions, str):
         regions = [regions]
-
-    region_codes = []
-    for r in regions:
-        if isinstance(r, str) and len(r) == 5 and r.isdigit():
-            region_codes.append(r)
-            continue
-        if isinstance(r, str) and r.lower().startswith("prov") and r[4:].isdigit():   # explicit province token (see utils.province_code)
-            region_codes.append(r.lower())
-            continue
-        try:
-            region_codes.append(utils.autonomous_community_code(r))
-            continue
-        except ValueError:
-            pass
-        try:
-            region_codes.append(utils.province_code(r))
-            continue
-        except ValueError:
-            pass
-        if isinstance(r, str) and len(r) == 2 and r.isdigit():
-            region_codes.append(r)
-        else:
-            raise ValueError(f"Cannot resolve region: '{r}'")
+    region_codes = [_region_code(r) for r in regions]
 
     columns = [SCHEMA.prefixed(name) for name in SCHEMA.columns]
 

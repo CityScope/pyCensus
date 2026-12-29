@@ -4,352 +4,602 @@
 
 Every city-science city ends up with the same column names for the same concept (the **global schema**). A source's own columns keep their prefixed names (`acs5_povertyBelow100`) and the global column repeats the value under the shared name (`povertyPopulation`); see `AGENT_GUIDE_NEW_CITY_OR_COUNTRY.md` for how to add a country, source or column.
 
-**Types**: `count` (summable), `mean`/`rate`/`index` (intensive). **Resampling** columns: `up` = fine -> coarse level, `down` = coarse -> fine (weighted by the named column). **Denominator** = the column the share is relative to (`.relative`).
+**Types**: `count` (summable), `mean`/`rate`/`index` (intensive). **Resampling** (`COLUMN_NAMES.md` section 7): a `count` is divided among finer units by the weight and added up in coarser ones; a `mean` is averaged with the weight; `recomputed` = worked out again from its resampled counts, never resampled itself. **Denominator** = the column the share is relative to (`.relative`).
 
-134 global columns, 13 countries with schemas: andorra, canada, chile, eu, euskadi, germany, israel, land, mexico, spain, taiwan, usa, worldwide.
+254 global columns, 11 countries with schemas: andorra, canada, chile, eu, euskadi, germany, israel, mexico, spain, taiwan, usa.
 
 ## population
 
-| Column | Definition | Type / unit | Denominator | Resampling (up / down, weight) | Supplied by |
+| Column | Definition | Type / unit | Denominator | Resampling | Supplied by |
 |---|---|---|---|---|---|
-| `population` | Number of people residing in the geographic area. | count |  | sum / weighted_divide, population | **andorra**: estadisticaad; **canada**: statcan, toronto; **chile**: ine, ine_manzana; **eu**: census_grid, eurostat, lau; **euskadi**: eustat; **germany**: destatis; **israel**: cbs; **mexico**: inegi; **spain**: ine; **taiwan**: moi; **usa**: acs1, acs3, acs5, combined, dhc; **worldwide**: worldpop |
-| `households` | Number of residential or private households in the geographic area. | count | population | sum / weighted_divide, population | **canada**: statcan, toronto; **chile**: ine, ine_manzana; **euskadi**: eustat_municipal; **germany**: destatis; **israel**: cbs; **mexico**: inegi; **spain**: adrh, censo2021; **taiwan**: moi; **usa**: acs1, acs3, acs5, combined |
-| `adultPopulation` | Number of residents aged 18 years or older. | count | population | sum / weighted_divide, population | **canada**: toronto; **chile**: ine_manzana; **germany**: destatis; **mexico**: inegi; **taiwan**: moi; **worldwide**: worldpop |
-| `femalePopulation` | Number of residents who are female. | count | population | sum / weighted_divide, population | **chile**: ine, ine_manzana; **eu**: census_grid; **euskadi**: eustat_municipal; **germany**: destatis; **israel**: cbs; **mexico**: inegi; **spain**: adrh, ine; **taiwan**: moi; **usa**: combined, dhc; **worldwide**: worldpop |
-| `malePopulation` | Number of residents who are male. | count | population | sum / weighted_divide, population | **chile**: ine, ine_manzana; **eu**: census_grid; **euskadi**: eustat_municipal; **germany**: destatis; **israel**: cbs; **mexico**: inegi; **spain**: adrh, ine; **taiwan**: moi; **usa**: combined, dhc; **worldwide**: worldpop |
-| `under18Population` | Number of residents younger than 18 years old. | count | population | sum / weighted_divide, population | **canada**: toronto; **chile**: ine_manzana; **germany**: destatis; **mexico**: inegi; **spain**: adrh; **taiwan**: moi; **usa**: combined, dhc; **worldwide**: worldpop |
-| `over65Population` | Number of residents aged 65 years or older. | count | population | sum / weighted_divide, population | **canada**: toronto; **eu**: census_grid; **euskadi**: eustat_municipal; **germany**: destatis; **israel**: cbs; **mexico**: inegi; **spain**: adrh; **taiwan**: moi; **usa**: combined, dhc; **worldwide**: worldpop |
-| `births` | Number of live births occurring in the geographic area over a year. | count | population | sum / weighted_divide, population | **taiwan**: moi; **usa**: acs5 (derived) |
-| `pregnancies` | Number of pregnancies (live births plus estimated stillbirths, miscarriages, and abortions) occurring in the geographic area over a year. | count | population | sum / weighted_divide, population | *nobody yet* |
-| `urbanPopulation` | Number of residents living in a grid cell classified as an urban cluster or urban centre (GHSL/DEGURBA Degree-of-Urbanisation Level-1 classes 2-3). | count | population | sum / weighted_divide, population | **chile**: ine; **usa**: dhc; **worldwide**: worldpop |
-| `medianAge` | Median age of the resident population. | median / years |  | weighted_mean / weighted_mean, population | **canada**: toronto; **israel**: cbs (ageMedian); **taiwan**: moi; **usa**: acs1, acs5, combined |
-| `disabledPopulation` | Residents with a disability or long-term limitation. | count | population | sum / weighted_divide, population | **chile**: ine_manzana; **mexico**: inegi (derived); **usa**: acs5 (derived) |
-| `residentsForMoreThan5Years` | Residents living in the same municipality for more than 5 years. | count | population | sum / weighted_divide, population | *nobody yet* |
-| `under15Population` | Number of residents younger than 15 years old. | count | population | sum / weighted_divide, population | **eu**: census_grid |
-| `population15to64` | Number of residents aged 15 to 64 years. | count | population | sum / weighted_divide, population | **eu**: census_grid; **mexico**: inegi |
-| `populationDensityKm2` | Residents per square kilometre of land. | mean / residents/km2 |  | weighted_mean / weighted_mean, built_area | **eu**: eurostat |
+| `population` | Number of people residing in the geographic area. | count |  | count, by `built_area` | **andorra**: estadisticaad, estadisticaad (population); **canada**: statcan, statcan (population), toronto, toronto (population); **chile**: ine, ine (manzana_population), ine (population), ine (pt_sections2021_population), ine (pt_subsections2021_population), ine_manzana, ine_manzana (manzana_population), ine_manzana (population); **eu**: census_grid, eurostat, lau; **euskadi**: eustat, eustat (population); **germany**: destatis, destatis (population); **israel**: cbs, cbs (grid100_population), cbs (kwb_population), cbs (population); **mexico**: inegi, inegi (population); **spain**: ine, ine (manzana_population), ine (population), ine (pt_sections2021_population), ine (pt_subsections2021_population); **taiwan**: moi, moi (population); **usa**: acs1, acs1 (population), acs3, acs3 (population), acs5, acs5 (population), combined, combined (population), dhc, dhc (population) |
+| `households` | Number of residential or private households in the geographic area. | count | population | count, by `built_area` | **canada**: statcan, statcan (households), toronto, toronto (households); **chile**: ine, ine (households), ine (manzana_households), ine (pt_sections2021_households), ine (pt_subsections2021_households), ine_manzana, ine_manzana (households), ine_manzana (manzana_households); **euskadi**: eustat_municipal, eustat_municipal (municipal_households); **germany**: destatis, destatis (households); **israel**: cbs, cbs (grid100_households), cbs (households), cbs (kwb_households); **mexico**: inegi, inegi (households); **spain**: censo2021, censo2021 (households); **taiwan**: moi, moi (households); **usa**: acs1, acs1 (households), acs3, acs3 (households), acs5, acs5 (households), combined, combined (households) |
+| `adultPopulation` | Number of residents aged 18 years or older. | count | population | count, by `built_area` | **canada**: toronto, toronto (adultPopulation); **chile**: ine_manzana, ine_manzana (manzana_adultPopulation); **germany**: destatis, destatis (adultPopulation); **mexico**: inegi, inegi (adultPopulation); **taiwan**: moi, moi (adultPopulation) |
+| `femalePopulation` | Number of residents who are female. | count | population | count, by `built_area` | **chile**: ine, ine (femalePopulation), ine (manzana_femalePopulation), ine (pt_sections2021_femalePopulation), ine (pt_subsections2021_femalePopulation), ine_manzana, ine_manzana (femalePopulation), ine_manzana (manzana_femalePopulation); **eu**: census_grid; **euskadi**: eustat_municipal, eustat_municipal (municipal_femalePopulation); **germany**: destatis, destatis (femalePopulation); **israel**: cbs, cbs (femalePopulation), cbs (grid100_femalePopulation), cbs (kwb_femalePopulation); **mexico**: inegi, inegi (femalePopulation); **spain**: ine, ine (femalePopulation), ine (manzana_femalePopulation), ine (pt_sections2021_femalePopulation), ine (pt_subsections2021_femalePopulation); **taiwan**: moi, moi (femalePopulation); **usa**: combined, combined (femalePopulation), dhc, dhc (femalePopulation) |
+| `malePopulation` | Number of residents who are male. | count | population | count, by `built_area` | **chile**: ine, ine (malePopulation), ine (manzana_malePopulation), ine (pt_sections2021_malePopulation), ine (pt_subsections2021_malePopulation), ine_manzana, ine_manzana (malePopulation), ine_manzana (manzana_malePopulation); **eu**: census_grid; **euskadi**: eustat_municipal, eustat_municipal (municipal_malePopulation); **germany**: destatis, destatis (malePopulation); **israel**: cbs, cbs (grid100_malePopulation), cbs (kwb_malePopulation), cbs (malePopulation); **mexico**: inegi, inegi (malePopulation); **spain**: ine, ine (malePopulation), ine (manzana_malePopulation), ine (pt_sections2021_malePopulation), ine (pt_subsections2021_malePopulation); **taiwan**: moi, moi (malePopulation); **usa**: combined, combined (malePopulation), dhc, dhc (malePopulation) |
+| `under18Population` | Number of residents younger than 18 years old. | count | population | count, by `built_area` | **canada**: toronto, toronto (under18Population); **chile**: ine_manzana, ine_manzana (manzana_under18Population); **germany**: destatis, destatis (under18Population); **mexico**: inegi, inegi (under18Population); **taiwan**: moi, moi (under18Population); **usa**: combined, dhc, dhc (under18Population) |
+| `over65Population` | Number of residents aged 65 years or older. | count | population | count, by `built_area` | **canada**: toronto, toronto (over65Population); **eu**: census_grid; **euskadi**: eustat_municipal, eustat_municipal (municipal_over65Population); **germany**: destatis, destatis (over65Population); **israel**: cbs, cbs (grid100_over65Population), cbs (kwb_over65Population), cbs (over65Population); **mexico**: inegi, inegi (over65Population); **taiwan**: moi, moi (over65Population); **usa**: combined, dhc, dhc (over65Population) |
+| `births` | Number of live births occurring in the geographic area over a year. | count | population | count, by `built_area` | **taiwan**: moi, moi (births); **usa**: acs5 (derived) |
+| `pregnancies` | Number of pregnancies (live births plus estimated stillbirths, miscarriages, and abortions) occurring in the geographic area over a year. | count | population |  | *nobody yet* |
+| `urbanPopulation` | Number of residents living in a grid cell classified as an urban cluster or urban centre (GHSL/DEGURBA Degree-of-Urbanisation Level-1 classes 2-3). | count | population | count, by `built_area` | **chile**: ine, ine (urbanPopulation); **usa**: dhc, dhc (urbanPopulation) |
+| `medianAge` | Median age of the resident population. | median / years |  | mean, by `population` | **canada**: toronto, toronto (medianAge); **israel**: cbs (ageMedian); **taiwan**: moi, moi (medianAge); **usa**: acs1, acs1 (medianAge), acs5, acs5 (medianAge), combined |
+| `disabledPopulation` | Residents with a disability or long-term limitation. | count | population | count, by `built_area` | **chile**: ine_manzana, ine_manzana (manzana_disabledPopulation); **mexico**: inegi (derived); **usa**: acs5 (derived) |
+| `residentsForMoreThan5Years` | Residents living in the same municipality for more than 5 years. | count | population |  | *nobody yet* |
+| `under15Population` | Number of residents younger than 15 years old. | count | population | count, by `built_area` | **eu**: census_grid |
+| `population15to64` | Number of residents aged 15 to 64 years. | count | population | count, by `built_area` | **eu**: census_grid; **mexico**: inegi, inegi (population15to64) |
+| `populationDensityKm2` | Residents per square kilometre of land. | mean / residents/km2 |  | mean, by `landAreaKm2` | **eu**: eurostat |
+| `ageMean` | Average age of the population (2021 Census, City of Toronto neighbourhood profile). | mean |  | mean, by `population` | **canada**: toronto, toronto (ageMean); **germany**: destatis, destatis (ageMean) |
+| `population15plus` | Population aged 15 and over. | count |  | count, by `built_area` | **mexico**: inegi, inegi (population15plus); **taiwan**: moi, moi (population15plus) |
+| `population16plus` | Number of residents aged 16 years or older. | count |  | count, by `built_area` | **euskadi**: eustat_municipal, eustat_municipal (municipal_population16plus); **usa**: acs1, acs1 (population16plus), acs3, acs3 (population16plus), acs5, acs5 (population16plus), combined |
+| `population18to24` | People aged 18-24. (INE Censo 2024, block level.) | count |  | count, by `built_area` | **chile**: ine_manzana, ine_manzana (manzana_population18to24); **mexico**: inegi, inegi (population18to24) |
+| `population60plus` | People aged 60+. (INE Censo 2024, block level.) | count |  | count, by `built_area` | **chile**: ine_manzana, ine_manzana (manzana_population60plus); **mexico**: inegi, inegi (population60plus) |
+| `worldpop_adultPopulation` | Number of residents aged 18 years or older. (source: worldpop; a global product, kept apart from the census value.) | count | population | count, by `built_area` | *nobody yet* |
+| `worldpop_femalePopulation` | Number of residents who are female. (source: worldpop; a global product, kept apart from the census value.) | count | population | count, by `built_area` | *nobody yet* |
+| `worldpop_malePopulation` | Number of residents who are male. (source: worldpop; a global product, kept apart from the census value.) | count | population | count, by `built_area` | *nobody yet* |
+| `worldpop_over65Population` | Number of residents aged 65 years or older. (source: worldpop; a global product, kept apart from the census value.) | count | population | count, by `built_area` | *nobody yet* |
+| `worldpop_population` | Number of people residing in the geographic area. (source: worldpop; a global product, kept apart from the census value.) | count |  | count, by `built_area` | *nobody yet* |
+| `worldpop_under18Population` | Number of residents younger than 18 years old. (source: worldpop; a global product, kept apart from the census value.) | count | population | count, by `built_area` | *nobody yet* |
+| `worldpop_urbanPopulation` | Number of residents living in a grid cell classified as an urban cluster or urban centre (GHSL/DEGURBA Degree-of-Urbanisation Level-1 classes 2-3). (source: worldpop; a global product, kept apart from the census value.) | count | population | count, by `built_area` | *nobody yet* |
+| `census_grid_population` | Number of people residing in the geographic area. | count |  | count, by `population` | **eu**: census_grid (grid_population) |
+| `census_grid_malePopulation` | Number of residents who are male. | count | population | count, by `population` | **eu**: census_grid (grid_malePopulation) |
+| `census_grid_femalePopulation` | Number of residents who are female. | count | population | count, by `population` | **eu**: census_grid (grid_femalePopulation) |
+| `census_grid_under15Population` | Number of residents younger than 15 years old. | count | population | count, by `population` | **eu**: census_grid (grid_under15Population) |
+| `census_grid_population15to64` | Number of residents aged 15 to 64 years. | count | population | count, by `population` | **eu**: census_grid (grid_population15to64) |
+| `census_grid_over65Population` | Number of residents aged 65 years or older. | count | population | count, by `population` | **eu**: census_grid (grid_over65Population) |
+| `eurostat_population` | Number of people residing in the geographic area. | count |  | count, by `population` | **eu**: eurostat (population) |
+| `eurostat_populationDensityKm2` | Residents per square kilometre of land. | mean / residents/km2 |  | mean, by `built_area` | **eu**: eurostat (populationDensityKm2) |
+| `lau_population` | Number of people residing in the geographic area. | count |  | count, by `population` | **eu**: lau (population) |
+| `age0To4Years` | Residents aged 0 to 4. | count | population | count, by `built_area` | **canada**: toronto, toronto (age0To4Years) |
+| `age5To9Years` | Residents aged 5 to 9. | count | population | count, by `built_area` | **canada**: toronto, toronto (age5To9Years) |
+| `age10To14Years` | Residents aged 10 to 14. | count | population | count, by `built_area` | **canada**: toronto, toronto (age10To14Years) |
+| `age15To19Years` | Residents aged 15 to 19. | count | population | count, by `built_area` | **canada**: toronto, toronto (age15To19Years) |
+| `age20To24Years` | Residents aged 20 to 24. | count | population | count, by `built_area` | **canada**: toronto, toronto (age20To24Years) |
+| `age25To29Years` | Residents aged 25 to 29. | count | population | count, by `built_area` | **canada**: toronto, toronto (age25To29Years) |
+| `age30To34Years` | Residents aged 30 to 34. | count | population | count, by `built_area` | **canada**: toronto, toronto (age30To34Years) |
+| `age35To39Years` | Residents aged 35 to 39. | count | population | count, by `built_area` | **canada**: toronto, toronto (age35To39Years) |
+| `age40To44Years` | Residents aged 40 to 44. | count | population | count, by `built_area` | **canada**: toronto, toronto (age40To44Years) |
+| `age45To49Years` | Residents aged 45 to 49. | count | population | count, by `built_area` | **canada**: toronto, toronto (age45To49Years) |
+| `age50To54Years` | Residents aged 50 to 54. | count | population | count, by `built_area` | **canada**: toronto, toronto (age50To54Years) |
+| `age55To59Years` | Residents aged 55 to 59. | count | population | count, by `built_area` | **canada**: toronto, toronto (age55To59Years) |
+| `age60To64Years` | Residents aged 60 to 64. | count | population | count, by `built_area` | **canada**: toronto, toronto (age60To64Years) |
+| `age65To69Years` | Residents aged 65 to 69. | count | population | count, by `built_area` | **canada**: toronto, toronto (age65To69Years) |
+| `age70To74Years` | Residents aged 70 to 74. | count | population | count, by `built_area` | **canada**: toronto, toronto (age70To74Years) |
+| `age75To79Years` | Residents aged 75 to 79. | count | population | count, by `built_area` | **canada**: toronto, toronto (age75To79Years) |
+| `age80To84Years` | Residents aged 80 to 84. | count | population | count, by `built_area` | **canada**: toronto, toronto (age80To84Years) |
+| `age75YearsAndOver` | Residents aged 75 and over. | count | population | count, by `built_area` | *nobody yet* |
+| `age80YearsAndOver` | Residents aged 80 and over. | count | population | count, by `built_area` | *nobody yet* |
+| `age85YearsAndOver` | Residents aged 85 and over. | count | population | count, by `built_area` | **canada**: toronto, toronto (age85YearsAndOver) |
+| `ruralPopulation` | Residents of rural settlements. | count | population | count, by `built_area` | **chile**: ine, ine (ruralPopulation) |
 
 ## transport
 
-| Column | Definition | Type / unit | Denominator | Resampling (up / down, weight) | Supplied by |
+| Column | Definition | Type / unit | Denominator | Resampling | Supplied by |
 |---|---|---|---|---|---|
-| `cars` | Number of privately owned or available passenger cars associated with households in the geographic area. | count | households | sum / weighted_divide, households | **usa**: acs5, combined |
-| `carCommuters` | Number of employed residents whose usual journey to work is primarily by private car or automobile. | count | employedResidents | sum / weighted_divide, population | **canada**: statcan, toronto; **chile**: ine_manzana; **israel**: cbs_commute; **mexico**: imeplan_eod, inegi_movilidad; **usa**: acs1, acs5 |
-| `publicTransportCommuters` | Number of employed residents whose usual journey to work is primarily by public transportation. | count | employedResidents | sum / weighted_divide, population | **canada**: statcan, toronto; **chile**: ine_manzana; **israel**: cbs_commute; **mexico**: imeplan_eod, inegi_movilidad; **usa**: acs1, acs5 |
-| `walkCommuters` | Number of employed residents whose usual journey to work is primarily on foot. | count | employedResidents | sum / weighted_divide, population | **canada**: statcan, toronto; **chile**: ine_manzana; **israel**: cbs_commute; **mexico**: imeplan_eod, inegi_movilidad; **usa**: acs1, acs5 |
-| `bikeCommuters` | Number of employed residents whose usual journey to work is primarily by bicycle. | count | employedResidents | sum / weighted_divide, population | **canada**: statcan, toronto; **chile**: ine_manzana; **israel**: cbs_commute; **mexico**: imeplan_eod, inegi_movilidad; **usa**: acs1, acs5 |
-| `motorcycleCommuters` | Number of employed residents whose usual journey to work is primarily by motorcycle. | count | employedResidents | sum / weighted_divide, population | **chile**: ine_manzana; **israel**: cbs_commute; **mexico**: imeplan_eod; **usa**: acs5 |
-| `motorcycleHouseholds` | Number of households with at least one privately owned or available motorcycle, moped, or equivalent powered two-wheeler. | count | households | sum / weighted_divide, households | **mexico**: inegi; **usa**: combined |
-| `bicycleHouseholds` | Number of households with at least one privately owned or available bicycle. | count | households | sum / weighted_divide, households | **mexico**: inegi; **usa**: combined |
-| `carHouseholds` | Number of households with at least one car or more. | count | households | sum / weighted_divide, households | **mexico**: inegi; **usa**: acs5, combined |
-| `twoCarHouseholds` | Number of households with at least two cars or more. | count | households | sum / weighted_divide, households | **usa**: acs5, combined |
-| `commuteTimeMean` | Mean one-way commute time of workers, minutes. | mean / min |  | weighted_mean / weighted_mean, built_area | *nobody yet* |
-| `commuteTimeResidentsMean` | Mean one-way commute time of the workers who live in the area (by home), minutes; workers at home excluded. | mean / min |  | weighted_mean / weighted_mean, built_area | *nobody yet* |
-| `commuteTimeWorkersMean` | Mean one-way commute time of the people who work in the area (by workplace), minutes. | mean / min |  | weighted_mean / weighted_mean, built_area | *nobody yet* |
-| `losAtWorkplacesResidentsMean` | Mean transit level of service of the places where the workers who live in the area work (by home): the level of service of each destination block group (population-weighted mean of its cells) averaged over the home-to-work commuting flows (LODES), weighted by workers. | mean |  | weighted_mean / weighted_mean, built_area | *nobody yet* |
-| `losAtHomesWorkersMean` | Mean transit level of service of the places where the people who work in the area live (by workplace): the level of service of each origin block group (population-weighted mean of its cells) averaged over the home-to-work commuting flows (LODES), weighted by workers. | mean |  | weighted_mean / weighted_mean, built_area | *nobody yet* |
-| `commuteDistanceResidentsMean` | Mean straight-line home-to-work distance of the workers who live in the area (by home), km. | mean / km |  | weighted_mean / weighted_mean, built_area | *nobody yet* |
-| `commuteDistanceWorkersMean` | Mean straight-line home-to-work distance of the people who work in the area (by workplace), km. | mean / km |  | weighted_mean / weighted_mean, built_area | *nobody yet* |
-| `commuteSpeedResidentsMean` | Mean commute speed of the workers who live in the area: straight-line distance / commute time, km/h. | mean / km/h |  | weighted_mean / weighted_mean, built_area | *nobody yet* |
-| `commuteSpeedWorkersMean` | Mean commute speed of the people who work in the area: straight-line distance / commute time, km/h. | mean / km/h |  | weighted_mean / weighted_mean, built_area | *nobody yet* |
-| `commuteDistanceMean` | Mean one-way commute distance of workers, km. | mean / km |  | weighted_mean / weighted_mean, built_area | *nobody yet* |
-| `motorizedCommuters` | Workers commuting by car or motorcycle (all private motorized modes). | count | employedResidents | sum / weighted_divide, employedResidents | **chile**: ine_manzana; **usa**: acs5 (derived) |
-| `carsPerThousandInhabitants` | Registered passenger cars per thousand inhabitants. | mean / cars/1000 residents |  | weighted_mean / weighted_mean, population | **eu**: eurostat |
-| `commuteTimeResidentsMedian` | Median one-way commute time of the workers who live in the area (by home), minutes, read from the travel-time bands of the census (grouped data: interpolated inside the band holding the 50th percentile); workers at home excluded. | median / min |  | weighted_mean / weighted_mean, population | *nobody yet* |
-| `commuteDistanceResidentsMedian` | Median straight-line home-to-work distance of the workers who live in the area (by home), km: median over the home-to-work flows weighted by workers. | median / km |  | weighted_mean / weighted_mean, population | *nobody yet* |
-| `commuteDistanceWorkersMedian` | Median straight-line home-to-work distance of the people who work in the area (by workplace), km: median over the home-to-work flows weighted by workers. | median / km |  | weighted_mean / weighted_mean, jobs | *nobody yet* |
-| `commuteSpeedResidents` | Commute speed of the workers who live in the area, km/h: the MEDIAN commute distance divided by the MEDIAN commute time. It is not the median of individual speeds (no source has both the time and the distance of the same commute), so the two can differ. | ratio / km/h |  | weighted_mean / weighted_mean, population | *nobody yet* |
+| `cars` | Number of privately owned or available passenger cars associated with households in the geographic area. | count | households | count, by `built_area` | **usa**: acs5, acs5 (cars), combined |
+| `carCommuters` | Number of employed residents whose usual journey to work is primarily by private car or automobile. | count | employedResidents | count, by `built_area` | **canada**: statcan, statcan (carCommuters), toronto, toronto (carCommuters); **chile**: ine_manzana, ine_manzana (manzana_carCommuters); **usa**: acs1, acs1 (carCommuters), acs5, acs5 (carCommuters) |
+| `publicTransportCommuters` | Number of employed residents whose usual journey to work is primarily by public transportation. | count | employedResidents | count, by `built_area` | **canada**: statcan, statcan (publicTransportCommuters), toronto, toronto (publicTransportCommuters); **chile**: ine_manzana, ine_manzana (manzana_publicTransportCommuters); **usa**: acs1, acs1 (publicTransportCommuters), acs5, acs5 (publicTransportCommuters) |
+| `walkCommuters` | Number of employed residents whose usual journey to work is primarily on foot. | count | employedResidents | count, by `built_area` | **canada**: statcan, statcan (walkCommuters), toronto, toronto (walkCommuters); **chile**: ine_manzana, ine_manzana (manzana_walkCommuters); **usa**: acs1, acs1 (walkCommuters), acs5, acs5 (walkCommuters) |
+| `bikeCommuters` | Number of employed residents whose usual journey to work is primarily by bicycle. | count | employedResidents | count, by `built_area` | **canada**: statcan, statcan (bikeCommuters), toronto, toronto (bikeCommuters); **chile**: ine_manzana, ine_manzana (manzana_bikeCommuters); **usa**: acs1, acs1 (bikeCommuters), acs5, acs5 (bikeCommuters) |
+| `motorcycleCommuters` | Number of employed residents whose usual journey to work is primarily by motorcycle. | count | employedResidents | count, by `built_area` | **chile**: ine_manzana, ine_manzana (manzana_motorcycleCommuters); **usa**: acs5, acs5 (motorcycleCommuters) |
+| `motorcycleHouseholds` | Number of households with at least one privately owned or available motorcycle, moped, or equivalent powered two-wheeler. | count | households | count, by `built_area` | **mexico**: inegi, inegi (motorcycleHouseholds); **usa**: combined |
+| `bicycleHouseholds` | Number of households with at least one privately owned or available bicycle. | count | households | count, by `built_area` | **mexico**: inegi, inegi (bicycleHouseholds); **usa**: combined |
+| `carHouseholds` | Number of households with at least one car or more. | count | households | count, by `built_area` | **mexico**: inegi, inegi (carHouseholds); **usa**: acs5, acs5 (carHouseholds), combined |
+| `twoCarHouseholds` | Number of households with at least two cars or more. | count | households | count, by `built_area` | **usa**: acs5, acs5 (twoCarHouseholds), combined |
+| `commuteTimeMean` | Mean one-way commute time of workers, minutes. | mean / min |  | mean, by `population` | *nobody yet* |
+| `commuteTimeResidentsMean` | Mean one-way commute time of the workers who live in the area (by home), minutes; workers at home excluded. | mean / min |  |  | *nobody yet* |
+| `commuteTimeWorkersMean` | Mean one-way commute time of the people who work in the area (by workplace), minutes. | mean / min |  |  | *nobody yet* |
+| `losAtWorkplacesResidentsMean` | Mean transit level of service of the places where the workers who live in the area work (by home): the level of service of each destination block group (population-weighted mean of its cells) averaged over the home-to-work commuting flows (LODES), weighted by workers. | mean |  |  | *nobody yet* |
+| `losAtHomesWorkersMean` | Mean transit level of service of the places where the people who work in the area live (by workplace): the level of service of each origin block group (population-weighted mean of its cells) averaged over the home-to-work commuting flows (LODES), weighted by workers. | mean |  |  | *nobody yet* |
+| `commuteDistanceResidentsMean` | Mean straight-line home-to-work distance of the workers who live in the area (by home), km. | mean / km |  |  | *nobody yet* |
+| `commuteDistanceWorkersMean` | Mean straight-line home-to-work distance of the people who work in the area (by workplace), km. | mean / km |  |  | *nobody yet* |
+| `commuteSpeedResidentsMean` | Mean commute speed of the workers who live in the area: straight-line distance / commute time, km/h. | mean / km/h |  |  | *nobody yet* |
+| `commuteSpeedWorkersMean` | Mean commute speed of the people who work in the area: straight-line distance / commute time, km/h. | mean / km/h |  |  | *nobody yet* |
+| `commuteDistanceMean` | Mean one-way commute distance of workers, km. | mean / km |  |  | *nobody yet* |
+| `motorizedCommuters` | Workers commuting by car or motorcycle (all private motorized modes). | count | employedResidents | count, by `built_area` | **chile**: ine_manzana, ine_manzana (manzana_motorizedCommuters); **usa**: acs5 (derived) |
+| `carsPerThousandInhabitants` | Registered passenger cars per thousand inhabitants. | mean / cars/1000 residents |  | mean, by `population` | **eu**: eurostat |
+| `commuteTimeResidentsMedian` | Median one-way commute time of the workers who live in the area (by home), minutes, read from the travel-time bands of the census (grouped data: interpolated inside the band holding the 50th percentile); workers at home excluded. | median / min |  |  | *nobody yet* |
+| `commuteDistanceResidentsMedian` | Median straight-line home-to-work distance of the workers who live in the area (by home), km: median over the home-to-work flows weighted by workers. | median / km |  |  | *nobody yet* |
+| `commuteDistanceWorkersMedian` | Median straight-line home-to-work distance of the people who work in the area (by workplace), km: median over the home-to-work flows weighted by workers. | median / km |  |  | *nobody yet* |
+| `commuteSpeedResidents` | Commute speed of the workers who live in the area, km/h: the MEDIAN commute distance divided by the MEDIAN commute time. It is not the median of individual speeds (no source has both the time and the distance of the same commute), so the two can differ. | ratio / km/h |  |  | *nobody yet* |
+| `streetBetweenness1km` | Local betweenness of the street network within 1 km: the share of the pairs of street length less than 1 km apart whose shortest path passes through the node (0 to 1). The value of a cell is the largest value among the street nodes inside it (the nearest node within 100 m for a cell with none); a coarser unit is the population-weighted mean of its cells. Computed with UrbanAccessAnalyzer (centrality) from the OpenStreetMap walking network, weighted by street length so that networks of different size or mapping detail compare. | mean / share (0-1) |  |  | *nobody yet* |
+| `streetHarmonicCloseness1km` | Local harmonic closeness of the street network within 1 km: the mean of 1 km / network distance over the street length within 1 km (distances under 50 m count as 50 m); dimensionless, high where much street is close. The value of a cell is the largest value among the street nodes inside it (the nearest node within 100 m for a cell with none); a coarser unit is the population-weighted mean of its cells. Computed with UrbanAccessAnalyzer (centrality) from the OpenStreetMap walking network, weighted by street length so that networks of different size or mapping detail compare. | mean |  |  | *nobody yet* |
+| `streetLength1km` | Street length within 1 km network distance of the node, in metres (divide by the area of the circle for the street density). The value of a cell is the largest value among the street nodes inside it (the nearest node within 100 m for a cell with none); a coarser unit is the population-weighted mean of its cells. Computed with UrbanAccessAnalyzer (centrality) from the OpenStreetMap walking network, weighted by street length so that networks of different size or mapping detail compare. | mean / m |  |  | *nobody yet* |
+| `streetBetweenness3km` | Local betweenness of the street network within 3 km: the share of the pairs of street length less than 3 km apart whose shortest path passes through the node (0 to 1). The value of a cell is the largest value among the street nodes inside it (the nearest node within 100 m for a cell with none); a coarser unit is the population-weighted mean of its cells. Computed with UrbanAccessAnalyzer (centrality) from the OpenStreetMap walking network, weighted by street length so that networks of different size or mapping detail compare. | mean / share (0-1) |  |  | *nobody yet* |
+| `streetHarmonicCloseness3km` | Local harmonic closeness of the street network within 3 km: the mean of 3 km / network distance over the street length within 3 km (distances under 50 m count as 50 m); dimensionless, high where much street is close. The value of a cell is the largest value among the street nodes inside it (the nearest node within 100 m for a cell with none); a coarser unit is the population-weighted mean of its cells. Computed with UrbanAccessAnalyzer (centrality) from the OpenStreetMap walking network, weighted by street length so that networks of different size or mapping detail compare. | mean |  |  | *nobody yet* |
+| `streetLength3km` | Street length within 3 km network distance of the node, in metres (divide by the area of the circle for the street density). The value of a cell is the largest value among the street nodes inside it (the nearest node within 100 m for a cell with none); a coarser unit is the population-weighted mean of its cells. Computed with UrbanAccessAnalyzer (centrality) from the OpenStreetMap walking network, weighted by street length so that networks of different size or mapping detail compare. | mean / m |  |  | *nobody yet* |
+| `nNodes1km` | Number of street nodes with at least 3 edges within 1 km network distance of the node. The value of a cell is the largest value among the street nodes inside it (the nearest node within 100 m for a cell with none); a coarser unit is the population-weighted mean of its cells. Computed with UrbanAccessAnalyzer (centrality) from the OpenStreetMap walking network. | mean / nodes |  |  | *nobody yet* |
+| `streetLength_per_km2_radius_1km` | streetLength1km divided by the area of the circle of 1 km radius (km of street per km2). Coarser units: population-weighted mean of the cells. | mean / km/km2 |  |  | *nobody yet* |
+| `nNodes_per_km2_radius_1km` | nNodes1km divided by the area of the circle of 1 km radius (intersections per km2). Coarser units: population-weighted mean of the cells. | mean / 1/km2 |  |  | *nobody yet* |
+| `nNodes3km` | Number of street nodes with at least 3 edges within 3 km network distance of the node. The value of a cell is the largest value among the street nodes inside it (the nearest node within 100 m for a cell with none); a coarser unit is the population-weighted mean of its cells. Computed with UrbanAccessAnalyzer (centrality) from the OpenStreetMap walking network. | mean / nodes |  |  | *nobody yet* |
+| `streetLength_per_km2_radius_3km` | streetLength3km divided by the area of the circle of 3 km radius (km of street per km2). Coarser units: population-weighted mean of the cells. | mean / km/km2 |  |  | *nobody yet* |
+| `nNodes_per_km2_radius_3km` | nNodes3km divided by the area of the circle of 3 km radius (intersections per km2). Coarser units: population-weighted mean of the cells. | mean / 1/km2 |  |  | *nobody yet* |
+| `streetBetweenness10km` | Local betweenness of the street network within 10 km: the share of the pairs of street length less than 10 km apart whose shortest path passes through the node (0 to 1). The value of a cell is the largest value among the street nodes inside it (the nearest node within 100 m for a cell with none); a coarser unit is the population-weighted mean of its cells. Computed with UrbanAccessAnalyzer (centrality) from the OpenStreetMap walking network, weighted by street length so that networks of different size or mapping detail compare. Estimated from a random sample of 10,000 source nodes. | mean / share (0-1) |  |  | *nobody yet* |
+| `eurostat_carsPerThousandInhabitants` | Registered passenger cars per thousand inhabitants. | mean / cars/1000 residents |  | mean, by `population` | **eu**: eurostat (carsPerThousandInhabitants) |
+| `noCarHouseholds` | Households without a car. | count | households | count, by `built_area` | *nobody yet* |
+| `oneCarHouseholds` | Households with one car. | count | households | count, by `built_area` | *nobody yet* |
+| `busCommuters` | Employed residents who travel to work mainly by bus or coach. | count | employedResidents | count, by `built_area` | *nobody yet* |
+| `trainCommuters` | Employed residents who travel to work mainly by train. | count | employedResidents | count, by `built_area` | *nobody yet* |
+| `carDriverCommuters` | Employed residents who drive a car or van to work. | count | employedResidents | count, by `built_area` | *nobody yet* |
+| `carPassengerCommuters` | Employed residents who travel to work as car passengers. | count | employedResidents | count, by `built_area` | *nobody yet* |
 
 ## education
 
-| Column | Definition | Type / unit | Denominator | Resampling (up / down, weight) | Supplied by |
+| Column | Definition | Type / unit | Denominator | Resampling | Supplied by |
 |---|---|---|---|---|---|
-| `educationUniversePopulation` | Residents covered by the census education question: the universe of the education-level counts (25+ in the US, 15+ in Mexico and Taiwan, 10+ in the Basque Country, every resident in Chile's zone table). Not the same as adultPopulation (18+). | count | population | sum / weighted_divide, population | *nobody yet* |
-| `educationPrimaryOrLessPopulation` | Number of adults whose highest completed education is primary education or less. | count | educationUniversePopulation | sum / weighted_divide, population | **canada**: statcan, toronto; **chile**: ine_manzana; **euskadi**: eustat_municipal; **mexico**: inegi; **spain**: censo2021; **taiwan**: moi; **usa**: acs1 (educationLessThanHs), acs5 (educationLessThanHs) |
-| `educationSecondaryPopulation` | Number of adults whose highest completed education is secondary education (high school diploma or equivalent) or more. | count | educationUniversePopulation | sum / weighted_divide, population | **canada**: statcan, toronto; **chile**: ine_manzana; **euskadi**: eustat_municipal; **mexico**: inegi; **spain**: censo2021; **taiwan**: moi; **usa**: acs1 (educationHighSchool), acs3 (educationHighSchool), acs5 (educationHighSchool) |
-| `educationUniversityPopulation` | Number of adults whose highest completed education is a bachelor's degree or more. | count | educationUniversePopulation | sum / weighted_divide, population | **canada**: statcan, toronto; **chile**: ine_manzana; **euskadi**: eustat_municipal; **spain**: censo2021; **taiwan**: moi; **usa**: acs1 (educationBachelorsPlus), acs5 (educationBachelorsPlus) |
-| `educationOtherTertiaryPopulation` | Number of adults whose highest completed education is any other tertiary education (some college or associate degree). | count | educationUniversePopulation | sum / weighted_divide, population | **canada**: statcan, toronto; **euskadi**: eustat_municipal; **taiwan**: moi; **usa**: acs1 (educationSomeCollege), acs3 (educationSomeCollege), acs5 (educationSomeCollege) |
-| `tertiaryEducationShare25to64` | Share of residents aged 25-64 with tertiary education (ISCED 5-8) (0-1). | mean / share (0-1, shown as %) |  | weighted_mean / weighted_mean, population | **eu**: eurostat |
+| `educationUniversePopulation` | Residents covered by the census education question: the universe of the education-level counts (25+ in the US, 15+ in Mexico and Taiwan, 10+ in the Basque Country, every resident in Chile's zone table). Not the same as adultPopulation (18+). | count | population | count, by `built_area` | *nobody yet* |
+| `educationPrimaryOrLessPopulation` | Number of adults whose highest completed education is primary education or less. | count | educationUniversePopulation | count, by `built_area` | **canada**: statcan, statcan (educationPrimaryOrLessPopulation), toronto, toronto (educationPrimaryOrLessPopulation); **chile**: ine_manzana, ine_manzana (manzana_educationPrimaryOrLessPopulation); **euskadi**: eustat_municipal, eustat_municipal (municipal_educationPrimaryOrLessPopulation); **mexico**: inegi, inegi (educationPrimaryOrLessPopulation); **spain**: censo2021, censo2021 (educationPrimaryOrLessPopulation); **taiwan**: moi, moi (educationPrimaryOrLessPopulation); **usa**: acs1 (educationLessThanHs), acs5 (educationLessThanHs) |
+| `educationSecondaryPopulation` | Number of adults whose highest completed education is secondary education (high school diploma or equivalent) or more. | count | educationUniversePopulation | count, by `built_area` | **canada**: statcan, statcan (educationSecondaryPopulation), toronto, toronto (educationSecondaryPopulation); **chile**: ine_manzana, ine_manzana (manzana_educationSecondaryPopulation); **euskadi**: eustat_municipal, eustat_municipal (municipal_educationSecondaryPopulation); **mexico**: inegi, inegi (educationSecondaryPopulation); **spain**: censo2021, censo2021 (educationSecondaryPopulation); **taiwan**: moi, moi (educationSecondaryPopulation); **usa**: acs1 (educationHighSchool), acs3 (educationHighSchool), acs5 (educationHighSchool) |
+| `educationUniversityPopulation` | Number of adults whose highest completed education is a bachelor's degree or more. | count | educationUniversePopulation | count, by `built_area` | **canada**: statcan, statcan (educationUniversityPopulation), toronto, toronto (educationUniversityPopulation); **chile**: ine_manzana, ine_manzana (manzana_educationUniversityPopulation); **euskadi**: eustat_municipal, eustat_municipal (municipal_educationUniversityPopulation); **spain**: censo2021, censo2021 (educationUniversityPopulation); **taiwan**: moi, moi (educationUniversityPopulation); **usa**: acs1 (educationBachelorsPlus), acs5 (educationBachelorsPlus) |
+| `educationOtherTertiaryPopulation` | Number of adults whose highest completed education is any other tertiary education (some college or associate degree). | count | educationUniversePopulation | count, by `built_area` | **canada**: statcan, statcan (educationOtherTertiaryPopulation), toronto, toronto (educationOtherTertiaryPopulation); **euskadi**: eustat_municipal, eustat_municipal (municipal_educationOtherTertiaryPopulation); **taiwan**: moi, moi (educationOtherTertiaryPopulation); **usa**: acs1 (educationSomeCollege), acs3 (educationSomeCollege), acs5 (educationSomeCollege) |
+| `tertiaryEducationShare25to64` | Share of residents aged 25-64 with tertiary education (ISCED 5-8) (0-1). | mean / share (0-1, shown as %) |  | mean, by `population` | **eu**: eurostat |
+| `eurostat_tertiaryEducationShare25to64` | Share of residents aged 25-64 with tertiary education (ISCED 5-8) (0-1). | mean / share (0-1, shown as %) |  | mean, by `population` | **eu**: eurostat (tertiaryEducationShare25to64) |
+| `educationHigherPopulation` | Residents with higher education of any kind (the ages follow the source). | count | educationUniversePopulation | count, by `built_area` | *nobody yet* |
+| `educationUnknownPopulation` | Residents whose education is not known. | count | educationUniversePopulation | count, by `built_area` | *nobody yet* |
 
 ## employment
 
-| Column | Definition | Type / unit | Denominator | Resampling (up / down, weight) | Supplied by |
+| Column | Definition | Type / unit | Denominator | Resampling | Supplied by |
 |---|---|---|---|---|---|
-| `workingAgePopulation` | Residents at or above the minimum age of the census labour-force question (16 in the US and Spain, 15 in Mexico, Canada and Taiwan): the universe of the labor-force, employed and unemployed counts. Not the same as adultPopulation (18+). | count | population | sum / weighted_divide, population | *nobody yet* |
-| `laborForce` | Number of residents who are economically active and form the labor force, including employed and unemployed people according to the applicable census definition. | count | workingAgePopulation | sum / weighted_divide, population | **canada**: toronto; **chile**: ine_manzana; **euskadi**: eustat_municipal; **mexico**: inegi; **spain**: censo2021; **usa**: acs1, acs3, acs5, combined |
-| `employedResidents` | Number of employed people who reside in the geographic area, regardless of where they work. | count | laborForce | sum / weighted_divide, population | **canada**: toronto; **chile**: ine_manzana; **eu**: census_grid; **euskadi**: eustat_municipal; **germany**: ba_pendler (derived); **mexico**: inegi; **usa**: acs5, acs5 (employedPopulation16plus), combined |
-| `unemployedResidents` | Number of unemployed residents who are part of the labor force and actively available for or seeking work according to the applicable census definition. | count | laborForce | sum / weighted_divide, population | **canada**: toronto; **chile**: ine_manzana; **euskadi**: eustat_municipal; **mexico**: inegi; **usa**: acs1, acs3, acs5 |
-| `workplaceJobs` | Number of jobs physically located in the geographic area, regardless of where the workers reside. | count |  | sum / weighted_divide, built_area | *nobody yet* |
-| `selfEmployedResidents` | Employed residents working on their own account. | count | employedResidents | sum / weighted_divide, employedResidents | **chile**: ine_manzana |
-| `femaleEmployedResidents` | Employed residents who are women. | count | employedResidents | sum / weighted_divide, employedResidents | **usa**: acs5 (derived) |
-| `unemploymentRate` | Unemployed persons as a share of the labour force (0-1). | mean / share (0-1, shown as %) |  | weighted_mean / weighted_mean, population | **canada**: toronto; **eu**: eurostat |
-| `employmentRate20to64` | Employed persons aged 20-64 as a share of all residents aged 20-64 (0-1). | mean / share (0-1, shown as %) |  | weighted_mean / weighted_mean, population | **eu**: eurostat |
+| `workingAgePopulation` | Residents at or above the minimum age of the census labour-force question (16 in the US and Spain, 15 in Mexico, Canada and Taiwan): the universe of the labor-force, employed and unemployed counts. Not the same as adultPopulation (18+). | count | population | count, by `built_area` | *nobody yet* |
+| `laborForce` | Number of residents who are economically active and form the labor force, including employed and unemployed people according to the applicable census definition. | count | workingAgePopulation | count, by `built_area` | **canada**: toronto, toronto (laborForce); **chile**: ine_manzana, ine_manzana (manzana_laborForce); **euskadi**: eustat_municipal, eustat_municipal (municipal_laborForce); **mexico**: inegi, inegi (laborForce); **spain**: censo2021, censo2021 (laborForce); **usa**: acs1, acs1 (laborForce), acs3, acs3 (laborForce), acs5, acs5 (laborForce), combined |
+| `employedResidents` | Number of employed people who reside in the geographic area, regardless of where they work. | count | laborForce | count, by `built_area` | **canada**: toronto, toronto (employedResidents); **chile**: ine_manzana, ine_manzana (manzana_employedResidents); **eu**: census_grid; **euskadi**: eustat_municipal, eustat_municipal (municipal_employedResidents); **mexico**: inegi, inegi (employedResidents); **usa**: acs5, acs5 (employedPopulation16plus), acs5 (employedResidents), combined |
+| `unemployedResidents` | Number of unemployed residents who are part of the labor force and actively available for or seeking work according to the applicable census definition. | count | laborForce | count, by `built_area` | **canada**: toronto, toronto (unemployedResidents); **chile**: ine_manzana, ine_manzana (manzana_unemployedResidents); **euskadi**: eustat_municipal, eustat_municipal (municipal_unemployedResidents); **mexico**: inegi, inegi (unemployedResidents); **usa**: acs1, acs1 (unemployedResidents), acs3, acs3 (unemployedResidents), acs5, acs5 (unemployedResidents) |
+| `workplaceJobs` | Number of jobs physically located in the geographic area, regardless of where the workers reside. | count |  | count, by `built_area` | *nobody yet* |
+| `selfEmployedResidents` | Employed residents working on their own account. | count | employedResidents | count, by `built_area` | **chile**: ine_manzana, ine_manzana (manzana_selfEmployedResidents) |
+| `femaleEmployedResidents` | Employed residents who are women. | count | employedResidents | count, by `built_area` | **usa**: acs5 (derived) |
+| `unemploymentRate` | Unemployed persons as a share of the labour force (0-1). | mean / share (0-1, shown as %) |  | mean, by `laborForce` | **canada**: toronto, toronto (unemploymentRate); **eu**: eurostat |
+| `employmentRate20to64` | Employed persons aged 20-64 as a share of all residents aged 20-64 (0-1). | mean / share (0-1, shown as %) |  | mean, by `population` | **eu**: eurostat |
+| `employmentRate` | Employment rate (2021 Census, City of Toronto neighbourhood profile). | rate / % |  | mean, by `labour_universe` | **canada**: toronto, toronto (employmentRate); **israel**: cbs, cbs (employmentRate) |
+| `workplace_jobs_total` | Jobs located in the area (by workplace). | count / jobs |  |  | *nobody yet* |
+| `census_grid_employedResidents` | Number of employed people who reside in the geographic area, regardless of where they work. | count | laborForce | count, by `population` | **eu**: census_grid (grid_employedResidents) |
+| `eurostat_unemploymentRate` | Unemployed persons as a share of the labour force (0-1). | mean / share (0-1, shown as %) |  | mean, by `population` | **eu**: eurostat (unemploymentRate) |
+| `eurostat_employmentRate20to64` | Employed persons aged 20-64 as a share of all residents aged 20-64 (0-1). | mean / share (0-1, shown as %) |  | mean, by `population` | **eu**: eurostat (employmentRate20to64) |
 
 ## income
 
-| Column | Definition | Type / unit | Denominator | Resampling (up / down, weight) | Supplied by |
+| Column | Definition | Type / unit | Denominator | Resampling | Supplied by |
 |---|---|---|---|---|---|
-| `medianHouseholdIncome` | Median annual income of households in the geographic area according to the applicable census or statistical source definition. | median / $/year |  | weighted_mean / weighted_mean, households | **canada**: statcan, toronto; **taiwan**: moi; **usa**: acs1, acs3, acs5 |
-| `meanHouseholdIncome` | Mean annual income of households in the geographic area according to the applicable census or statistical source definition. | mean / $/year |  | weighted_mean / weighted_mean, households | **canada**: statcan, toronto; **spain**: adrh; **taiwan**: moi |
-| `povertyPopulation` | Number of people whose income or economic resources are below the applicable official poverty threshold. | count | population | sum / weighted_divide, population | **canada**: toronto; **spain**: adrh; **usa**: acs1, acs1 (povertyBelow100), acs3, acs5, acs5 (povertyBelow100), combined |
-| `incomePerCapitaMean` | Mean income per person (local currency, as reported by the census). | mean |  | weighted_mean / weighted_mean, built_area | **usa**: acs5 (derived) |
-| `giniIndex` | Gini index of the income distribution (0-1). | mean |  | weighted_mean / weighted_mean, built_area | **spain**: adrh; **usa**: acs5 (derived) |
-| `lowIncomeHouseholds` | Households under the national or regional low-income threshold. | count | households | sum / weighted_divide, households | **usa**: acs5 (derived) |
-| `socialStatusIndex` | Social status class of the statistical area (1 = very low ... 4 = high), combining unemployment, benefit receipt, child poverty and single parents; a deprivation/poverty proxy. | mean |  | weighted_mean / weighted_mean, built_area | *nobody yet* |
-| `socialDynamicsIndex` | Trend of the area's social status: -1 worsening, 0 stable, +1 improving. | mean |  | weighted_mean / weighted_mean, built_area | *nobody yet* |
-| `deprivationIndex` | Official small-area deprivation or lag index (higher = more deprived; local scale), used where income poverty is not published sub-municipally. | mean |  | weighted_mean / weighted_mean, built_area | *nobody yet* |
-| `gdpPerCapitaPps` | Gross domestic product per inhabitant in purchasing power standards, by place of production (regional accounts). | mean / PPS/person/year |  | weighted_mean / weighted_mean, population | **eu**: eurostat |
-| `householdDisposableIncomePerCapitaPps` | Net disposable income of private households per inhabitant in purchasing power standards (regional accounts). | mean / PPS/person/year |  | weighted_mean / weighted_mean, population | **eu**: eurostat |
-| `atRiskOfPovertyRate` | Share of persons whose equivalised disposable income is below 60 % of the national median (0-1). | mean / share (0-1, shown as %) |  | weighted_mean / weighted_mean, population | **eu**: eurostat |
+| `medianHouseholdIncome` | Median annual income of households in the geographic area according to the applicable census or statistical source definition. | median / $/year |  | mean, by `households` | **canada**: statcan, statcan (medianHouseholdIncome), toronto, toronto (medianHouseholdIncome); **taiwan**: moi, moi (medianHouseholdIncome); **usa**: acs1, acs1 (medianHouseholdIncome), acs3, acs3 (medianHouseholdIncome), acs5, acs5 (medianHouseholdIncome) |
+| `meanHouseholdIncome` | Mean annual income of households in the geographic area according to the applicable census or statistical source definition. | mean / $/year |  | mean, by `households` | **canada**: statcan, statcan (meanHouseholdIncome), toronto, toronto (meanHouseholdIncome); **taiwan**: moi, moi (meanHouseholdIncome) |
+| `povertyPopulation` | Number of people whose income or economic resources are below the applicable official poverty threshold. | count | population | count, by `built_area` | **canada**: toronto, toronto (povertyPopulation); **usa**: acs1, acs1 (povertyBelow100), acs3, acs5, acs5 (povertyBelow100), combined |
+| `incomePerCapitaMean` | Mean income per person (local currency, as reported by the census). | mean |  | mean, by `population` | **usa**: acs5 (derived) |
+| `giniIndex` | Gini index of the income distribution (0-1). | mean |  | mean, by `population` | **usa**: acs5 (derived) |
+| `lowIncomeHouseholds` | Households under the national or regional low-income threshold. | count | households |  | **usa**: acs5 (derived) |
+| `socialStatusIndex` | Social status class of the statistical area (1 = very low ... 4 = high), combining unemployment, benefit receipt, child poverty and single parents; a deprivation/poverty proxy. | mean |  | mean, by `built_area` | *nobody yet* |
+| `socialDynamicsIndex` | Trend of the area's social status: -1 worsening, 0 stable, +1 improving. | mean |  | mean, by `built_area` | *nobody yet* |
+| `deprivationIndex` | Official small-area deprivation or lag index (higher = more deprived; local scale), used where income poverty is not published sub-municipally. | mean |  | mean, by `built_area` | *nobody yet* |
+| `gdpPerCapitaPps` | Gross domestic product per inhabitant in purchasing power standards, by place of production (regional accounts). | mean / PPS/person/year |  | mean, by `population` | **eu**: eurostat |
+| `householdDisposableIncomePerCapitaPps` | Net disposable income of private households per inhabitant in purchasing power standards (regional accounts). | mean / PPS/person/year |  | mean, by `population` | **eu**: eurostat |
+| `atRiskOfPovertyRate` | Share of persons whose equivalised disposable income is below 60 % of the national median (0-1). | mean / share (0-1, shown as %) |  | mean, by `population` | **eu**: eurostat |
+| `eurostat_atRiskOfPovertyRate` | Share of persons whose equivalised disposable income is below 60 % of the national median (0-1). | mean / share (0-1, shown as %) |  | mean, by `population` | **eu**: eurostat (atRiskOfPovertyRate) |
+| `eurostat_gdpPerCapitaPps` | Gross domestic product per inhabitant in purchasing power standards, by place of production (regional accounts). | mean / PPS/person/year |  | mean, by `population` | **eu**: eurostat (gdpPerCapitaPps) |
+| `eurostat_householdDisposableIncomePerCapitaPps` | Net disposable income of private households per inhabitant in purchasing power standards (regional accounts). | mean / PPS/person/year |  | mean, by `population` | **eu**: eurostat (householdDisposableIncomePerCapitaPps) |
 
 ## migration
 
-| Column | Definition | Type / unit | Denominator | Resampling (up / down, weight) | Supplied by |
+| Column | Definition | Type / unit | Denominator | Resampling | Supplied by |
 |---|---|---|---|---|---|
-| `foreignBornPopulation` | Number of residents born outside the country in which the geographic area is located. | count | population | sum / weighted_divide, population | **andorra**: estadisticaad; **canada**: statcan, toronto; **chile**: ine_manzana; **eu**: census_grid; **euskadi**: eustat_municipal; **germany**: destatis, destatis (bornAbroadPopulation); **israel**: cbs; **spain**: censo2021; **usa**: acs1, acs3, acs5, combined |
-| `nativeBornPopulation` | Number of residents born in the country in which the geographic area is located. | count | population | sum / weighted_divide, population | **eu**: census_grid |
-| `bornOtherEUPopulation` | Number of residents born in a European Union Member State other than the country of the area. | count | population | sum / weighted_divide, population | **eu**: census_grid |
-| `bornOutsideEUPopulation` | Number of residents born outside the European Union. | count | population | sum / weighted_divide, population | **eu**: census_grid |
-| `sameResidenceLastYear` | Number of residents whose usual residence one year earlier was the same as now. | count | population | sum / weighted_divide, population | **eu**: census_grid |
-| `movedWithinCountryLastYear` | Number of residents who moved to their current residence from elsewhere in the same country during the last year. | count | population | sum / weighted_divide, population | **eu**: census_grid |
-| `movedFromAbroadLastYear` | Number of residents who moved to their current residence from another country during the last year. | count | population | sum / weighted_divide, population | **eu**: census_grid |
+| `foreignBornPopulation` | Number of residents born outside the country in which the geographic area is located. | count | population | count, by `built_area` | **andorra**: estadisticaad, estadisticaad (foreignBornPopulation); **canada**: statcan, statcan (foreignBornPopulation), toronto, toronto (foreignBornPopulation); **chile**: ine_manzana, ine_manzana (manzana_foreignBornPopulation); **eu**: census_grid; **euskadi**: eustat_municipal, eustat_municipal (municipal_foreignBornPopulation); **germany**: destatis, destatis (bornAbroadPopulation), destatis (foreignBornPopulation); **israel**: cbs, cbs (foreignBornPopulation), cbs (kwb_foreignBornPopulation); **spain**: censo2021, censo2021 (foreignBornPopulation); **usa**: acs1, acs1 (foreignBornPopulation), acs3, acs3 (foreignBornPopulation), acs5, acs5 (foreignBornPopulation), combined |
+| `nativeBornPopulation` | Number of residents born in the country in which the geographic area is located. | count | population | count, by `built_area` | **eu**: census_grid |
+| `bornOtherEUPopulation` | Number of residents born in a European Union Member State other than the country of the area. | count | population | count, by `built_area` | **eu**: census_grid |
+| `bornOutsideEUPopulation` | Number of residents born outside the European Union. | count | population | count, by `built_area` | **eu**: census_grid |
+| `sameResidenceLastYear` | Number of residents whose usual residence one year earlier was the same as now. | count | population | count, by `built_area` | **eu**: census_grid |
+| `movedWithinCountryLastYear` | Number of residents who moved to their current residence from elsewhere in the same country during the last year. | count | population | count, by `built_area` | **eu**: census_grid |
+| `movedFromAbroadLastYear` | Number of residents who moved to their current residence from another country during the last year. | count | population | count, by `built_area` | **eu**: census_grid |
+| `census_grid_sameResidenceLastYear` | Number of residents whose usual residence one year earlier was the same as now. | count | population | count, by `population` | **eu**: census_grid (grid_sameResidenceLastYear) |
+| `census_grid_movedWithinCountryLastYear` | Number of residents who moved to their current residence from elsewhere in the same country during the last year. | count | population | count, by `population` | **eu**: census_grid (grid_movedWithinCountryLastYear) |
+| `census_grid_movedFromAbroadLastYear` | Number of residents who moved to their current residence from another country during the last year. | count | population | count, by `population` | **eu**: census_grid (grid_movedFromAbroadLastYear) |
+| `census_grid_nativeBornPopulation` | Number of residents born in the country in which the geographic area is located. | count | population | count, by `population` | **eu**: census_grid (grid_nativeBornPopulation) |
+| `census_grid_bornOtherEUPopulation` | Number of residents born in a European Union Member State other than the country of the area. | count | population | count, by `population` | **eu**: census_grid (grid_bornOtherEUPopulation) |
+| `census_grid_bornOutsideEUPopulation` | Number of residents born outside the European Union. | count | population | count, by `population` | **eu**: census_grid (grid_bornOutsideEUPopulation) |
+| `census_grid_foreignBornPopulation` | Number of residents born outside the country in which the geographic area is located. | count | population | count, by `population` | **eu**: census_grid (grid_foreignBornPopulation) |
+| `foreignCitizenPopulation` | Residents without the citizenship of the country. | count | population | count, by `built_area` | *nobody yet* |
 
 ## raceEthinicity
 
-| Column | Definition | Type / unit | Denominator | Resampling (up / down, weight) | Supplied by |
+| Column | Definition | Type / unit | Denominator | Resampling | Supplied by |
 |---|---|---|---|---|---|
-| `ethnoculturalMinority` | Number of residents belonging to an ethnic, racial, Indigenous, or other officially defined minority population category according to the country's census classification. | count | population | sum / weighted_divide, population | **canada**: toronto; **chile**: ine_manzana; **mexico**: inegi; **taiwan**: moi; **usa**: dhc (nonwhitePopulation) |
-| `ethnoculturalMajority` | Residents belonging to the country's majority ethnic, racial or national-origin category. | count | population | sum / weighted_divide, population | **usa**: dhc (derived) |
+| `ethnoculturalMinority` | Number of residents belonging to an ethnic, racial, Indigenous, or other officially defined minority population category according to the country's census classification. | count | population | count, by `built_area` | **canada**: statcan, statcan (ethnoculturalMinority), toronto, toronto (ethnoculturalMinority); **chile**: ine_manzana, ine_manzana (manzana_ethnoculturalMinority); **mexico**: inegi, inegi (ethnoculturalMinority); **taiwan**: moi, moi (ethnoculturalMinority); **usa**: dhc (nonwhitePopulation) |
+| `ethnoculturalMajority` | Residents belonging to the country's majority ethnic, racial or national-origin category. | count | population |  | **usa**: dhc (derived) |
 
 ## religion
 
-| Column | Definition | Type / unit | Denominator | Resampling (up / down, weight) | Supplied by |
+| Column | Definition | Type / unit | Denominator | Resampling | Supplied by |
 |---|---|---|---|---|---|
-| `religiousPopulation` | Number of residents reporting affiliation with any religion or religious denomination. | count | population | sum / weighted_divide, population | **canada**: toronto; **chile**: ine_manzana; **mexico**: inegi |
-| `minorityReligionPopulation` | Number of residents belonging to a religious group classified as a minority within the country or applicable census classification. | count | population | sum / weighted_divide, population | **canada**: toronto |
-| `christianPopulation` | Residents who declare a Christian religion. | count | population | sum / weighted_divide, population | **germany**: destatis (derived); **israel**: cbs; **mexico**: inegi (derived) |
-| `muslimPopulation` | Residents who declare Islam. | count | population | sum / weighted_divide, population | **israel**: cbs |
-| `noReligionPopulation` | Residents who declare no religion or are unaffiliated. | count | population | sum / weighted_divide, population | **mexico**: inegi (derived) |
+| `religiousPopulation` | Number of residents reporting affiliation with any religion or religious denomination. | count | population | count, by `built_area` | **canada**: toronto, toronto (religiousPopulation); **chile**: ine_manzana, ine_manzana (manzana_religiousPopulation); **mexico**: inegi, inegi (religiousPopulation) |
+| `minorityReligionPopulation` | Number of residents belonging to a religious group classified as a minority within the country or applicable census classification. | count | population | count, by `built_area` | **canada**: toronto, toronto (minorityReligionPopulation) |
+| `christianPopulation` | Residents who declare a Christian religion. | count | population | count, by `built_area` | **germany**: destatis (derived); **israel**: cbs, cbs (christianPopulation); **mexico**: inegi (derived) |
+| `muslimPopulation` | Residents who declare Islam. | count | population | count, by `built_area` | **israel**: cbs, cbs (muslimPopulation) |
+| `noReligionPopulation` | Residents who declare no religion or are unaffiliated. | count | population | count, by `built_area` | **mexico**: inegi (derived) |
+| `catholicPopulation` | Catholic residents. | count | population | count, by `built_area` | *nobody yet* |
+| `orthodoxPopulation` | Orthodox residents. | count | population | count, by `built_area` | *nobody yet* |
+| `jewishPopulation` | Jewish residents. | count | population | count, by `built_area` | **israel**: cbs, cbs (jewishPopulation) |
+| `protestantPopulation` | Protestant residents. | count | population | count, by `built_area` | *nobody yet* |
 
 ## combined
 
-| Column | Definition | Type / unit | Denominator | Resampling (up / down, weight) | Supplied by |
+| Column | Definition | Type / unit | Denominator | Resampling | Supplied by |
 |---|---|---|---|---|---|
-| `populationAndJobs` | Total population plus workplace jobs (population + workplaceJobs). | count |  | sum / weighted_divide, population | **usa**: combined |
+| `populationAndJobs` | Total population plus workplace jobs (population + workplaceJobs). | count |  |  | **usa**: combined |
 
 ## elections
 
-| Column | Definition | Type / unit | Denominator | Resampling (up / down, weight) | Supplied by |
+| Column | Definition | Type / unit | Denominator | Resampling | Supplied by |
 |---|---|---|---|---|---|
-| `elec_national_left_share` | Share (0-1) of valid votes won by left / centre-left parties in the latest national (parliamentary / presidential) election available for the area. Local columns carry the election year (elec_national_<year>_left_share); the global name always holds the latest year. | mean / share |  | weighted_mean / weighted_mean, population | **andorra**: elections (latest period); **canada**: elections (latest period); **chile**: elections (latest period); **germany**: elections (latest period); **israel**: knesset_elections (latest period); **mexico**: elections (latest period); **spain**: elections (latest period); **taiwan**: cec_elections (latest period); **usa**: elections (latest period), elections_precinct (latest period) |
-| `elec_national_right_share` | Share (0-1) of valid votes won by right / centre-right parties in the latest national (parliamentary / presidential) election available for the area. | mean / share |  | weighted_mean / weighted_mean, population | **andorra**: elections (latest period); **canada**: elections (latest period); **chile**: elections (latest period); **germany**: elections (latest period); **israel**: knesset_elections (latest period); **mexico**: elections (latest period); **spain**: elections (latest period); **taiwan**: cec_elections (latest period); **usa**: elections (latest period), elections_precinct (latest period) |
-| `elec_national_other_share` | Share (0-1) of valid votes won by all other parties in the latest national (parliamentary / presidential) election available for the area. | mean / share |  | weighted_mean / weighted_mean, population | **andorra**: elections (latest period); **canada**: elections (latest period); **chile**: elections (latest period); **germany**: elections (latest period); **israel**: knesset_elections (latest period); **mexico**: elections (latest period); **spain**: elections (latest period); **taiwan**: cec_elections (latest period); **usa**: elections_precinct (latest period) |
-| `elec_national_turnout_rate` | Voter turnout of the latest national election available for the area: ballots cast divided by eligible / registered voters (electors), a 0-1 fraction shown as %. Local columns carry the election year (elec_national_<year>_turnout_rate); the global name holds the latest year. Empty where the source publishes no elector counts (e.g. Ontario provincial elections). Resampled as a mean weighted by population (a proxy for electors). | mean / share (0-1, shown as %) |  | weighted_mean / weighted_mean, population | **andorra**: elections (latest period); **canada**: elections (latest period); **chile**: elections (latest period); **germany**: elections (latest period); **israel**: knesset_elections (latest period); **mexico**: elections (latest period); **spain**: elections (latest period); **taiwan**: cec_elections (latest period); **usa**: elections_precinct (latest period) |
-| `elec_national_total_votes` | Total votes cast in the latest national (parliamentary / presidential) election available for the area. | count / votes |  | sum / weighted_divide, population | **andorra**: elections (latest period); **canada**: elections (latest period); **chile**: elections (latest period); **germany**: elections (latest period); **israel**: knesset_elections (latest period); **mexico**: elections (latest period); **spain**: elections (latest period); **taiwan**: cec_elections (latest period); **usa**: elections (latest period), elections_precinct (latest period) |
-| `elec_state_left_share` | Share (0-1) of valid votes won by left / centre-left parties in the latest state / regional / autonomous-community election available for the area. Local columns carry the election year (elec_state_<year>_left_share); the global name always holds the latest year. | mean / share |  | weighted_mean / weighted_mean, population | **canada**: elections (latest period); **germany**: elections (latest period); **spain**: elections (latest period); **usa**: elections (latest period), elections_precinct (latest period) |
-| `elec_state_right_share` | Share (0-1) of valid votes won by right / centre-right parties in the latest state / regional / autonomous-community election available for the area. | mean / share |  | weighted_mean / weighted_mean, population | **canada**: elections (latest period); **germany**: elections (latest period); **spain**: elections (latest period); **usa**: elections (latest period), elections_precinct (latest period) |
-| `elec_state_other_share` | Share (0-1) of valid votes won by all other parties in the latest state / regional / autonomous-community election available for the area. | mean / share |  | weighted_mean / weighted_mean, population | **canada**: elections (latest period); **germany**: elections (latest period); **spain**: elections (latest period); **usa**: elections_precinct (latest period) |
-| `elec_state_turnout_rate` | Voter turnout of the latest state election available for the area: ballots cast divided by eligible / registered voters (electors), a 0-1 fraction shown as %. Local columns carry the election year (elec_state_<year>_turnout_rate); the global name holds the latest year. Empty where the source publishes no elector counts (e.g. Ontario provincial elections). Resampled as a mean weighted by population (a proxy for electors). | mean / share (0-1, shown as %) |  | weighted_mean / weighted_mean, population | **germany**: elections (latest period); **spain**: elections (latest period) |
-| `elec_state_total_votes` | Total votes cast in the latest state / regional / autonomous-community election available for the area. | count / votes |  | sum / weighted_divide, population | **canada**: elections (latest period); **germany**: elections (latest period); **spain**: elections (latest period); **usa**: elections (latest period), elections_precinct (latest period) |
-| `elec_municipal_left_share` | Share (0-1) of valid votes won by left / centre-left parties in the latest municipal / local council election available for the area. Local columns carry the election year (elec_municipal_<year>_left_share); the global name always holds the latest year. | mean / share |  | weighted_mean / weighted_mean, population | **andorra**: elections (latest period); **canada**: elections (latest period); **germany**: elections (latest period); **spain**: elections (latest period); **taiwan**: cec_elections (latest period); **usa**: elections_precinct (latest period) |
-| `elec_municipal_right_share` | Share (0-1) of valid votes won by right / centre-right parties in the latest municipal / local council election available for the area. | mean / share |  | weighted_mean / weighted_mean, population | **andorra**: elections (latest period); **canada**: elections (latest period); **germany**: elections (latest period); **spain**: elections (latest period); **taiwan**: cec_elections (latest period); **usa**: elections_precinct (latest period) |
-| `elec_municipal_other_share` | Share (0-1) of valid votes won by all other parties in the latest municipal / local council election available for the area. | mean / share |  | weighted_mean / weighted_mean, population | **andorra**: elections (latest period); **canada**: elections (latest period); **germany**: elections (latest period); **spain**: elections (latest period); **taiwan**: cec_elections (latest period); **usa**: elections_precinct (latest period) |
-| `elec_municipal_turnout_rate` | Voter turnout of the latest municipal election available for the area: ballots cast divided by eligible / registered voters (electors), a 0-1 fraction shown as %. Local columns carry the election year (elec_municipal_<year>_turnout_rate); the global name holds the latest year. Empty where the source publishes no elector counts (e.g. Ontario provincial elections). Resampled as a mean weighted by population (a proxy for electors). | mean / share (0-1, shown as %) |  | weighted_mean / weighted_mean, population | **andorra**: elections (latest period); **canada**: elections (latest period); **germany**: elections (latest period); **spain**: elections (latest period); **taiwan**: cec_elections (latest period); **usa**: elections_precinct (latest period) |
-| `elec_municipal_total_votes` | Total votes cast in the latest municipal / local council election available for the area. | count / votes |  | sum / weighted_divide, population | **andorra**: elections (latest period); **canada**: elections (latest period); **germany**: elections (latest period); **spain**: elections (latest period); **taiwan**: cec_elections (latest period); **usa**: elections_precinct (latest period) |
+| `elec_national_left_share` | Share (0-1) of valid votes won by left / centre-left parties in the latest national (parliamentary / presidential) election available for the area. Local columns carry the election year (elec_national_<year>_left_share); the global name always holds the latest year. | mean / share |  |  | *nobody yet* |
+| `elec_national_right_share` | Share (0-1) of valid votes won by right / centre-right parties in the latest national (parliamentary / presidential) election available for the area. | mean / share |  |  | *nobody yet* |
+| `elec_national_other_share` | Share (0-1) of valid votes won by all other parties in the latest national (parliamentary / presidential) election available for the area. | mean / share |  | mean, by `national_total_votes` | *nobody yet* |
+| `elec_national_turnout_rate` | Voter turnout of the latest national election available for the area: ballots cast divided by eligible / registered voters (electors), a 0-1 fraction shown as %. Local columns carry the election year (elec_national_<year>_turnout_rate); the global name holds the latest year. Empty where the source publishes no elector counts (e.g. Ontario provincial elections). Resampled as a mean weighted by population (a proxy for electors). | mean / share (0-1, shown as %) |  | recomputed | *nobody yet* |
+| `elec_national_total_votes` | Total votes cast in the latest national (parliamentary / presidential) election available for the area. | count / votes |  | count, by `built_area` | *nobody yet* |
+| `elec_state_left_share` | Share (0-1) of valid votes won by left / centre-left parties in the latest state / regional / autonomous-community election available for the area. Local columns carry the election year (elec_state_<year>_left_share); the global name always holds the latest year. | mean / share |  |  | *nobody yet* |
+| `elec_state_right_share` | Share (0-1) of valid votes won by right / centre-right parties in the latest state / regional / autonomous-community election available for the area. | mean / share |  |  | *nobody yet* |
+| `elec_state_other_share` | Share (0-1) of valid votes won by all other parties in the latest state / regional / autonomous-community election available for the area. | mean / share |  |  | *nobody yet* |
+| `elec_state_turnout_rate` | Voter turnout of the latest state election available for the area: ballots cast divided by eligible / registered voters (electors), a 0-1 fraction shown as %. Local columns carry the election year (elec_state_<year>_turnout_rate); the global name holds the latest year. Empty where the source publishes no elector counts (e.g. Ontario provincial elections). Resampled as a mean weighted by population (a proxy for electors). | mean / share (0-1, shown as %) |  |  | *nobody yet* |
+| `elec_state_total_votes` | Total votes cast in the latest state / regional / autonomous-community election available for the area. | count / votes |  |  | *nobody yet* |
+| `elec_municipal_left_share` | Share (0-1) of valid votes won by left / centre-left parties in the latest municipal / local council election available for the area. Local columns carry the election year (elec_municipal_<year>_left_share); the global name always holds the latest year. | mean / share |  |  | *nobody yet* |
+| `elec_municipal_right_share` | Share (0-1) of valid votes won by right / centre-right parties in the latest municipal / local council election available for the area. | mean / share |  |  | *nobody yet* |
+| `elec_municipal_other_share` | Share (0-1) of valid votes won by all other parties in the latest municipal / local council election available for the area. | mean / share |  |  | *nobody yet* |
+| `elec_municipal_turnout_rate` | Voter turnout of the latest municipal election available for the area: ballots cast divided by eligible / registered voters (electors), a 0-1 fraction shown as %. Local columns carry the election year (elec_municipal_<year>_turnout_rate); the global name holds the latest year. Empty where the source publishes no elector counts (e.g. Ontario provincial elections). Resampled as a mean weighted by population (a proxy for electors). | mean / share (0-1, shown as %) |  |  | *nobody yet* |
+| `elec_municipal_total_votes` | Total votes cast in the latest municipal / local council election available for the area. | count / votes |  |  | *nobody yet* |
 
 ## housing
 
-| Column | Definition | Type / unit | Denominator | Resampling (up / down, weight) | Supplied by |
+| Column | Definition | Type / unit | Denominator | Resampling | Supplied by |
 |---|---|---|---|---|---|
-| `home_size_m2_mean` | Average useful floor area of a home (dwelling) in square metres. | mean / m2 |  | weighted_mean / weighted_mean, households | **germany**: destatis (homeSizeM2Mean) |
-| `rent_per_m2_mean` | Average (or median where only that is published) rent per square metre of floor area, per month, in local currency. | mean / currency/m2/month |  | weighted_mean / weighted_mean, households | **germany**: destatis (rentPerM2Mean) |
-| `price_per_m2_mean` | Average (or median) buying / appraised price per square metre of floor area, in local currency. | mean / currency/m2 |  | weighted_mean / weighted_mean, households | *nobody yet* |
-| `rent_per_home_mean` | Average (or median) monthly rent of a home, in local currency. | mean / currency/month |  | weighted_mean / weighted_mean, households | **usa**: acs1 (rentMedianGross), acs5 (rentMedianGross), housing (latest period) |
-| `price_per_home_mean` | Average (or median) buying price / value of a home, in local currency. | mean / currency |  | weighted_mean / weighted_mean, households | **usa**: acs5 (homeValueMedian), housing (latest period) |
-| `dwellings_built_before_1945_share` | Share (0-1) of dwellings built before 1945. Aggregated from each source's own construction-period bands by `pycensus.year_built` (uniform distribution of the dwellings over the years of each band, bin edges 1945 / 1970 / 2000, bins [..1944], [1945..1969], [1970..1999], [2000..]; a band straddling an edge is split pro rata to its years, e.g. US ACS 1940-49 is split 50/50 at 1945, Germany 1919-48 26/30 before 1945, Spain 1961-70 9/10 before 1970; open-ended oldest bands are assumed to start in 1900). Dwellings of unknown year are excluded from the denominator. Native level and band source per country: US ACS5 B25034 (tract/block group, dwellings); Spain Census 2021 year-built groups (district-native, dwellings; Catastro buildings as fallback, section-native, buildings); Germany Zensus 2022 100 m grid 'Gebaeude nach Baujahr' (buildings, bands 1919/1948/1978/1990/2000/2010/2019); Canada StatCan 2021 period of construction (dissemination area / Toronto neighbourhood, occupied private dwellings, bands <=1960/1961-80/-90/-2000/..). Not available: Mexico, Chile, Israel, Taiwan, Andorra, Euskadi (mean age only). | mean / share |  | weighted_mean / weighted_mean, households | *nobody yet* |
-| `dwellings_built_1945_1970_share` | Share (0-1) of dwellings built from 1945 to 1969. Aggregated from each source's own construction-period bands by `pycensus.year_built` (uniform distribution of the dwellings over the years of each band, bin edges 1945 / 1970 / 2000, bins [..1944], [1945..1969], [1970..1999], [2000..]; a band straddling an edge is split pro rata to its years, e.g. US ACS 1940-49 is split 50/50 at 1945, Germany 1919-48 26/30 before 1945, Spain 1961-70 9/10 before 1970; open-ended oldest bands are assumed to start in 1900). Dwellings of unknown year are excluded from the denominator. Native level and band source per country: US ACS5 B25034 (tract/block group, dwellings); Spain Census 2021 year-built groups (district-native, dwellings; Catastro buildings as fallback, section-native, buildings); Germany Zensus 2022 100 m grid 'Gebaeude nach Baujahr' (buildings, bands 1919/1948/1978/1990/2000/2010/2019); Canada StatCan 2021 period of construction (dissemination area / Toronto neighbourhood, occupied private dwellings, bands <=1960/1961-80/-90/-2000/..). Not available: Mexico, Chile, Israel, Taiwan, Andorra, Euskadi (mean age only). | mean / share |  | weighted_mean / weighted_mean, households | *nobody yet* |
-| `dwellings_built_1970_2000_share` | Share (0-1) of dwellings built from 1970 to 1999. Aggregated from each source's own construction-period bands by `pycensus.year_built` (uniform distribution of the dwellings over the years of each band, bin edges 1945 / 1970 / 2000, bins [..1944], [1945..1969], [1970..1999], [2000..]; a band straddling an edge is split pro rata to its years, e.g. US ACS 1940-49 is split 50/50 at 1945, Germany 1919-48 26/30 before 1945, Spain 1961-70 9/10 before 1970; open-ended oldest bands are assumed to start in 1900). Dwellings of unknown year are excluded from the denominator. Native level and band source per country: US ACS5 B25034 (tract/block group, dwellings); Spain Census 2021 year-built groups (district-native, dwellings; Catastro buildings as fallback, section-native, buildings); Germany Zensus 2022 100 m grid 'Gebaeude nach Baujahr' (buildings, bands 1919/1948/1978/1990/2000/2010/2019); Canada StatCan 2021 period of construction (dissemination area / Toronto neighbourhood, occupied private dwellings, bands <=1960/1961-80/-90/-2000/..). Not available: Mexico, Chile, Israel, Taiwan, Andorra, Euskadi (mean age only). | mean / share |  | weighted_mean / weighted_mean, households | *nobody yet* |
-| `dwellings_built_after_2000_share` | Share (0-1) of dwellings built in 2000 or later. Aggregated from each source's own construction-period bands by `pycensus.year_built` (uniform distribution of the dwellings over the years of each band, bin edges 1945 / 1970 / 2000, bins [..1944], [1945..1969], [1970..1999], [2000..]; a band straddling an edge is split pro rata to its years, e.g. US ACS 1940-49 is split 50/50 at 1945, Germany 1919-48 26/30 before 1945, Spain 1961-70 9/10 before 1970; open-ended oldest bands are assumed to start in 1900). Dwellings of unknown year are excluded from the denominator. Native level and band source per country: US ACS5 B25034 (tract/block group, dwellings); Spain Census 2021 year-built groups (district-native, dwellings; Catastro buildings as fallback, section-native, buildings); Germany Zensus 2022 100 m grid 'Gebaeude nach Baujahr' (buildings, bands 1919/1948/1978/1990/2000/2010/2019); Canada StatCan 2021 period of construction (dissemination area / Toronto neighbourhood, occupied private dwellings, bands <=1960/1961-80/-90/-2000/..). Not available: Mexico, Chile, Israel, Taiwan, Andorra, Euskadi (mean age only). | mean / share |  | weighted_mean / weighted_mean, households | *nobody yet* |
-| `ownerHouseholds` | Households that own their dwelling. | count | households | sum / weighted_divide, households | **canada**: statcan; **chile**: ine_manzana; **usa**: acs5 (derived) |
-| `renterHouseholds` | Households that rent their dwelling. | count | households | sum / weighted_divide, households | **canada**: statcan; **chile**: ine_manzana; **usa**: acs5 (derived) |
-| `dwellings` | Number of dwellings (occupied or not). | count | households | sum / weighted_divide, households | **canada**: statcan; **chile**: ine_manzana; **mexico**: inegi; **usa**: acs5 (derived), dhc (derived) |
-| `singlePersonHouseholds` | Households with a single resident. | count | households | sum / weighted_divide, households | **chile**: ine_manzana; **euskadi**: eustat_municipal (municipal_households1Person); **germany**: destatis (derived), destatis (households1Person); **taiwan**: moi (derived); **usa**: acs5 (derived) |
+| `home_size_m2_mean` | Average useful floor area of a home (dwelling) in square metres. | mean / m2 |  | recomputed | **germany**: destatis (homeSizeM2Mean) |
+| `rent_per_m2_mean` | Average (or median where only that is published) rent per square metre of floor area, per month, in local currency. | mean / currency/m2/month |  |  | **germany**: destatis (rentPerM2Mean) |
+| `price_per_m2_mean` | Average (or median) buying / appraised price per square metre of floor area, in local currency. | mean / currency/m2 |  |  | *nobody yet* |
+| `rent_per_home_mean` | Average (or median) monthly rent of a home, in local currency. | mean / currency/month |  |  | **usa**: acs1 (rentMedianGross), acs5 (rentMedianGross) |
+| `price_per_home_mean` | Average (or median) buying price / value of a home, in local currency. | mean / currency |  | mean, by `dwellings` | **usa**: acs5 (homeValueMedian) |
+| `dwellings_built_before_1945_share` | Share (0-1) of dwellings built before 1945. Aggregated from each source's own construction-period bands by `pycensus.year_built` (uniform distribution of the dwellings over the years of each band, bin edges 1945 / 1970 / 2000, bins [..1944], [1945..1969], [1970..1999], [2000..]; a band straddling an edge is split pro rata to its years, e.g. US ACS 1940-49 is split 50/50 at 1945, Germany 1919-48 26/30 before 1945, Spain 1961-70 9/10 before 1970; open-ended oldest bands are assumed to start in 1900). Dwellings of unknown year are excluded from the denominator. Native level and band source per country: US ACS5 B25034 (tract/block group, dwellings); Spain Census 2021 year-built groups (district-native, dwellings; Catastro buildings as fallback, section-native, buildings); Germany Zensus 2022 100 m grid 'Gebaeude nach Baujahr' (buildings, bands 1919/1948/1978/1990/2000/2010/2019); Canada StatCan 2021 period of construction (dissemination area / Toronto neighbourhood, occupied private dwellings, bands <=1960/1961-80/-90/-2000/..). Not available: Mexico, Chile, Israel, Taiwan, Andorra, Euskadi (mean age only). | mean / share |  |  | *nobody yet* |
+| `dwellings_built_1945_1970_share` | Share (0-1) of dwellings built from 1945 to 1969. Aggregated from each source's own construction-period bands by `pycensus.year_built` (uniform distribution of the dwellings over the years of each band, bin edges 1945 / 1970 / 2000, bins [..1944], [1945..1969], [1970..1999], [2000..]; a band straddling an edge is split pro rata to its years, e.g. US ACS 1940-49 is split 50/50 at 1945, Germany 1919-48 26/30 before 1945, Spain 1961-70 9/10 before 1970; open-ended oldest bands are assumed to start in 1900). Dwellings of unknown year are excluded from the denominator. Native level and band source per country: US ACS5 B25034 (tract/block group, dwellings); Spain Census 2021 year-built groups (district-native, dwellings; Catastro buildings as fallback, section-native, buildings); Germany Zensus 2022 100 m grid 'Gebaeude nach Baujahr' (buildings, bands 1919/1948/1978/1990/2000/2010/2019); Canada StatCan 2021 period of construction (dissemination area / Toronto neighbourhood, occupied private dwellings, bands <=1960/1961-80/-90/-2000/..). Not available: Mexico, Chile, Israel, Taiwan, Andorra, Euskadi (mean age only). | mean / share |  |  | *nobody yet* |
+| `dwellings_built_1970_2000_share` | Share (0-1) of dwellings built from 1970 to 1999. Aggregated from each source's own construction-period bands by `pycensus.year_built` (uniform distribution of the dwellings over the years of each band, bin edges 1945 / 1970 / 2000, bins [..1944], [1945..1969], [1970..1999], [2000..]; a band straddling an edge is split pro rata to its years, e.g. US ACS 1940-49 is split 50/50 at 1945, Germany 1919-48 26/30 before 1945, Spain 1961-70 9/10 before 1970; open-ended oldest bands are assumed to start in 1900). Dwellings of unknown year are excluded from the denominator. Native level and band source per country: US ACS5 B25034 (tract/block group, dwellings); Spain Census 2021 year-built groups (district-native, dwellings; Catastro buildings as fallback, section-native, buildings); Germany Zensus 2022 100 m grid 'Gebaeude nach Baujahr' (buildings, bands 1919/1948/1978/1990/2000/2010/2019); Canada StatCan 2021 period of construction (dissemination area / Toronto neighbourhood, occupied private dwellings, bands <=1960/1961-80/-90/-2000/..). Not available: Mexico, Chile, Israel, Taiwan, Andorra, Euskadi (mean age only). | mean / share |  |  | *nobody yet* |
+| `dwellings_built_after_2000_share` | Share (0-1) of dwellings built in 2000 or later. Aggregated from each source's own construction-period bands by `pycensus.year_built` (uniform distribution of the dwellings over the years of each band, bin edges 1945 / 1970 / 2000, bins [..1944], [1945..1969], [1970..1999], [2000..]; a band straddling an edge is split pro rata to its years, e.g. US ACS 1940-49 is split 50/50 at 1945, Germany 1919-48 26/30 before 1945, Spain 1961-70 9/10 before 1970; open-ended oldest bands are assumed to start in 1900). Dwellings of unknown year are excluded from the denominator. Native level and band source per country: US ACS5 B25034 (tract/block group, dwellings); Spain Census 2021 year-built groups (district-native, dwellings; Catastro buildings as fallback, section-native, buildings); Germany Zensus 2022 100 m grid 'Gebaeude nach Baujahr' (buildings, bands 1919/1948/1978/1990/2000/2010/2019); Canada StatCan 2021 period of construction (dissemination area / Toronto neighbourhood, occupied private dwellings, bands <=1960/1961-80/-90/-2000/..). Not available: Mexico, Chile, Israel, Taiwan, Andorra, Euskadi (mean age only). | mean / share |  |  | *nobody yet* |
+| `ownerHouseholds` | Households that own their dwelling. | count | households | count, by `built_area` | **canada**: statcan, statcan (ownerHouseholds); **chile**: ine_manzana, ine_manzana (manzana_ownerHouseholds); **usa**: acs5 (derived) |
+| `renterHouseholds` | Households that rent their dwelling. | count | households | count, by `built_area` | **canada**: statcan, statcan (renterHouseholds); **chile**: ine_manzana, ine_manzana (manzana_renterHouseholds); **usa**: acs5 (derived) |
+| `dwellings` | Number of dwellings (occupied or not). | count | households | count, by `built_area` | **canada**: statcan, statcan (dwellings); **chile**: ine_manzana, ine_manzana (manzana_dwellings); **mexico**: inegi, inegi (dwellings); **usa**: acs5 (derived), dhc (derived) |
+| `singlePersonHouseholds` | Households with a single resident. | count | households | count, by `built_area` | **chile**: ine_manzana, ine_manzana (manzana_singlePersonHouseholds); **euskadi**: eustat_municipal (municipal_households1Person); **germany**: destatis (derived), destatis (households1Person); **taiwan**: moi (derived); **usa**: acs5 (derived) |
+| `occupiedDwellings` | Dwellings with residents. | count | dwellings | count, by `built_area` | **mexico**: inegi, inegi (occupiedDwellings) |
+| `unoccupiedDwellings` | Dwellings without residents (vacant, secondary or not in use). | count | dwellings | count, by `built_area` | *nobody yet* |
+| `vacantDwellings` | Vacant dwellings (no residents, not a second home). | count | dwellings | count, by `built_area` | **mexico**: inegi, inegi (vacantDwellings) |
+| `ownerOccupiedDwellings` | Dwellings occupied by their owner. | count | dwellings | count, by `built_area` | *nobody yet* |
+| `rentedDwellings` | Rented dwellings. | count | dwellings | count, by `built_area` | *nobody yet* |
 
 ## buildings
 
-| Column | Definition | Type / unit | Denominator | Resampling (up / down, weight) | Supplied by |
+| Column | Definition | Type / unit | Denominator | Resampling | Supplied by |
 |---|---|---|---|---|---|
-| `buildingCount` | Number of buildings (cadaster where available, else GlobalBuildingAtlas). Building stock: never rescaled. | count |  | sum / weighted_divide, population | **andorra**: estadisticaad; **worldwide**: gba, gba (buildingCount) |
-| `residentialBuildingCount` | Number of buildings with dwellings (census building count). | count |  | sum / weighted_divide, population | **germany**: destatis (buildings_built_universe) |
-| `buildingUnits` | Number of building units (dwellings + premises) where the cadaster counts them. | count |  | sum / weighted_divide, population | *nobody yet* |
-| `buildingFootprintArea` | Total ground footprint area of the buildings (m2). Never rescaled. | count / m2 |  | sum / weighted_divide, built_area | **worldwide**: gba, gba (buildingFootprintArea) |
-| `builtFloorArea` | Total gross floor area above ground (m2): official floor area, else footprint x floors, else footprint x height / 3. Never rescaled. | count / m2 |  | sum / weighted_divide, built_area | **worldwide**: gba, gba (builtFloorArea) |
-| `yearBuiltMedian` | Median year of construction of the buildings (or of the housing units, where the source counts those). | median / year |  | weighted_mean / weighted_mean, builtFloorArea | **usa**: acs5 |
-| `buildingHeightMedian` | Median building height (m). | median / m |  | weighted_mean / weighted_mean, builtFloorArea | **worldwide**: gba, gba (buildingHeightMedian) |
-| `dwellingsPerBuilding` | Dwellings per building. | ratio |  | recompute / recompute, buildingCount | *nobody yet* |
+| `buildingCount` | Number of buildings (cadaster where available, else GlobalBuildingAtlas). Building stock: never rescaled. | count |  | count, by `population` | **andorra**: estadisticaad, estadisticaad (buildingCount) |
+| `residentialBuildingCount` | Number of buildings with dwellings (census building count). | count |  |  | **germany**: destatis (buildings_built_universe) |
+| `buildingUnits` | Number of building units (dwellings + premises) where the cadaster counts them. | count |  |  | *nobody yet* |
+| `buildingFootprintArea` | Total ground footprint area of the buildings (m2). Never rescaled. | count / m2 |  | count, by `built_area` | *nobody yet* |
+| `builtFloorArea` | Total gross floor area above ground (m2): official floor area, else footprint x floors, else footprint x height / 3. Never rescaled. | count / m2 |  | count, by `built_area` | *nobody yet* |
+| `yearBuiltMedian` | Median year of construction of the buildings (or of the housing units, where the source counts those). | median / year |  | mean, by `housingUnits` | **usa**: acs5, acs5 (yearBuiltMedian) |
+| `buildingHeightMedian` | Median building height (m). | median / m |  | mean, by `builtFloorArea` | *nobody yet* |
+| `dwellingsPerBuilding` | Dwellings per building. | ratio |  |  | *nobody yet* |
+| `gba_buildingCount` | Number of buildings (cadaster where available, else GlobalBuildingAtlas). Building stock: never rescaled. (source: gba; a global product, kept apart from the census value.) | count |  | count, by `population` | *nobody yet* |
+| `gba_buildingFootprintArea` | Total ground footprint area of the buildings (m2). Never rescaled. (source: gba; a global product, kept apart from the census value.) | count / m2 |  | count, by `built_area` | *nobody yet* |
+| `gba_buildingHeightMedian` | Median building height (m). (source: gba; a global product, kept apart from the census value.) | median / m |  | mean, by `builtFloorArea` | *nobody yet* |
+| `gba_builtFloorArea` | Total gross floor area above ground (m2): official floor area, else footprint x floors, else footprint x height / 3. Never rescaled. (source: gba; a global product, kept apart from the census value.) | count / m2 |  | count, by `built_area` | *nobody yet* |
 
 ## populationEstimates
 
-| Column | Definition | Type / unit | Denominator | Resampling (up / down, weight) | Supplied by |
+| Column | Definition | Type / unit | Denominator | Resampling | Supplied by |
 |---|---|---|---|---|---|
-| `worldpopPopulationEstimate` | WorldPop residents, scaled to the census total by one factor (the factor is saved in rescale_factors.json). | count |  | sum / weighted_divide, population | *nobody yet* |
-| `worldpopOverestimation` | max(0, WorldPop estimate - census residents), both scaled to the same total. | count |  | sum / weighted_divide, population | *nobody yet* |
-| `worldpopUnderestimation` | max(0, census residents - WorldPop estimate). | count |  | sum / weighted_divide, population | *nobody yet* |
-| `worldpopOverestimationShare` | WorldPop overestimation / WorldPop estimate. | ratio |  | recompute / recompute, population | *nobody yet* |
-| `worldpopUnderestimationShare` | WorldPop underestimation / census residents. | ratio |  | recompute / recompute, population | *nobody yet* |
-| `builtAreaPopulationEstimate` | Residents estimated from built floor area (GlobalBuildingAtlas footprint x height / 3): census residents per built m2 of each census unit times each active H3 cell's built area, scaled to the census total by one factor. | count |  | sum / weighted_divide, population | **worldwide**: gba (builtSurfacePopulation) |
-| `builtAreaOverestimation` | max(0, built-area estimate - census residents). | count |  | sum / weighted_divide, population | **worldwide**: gba (population_overestimation_vs_census) |
-| `builtAreaUnderestimation` | max(0, census residents - built-area estimate). | count |  | sum / weighted_divide, population | **worldwide**: gba (population_underestimation_vs_census) |
-| `builtAreaOverestimationShare` | Built-area overestimation / built-area estimate. | ratio |  | recompute / recompute, population | **worldwide**: gba (overestimation_share) |
-| `builtAreaUnderestimationShare` | Built-area underestimation / census residents. | ratio |  | recompute / recompute, population | **worldwide**: gba (underestimation_share) |
+| `worldpopPopulationEstimate` | WorldPop residents, scaled to the census total by one factor (the factor is saved in rescale_factors.json). | count |  |  | *nobody yet* |
+| `worldpopOverestimation` | max(0, WorldPop estimate - census residents), both scaled to the same total. | count |  |  | *nobody yet* |
+| `worldpopUnderestimation` | max(0, census residents - WorldPop estimate). | count |  |  | *nobody yet* |
+| `worldpopOverestimationShare` | WorldPop overestimation / WorldPop estimate. | ratio |  |  | *nobody yet* |
+| `worldpopUnderestimationShare` | WorldPop underestimation / census residents. | ratio |  |  | *nobody yet* |
+| `builtAreaPopulationEstimate` | Residents estimated from built floor area (GlobalBuildingAtlas footprint x height / 3): census residents per built m2 of each census unit times each active H3 cell's built area, scaled to the census total by one factor. | count |  |  | *nobody yet* |
+| `builtAreaOverestimation` | max(0, built-area estimate - census residents). | count |  |  | *nobody yet* |
+| `builtAreaUnderestimation` | max(0, census residents - built-area estimate). | count |  |  | *nobody yet* |
+| `builtAreaOverestimationShare` | Built-area overestimation / built-area estimate. | ratio |  |  | *nobody yet* |
+| `builtAreaUnderestimationShare` | Built-area underestimation / census residents. | ratio |  |  | *nobody yet* |
+| `gba_builtAreaPopulationEstimate` | Residents estimated from built floor area (GlobalBuildingAtlas footprint x height / 3): census residents per built m2 of each census unit times each active H3 cell's built area, scaled to the census total by one factor. (source: gba; a global product, kept apart from the census value.) | count |  |  | *nobody yet* |
+| `gba_builtAreaOverestimationShare` | Built-area overestimation / built-area estimate. (source: gba; a global product, kept apart from the census value.) | ratio |  |  | *nobody yet* |
+| `gba_builtAreaOverestimation` | max(0, built-area estimate - census residents). (source: gba; a global product, kept apart from the census value.) | count |  |  | *nobody yet* |
+| `gba_builtAreaUnderestimation` | max(0, census residents - built-area estimate). (source: gba; a global product, kept apart from the census value.) | count |  |  | *nobody yet* |
+| `gba_builtAreaUnderestimationShare` | Built-area underestimation / census residents. (source: gba; a global product, kept apart from the census value.) | ratio |  |  | *nobody yet* |
 
 ## geography
 
-| Column | Definition | Type / unit | Denominator | Resampling (up / down, weight) | Supplied by |
+| Column | Definition | Type / unit | Denominator | Resampling | Supplied by |
 |---|---|---|---|---|---|
-| `landAreaKm2` | Land area of the geographic unit in square kilometres (excluding water where the source does). | count / km2 |  | sum / weighted_divide, built_area | **eu**: census_grid, lau |
-| `municipality_population` | Population of the municipality (the main local administrative area; the county in the US) the place lies in. The same value for every unit inside it. | count / people |  | weighted_mean / weighted_mean, population | *nobody yet* |
-| `metro_population` | Population of the UN metropolitan area (degree of urbanisation urban centre plus commuting belt) the place lies in. The same value for every unit inside it. | count / people |  | weighted_mean / weighted_mean, population | *nobody yet* |
-| `functional_area_population` | Population of the official functional urban area or metropolitan area the place lies in, where the country defines one. The same value for every unit inside it. | count / people |  | weighted_mean / weighted_mean, population | *nobody yet* |
+| `landAreaKm2` | Land area of the geographic unit in square kilometres (excluding water where the source does). | count / km2 |  | count, by `built_area` | **eu**: census_grid, lau |
+| `municipality_population` | Population of the municipality (the main local administrative area; the county in the US) the place lies in. The same value for every unit inside it. | count / people |  | count, by `built_area` | *nobody yet* |
+| `metro_population` | Population of the UN metropolitan area (degree of urbanisation urban centre plus commuting belt) the place lies in. The same value for every unit inside it. | count / people |  | count, by `built_area` | *nobody yet* |
+| `functional_area_population` | Population of the official functional urban area or metropolitan area the place lies in, where the country defines one. The same value for every unit inside it. | count / people |  |  | *nobody yet* |
+| `census_grid_landAreaKm2` | Land area of the geographic unit in square kilometres (excluding water where the source does). | count / km2 |  | mean, by `built_area` | **eu**: census_grid (grid_landAreaKm2) |
+| `lau_landAreaKm2` | Land area of the geographic unit in square kilometres (excluding water where the source does). | count / km2 |  | mean, by `built_area` | **eu**: lau (landAreaKm2) |
+| `unbuildable_share` | Share of the unit's area covered by public parks, water bodies, protected areas or forest (farmland counts as buildable). The sum of the four kinds without overlap. | share |  |  | *nobody yet* |
+| `park_share` | Share of the unit's area covered by public parks and recreation grounds. | share |  |  | *nobody yet* |
+| `water_share` | Share of the unit's area covered by water bodies. | share |  |  | *nobody yet* |
+| `sea_share` | Share of the unit's area covered by the sea. | share |  |  | *nobody yet* |
+| `protected_share` | Share of the unit's area inside protected areas (national parks, nature reserves). | share |  |  | *nobody yet* |
+| `forest_share` | Share of the unit's area covered by forest and woodland. | share |  |  | *nobody yet* |
+
+## households
+
+| Column | Definition | Type / unit | Denominator | Resampling | Supplied by |
+|---|---|---|---|---|---|
+| `householdSizeMean` | Average number of persons per private household, 2021 Census (100% data). Dissemination-area only, Ontario only, from catalogue 98-401-X2021006 (Census Profile comprehensive bulk CSV, real per-province download GEONO=006_Ontario, verified live 2026-08-23). Live-verified against 4 real Toronto DAs: DA 35204609 (downtown core) = 1.9, DA 35203712 (Scarborough) = 3, DA 35204196 (North York) = 2.1, DA 35201868 (Etobicoke) = 3.4. | mean / persons/household |  | mean, by `households` | **canada**: statcan, statcan (householdSizeMean); **euskadi**: eustat_municipal, eustat_municipal (municipal_householdSizeMean); **israel**: cbs, cbs (householdSizeMean), cbs (kwb_householdSizeMean); **usa**: acs1, acs1 (householdSizeMean), acs3, acs3 (householdSizeMean), acs5, acs5 (householdSizeMean), combined |
+| `households2Persons` | Two-person households. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.) | count |  | count, by `built_area` | **euskadi**: eustat_municipal, eustat_municipal (municipal_households2Persons); **germany**: destatis, destatis (households2Persons) |
+| `households6PlusPersons` | Households with six or more persons. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.) | count |  | count, by `built_area` | **euskadi**: eustat_municipal, eustat_municipal (municipal_households6PlusPersons); **germany**: destatis, destatis (households6PlusPersons) |
+| `householdPopulation` | Residents who live in a household. | count | population | count, by `built_area` | *nobody yet* |
+| `households3Persons` | Three-person households. | count | households | count, by `built_area` | **germany**: destatis, destatis (households3Persons) |
+| `households4Persons` | Four-person households. | count | households | count, by `built_area` | **germany**: destatis, destatis (households4Persons) |
+| `households5Persons` | Five-person households. | count | households | count, by `built_area` | **germany**: destatis, destatis (households5Persons) |
+| `households5PlusPersons` | Households of five or more persons. | count | households | count, by `built_area` | *nobody yet* |
+
+## mobility
+
+| Column | Definition | Type / unit | Denominator | Resampling | Supplied by |
+|---|---|---|---|---|---|
+| `car_trip_share` | Car share of residents' trips. | percentage / % |  | mean, by `trips` | *nobody yet* |
+| `employerShuttleCommuters` | Workers going to work in transport organised by the employer. | count / persons |  | count, by `built_area` | *nobody yet* |
+| `otherModeCommuters` | Workers going to work by special taxi, truck or another means. | count / persons |  | count, by `built_area` | *nobody yet* |
+| `transit_trip_share` | Public transport share of residents' trips. | percentage / % |  | mean, by `trips` | *nobody yet* |
+| `walk_trip_share` | Walking share of residents' trips. | percentage / % |  | mean, by `trips` | *nobody yet* |
 
 ## Coverage matrix
 
-| Column | andorra | canada | chile | eu | euskadi | germany | israel | land | mexico | spain | taiwan | usa | worldwide |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| `population` | x | x | x | x | x | x | x |  | x | x | x | x | x |
-| `households` |  | x | x |  | x | x | x |  | x | x | x | x |  |
-| `adultPopulation` |  | x | x |  |  | x |  |  | x |  | x |  | x |
-| `femalePopulation` |  |  | x | x | x | x | x |  | x | x | x | x | x |
-| `malePopulation` |  |  | x | x | x | x | x |  | x | x | x | x | x |
-| `under18Population` |  | x | x |  |  | x |  |  | x | x | x | x | x |
-| `over65Population` |  | x |  | x | x | x | x |  | x | x | x | x | x |
-| `births` |  |  |  |  |  |  |  |  |  |  | x | x |  |
-| `pregnancies` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `urbanPopulation` |  |  | x |  |  |  |  |  |  |  |  | x | x |
-| `medianAge` |  | x |  |  |  |  | x |  |  |  | x | x |  |
-| `cars` |  |  |  |  |  |  |  |  |  |  |  | x |  |
-| `educationUniversePopulation` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `educationPrimaryOrLessPopulation` |  | x | x |  | x |  |  |  | x | x | x | x |  |
-| `educationSecondaryPopulation` |  | x | x |  | x |  |  |  | x | x | x | x |  |
-| `educationUniversityPopulation` |  | x | x |  | x |  |  |  |  | x | x | x |  |
-| `educationOtherTertiaryPopulation` |  | x |  |  | x |  |  |  |  |  | x | x |  |
-| `workingAgePopulation` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `laborForce` |  | x | x |  | x |  |  |  | x | x |  | x |  |
-| `employedResidents` |  | x | x | x | x | x |  |  | x |  |  | x |  |
-| `unemployedResidents` |  | x | x |  | x |  |  |  | x |  |  | x |  |
-| `workplaceJobs` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `carCommuters` |  | x | x |  |  |  | x |  | x |  |  | x |  |
-| `publicTransportCommuters` |  | x | x |  |  |  | x |  | x |  |  | x |  |
-| `walkCommuters` |  | x | x |  |  |  | x |  | x |  |  | x |  |
-| `bikeCommuters` |  | x | x |  |  |  | x |  | x |  |  | x |  |
-| `motorcycleCommuters` |  |  | x |  |  |  | x |  | x |  |  | x |  |
-| `motorcycleHouseholds` |  |  |  |  |  |  |  |  | x |  |  | x |  |
-| `bicycleHouseholds` |  |  |  |  |  |  |  |  | x |  |  | x |  |
-| `carHouseholds` |  |  |  |  |  |  |  |  | x |  |  | x |  |
-| `twoCarHouseholds` |  |  |  |  |  |  |  |  |  |  |  | x |  |
-| `medianHouseholdIncome` |  | x |  |  |  |  |  |  |  |  | x | x |  |
-| `meanHouseholdIncome` |  | x |  |  |  |  |  |  |  | x | x |  |  |
-| `povertyPopulation` |  | x |  |  |  |  |  |  |  | x |  | x |  |
-| `foreignBornPopulation` | x | x | x | x | x | x | x |  |  | x |  | x |  |
-| `ethnoculturalMinority` |  | x | x |  |  |  |  |  | x |  | x | x |  |
-| `religiousPopulation` |  | x | x |  |  |  |  |  | x |  |  |  |  |
-| `minorityReligionPopulation` |  | x |  |  |  |  |  |  |  |  |  |  |  |
-| `populationAndJobs` |  |  |  |  |  |  |  |  |  |  |  | x |  |
-| `elec_national_left_share` | x | x | x |  |  | x | x |  | x | x | x | x |  |
-| `elec_national_right_share` | x | x | x |  |  | x | x |  | x | x | x | x |  |
-| `elec_national_other_share` | x | x | x |  |  | x | x |  | x | x | x | x |  |
-| `elec_national_turnout_rate` | x | x | x |  |  | x | x |  | x | x | x | x |  |
-| `elec_national_total_votes` | x | x | x |  |  | x | x |  | x | x | x | x |  |
-| `elec_state_left_share` |  | x |  |  |  | x |  |  |  | x |  | x |  |
-| `elec_state_right_share` |  | x |  |  |  | x |  |  |  | x |  | x |  |
-| `elec_state_other_share` |  | x |  |  |  | x |  |  |  | x |  | x |  |
-| `elec_state_turnout_rate` |  |  |  |  |  | x |  |  |  | x |  |  |  |
-| `elec_state_total_votes` |  | x |  |  |  | x |  |  |  | x |  | x |  |
-| `elec_municipal_left_share` | x | x |  |  |  | x |  |  |  | x | x | x |  |
-| `elec_municipal_right_share` | x | x |  |  |  | x |  |  |  | x | x | x |  |
-| `elec_municipal_other_share` | x | x |  |  |  | x |  |  |  | x | x | x |  |
-| `elec_municipal_turnout_rate` | x | x |  |  |  | x |  |  |  | x | x | x |  |
-| `elec_municipal_total_votes` | x | x |  |  |  | x |  |  |  | x | x | x |  |
-| `home_size_m2_mean` |  |  |  |  |  | x |  |  |  |  |  |  |  |
-| `rent_per_m2_mean` |  |  |  |  |  | x |  |  |  |  |  |  |  |
-| `price_per_m2_mean` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `rent_per_home_mean` |  |  |  |  |  |  |  |  |  |  |  | x |  |
-| `price_per_home_mean` |  |  |  |  |  |  |  |  |  |  |  | x |  |
-| `dwellings_built_before_1945_share` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `dwellings_built_1945_1970_share` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `dwellings_built_1970_2000_share` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `dwellings_built_after_2000_share` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `ownerHouseholds` |  | x | x |  |  |  |  |  |  |  |  | x |  |
-| `renterHouseholds` |  | x | x |  |  |  |  |  |  |  |  | x |  |
-| `dwellings` |  | x | x |  |  |  |  |  | x |  |  | x |  |
-| `singlePersonHouseholds` |  |  | x |  | x | x |  |  |  |  | x | x |  |
-| `commuteTimeMean` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `commuteTimeResidentsMean` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `commuteTimeWorkersMean` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `losAtWorkplacesResidentsMean` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `losAtHomesWorkersMean` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `commuteDistanceResidentsMean` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `commuteDistanceWorkersMean` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `commuteSpeedResidentsMean` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `commuteSpeedWorkersMean` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `commuteDistanceMean` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `motorizedCommuters` |  |  | x |  |  |  |  |  |  |  |  | x |  |
-| `incomePerCapitaMean` |  |  |  |  |  |  |  |  |  |  |  | x |  |
-| `giniIndex` |  |  |  |  |  |  |  |  |  | x |  | x |  |
-| `lowIncomeHouseholds` |  |  |  |  |  |  |  |  |  |  |  | x |  |
-| `christianPopulation` |  |  |  |  |  | x | x |  | x |  |  |  |  |
-| `muslimPopulation` |  |  |  |  |  |  | x |  |  |  |  |  |  |
-| `noReligionPopulation` |  |  |  |  |  |  |  |  | x |  |  |  |  |
-| `ethnoculturalMajority` |  |  |  |  |  |  |  |  |  |  |  | x |  |
-| `selfEmployedResidents` |  |  | x |  |  |  |  |  |  |  |  |  |  |
-| `femaleEmployedResidents` |  |  |  |  |  |  |  |  |  |  |  | x |  |
-| `disabledPopulation` |  |  | x |  |  |  |  |  | x |  |  | x |  |
-| `residentsForMoreThan5Years` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `socialStatusIndex` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `socialDynamicsIndex` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `deprivationIndex` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `buildingCount` | x |  |  |  |  |  |  |  |  |  |  |  | x |
-| `residentialBuildingCount` |  |  |  |  |  | x |  |  |  |  |  |  |  |
-| `buildingUnits` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `buildingFootprintArea` |  |  |  |  |  |  |  |  |  |  |  |  | x |
-| `builtFloorArea` |  |  |  |  |  |  |  |  |  |  |  |  | x |
-| `yearBuiltMedian` |  |  |  |  |  |  |  |  |  |  |  | x |  |
-| `buildingHeightMedian` |  |  |  |  |  |  |  |  |  |  |  |  | x |
-| `dwellingsPerBuilding` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `worldpopPopulationEstimate` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `worldpopOverestimation` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `worldpopUnderestimation` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `worldpopOverestimationShare` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `worldpopUnderestimationShare` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `builtAreaPopulationEstimate` |  |  |  |  |  |  |  |  |  |  |  |  | x |
-| `builtAreaOverestimation` |  |  |  |  |  |  |  |  |  |  |  |  | x |
-| `builtAreaUnderestimation` |  |  |  |  |  |  |  |  |  |  |  |  | x |
-| `builtAreaOverestimationShare` |  |  |  |  |  |  |  |  |  |  |  |  | x |
-| `builtAreaUnderestimationShare` |  |  |  |  |  |  |  |  |  |  |  |  | x |
-| `under15Population` |  |  |  | x |  |  |  |  |  |  |  |  |  |
-| `population15to64` |  |  |  | x |  |  |  |  | x |  |  |  |  |
-| `nativeBornPopulation` |  |  |  | x |  |  |  |  |  |  |  |  |  |
-| `bornOtherEUPopulation` |  |  |  | x |  |  |  |  |  |  |  |  |  |
-| `bornOutsideEUPopulation` |  |  |  | x |  |  |  |  |  |  |  |  |  |
-| `sameResidenceLastYear` |  |  |  | x |  |  |  |  |  |  |  |  |  |
-| `movedWithinCountryLastYear` |  |  |  | x |  |  |  |  |  |  |  |  |  |
-| `movedFromAbroadLastYear` |  |  |  | x |  |  |  |  |  |  |  |  |  |
-| `landAreaKm2` |  |  |  | x |  |  |  |  |  |  |  |  |  |
-| `populationDensityKm2` |  |  |  | x |  |  |  |  |  |  |  |  |  |
-| `gdpPerCapitaPps` |  |  |  | x |  |  |  |  |  |  |  |  |  |
-| `householdDisposableIncomePerCapitaPps` |  |  |  | x |  |  |  |  |  |  |  |  |  |
-| `unemploymentRate` |  | x |  | x |  |  |  |  |  |  |  |  |  |
-| `employmentRate20to64` |  |  |  | x |  |  |  |  |  |  |  |  |  |
-| `atRiskOfPovertyRate` |  |  |  | x |  |  |  |  |  |  |  |  |  |
-| `tertiaryEducationShare25to64` |  |  |  | x |  |  |  |  |  |  |  |  |  |
-| `carsPerThousandInhabitants` |  |  |  | x |  |  |  |  |  |  |  |  |  |
-| `commuteTimeResidentsMedian` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `commuteDistanceResidentsMedian` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `commuteDistanceWorkersMedian` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `commuteSpeedResidents` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `municipality_population` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `metro_population` |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| `functional_area_population` |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Column | andorra | canada | chile | eu | euskadi | germany | israel | mexico | spain | taiwan | usa |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| `population` | x | x | x | x | x | x | x | x | x | x | x |
+| `households` |  | x | x |  | x | x | x | x | x | x | x |
+| `adultPopulation` |  | x | x |  |  | x |  | x |  | x |  |
+| `femalePopulation` |  |  | x | x | x | x | x | x | x | x | x |
+| `malePopulation` |  |  | x | x | x | x | x | x | x | x | x |
+| `under18Population` |  | x | x |  |  | x |  | x |  | x | x |
+| `over65Population` |  | x |  | x | x | x | x | x |  | x | x |
+| `births` |  |  |  |  |  |  |  |  |  | x | x |
+| `pregnancies` |  |  |  |  |  |  |  |  |  |  |  |
+| `urbanPopulation` |  |  | x |  |  |  |  |  |  |  | x |
+| `medianAge` |  | x |  |  |  |  | x |  |  | x | x |
+| `cars` |  |  |  |  |  |  |  |  |  |  | x |
+| `educationUniversePopulation` |  |  |  |  |  |  |  |  |  |  |  |
+| `educationPrimaryOrLessPopulation` |  | x | x |  | x |  |  | x | x | x | x |
+| `educationSecondaryPopulation` |  | x | x |  | x |  |  | x | x | x | x |
+| `educationUniversityPopulation` |  | x | x |  | x |  |  |  | x | x | x |
+| `educationOtherTertiaryPopulation` |  | x |  |  | x |  |  |  |  | x | x |
+| `workingAgePopulation` |  |  |  |  |  |  |  |  |  |  |  |
+| `laborForce` |  | x | x |  | x |  |  | x | x |  | x |
+| `employedResidents` |  | x | x | x | x |  |  | x |  |  | x |
+| `unemployedResidents` |  | x | x |  | x |  |  | x |  |  | x |
+| `workplaceJobs` |  |  |  |  |  |  |  |  |  |  |  |
+| `carCommuters` |  | x | x |  |  |  |  |  |  |  | x |
+| `publicTransportCommuters` |  | x | x |  |  |  |  |  |  |  | x |
+| `walkCommuters` |  | x | x |  |  |  |  |  |  |  | x |
+| `bikeCommuters` |  | x | x |  |  |  |  |  |  |  | x |
+| `motorcycleCommuters` |  |  | x |  |  |  |  |  |  |  | x |
+| `motorcycleHouseholds` |  |  |  |  |  |  |  | x |  |  | x |
+| `bicycleHouseholds` |  |  |  |  |  |  |  | x |  |  | x |
+| `carHouseholds` |  |  |  |  |  |  |  | x |  |  | x |
+| `twoCarHouseholds` |  |  |  |  |  |  |  |  |  |  | x |
+| `medianHouseholdIncome` |  | x |  |  |  |  |  |  |  | x | x |
+| `meanHouseholdIncome` |  | x |  |  |  |  |  |  |  | x |  |
+| `povertyPopulation` |  | x |  |  |  |  |  |  |  |  | x |
+| `foreignBornPopulation` | x | x | x | x | x | x | x |  | x |  | x |
+| `ethnoculturalMinority` |  | x | x |  |  |  |  | x |  | x | x |
+| `religiousPopulation` |  | x | x |  |  |  |  | x |  |  |  |
+| `minorityReligionPopulation` |  | x |  |  |  |  |  |  |  |  |  |
+| `populationAndJobs` |  |  |  |  |  |  |  |  |  |  | x |
+| `elec_national_left_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `elec_national_right_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `elec_national_other_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `elec_national_turnout_rate` |  |  |  |  |  |  |  |  |  |  |  |
+| `elec_national_total_votes` |  |  |  |  |  |  |  |  |  |  |  |
+| `elec_state_left_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `elec_state_right_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `elec_state_other_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `elec_state_turnout_rate` |  |  |  |  |  |  |  |  |  |  |  |
+| `elec_state_total_votes` |  |  |  |  |  |  |  |  |  |  |  |
+| `elec_municipal_left_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `elec_municipal_right_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `elec_municipal_other_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `elec_municipal_turnout_rate` |  |  |  |  |  |  |  |  |  |  |  |
+| `elec_municipal_total_votes` |  |  |  |  |  |  |  |  |  |  |  |
+| `home_size_m2_mean` |  |  |  |  |  | x |  |  |  |  |  |
+| `rent_per_m2_mean` |  |  |  |  |  | x |  |  |  |  |  |
+| `price_per_m2_mean` |  |  |  |  |  |  |  |  |  |  |  |
+| `rent_per_home_mean` |  |  |  |  |  |  |  |  |  |  | x |
+| `price_per_home_mean` |  |  |  |  |  |  |  |  |  |  | x |
+| `dwellings_built_before_1945_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `dwellings_built_1945_1970_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `dwellings_built_1970_2000_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `dwellings_built_after_2000_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `ownerHouseholds` |  | x | x |  |  |  |  |  |  |  | x |
+| `renterHouseholds` |  | x | x |  |  |  |  |  |  |  | x |
+| `dwellings` |  | x | x |  |  |  |  | x |  |  | x |
+| `singlePersonHouseholds` |  |  | x |  | x | x |  |  |  | x | x |
+| `commuteTimeMean` |  |  |  |  |  |  |  |  |  |  |  |
+| `commuteTimeResidentsMean` |  |  |  |  |  |  |  |  |  |  |  |
+| `commuteTimeWorkersMean` |  |  |  |  |  |  |  |  |  |  |  |
+| `losAtWorkplacesResidentsMean` |  |  |  |  |  |  |  |  |  |  |  |
+| `losAtHomesWorkersMean` |  |  |  |  |  |  |  |  |  |  |  |
+| `commuteDistanceResidentsMean` |  |  |  |  |  |  |  |  |  |  |  |
+| `commuteDistanceWorkersMean` |  |  |  |  |  |  |  |  |  |  |  |
+| `commuteSpeedResidentsMean` |  |  |  |  |  |  |  |  |  |  |  |
+| `commuteSpeedWorkersMean` |  |  |  |  |  |  |  |  |  |  |  |
+| `commuteDistanceMean` |  |  |  |  |  |  |  |  |  |  |  |
+| `motorizedCommuters` |  |  | x |  |  |  |  |  |  |  | x |
+| `incomePerCapitaMean` |  |  |  |  |  |  |  |  |  |  | x |
+| `giniIndex` |  |  |  |  |  |  |  |  |  |  | x |
+| `lowIncomeHouseholds` |  |  |  |  |  |  |  |  |  |  | x |
+| `christianPopulation` |  |  |  |  |  | x | x | x |  |  |  |
+| `muslimPopulation` |  |  |  |  |  |  | x |  |  |  |  |
+| `noReligionPopulation` |  |  |  |  |  |  |  | x |  |  |  |
+| `ethnoculturalMajority` |  |  |  |  |  |  |  |  |  |  | x |
+| `selfEmployedResidents` |  |  | x |  |  |  |  |  |  |  |  |
+| `femaleEmployedResidents` |  |  |  |  |  |  |  |  |  |  | x |
+| `disabledPopulation` |  |  | x |  |  |  |  | x |  |  | x |
+| `residentsForMoreThan5Years` |  |  |  |  |  |  |  |  |  |  |  |
+| `socialStatusIndex` |  |  |  |  |  |  |  |  |  |  |  |
+| `socialDynamicsIndex` |  |  |  |  |  |  |  |  |  |  |  |
+| `deprivationIndex` |  |  |  |  |  |  |  |  |  |  |  |
+| `buildingCount` | x |  |  |  |  |  |  |  |  |  |  |
+| `residentialBuildingCount` |  |  |  |  |  | x |  |  |  |  |  |
+| `buildingUnits` |  |  |  |  |  |  |  |  |  |  |  |
+| `buildingFootprintArea` |  |  |  |  |  |  |  |  |  |  |  |
+| `builtFloorArea` |  |  |  |  |  |  |  |  |  |  |  |
+| `yearBuiltMedian` |  |  |  |  |  |  |  |  |  |  | x |
+| `buildingHeightMedian` |  |  |  |  |  |  |  |  |  |  |  |
+| `dwellingsPerBuilding` |  |  |  |  |  |  |  |  |  |  |  |
+| `worldpopPopulationEstimate` |  |  |  |  |  |  |  |  |  |  |  |
+| `worldpopOverestimation` |  |  |  |  |  |  |  |  |  |  |  |
+| `worldpopUnderestimation` |  |  |  |  |  |  |  |  |  |  |  |
+| `worldpopOverestimationShare` |  |  |  |  |  |  |  |  |  |  |  |
+| `worldpopUnderestimationShare` |  |  |  |  |  |  |  |  |  |  |  |
+| `builtAreaPopulationEstimate` |  |  |  |  |  |  |  |  |  |  |  |
+| `builtAreaOverestimation` |  |  |  |  |  |  |  |  |  |  |  |
+| `builtAreaUnderestimation` |  |  |  |  |  |  |  |  |  |  |  |
+| `builtAreaOverestimationShare` |  |  |  |  |  |  |  |  |  |  |  |
+| `builtAreaUnderestimationShare` |  |  |  |  |  |  |  |  |  |  |  |
+| `under15Population` |  |  |  | x |  |  |  |  |  |  |  |
+| `population15to64` |  |  |  | x |  |  |  | x |  |  |  |
+| `nativeBornPopulation` |  |  |  | x |  |  |  |  |  |  |  |
+| `bornOtherEUPopulation` |  |  |  | x |  |  |  |  |  |  |  |
+| `bornOutsideEUPopulation` |  |  |  | x |  |  |  |  |  |  |  |
+| `sameResidenceLastYear` |  |  |  | x |  |  |  |  |  |  |  |
+| `movedWithinCountryLastYear` |  |  |  | x |  |  |  |  |  |  |  |
+| `movedFromAbroadLastYear` |  |  |  | x |  |  |  |  |  |  |  |
+| `landAreaKm2` |  |  |  | x |  |  |  |  |  |  |  |
+| `populationDensityKm2` |  |  |  | x |  |  |  |  |  |  |  |
+| `gdpPerCapitaPps` |  |  |  | x |  |  |  |  |  |  |  |
+| `householdDisposableIncomePerCapitaPps` |  |  |  | x |  |  |  |  |  |  |  |
+| `unemploymentRate` |  | x |  | x |  |  |  |  |  |  |  |
+| `employmentRate20to64` |  |  |  | x |  |  |  |  |  |  |  |
+| `atRiskOfPovertyRate` |  |  |  | x |  |  |  |  |  |  |  |
+| `tertiaryEducationShare25to64` |  |  |  | x |  |  |  |  |  |  |  |
+| `carsPerThousandInhabitants` |  |  |  | x |  |  |  |  |  |  |  |
+| `commuteTimeResidentsMedian` |  |  |  |  |  |  |  |  |  |  |  |
+| `commuteDistanceResidentsMedian` |  |  |  |  |  |  |  |  |  |  |  |
+| `commuteDistanceWorkersMedian` |  |  |  |  |  |  |  |  |  |  |  |
+| `commuteSpeedResidents` |  |  |  |  |  |  |  |  |  |  |  |
+| `municipality_population` |  |  |  |  |  |  |  |  |  |  |  |
+| `metro_population` |  |  |  |  |  |  |  |  |  |  |  |
+| `functional_area_population` |  |  |  |  |  |  |  |  |  |  |  |
+| `streetBetweenness1km` |  |  |  |  |  |  |  |  |  |  |  |
+| `streetHarmonicCloseness1km` |  |  |  |  |  |  |  |  |  |  |  |
+| `streetLength1km` |  |  |  |  |  |  |  |  |  |  |  |
+| `streetBetweenness3km` |  |  |  |  |  |  |  |  |  |  |  |
+| `streetHarmonicCloseness3km` |  |  |  |  |  |  |  |  |  |  |  |
+| `streetLength3km` |  |  |  |  |  |  |  |  |  |  |  |
+| `nNodes1km` |  |  |  |  |  |  |  |  |  |  |  |
+| `streetLength_per_km2_radius_1km` |  |  |  |  |  |  |  |  |  |  |  |
+| `nNodes_per_km2_radius_1km` |  |  |  |  |  |  |  |  |  |  |  |
+| `nNodes3km` |  |  |  |  |  |  |  |  |  |  |  |
+| `streetLength_per_km2_radius_3km` |  |  |  |  |  |  |  |  |  |  |  |
+| `nNodes_per_km2_radius_3km` |  |  |  |  |  |  |  |  |  |  |  |
+| `streetBetweenness10km` |  |  |  |  |  |  |  |  |  |  |  |
+| `householdSizeMean` |  | x |  |  | x |  | x |  |  |  | x |
+| `households2Persons` |  |  |  |  | x | x |  |  |  |  |  |
+| `households6PlusPersons` |  |  |  |  | x | x |  |  |  |  |  |
+| `ageMean` |  | x |  |  |  | x |  |  |  |  |  |
+| `population15plus` |  |  |  |  |  |  |  | x |  | x |  |
+| `population16plus` |  |  |  |  | x |  |  |  |  |  | x |
+| `population18to24` |  |  | x |  |  |  |  | x |  |  |  |
+| `population60plus` |  |  | x |  |  |  |  | x |  |  |  |
+| `employmentRate` |  | x |  |  |  |  | x |  |  |  |  |
+| `workplace_jobs_total` |  |  |  |  |  |  |  |  |  |  |  |
+| `car_trip_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `employerShuttleCommuters` |  |  |  |  |  |  |  |  |  |  |  |
+| `otherModeCommuters` |  |  |  |  |  |  |  |  |  |  |  |
+| `transit_trip_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `walk_trip_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `worldpop_adultPopulation` |  |  |  |  |  |  |  |  |  |  |  |
+| `gba_buildingCount` |  |  |  |  |  |  |  |  |  |  |  |
+| `gba_buildingFootprintArea` |  |  |  |  |  |  |  |  |  |  |  |
+| `gba_buildingHeightMedian` |  |  |  |  |  |  |  |  |  |  |  |
+| `gba_builtFloorArea` |  |  |  |  |  |  |  |  |  |  |  |
+| `gba_builtAreaPopulationEstimate` |  |  |  |  |  |  |  |  |  |  |  |
+| `worldpop_femalePopulation` |  |  |  |  |  |  |  |  |  |  |  |
+| `worldpop_malePopulation` |  |  |  |  |  |  |  |  |  |  |  |
+| `worldpop_over65Population` |  |  |  |  |  |  |  |  |  |  |  |
+| `gba_builtAreaOverestimationShare` |  |  |  |  |  |  |  |  |  |  |  |
+| `worldpop_population` |  |  |  |  |  |  |  |  |  |  |  |
+| `gba_builtAreaOverestimation` |  |  |  |  |  |  |  |  |  |  |  |
+| `gba_builtAreaUnderestimation` |  |  |  |  |  |  |  |  |  |  |  |
+| `worldpop_under18Population` |  |  |  |  |  |  |  |  |  |  |  |
+| `gba_builtAreaUnderestimationShare` |  |  |  |  |  |  |  |  |  |  |  |
+| `worldpop_urbanPopulation` |  |  |  |  |  |  |  |  |  |  |  |
+| `census_grid_population` |  |  |  | x |  |  |  |  |  |  |  |
+| `census_grid_malePopulation` |  |  |  | x |  |  |  |  |  |  |  |
+| `census_grid_femalePopulation` |  |  |  | x |  |  |  |  |  |  |  |
+| `census_grid_under15Population` |  |  |  | x |  |  |  |  |  |  |  |
+| `census_grid_population15to64` |  |  |  | x |  |  |  |  |  |  |  |
+| `census_grid_over65Population` |  |  |  | x |  |  |  |  |  |  |  |
+| `census_grid_landAreaKm2` |  |  |  | x |  |  |  |  |  |  |  |
+| `eurostat_population` |  |  |  | x |  |  |  |  |  |  |  |
+| `eurostat_populationDensityKm2` |  |  |  | x |  |  |  |  |  |  |  |
+| `lau_population` |  |  |  | x |  |  |  |  |  |  |  |
+| `lau_landAreaKm2` |  |  |  | x |  |  |  |  |  |  |  |
+| `census_grid_sameResidenceLastYear` |  |  |  | x |  |  |  |  |  |  |  |
+| `census_grid_movedWithinCountryLastYear` |  |  |  | x |  |  |  |  |  |  |  |
+| `census_grid_movedFromAbroadLastYear` |  |  |  | x |  |  |  |  |  |  |  |
+| `eurostat_tertiaryEducationShare25to64` |  |  |  | x |  |  |  |  |  |  |  |
+| `census_grid_nativeBornPopulation` |  |  |  | x |  |  |  |  |  |  |  |
+| `census_grid_bornOtherEUPopulation` |  |  |  | x |  |  |  |  |  |  |  |
+| `census_grid_bornOutsideEUPopulation` |  |  |  | x |  |  |  |  |  |  |  |
+| `census_grid_foreignBornPopulation` |  |  |  | x |  |  |  |  |  |  |  |
+| `eurostat_atRiskOfPovertyRate` |  |  |  | x |  |  |  |  |  |  |  |
+| `eurostat_gdpPerCapitaPps` |  |  |  | x |  |  |  |  |  |  |  |
+| `eurostat_householdDisposableIncomePerCapitaPps` |  |  |  | x |  |  |  |  |  |  |  |
+| `census_grid_employedResidents` |  |  |  | x |  |  |  |  |  |  |  |
+| `eurostat_unemploymentRate` |  |  |  | x |  |  |  |  |  |  |  |
+| `eurostat_employmentRate20to64` |  |  |  | x |  |  |  |  |  |  |  |
+| `eurostat_carsPerThousandInhabitants` |  |  |  | x |  |  |  |  |  |  |  |
+| `unbuildable_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `park_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `water_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `sea_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `protected_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `forest_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `age0To4Years` |  | x |  |  |  |  |  |  |  |  |  |
+| `age5To9Years` |  | x |  |  |  |  |  |  |  |  |  |
+| `age10To14Years` |  | x |  |  |  |  |  |  |  |  |  |
+| `age15To19Years` |  | x |  |  |  |  |  |  |  |  |  |
+| `age20To24Years` |  | x |  |  |  |  |  |  |  |  |  |
+| `age25To29Years` |  | x |  |  |  |  |  |  |  |  |  |
+| `age30To34Years` |  | x |  |  |  |  |  |  |  |  |  |
+| `age35To39Years` |  | x |  |  |  |  |  |  |  |  |  |
+| `age40To44Years` |  | x |  |  |  |  |  |  |  |  |  |
+| `age45To49Years` |  | x |  |  |  |  |  |  |  |  |  |
+| `age50To54Years` |  | x |  |  |  |  |  |  |  |  |  |
+| `age55To59Years` |  | x |  |  |  |  |  |  |  |  |  |
+| `age60To64Years` |  | x |  |  |  |  |  |  |  |  |  |
+| `age65To69Years` |  | x |  |  |  |  |  |  |  |  |  |
+| `age70To74Years` |  | x |  |  |  |  |  |  |  |  |  |
+| `age75To79Years` |  | x |  |  |  |  |  |  |  |  |  |
+| `age80To84Years` |  | x |  |  |  |  |  |  |  |  |  |
+| `age75YearsAndOver` |  |  |  |  |  |  |  |  |  |  |  |
+| `age80YearsAndOver` |  |  |  |  |  |  |  |  |  |  |  |
+| `age85YearsAndOver` |  | x |  |  |  |  |  |  |  |  |  |
+| `ruralPopulation` |  |  | x |  |  |  |  |  |  |  |  |
+| `householdPopulation` |  |  |  |  |  |  |  |  |  |  |  |
+| `households3Persons` |  |  |  |  |  | x |  |  |  |  |  |
+| `households4Persons` |  |  |  |  |  | x |  |  |  |  |  |
+| `households5Persons` |  |  |  |  |  | x |  |  |  |  |  |
+| `households5PlusPersons` |  |  |  |  |  |  |  |  |  |  |  |
+| `noCarHouseholds` |  |  |  |  |  |  |  |  |  |  |  |
+| `oneCarHouseholds` |  |  |  |  |  |  |  |  |  |  |  |
+| `occupiedDwellings` |  |  |  |  |  |  |  | x |  |  |  |
+| `unoccupiedDwellings` |  |  |  |  |  |  |  |  |  |  |  |
+| `vacantDwellings` |  |  |  |  |  |  |  | x |  |  |  |
+| `ownerOccupiedDwellings` |  |  |  |  |  |  |  |  |  |  |  |
+| `rentedDwellings` |  |  |  |  |  |  |  |  |  |  |  |
+| `foreignCitizenPopulation` |  |  |  |  |  |  |  |  |  |  |  |
+| `educationHigherPopulation` |  |  |  |  |  |  |  |  |  |  |  |
+| `educationUnknownPopulation` |  |  |  |  |  |  |  |  |  |  |  |
+| `busCommuters` |  |  |  |  |  |  |  |  |  |  |  |
+| `trainCommuters` |  |  |  |  |  |  |  |  |  |  |  |
+| `carDriverCommuters` |  |  |  |  |  |  |  |  |  |  |  |
+| `carPassengerCommuters` |  |  |  |  |  |  |  |  |  |  |  |
+| `catholicPopulation` |  |  |  |  |  |  |  |  |  |  |  |
+| `orthodoxPopulation` |  |  |  |  |  |  |  |  |  |  |  |
+| `jewishPopulation` |  |  |  |  |  |  | x |  |  |  |  |
+| `protestantPopulation` |  |  |  |  |  |  |  |  |  |  |  |
 
 ## Global columns no source supplies yet
 
@@ -357,6 +607,21 @@ Every city-science city ends up with the same column names for the same concept 
 - `educationUniversePopulation`
 - `workingAgePopulation`
 - `workplaceJobs`
+- `elec_national_left_share`
+- `elec_national_right_share`
+- `elec_national_other_share`
+- `elec_national_turnout_rate`
+- `elec_national_total_votes`
+- `elec_state_left_share`
+- `elec_state_right_share`
+- `elec_state_other_share`
+- `elec_state_turnout_rate`
+- `elec_state_total_votes`
+- `elec_municipal_left_share`
+- `elec_municipal_right_share`
+- `elec_municipal_other_share`
+- `elec_municipal_turnout_rate`
+- `elec_municipal_total_votes`
 - `price_per_m2_mean`
 - `commuteTimeMean`
 - `commuteTimeResidentsMean`
@@ -373,12 +638,20 @@ Every city-science city ends up with the same column names for the same concept 
 - `socialDynamicsIndex`
 - `deprivationIndex`
 - `buildingUnits`
+- `buildingFootprintArea`
+- `builtFloorArea`
+- `buildingHeightMedian`
 - `dwellingsPerBuilding`
 - `worldpopPopulationEstimate`
 - `worldpopOverestimation`
 - `worldpopUnderestimation`
 - `worldpopOverestimationShare`
 - `worldpopUnderestimationShare`
+- `builtAreaPopulationEstimate`
+- `builtAreaOverestimation`
+- `builtAreaUnderestimation`
+- `builtAreaOverestimationShare`
+- `builtAreaUnderestimationShare`
 - `commuteTimeResidentsMedian`
 - `commuteDistanceResidentsMedian`
 - `commuteDistanceWorkersMedian`
@@ -386,5 +659,65 @@ Every city-science city ends up with the same column names for the same concept 
 - `municipality_population`
 - `metro_population`
 - `functional_area_population`
+- `streetBetweenness1km`
+- `streetHarmonicCloseness1km`
+- `streetLength1km`
+- `streetBetweenness3km`
+- `streetHarmonicCloseness3km`
+- `streetLength3km`
+- `nNodes1km`
+- `streetLength_per_km2_radius_1km`
+- `nNodes_per_km2_radius_1km`
+- `nNodes3km`
+- `streetLength_per_km2_radius_3km`
+- `nNodes_per_km2_radius_3km`
+- `streetBetweenness10km`
+- `workplace_jobs_total`
+- `car_trip_share`
+- `employerShuttleCommuters`
+- `otherModeCommuters`
+- `transit_trip_share`
+- `walk_trip_share`
+- `worldpop_adultPopulation`
+- `gba_buildingCount`
+- `gba_buildingFootprintArea`
+- `gba_buildingHeightMedian`
+- `gba_builtFloorArea`
+- `gba_builtAreaPopulationEstimate`
+- `worldpop_femalePopulation`
+- `worldpop_malePopulation`
+- `worldpop_over65Population`
+- `gba_builtAreaOverestimationShare`
+- `worldpop_population`
+- `gba_builtAreaOverestimation`
+- `gba_builtAreaUnderestimation`
+- `worldpop_under18Population`
+- `gba_builtAreaUnderestimationShare`
+- `worldpop_urbanPopulation`
+- `unbuildable_share`
+- `park_share`
+- `water_share`
+- `sea_share`
+- `protected_share`
+- `forest_share`
+- `age75YearsAndOver`
+- `age80YearsAndOver`
+- `householdPopulation`
+- `households5PlusPersons`
+- `noCarHouseholds`
+- `oneCarHouseholds`
+- `unoccupiedDwellings`
+- `ownerOccupiedDwellings`
+- `rentedDwellings`
+- `foreignCitizenPopulation`
+- `educationHigherPopulation`
+- `educationUnknownPopulation`
+- `busCommuters`
+- `trainCommuters`
+- `carDriverCommuters`
+- `carPassengerCommuters`
+- `catholicPopulation`
+- `orthodoxPopulation`
+- `protestantPopulation`
 
 `dwellings_built_before_1945_share`, `dwellings_built_1945_1970_share`, `dwellings_built_1970_2000_share`, `dwellings_built_after_2000_share` are not listed above: `year_built.py` computes them from any source that has construction-year counts (see `reference/year_built_bands.json`).

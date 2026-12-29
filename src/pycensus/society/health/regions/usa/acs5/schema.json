@@ -208,7 +208,14 @@
     "state",
     "nation"
    ],
-   "country_column": "disability_universe"
+   "country_column": "disability_universe",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "disabilityPopulation",
@@ -251,7 +258,14 @@
     "state",
     "nation"
    ],
-   "country_column": "disabilityPopulation"
+   "country_column": "disabilityPopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "health_insurance_universe",
@@ -282,7 +296,14 @@
     "state",
     "nation"
    ],
-   "country_column": "health_insurance_universe"
+   "country_column": "health_insurance_universe",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "uninsuredPopulation",
@@ -331,7 +352,14 @@
     "state",
     "nation"
    ],
-   "country_column": "uninsuredPopulation"
+   "country_column": "uninsuredPopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

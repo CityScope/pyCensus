@@ -6,91 +6,182 @@
    "definition": "City bus share on all trips.",
    "type": "percentage",
    "unit": "share (0-1)",
-   "country_column": "bus_trip_share"
+   "country_column": "bus_trip_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "car_trip_share": {
    "info": "Car share of residents' trips",
    "definition": "Car share of residents' trips.",
    "type": "percentage",
    "unit": "%",
-   "country_column": "car_trip_share"
+   "country_column": "car_trip_share",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   "green_commute_share": {
    "info": "Public transport + non-motorised share on commuting /",
    "definition": "Public transport + non-motorised share on commuting / school trips.",
    "type": "percentage",
    "unit": "share (0-1)",
-   "country_column": "green_commute_share"
+   "country_column": "green_commute_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "motorcycle_trip_share": {
    "info": "Private motorcycle share on all trips",
    "definition": "Private motorcycle share on all trips.",
    "type": "percentage",
    "unit": "share (0-1)",
-   "country_column": "motorcycle_trip_share"
+   "country_column": "motorcycle_trip_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "mrt_trip_share": {
    "info": "MRT share on all trips",
    "definition": "MRT share on all trips.",
    "type": "percentage",
    "unit": "share (0-1)",
-   "country_column": "mrt_trip_share"
+   "country_column": "mrt_trip_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "nonmotorised_commute_share": {
    "info": "Walking and cycling share on commuting / school trips",
    "definition": "Walking and cycling share on commuting / school trips.",
    "type": "percentage",
    "unit": "share (0-1)",
-   "country_column": "nonmotorised_commute_share"
+   "country_column": "nonmotorised_commute_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "private_motorised_commute_share": {
    "info": "Private motorcycle and car share on commuting / school trips",
    "definition": "Private motorcycle and car share on commuting / school trips.",
    "type": "percentage",
    "unit": "share (0-1)",
-   "country_column": "private_motorised_commute_share"
+   "country_column": "private_motorised_commute_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "sample_commute_trips": {
    "info": "Surveyed commuting / school trips behind the traffic-zone",
    "definition": "Surveyed commuting / school trips behind the traffic-zone shares (2010).",
    "type": "count",
    "unit": "trips",
-   "country_column": "sample_commute_trips"
+   "country_column": "sample_commute_trips",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "sample_out_yesterday": {
    "info": "Surveyed residents who went out the day before",
    "definition": "Surveyed residents who went out the day before.",
    "type": "count",
    "unit": "persons",
-   "country_column": "sample_out_yesterday"
+   "country_column": "sample_out_yesterday",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "taxi_trip_share": {
    "info": "Taxi share on all trips",
    "definition": "Taxi share on all trips.",
    "type": "percentage",
    "unit": "share (0-1)",
-   "country_column": "taxi_trip_share"
+   "country_column": "taxi_trip_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "transit_commute_share": {
    "info": "Public transport share of vehicle uses on commuting /",
    "definition": "Public transport share of vehicle uses on commuting / school trips.",
    "type": "percentage",
    "unit": "share (0-1)",
-   "country_column": "transit_commute_share"
+   "country_column": "transit_commute_share",
+   "scope": "region",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
+   ]
   },
   "transit_trip_share": {
    "info": "Public transport share of residents' trips",
    "definition": "Public transport share of residents' trips.",
    "type": "percentage",
    "unit": "%",
-   "country_column": "transit_trip_share"
+   "country_column": "transit_trip_share",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   "walk_trip_share": {
    "info": "Walking share of residents' trips",
    "definition": "Walking share of residents' trips.",
    "type": "percentage",
    "unit": "%",
-   "country_column": "walk_trip_share"
+   "country_column": "walk_trip_share",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   }
  }
 }

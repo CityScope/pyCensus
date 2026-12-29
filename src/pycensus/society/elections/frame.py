@@ -13,6 +13,8 @@ with a finer H3 grid (res 8..11 chosen so it has >= ~30 sub-cells), sub-cells ar
 split in proportion to the sub-cells in each parent. Counts are summed in the cell, shares are recomputed from the summed counts.
 """
 from __future__ import annotations
+from typing import TYPE_CHECKING
+from typing import Union
 
 import json
 import re
@@ -22,6 +24,9 @@ from typing import Dict, Iterable, Optional
 
 import numpy as np
 import pandas as pd
+
+if TYPE_CHECKING:
+    import geopandas as gpd
 
 
 def slugify(s: str) -> str:
@@ -37,7 +42,7 @@ def slugify(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "_", s.lower()).strip("_") or "x"
 
 
-def load_blocs(path) -> dict:
+def load_blocs(path: Union[str, Path]) -> dict:
     """The party-to-bloc file of an election.
 
     Args:
@@ -121,7 +126,7 @@ def order_columns(df: pd.DataFrame) -> pd.DataFrame:
     return df[keys + [c for c in df.columns if c not in keys]]
 
 
-def h3_weights(gdf, res: int = 8, id_col: str = "GEOID") -> pd.DataFrame:
+def h3_weights(gdf: gpd.GeoDataFrame, res: int = 8, id_col: str = "GEOID") -> pd.DataFrame:
     """Polygon -> res cell area weights: DataFrame [id_col, h3_cell, w] (w sums to 1 per polygon).
 
     Args:

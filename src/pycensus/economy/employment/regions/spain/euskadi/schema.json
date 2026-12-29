@@ -6,28 +6,56 @@
    "definition": "Eustat municipal statistic 'employedResidents' (BDE table PX_050407_cempa_empa_pa12.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
    "type": "count",
    "unit": "",
-   "country_column": "employedResidents"
+   "country_column": "employedResidents",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "inactivePopulation": {
    "info": "Eustat municipal statistic 'inactivePopulation'",
    "definition": "Eustat municipal statistic 'inactivePopulation' (BDE table PX_050407_cempa_empa_pa12.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
    "type": "count",
    "unit": "",
-   "country_column": "inactivePopulation"
+   "country_column": "inactivePopulation",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "laborForce": {
    "info": "Eustat municipal statistic 'laborForce'",
    "definition": "Eustat municipal statistic 'laborForce' (BDE table PX_050407_cempa_empa_pa12.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
    "type": "count",
    "unit": "",
-   "country_column": "laborForce"
+   "country_column": "laborForce",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "unemployedResidents": {
    "info": "Eustat municipal statistic 'unemployedResidents'",
    "definition": "Eustat municipal statistic 'unemployedResidents' (BDE table PX_050407_cempa_empa_pa12.px, latest vintage: age/sex/birthplace/nationality 2025-01-01, education Census 2021, activity 2025, households & tenure 2024, income latest year).",
    "type": "count",
    "unit": "",
-   "country_column": "unemployedResidents"
+   "country_column": "unemployedResidents",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

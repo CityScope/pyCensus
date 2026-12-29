@@ -27,7 +27,7 @@ from typing import Dict, List
 # statistical district with population data in the sources this module
 # uses -- both the CBS statistical-area layer and the iplan jurisdiction
 # layer were queried live for a known West Bank settlement (Ariel) and
-# returned zero features from either (verified 2026-08-19). See
+# returned zero features from either. See
 # EXCLUDED_MACHOZ / MACHOZ_TO_DISTRICT_CODE below for the defensive
 # runtime filter this backs.
 DISTRICT_CODES: Dict[str, str] = {
@@ -51,7 +51,7 @@ DISTRICT_ABBR: Dict[str, str] = {
 
 # Hebrew names for districts -- these are the exact ``Machoz`` field
 # values returned by the real iplan jurisdiction layer
-# (IPLAN_JURISDICTION_URL), verified live 2026-08-20 (Be'er Sheva,
+# (IPLAN_JURISDICTION_URL) (Be'er Sheva,
 # CR_LAMAS=9000, returns Machoz="דרום").
 DISTRICT_HEBREW: Dict[str, str] = {
     "Northern (Tzfon)": "צפון",
@@ -74,7 +74,7 @@ MACHOZ_TO_DISTRICT_CODE: Dict[str, str] = {
 # Defensive list of ``Machoz`` values that must never be treated as a real
 # district, applied as a runtime filter in geography.py even though live
 # queries against both real boundary sources never actually return them
-# (verified 2026-08-19 via a known West Bank settlement, Ariel, returning
+# ( via a known West Bank settlement, Ariel, returning
 # zero features). Kept as defense in depth, not because it was observed to
 # trigger.
 EXCLUDED_MACHOZ: List[str] = [
@@ -229,7 +229,7 @@ LATEST_YEAR: Dict[str, int] = {
 
 # Real, live, unauthenticated ArcGIS FeatureServer layer for CBS Census 2022
 # locality-level population/housing attributes (layer id 1, not 0 -- verified
-# live 2026-08-20). Item title "שכבת יישובים 2021 נתוני מפקד 2022" ("2021
+#). Item title "שכבת יישובים 2021 נתוני מפקד 2022" ("2021
 # localities layer, 2022 census data"), hosted on CBS's own ArcGIS org
 # (services8.arcgis.com/JcXY3lLZni6BK4El). Query SETL_CODE=9000 (Be'er Sheva)
 # -> pop_approx=217580.0, matching this project's independently-known figure.
@@ -243,7 +243,7 @@ CENSUS_SETL_2022_URL: str = (
 # statistical-area-level attributes (finer than locality) -- a separate
 # CBS-owned hosted layer, item id c676b1971f974f5cbd8f209497224b40
 # ("נתוני מפקד האוכלוסין 2022 לפי אזורים סטטיסטיים בישראל", owner "yigalm",
-# accessInformation = CBS itself), verified live 2026-08-20: fields
+# accessInformation = CBS itself): fields
 # SEMEL_YISHUV (locality code, joins to CENSUS_SETL_2022_URL's SETL_CODE),
 # YISHUV_STAT_2022 (statistical-area GEOID), pop_approx and the same
 # attribute field names as the locality layer. Querying
@@ -256,7 +256,7 @@ CENSUS_STAT_2022_URL: str = (
 
 # Real, live, unauthenticated ArcGIS FeatureServer layer for CBS's
 # statistical-area *boundary* geometry (owner "sysdata", CBS's official
-# GIS account) -- verified live 2026-08-20: fields SEMEL_YISHUV (locality
+# GIS account): fields SEMEL_YISHUV (locality
 # code), YISHUV_STAT_2022 (statistical-area GEOID, joins to
 # CENSUS_STAT_2022_URL's field of the same name), SHEM_YISHUV_ENGLISH.
 # Querying SEMEL_YISHUV=9000 returns the same 83 Be'er Sheva statistical
@@ -269,7 +269,7 @@ STAT_AREAS_2022_URL: str = (
 # Real, live, unauthenticated ArcGIS Server MapServer layer -- the Israel
 # Planning Administration's (iplan.gov.il) municipal jurisdiction
 # boundaries ("גבולות שיפוט", ownership: gov.il's own ArcGIS Server, not
-# ArcGIS Online), verified live 2026-08-20: fields CR_LAMAS (locality
+# ArcGIS Online): fields CR_LAMAS (locality
 # code, string type, joins to CENSUS_SETL_2022_URL's SETL_CODE), Muni_Eng,
 # Machoz (district, Hebrew, matches DISTRICT_HEBREW's values exactly).
 # Querying CR_LAMAS='9000' returns Be'er Sheva's real jurisdiction

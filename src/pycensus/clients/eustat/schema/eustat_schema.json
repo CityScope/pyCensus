@@ -25,6 +25,13 @@
     "municipality",
     "territory",
     "autonomous_community"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -48,6 +55,13 @@
     "municipality",
     "territory",
     "autonomous_community"
+   ],
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -72,6 +86,13 @@
     "municipality",
     "territory",
     "autonomous_community"
+   ],
+   "scope": "region",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   }
  ],

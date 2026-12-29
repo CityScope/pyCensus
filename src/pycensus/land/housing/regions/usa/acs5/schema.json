@@ -210,7 +210,14 @@
     "state",
     "nation"
    ],
-   "country_column": "householdsRenter"
+   "country_column": "householdsRenter",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "rentBurdenPopulation",
@@ -242,7 +249,14 @@
     "state",
     "nation"
    ],
-   "country_column": "rentBurdenPopulation"
+   "country_column": "rentBurdenPopulation",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "rentBurdened",
@@ -278,7 +292,14 @@
     "state",
     "nation"
    ],
-   "country_column": "rentBurdened"
+   "country_column": "rentBurdened",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "rentMedianGross",
@@ -310,7 +331,14 @@
     "state",
     "nation"
    ],
-   "country_column": "rentMedianGross"
+   "country_column": "rentMedianGross",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "housingUnits",
@@ -342,7 +370,14 @@
     "state",
     "nation"
    ],
-   "country_column": "housingUnits"
+   "country_column": "housingUnits",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "vacantHousingUnits",
@@ -375,7 +410,14 @@
     "state",
     "nation"
    ],
-   "country_column": "vacantHousingUnits"
+   "country_column": "vacantHousingUnits",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "unitsDetached1",
@@ -408,7 +450,14 @@
     "state",
     "nation"
    ],
-   "country_column": "unitsDetached1"
+   "country_column": "unitsDetached1",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "unitsAttached1",
@@ -441,7 +490,14 @@
     "state",
     "nation"
    ],
-   "country_column": "unitsAttached1"
+   "country_column": "unitsAttached1",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "unitsSmallMulti2to9",
@@ -476,7 +532,14 @@
     "state",
     "nation"
    ],
-   "country_column": "unitsSmallMulti2to9"
+   "country_column": "unitsSmallMulti2to9",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "unitsMulti10to19",
@@ -509,7 +572,14 @@
     "state",
     "nation"
    ],
-   "country_column": "unitsMulti10to19"
+   "country_column": "unitsMulti10to19",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "unitsMulti20Plus",
@@ -543,7 +613,14 @@
     "state",
     "nation"
    ],
-   "country_column": "unitsMulti20Plus"
+   "country_column": "unitsMulti20Plus",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "unitsMobileHome",
@@ -576,7 +653,14 @@
     "state",
     "nation"
    ],
-   "country_column": "unitsMobileHome"
+   "country_column": "unitsMobileHome",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "homeValueMedian",
@@ -608,7 +692,14 @@
     "state",
     "nation"
    ],
-   "country_column": "homeValueMedian"
+   "country_column": "homeValueMedian",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "contractRentMedian",
@@ -640,7 +731,14 @@
     "state",
     "nation"
    ],
-   "country_column": "contractRentMedian"
+   "country_column": "contractRentMedian",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "rentBurdenMedian",
@@ -672,7 +770,14 @@
     "state",
     "nation"
    ],
-   "country_column": "rentBurdenMedian"
+   "country_column": "rentBurdenMedian",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    100
+   ]
   },
   {
    "feature_name": "yearBuiltMedian",
@@ -704,7 +809,14 @@
     "state",
     "nation"
    ],
-   "country_column": "yearBuiltMedian"
+   "country_column": "yearBuiltMedian",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "feature_name": "roomsMedian",
@@ -736,7 +848,14 @@
     "state",
     "nation"
    ],
-   "country_column": "roomsMedian"
+   "country_column": "roomsMedian",
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -769,7 +888,14 @@
     "state",
     "nation"
    ],
-   "country_column": "dwellings_built_universe"
+   "country_column": "dwellings_built_universe",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -803,7 +929,14 @@
     "state",
     "nation"
    ],
-   "country_column": "dwellingsBuilt2020OrLater"
+   "country_column": "dwellingsBuilt2020OrLater",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -837,7 +970,14 @@
     "state",
     "nation"
    ],
-   "country_column": "dwellingsBuilt2010To2019"
+   "country_column": "dwellingsBuilt2010To2019",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -871,7 +1011,14 @@
     "state",
     "nation"
    ],
-   "country_column": "dwellingsBuilt2000To2009"
+   "country_column": "dwellingsBuilt2000To2009",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -905,7 +1052,14 @@
     "state",
     "nation"
    ],
-   "country_column": "dwellingsBuilt1990To1999"
+   "country_column": "dwellingsBuilt1990To1999",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -939,7 +1093,14 @@
     "state",
     "nation"
    ],
-   "country_column": "dwellingsBuilt1980To1989"
+   "country_column": "dwellingsBuilt1980To1989",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -973,7 +1134,14 @@
     "state",
     "nation"
    ],
-   "country_column": "dwellingsBuilt1970To1979"
+   "country_column": "dwellingsBuilt1970To1979",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -1007,7 +1175,14 @@
     "state",
     "nation"
    ],
-   "country_column": "dwellingsBuilt1960To1969"
+   "country_column": "dwellingsBuilt1960To1969",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -1041,7 +1216,14 @@
     "state",
     "nation"
    ],
-   "country_column": "dwellingsBuilt1950To1959"
+   "country_column": "dwellingsBuilt1950To1959",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -1075,7 +1257,14 @@
     "state",
     "nation"
    ],
-   "country_column": "dwellingsBuilt1940To1949"
+   "country_column": "dwellingsBuilt1940To1949",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -1109,7 +1298,14 @@
     "state",
     "nation"
    ],
-   "country_column": "dwellingsBuilt1939OrEarlier"
+   "country_column": "dwellingsBuilt1939OrEarlier",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

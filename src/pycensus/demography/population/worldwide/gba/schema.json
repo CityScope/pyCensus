@@ -36,7 +36,14 @@
     "building",
     "h3"
    ],
-   "country_column": "buildingCount"
+   "country_column": "buildingCount",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "buildings",
@@ -65,7 +72,14 @@
     "building",
     "h3"
    ],
-   "country_column": "buildingFootprintArea"
+   "country_column": "buildingFootprintArea",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "buildings",
@@ -94,7 +108,14 @@
     "building",
     "h3"
    ],
-   "country_column": "builtFloorArea"
+   "country_column": "builtFloorArea",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "buildings",
@@ -123,7 +144,14 @@
     "building",
     "h3"
    ],
-   "country_column": "buildingHeightMedian"
+   "country_column": "buildingHeightMedian",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "populationEstimates",
@@ -152,7 +180,14 @@
     "building",
     "h3"
    ],
-   "country_column": "builtSurfacePopulation"
+   "country_column": "builtSurfacePopulation",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "populationEstimates",
@@ -181,7 +216,14 @@
     "building",
     "h3"
    ],
-   "country_column": "population_overestimation_vs_census"
+   "country_column": "population_overestimation_vs_census",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "populationEstimates",
@@ -210,7 +252,14 @@
     "building",
     "h3"
    ],
-   "country_column": "population_underestimation_vs_census"
+   "country_column": "population_underestimation_vs_census",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "populationEstimates",
@@ -240,7 +289,14 @@
     "h3"
    ],
    "country_column": "overestimation_share",
-   "relative_to": "builtSurfacePopulation"
+   "relative_to": "builtSurfacePopulation",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "populationEstimates",
@@ -270,7 +326,14 @@
     "h3"
    ],
    "country_column": "underestimation_share",
-   "relative_to": "population"
+   "relative_to": "population",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

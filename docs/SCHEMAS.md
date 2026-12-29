@@ -1,18 +1,40 @@
 # Schemas: where each one lives and what it must contain
 
-pyCensus has two kinds of data, each with one **global schema** (the shared vocabulary) and one **source schema** per data
-source (how that source fills the vocabulary):
+pyCensus has one **global schema** (the shared vocabulary) and one **source schema** per data
+source (how that source fills the vocabulary). Building schemas: [pygeofeatures](https://cityscope.github.io/pyGeoFeatures/).
 
 | Data | Global schema | Source schemas |
 |---|---|---|
-| Census (people, households, jobs, ...) | `src/pycensus/census/global_schema.json` | `census/countries/<country>/schema/<source>_schema.json`, `census/worldwide/schema/<source>_schema.json` |
-| Cadaster (buildings) | `src/pycensus/cadaster/global_schema.json` | `cadaster/countries/<country>/<source>/schema.json`, `cadaster/worldwide/<source>/schema.json` |
+| Census (people, households, jobs, ...) | `src/pycensus/census/global_schema.json` | `<domain>/<topic>/{worldwide,regions/<country>}/[<part>/]<source>/schema.json`, `clients/<family>/schema/<source>_schema.json` |
 
 General reference data that is not a schema lives in `src/pycensus/reference/`.
 
-In code, never build these paths by hand: `pycensus.schema.schema_dir(country)` gives a census source folder's `schema/`
-(`"worldwide"` for the worldwide sources), `pycensus.schema.schema_dirs()` all of them, and
-`pycensus.canonical.GLOBAL_SCHEMA_PATH` the census global schema.
+In code, never build these paths by hand: `pycensus.naming.source_schema(country, source)`, `client_schema(country, source)` and
+`all_schema_files()` find source schemas, and `pycensus.canonical.GLOBAL_SCHEMA_PATH` the census global schema.
+
+## Typed fields
+
+Every column of every schema (global, group, source) states:
+
+| Key | Values |
+|---|---|
+| `scope` | `global` (the column is or maps to a shared name), `country`, `region` (part of a country or group of countries) |
+| `dtype` | `int`, `float`, `str`, `bool` |
+| `kind` | `count`, `numeric`, `share`, `ratio`, `categorical`, `text` |
+| `range` | `[min, max]`, `null` = open; count `[0, null]`, share `[0, 1]` or `[0, 100]` as the loader returns it; missing when the scale is not established |
+| `categories` | `{value: English label}` of a categorical column |
+| `relative_to` | universe: the denominator column of a share |
+| `resampling_weight` | weight column of the resampling |
+
+`tools/fill_schema_types.py` derives the first five from `type`, `unit`, `count` and the name (rules and exceptions: `pycensus.schema_types`);
+every schema generator ends with it. Run it after editing a schema; `--check` only reports. Columns without a `range` are listed in
+`tools/schema_unclear.local.md`: add a `unit` or an exception once the loader shows the scale.
+
+`pycensus.validate.check(table, schema)` returns one row per problem (`column`, `rule`, `rows`, `example`): wrong dtype, negative or
+non-integer count, value outside range, unknown category. Pass `whole_counts=False` for tables apportioned to other areas or cells.
+
+`pycensus.resample.aggregate(table, by)` combines units by `kind`: counts summed; shares recomputed from count and universe, else
+weighted mean; numeric and ratio weighted mean; categorical: majority class and `<column>_<class>_share`.
 
 ## 1. Census global schema: `census/global_schema.json`
 
@@ -26,11 +48,9 @@ this column, so the maps and studies work the same in every country. Worldwide s
 | `definition` | yes | what the column measures, in words |
 | `type` | yes | `count` (a total), `mean`, `median` or `ratio` |
 | `unit` | yes | unit (`""` for plain counts, `m2`, `EUR`, `%`, ...) |
-| `resampling_up` | yes | how it aggregates to a coarser geometry: `sum`, `weighted_mean` or `recompute` |
 | `count` | yes | `true` for a count of things that add up (population), `false` for the rest (median income); see [COLUMN_NAMES.md](COLUMN_NAMES.md) section 7 |
 | `resampling_weight` | no | the weight column of the resampling, default `built_area` (built floor area); counts are divided among children by it, other columns are averaged with it |
-| `resampling_down` | legacy | the previous spelling of the rule (it follows from `count` and `resampling_weight`) |
-| `resampling_weight` | for means / medians | the column used as weight (e.g. `population`, `households`) |
+| `resampling_up`, `resampling_down` | legacy | the previous spelling of the rule; nothing reads them to resample (it follows from `count`, `resampling_weight` and `derived_from`) |
 | `relative_to` | for shares / rates | the denominator column (e.g. `households` for a share of households) |
 | `constant_total` / `constant_density` | optional | whether the total / the density is preserved when resampling |
 
@@ -38,8 +58,7 @@ Add a global column only when a concept recurs across countries and is not alrea
 
 ## 2. Census source schema: `<source>_schema.json`
 
-One file per source, in the `schema/` folder of its country (`census/countries/<country>/schema/`) or of the worldwide
-sources (`census/worldwide/schema/`). The source's `schema.py` reads it and the loader uses it to know which raw codes to
+One file per source: the downloader folder's `schema.json` and, for a provider engine, `clients/<family>/schema/<source>_schema.json`. The source's `schema.py` reads it and the loader uses it to know which raw codes to
 fetch and how to name the columns.
 
 Top level:
@@ -63,7 +82,7 @@ Each entry of `features`:
 | `original_name` | yes | the source's own variable name |
 | `codes` | yes | raw source codes summed to build the column |
 | `definition` | yes | what it measures |
-| `type`, `unit`, `resampling_up`, `resampling_down` | yes | as in the global schema |
+| `type`, `unit`, `count` | yes | as in the global schema |
 | `category` | recommended | as in the global schema |
 | `relative_to`, `resampling_weight` | for shares / means | as in the global schema |
 | `country`, `source` | recommended | repeated from the top level |
@@ -95,33 +114,7 @@ Only `block` may be missing in a country; every other rung needs an equivalent w
 `pycensus.levels` reads these files: `resolve(name, country)` (the country's own names win over global ones), `to_global`, `from_global`, `country_levels`.
 How polygons of two levels are related (contained, complete, crossing) is **measured** by `geohierarchy.connections`, never declared here.
 
-## 4. Cadaster global schema: `cadaster/global_schema.json`
-
-Every cadaster source returns one row per building with these columns (unknown values stay null):
-
-| Key | Meaning |
-|---|---|
-| `description`, `version` | what the schema is |
-| `fields` | the unified columns, each with `name`, `type`, `definition` and, where it applies, `unit` and `values` (allowed categories): `building_id`, `source`, `country`, `footprint_m2`, `floors_above`, `floors_below`, `height_m`, `built_area_m2`, `built_area_method`, `use_class`, `use_original`, `dwellings`, `units`, `population_night`, `population_day`, `year_built` |
-| `floor_height_m` | metres per floor used to turn a height into floors (3.0) |
-
-## 5. Cadaster source schema: `schema.json`
-
-In each source folder (`cadaster/countries/<country>/<source>/schema.json`, `cadaster/worldwide/<source>/schema.json`):
-
-| Key | Meaning |
-|---|---|
-| `source` | the source key (`<iso2>_<name>`, e.g. `es_araba`; `gba` for the worldwide one) |
-| `country` | ISO3 code (or `worldwide`) |
-| `name`, `url`, `license`, `coverage` | what it is and where it comes from |
-| `api_key` | `true` when downloading it needs a key |
-| `fields` | for each unified field the source fills: how it is obtained from the source's own fields, in words (every name must be a field of the cadaster global schema; a test checks the worldwide ones) |
-| `use_map` | the source's use codes to `use_class` |
-
-Register a new source in `cadaster/__init__.py`: `SOURCES[<key>] = "countries.<country>.<source>"` (or `"worldwide.<source>"`)
-and its place in `BY_COUNTRY[<ISO3>]`, best first.
-
-## 6. Reference data: `reference/`
+## 4. Reference data: `reference/`
 
 | File | What |
 |---|---|
@@ -133,11 +126,10 @@ and its place in `BY_COUNTRY[<ISO3>]`, best first.
 `tools/generate_column_docs.py` rebuilds `GLOBAL_CENSUS_COLUMNS.md` from the census global schema and the equivalents.
 
 
-## New layout and the schema tree (in progress)
+## Layout and schema tree
 
-Downloaders are moving from `census/` + `cadaster/` to `<domain>/<topic>/<worldwide|regions>/<region or country>/[<subregion>/]<downloader>/`
-(domains: geometry, demography, society, economy, transport, land). Done so far: `society/elections` (10 downloaders) and `society/ethnocultural` (US Religion Census).
-There are no old paths: the layout above is the only one.
+Downloaders are in `<domain>/<topic>/<worldwide|regions>/<region or country>/[<subregion>/]<downloader>/`
+(domains: geometry, demography, society, economy, transport, land).
 
 * **Downloader `schema.json`**: its own columns with metadata; every column has `data_type` (`real` = a census, register or sensor: everything counted; `survey` = an estimate from a sample, with sampling error; `accurate_model` = a model you have good reason to count as accurate, written in its `accuracy_reason` (the MITMA mobile-phone study); `model` = every other model, imputed or inferred (WorldPop, built-surface population); a `derived` column takes the worst type of the columns it is derived from (real is the best, then survey, accurate_model, model the worst) (`derived_from` and, for a share, its `relative_to`; the whole source when not listed). **a column named `<x>_share` is a share computed by the package and always names its universe**: `relative_to` is the denominator column (`population`, `households`, `trips_total` ...) in the same schema and `derived_from` lists the numerator(s); a share a source provides directly keeps the source's name (`populationShare65plus`) and has neither; `tools/add_data_type.py` sets it from `measurement`) and `measurement` (`count` = actual count, `estimate` = survey estimate, `model` = modelled / raster, `derived` = computed from other columns) and `subtopic`.
 * **Schema tree (names map up, one group at a time)**: a downloader column says `country_column`, its name in the group above it (a part such as `spain/euskadi`, then the country). A country's group `schema.json` is `{"level": "group", "columns": {name: {..., "global": <global name or null>}}}`.

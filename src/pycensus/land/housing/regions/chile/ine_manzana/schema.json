@@ -79,7 +79,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "dwellings"
+   "country_column": "dwellings",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -104,7 +111,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "dwellingsHouse"
+   "country_column": "dwellingsHouse",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -129,7 +143,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "dwellingsApartment"
+   "country_column": "dwellingsApartment",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -154,7 +175,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "dwellingsTenement"
+   "country_column": "dwellingsTenement",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -179,7 +207,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "dwellingsMediagua"
+   "country_column": "dwellingsMediagua",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -204,7 +239,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "dwellingsMobile"
+   "country_column": "dwellingsMobile",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "population",
@@ -229,7 +271,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "dwellingsOtherType"
+   "country_column": "dwellingsOtherType",
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -256,7 +305,14 @@
    "native_levels": [
     "manzana"
    ],
-   "country_column": "renterHouseholds"
+   "country_column": "renterHouseholds",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

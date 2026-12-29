@@ -79,7 +79,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "households"
+   "country_column": "households",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -105,7 +112,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "households1Person"
+   "country_column": "households1Person",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -131,7 +145,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "households2Persons"
+   "country_column": "households2Persons",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -157,7 +178,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "households3to5Persons"
+   "country_column": "households3to5Persons",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -183,7 +211,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "households6PlusPersons"
+   "country_column": "households6PlusPersons",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -208,7 +243,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "householdSizeMean"
+   "country_column": "householdSizeMean",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   {
    "category": "housing",
@@ -234,7 +276,14 @@
    "native_levels": [
     "municipality"
    ],
-   "country_column": "dwellingsOtherTenure"
+   "country_column": "dwellingsOtherTenure",
+   "scope": "region",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  ]
 }

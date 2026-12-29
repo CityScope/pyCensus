@@ -6,63 +6,126 @@
    "definition": "Households with a broadband internet subscription.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "familyHouseholds": {
    "info": "Family households",
    "definition": "Family households.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "householdSizeMean": {
    "info": "Average number of people per household",
    "definition": "Average number of people per household.",
    "type": "mean",
    "unit": "",
-   "global": "householdSizeMean"
+   "global": "householdSizeMean",
+   "scope": "global",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
+   ]
   },
   "households": {
    "info": "Number of residential or private households in the",
    "definition": "Number of residential or private households in the geographic area.",
    "type": "count",
    "unit": "",
-   "global": "households"
+   "global": "households",
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "householdsOwner": {
    "info": "Number of households occupied by their owner",
    "definition": "Number of households occupied by their owner.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "householdsWithChildren": {
    "info": "Number of households with one or more people under 18 years",
    "definition": "Number of households with one or more people under 18 years.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "livingAloneHouseholds": {
    "info": "One-person non-family households",
    "definition": "One-person (living alone) non-family households.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "noComputerHouseholds": {
    "info": "Households with no computer",
    "definition": "Households with no computer.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   },
   "noInternetHouseholds": {
    "info": "Households with no internet access",
    "definition": "Households with no internet access.",
    "type": "count",
    "unit": "",
-   "global": null
+   "global": null,
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
+   ]
   }
  }
 }

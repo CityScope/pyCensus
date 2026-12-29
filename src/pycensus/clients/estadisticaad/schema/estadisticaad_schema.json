@@ -64,6 +64,13 @@
    "native_levels": [
     "parish",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -88,6 +95,13 @@
    "native_levels": [
     "parish",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -100,7 +114,7 @@
     "empreses_actives"
    ],
    "info": "Count of active businesses per parish, from the Departament",
-   "definition": "Count of active businesses (Es_Activa=1) per parish, from the Departament d'Estadistica's real business register (sig.govern.ad ArcGIS FeatureServer, item 'REE_Ubicacio', layer 'Ubicacio empreses'). Live current-state snapshot, not tied to a historical vintage year -- the loader returns the same current value for any requested year. Verified 2026-08-23: nationwide sum is 8,142 active businesses across the 7 real parishes (Andorra la Vella 3667, Escaldes-Engordany 1399, Encamp 998, La Massana 976, Sant Julia de Loria 438, Canillo 335, Ordino 329) -- the capital parish having far the most active businesses is a real, independently plausible sanity check. Integer PARROQUIA field (1-7) cross-verified live to match the ISO 3166-2:AD parish code suffix embedded in the same row's building-address code (vc_pkBloc_id_c).",
+   "definition": "Count of active businesses in each parish.",
    "type": "count",
    "unit": "",
    "resampling_up": "sum",
@@ -112,6 +126,13 @@
    "native_levels": [
     "parish",
     "nation"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -137,6 +158,13 @@
    "native_levels": [
     "parish",
     "nation"
+   ],
+   "scope": "global",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   }
  ]

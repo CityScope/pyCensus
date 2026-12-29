@@ -30,6 +30,13 @@
    "native_levels": [
     "building",
     "section"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -53,6 +60,13 @@
    "native_levels": [
     "building",
     "section"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -76,6 +90,13 @@
    "native_levels": [
     "building",
     "section"
+   ],
+   "scope": "country",
+   "dtype": "int",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -99,6 +120,13 @@
    "native_levels": [
     "building",
     "section"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -122,6 +150,13 @@
    "native_levels": [
     "building",
     "section"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "count",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -144,6 +179,13 @@
    "native_levels": [
     "building",
     "section"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -166,6 +208,13 @@
    "native_levels": [
     "building",
     "section"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -188,6 +237,13 @@
    "native_levels": [
     "building",
     "section"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -210,6 +266,13 @@
    "native_levels": [
     "building",
     "section"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -232,6 +295,13 @@
    "native_levels": [
     "building",
     "section"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -254,6 +324,13 @@
    "native_levels": [
     "building",
     "section"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -276,6 +353,13 @@
    "native_levels": [
     "building",
     "section"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "share",
+   "range": [
+    0,
+    1
    ]
   },
   {
@@ -298,6 +382,13 @@
    "native_levels": [
     "building",
     "section"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "ratio",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -320,6 +411,13 @@
    "native_levels": [
     "building",
     "section"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   },
   {
@@ -342,6 +440,13 @@
    "native_levels": [
     "building",
     "section"
+   ],
+   "scope": "country",
+   "dtype": "float",
+   "kind": "numeric",
+   "range": [
+    0,
+    null
    ]
   }
  ]
