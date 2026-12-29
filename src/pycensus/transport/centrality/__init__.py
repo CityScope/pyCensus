@@ -4,7 +4,7 @@ Eleven global columns (`census/global_schema.json`): ``streetBetweenness``, ``st
 street length (every street node stands for the street around it), so networks of different size or mapping detail give comparable values. A cell holds the value of the **best street node inside it**; a coarser unit is the **population-weighted mean** of its cells (the
 resampling rule of the columns), so the usual resampling to census levels applies.
 
-The centrality is computed by UrbanAccessAnalyzer, which is an **optional** dependency of pycensus (extra ``centrality``) imported only when
+The centrality is computed by UrbanAccessAnalyzer, which is an **optional** dependency of pycensus imported only when
 :func:`street_centrality` runs; nothing else in pycensus needs it::
 
     from pycensus.transport.centrality import street_centrality
@@ -67,12 +67,12 @@ def street_centrality(
         A table with ``h3_cell`` and the requested columns (NaN where a cell has no street node in reach).
 
     Raises:
-        ImportError: UrbanAccessAnalyzer with the ``centrality`` extra is not installed (``pip install 'pycensus[centrality]'``).
+        ImportError: UrbanAccessAnalyzer with its ``centrality`` extra is not installed.
     """
     try:
         from UrbanAccessAnalyzer import StreetNetwork
     except ImportError as e:
-        raise ImportError("street centrality is computed by UrbanAccessAnalyzer: pip install 'pycensus[centrality]'") from e
+        raise ImportError("street centrality is computed by UrbanAccessAnalyzer: pip install 'UrbanAccessAnalyzer[centrality] @ git+https://github.com/CityScope/UrbanAccessAnalyzer.git'") from e
     bad = [c for c in columns if c not in COLUMNS and c not in PER_KM2]
     if bad:
         raise ValueError(f"unknown centrality columns {bad}; use {list(COLUMNS) + list(PER_KM2)}")

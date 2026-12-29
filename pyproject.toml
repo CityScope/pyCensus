@@ -67,9 +67,5 @@ stats-boosting = ["pycensus[stats]", "lightgbm>=4.0", "shap>=0.45"]
 # Village outlines of Taiwan, read from OpenStreetMap extracts (.osm.pbf).
 osm = ["pygeofeatures[osm] @ git+https://github.com/CityScope/pyGeoFeatures.git"]
 
-# Street-network centrality per H3 cell (pycensus.transport.centrality): computed by UrbanAccessAnalyzer, imported only when the function is called.
-# UrbanAccessAnalyzer itself depends on pycensus, so this extra is the one place the layers meet upwards: it is optional and never needed to load census data.
-centrality = ["UrbanAccessAnalyzer[centrality] @ git+https://github.com/CityScope/UrbanAccessAnalyzer.git"]
-
 [tool.hatch.metadata]
 allow-direct-references = true   # the sibling packages are git dependencies (github.com/CityScope)

@@ -13,7 +13,7 @@
 Layers: `geohierarchy` < `pygeofeatures` | `fancymaps` < `pyCensus` | `pyGTFSHandler` < `UrbanAccessAnalyzer` < `transitLOS` < `TransitLOSStudies`.
 
 - Never import a higher layer or a sibling. pyCensus uses `geohierarchy` and `pygeofeatures` only.
-- One exception: the optional `centrality` extra imports `UrbanAccessAnalyzer` inside the function.
+- One exception: `pycensus.transport.centrality` imports `UrbanAccessAnalyzer`, installed apart, inside the function.
 - Check `pyproject.toml` before adding a dependency.
 
 ## 2. Structure
