@@ -13,7 +13,7 @@ The modules existed before this survey. Their verification dates are those writt
 | Number of buildings | `Edificis 2019` | sig.govern.ad ArcGIS service | same | not recorded in the code | parish (count of the outlines) | 2019 | ArcGIS service | implemented and verified (23 August 2026) | `land/housing/regions/andorra/estadisticaad` |
 | Elections | General Council 2 April 2023; parish councils 17 December 2023 | https://www.eleccions.ad/documentacio/anteriors/EG_2023.pdf ; https://www.eleccions.ad/resultats | Government of Andorra | not recorded in the code | parish | 2023 | PDF read by hand, web page | implemented and verified (25 October 2026) | `society/elections/regions/andorra/eleccions_ad` |
 | Transit share | Citizen survey of the National Mobility Strategy 2050: share of people who used each mode the day before (several modes per person, 403 interviews) | https://govern.ad/documents/d/guest/memoria_enm | Government of Andorra | not recorded in the code | parish | July 2021 | PDF | implemented; no check date in the code | `transport/mobility/regions/andorra/enm_mobility` |
-| GTFS | no Andorran downloader in pyGTFSHandler | | | | | | | not implemented | |
+| GTFS | no Andorran downloader | | | | | | | not implemented | |
 | Housing prices | no loader; the outlines of `Edificis 2019` are only counted | | | | | | | not implemented | |
 
 ## Gaps

@@ -159,8 +159,7 @@ GENESIS_SEX_TABLES = {
 # also carries genuine administrative-coverage footnotes (e.g. Saarland's
 # 6 Kreise share one Auslaenderbehoerde, so all cases are reported under
 # Kreis "Saarlouis" only) -- a real data-quality quirk, not a fetch bug.
-# Only "kreis" is wired (see destatis/loader.py) since that's the level
-# CS_transitLOS's `GERMANY_LEVELS` already dispatches to for Germany.
+# Only "kreis" is wired (see destatis/loader.py) the level used for Germany.
 GENESIS_FOREIGN_POPULATION_TABLES = {
     "kreis": "12521-0040",
 }

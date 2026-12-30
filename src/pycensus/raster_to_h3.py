@@ -8,10 +8,7 @@ Technical aspects:
     Destatis Zensus 2022 CSV grid). Both of those modules' own docstrings
     say a caller should resample their output onto H3 (or any other target
     geometry) itself -- this module is that shared resampler, so the same
-    logic isn't reimplemented ad hoc per source (as
-    ``CS_transitLOS.code.pipeline._join_zensus_grid_population`` originally
-    did for Germany, joining straight onto the pipeline's *existing* H3
-    grid rather than onto a purpose-picked resolution).
+    logic isn't reimplemented per source.
 
     Resolution selection (:func:`best_h3_resolution_for_cell_size`) is
     driven entirely by H3's own real average-hexagon-area table
@@ -36,9 +33,7 @@ Aggregation approach (point-in-nearest-H3-cell, not area-weighted split):
     Each source cell is reduced to its own centroid and assigned to the H3
     cell containing that point (falling back to the *nearest* H3 cell for
     the rare centroid that lands just outside every candidate, e.g. right
-    at the edge of the requested AOI clip -- mirroring
-    ``CS_transitLOS.code.pipeline._join_zensus_grid_population``'s existing
-    ``sjoin_nearest`` fallback). A full area-weighted split (like
+    at the edge of the requested AOI clip). A full area-weighted split (like
     ``_join_polygon_stats``/``_interpolate_acs_to_dhc_blocks`` do for
     coarse administrative polygons straddling many H3 cells) is NOT used
     here on purpose: by construction (:func:`best_h3_resolution_for_cell_size`

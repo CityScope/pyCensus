@@ -131,11 +131,11 @@ name**, the **source stays in front only when it is not the default** for the co
 | Another count, e.g. workplaces, within 2 km | that column | `workplaces_per_km2_buffer_2km` |
 | Share of transit trips | one survey | `<survey>_transit_share` (plain `transit_share` only when that survey is the country's default) |
 
-**The three population buffers exist by default for every place** (the census one wherever there is a census, WorldPop and the GBA estimate wherever those exist). Other count columns get buffers on request with the same pattern (`transitlos.access.neighbourhood.buffer_column(column, radius_m)`).
+**The three population buffers exist by default for every place** (the census one wherever there is a census, WorldPop and the GBA estimate wherever those exist). Other count columns get buffers on request with the same pattern.
 
 The same rules as for any other column then apply: at national level the plain name is the national source and the supranational variants stay as prefixed
 columns; below it every source is shown prefixed; between two places a source both have is used on both sides. The radius is part of the name (`3km`, `500m`) and the
-unit is people per km2. **A study that classifies cells by buffer density (the five urban classes of `transitlos.scenarios.goals`) must use one source for every place it
+unit is people per km2. **A study that classifies cells by buffer density (the five urban classes) must use one source for every place it
 compares**: the default `pop_density_{3,4,5}km`, or the `worldpop_` variant for all places when the places come from countries with different census definitions.
 
 **Which population feeds the default `pop_density_*`:** the **best census population source available for the place**: the one with the highest *resolution class* (`high`, then `normal`, then `low`; see

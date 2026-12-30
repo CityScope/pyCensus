@@ -1,6 +1,6 @@
 """Canonical derived columns added next to the raw census counts (idempotent: a column that already exists is never replaced).
 
-Names match the simplified template of `transitlos.map.col_select`. Shares are 0-1 (clipped). Source columns are found by name, bare global name
+Names match the simplified template. Shares are 0-1 (clipped). Source columns are found by name, bare global name
 first, then any `<source>_<name>` twin (non-WorldPop sources before WorldPop):
   * under18_share, over65_share, foreign_born_share (over the nativity universe where the census has it), male_share, female_share = count / population;
   * university_share, education_basic_or_less_share            = count / sum of the education-level counts present (fallback population);

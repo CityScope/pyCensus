@@ -139,8 +139,8 @@ pyCensus never writes into the current working directory. Every loader takes `ca
 `data_dir` (raw downloads); when omitted they resolve, in order:
 
 1. the explicit argument;
-2. the cache root shared by all the packages (`geohierarchy.cache`: `set_cache_root(path)`, else the environment variable `PTLOS_CACHE_DIR`), with the sub-folder `pycensus/` (`pycensus/<country>/` for a country's parquet cache and raw downloads, `pycensus/elections/` ...) and `worldpop/`; `pycensus.cache.set_cache_dir(path)` or `PYCENSUS_CACHE_DIR` moves just these (program setting > package variable > `PTLOS_CACHE_DIR`);
-3. a temporary folder as the root: `<tempdir>/ptlos-cache`.
+2. the cache root of `geohierarchy` (`geohierarchy.cache`: `set_cache_root(path)`, else the environment variable `GEOHIERARCHY_CACHE_ROOT`), with the sub-folder `pycensus/` (`pycensus/<country>/` for a country's parquet cache and raw downloads, `pycensus/elections/` ...) and `worldpop/`; `pycensus.cache.set_cache_dir(path)` or `PYCENSUS_CACHE_DIR` moves just these (program setting > package variable > `GEOHIERARCHY_CACHE_ROOT`);
+3. a temporary folder as the root: `<tempdir>/geohierarchy-cache`.
 
 ```python
 import pycensus
@@ -148,14 +148,14 @@ from pycensus.cache import get_cache_dir
 from pycensus.demography.population.regions.usa import acs5
 
 gdf = acs5.load(states=["MA"], level="tract", cache_dir="/data/my_project/cache")   # explicit
-# or: export PTLOS_CACHE_DIR=/data/my_project/cache   (then omit cache_dir)
+# or: export GEOHIERARCHY_CACHE_ROOT=/data/my_project/cache   (then omit cache_dir)
 print(get_cache_dir("elections"))
 ```
 
 Other environment variables: `PYCENSUS_API_KEYS_FILE` (path to an `api_keys.json`; keys can also be passed as arguments or
 environment variables) and `PYCENSUS_WORLDPOP_DIRS` (os.pathsep-separated folders searched for WorldPop rasters; or pass `worldpop_path`).
 
-WorldPop rasters use the `worldpop` folder of the cache root (shared with the other packages): explicit `folder`/`worldpop_path`, else `<cache root>/worldpop`.
+WorldPop rasters use the `worldpop` folder of the cache root (outside the package folder): explicit `folder`/`worldpop_path`, else `<cache root>/worldpop`.
 
 ## Large files
 

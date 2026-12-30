@@ -47,7 +47,7 @@ def set_cache_dir(path: Union[str, Path]) -> Path:
 def get_cache_dir(namespace: str = "", cache_dir: "Optional[Union[str, Path]]" = None, create: bool = True) -> Path:
     """A pycensus cache folder: ``cache_dir`` as given, else ``<cache root>/pycensus/<namespace>``.
 
-    The cache root is the one of all the packages (:mod:`geohierarchy.cache`: ``set_cache_dir`` / ``set_cache_root``, else ``$PYCENSUS_CACHE_DIR``, else ``$PTLOS_CACHE_DIR``, else a temporary folder).
+    The cache root is the one of geohierarchy (:mod:`geohierarchy.cache`: ``set_cache_dir`` / ``set_cache_root``, else ``$PYCENSUS_CACHE_DIR``, else ``$GEOHIERARCHY_CACHE_ROOT``, else a temporary folder).
 
     Args:
         namespace: Sub-folder (may contain ``/``), e.g. ``"elections"`` or ``"spain"``. Ignored when ``cache_dir`` is given.
@@ -73,7 +73,7 @@ def get_data_dir(country: str, data_dir: "Optional[Union[str, Path]]" = None) ->
 
 
 def get_worldpop_dir(folder: "Optional[Union[str, Path]]" = None, create: bool = True) -> Path:
-    """Folder for WorldPop rasters: ``folder`` as given, else ``<cache root>/worldpop`` (shared with the other packages).
+    """Folder for WorldPop rasters: ``folder`` as given, else ``<cache root>/worldpop`` (outside the package folder).
 
     Args:
         folder: Explicit folder.

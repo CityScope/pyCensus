@@ -348,8 +348,7 @@ def test_real_cbs_has_no_foreign_born_count_field_or_workplaces_field():
     have no real foreign-resident COUNT field (only the Foreign_pcnt rate)
     and no location workplaces field -- the basis for
     foreignBornPopulation being derived (not fetched) and for no Israel
-    workplaces source being wired in CS_transitLOS's
-    ISRAEL_KEEP_COLUMNS. Enumerates both layers' real field lists live via
+    workplaces source. Enumerates both layers' real field lists live via
     a plain '?f=json' metadata query (no API key), same as every other
     live check in this module."""
     import json

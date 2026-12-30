@@ -5,15 +5,11 @@
 | Belongs here | Belongs elsewhere |
 |---|---|
 | Census, elections, economy, mobility surveys, costs, housing | Areas, H3, resampling: `geohierarchy`; OSM, buildings, land use, protected areas, terrain, streets, tracks: `pygeofeatures` |
-| Geometry levels of each country, column schemas | Maps: `fancymaps` |
-| Statistics of census tables (`pycensus.stats`) | GTFS and stops: `pyGTFSHandler` |
-| | Isochrones, access: `UrbanAccessAnalyzer`; transit scores: `transitLOS` |
-| | Code of one study: `TransitLOSStudies` |
+| Geometry levels of each country, column schemas | Maps, GTFS, routing, scores |
+| Statistics of census tables (`pycensus.stats`) | Code of one study |
 
-Layers: `geohierarchy` < `pygeofeatures` | `fancymaps` < `pyCensus` | `pyGTFSHandler` < `UrbanAccessAnalyzer` < `transitLOS` < `TransitLOSStudies`.
-
-- Never import a higher layer or a sibling. pyCensus uses `geohierarchy` and `pygeofeatures` only.
-- One exception: `pycensus.transport.centrality` imports `UrbanAccessAnalyzer`, installed apart, inside the function.
+- An independent package on top of `geohierarchy` and `pygeofeatures`; its code and docs name no other package of ours.
+- Search the dependencies before writing a function: shared code goes in the lowest package that needs it.
 - Check `pyproject.toml` before adding a dependency.
 
 ## 2. Structure

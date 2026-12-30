@@ -6,5 +6,4 @@
     from pycensus.economy.income.worldwide.world_bank import income                                    # mean income by country
 
 Sources (each module lists its own): the Transit Costs Project data set (NYU Marron Institute) and the US National Transit Database (FTA). Price level and income by country come from the World Bank under ``pycensus.economy``.
-The valuation of a network from these tables (vehicles, maintenance, assumptions, ranking and editor) lives in ``transitlos.costs``.
 """

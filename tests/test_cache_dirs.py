@@ -1,4 +1,4 @@
-"""Cache/data directory resolution: explicit > shared cache root (set / PTLOS_CACHE_DIR) > temp folder; never the CWD."""
+"""Cache/data directory resolution: explicit > shared cache root (set / GEOHIERARCHY_CACHE_ROOT) > temp folder; never the CWD."""
 
 from __future__ import annotations
 
@@ -18,7 +18,7 @@ def _reset(monkeypatch):
 
 def test_default_is_temp_folder(monkeypatch):
     _reset(monkeypatch)
-    root = Path(tempfile.gettempdir()) / "ptlos-cache"
+    root = Path(tempfile.gettempdir()) / "geohierarchy-cache"
     assert get_cache_dir("elections", create=False) == root / "pycensus" / "elections"
     assert default_cache_dir() == str(root / "pycensus")
     assert get_worldpop_dir(create=False) == root / "worldpop"   # shared with the other packages
@@ -51,6 +51,6 @@ def test_no_cwd_pollution(monkeypatch, tmp_path):
     from pycensus.society.elections.common import default_elections_cache
 
     default_elections_cache()
-    assert catastro._cache(None) == Path(tempfile.gettempdir()) / "ptlos-cache" / "pycensus" / "spain" / "raw" / "catastro"
+    assert catastro._cache(None) == Path(tempfile.gettempdir()) / "geohierarchy-cache" / "pycensus" / "spain" / "raw" / "catastro"
     housing._raw(None)
     assert list(cwd.iterdir()) == []

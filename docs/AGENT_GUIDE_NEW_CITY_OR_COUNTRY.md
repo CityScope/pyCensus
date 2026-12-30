@@ -10,7 +10,7 @@ Read first: `GLOBAL_CENSUS_COLUMNS.md` (every global column, what it means, whic
 3. **Sub-municipal data only** where it exists: the finest published unit (block, enumeration area, grid cell, statistical area, census tract). Municipality-only data is a last resort and must be flagged. Exceptions the study accepts: Andorra parishes, travel-survey zones, small municipalities, a district level when nothing finer exists.
 4. **Elections are sub-county**: precinct / polling place / station / mesa results with the **official electoral districts as the native geometry**, then resampled to the census levels (see `elections_common.py`). County- or municipality-only election data is not accepted when polling-unit data exist.
 5. **Keep original column names.** A source column keeps its own prefixed name (`acs5_povertyBelow100`); the global column repeats the value under the shared name. If a global column's name is unlike its source column, **both** exist (the global one and the original). See the `children` of the global schema.
-6. **Shared cache**: raw downloads go to the shared cache (`TransitLOSStudies/cache/...`, reachable as `cache/pycensus`), never into the package or the repo. Large files: the pre-commit hook (`tools/check_large_files.py`) refuses a file over 10 MB once and never commits one over 50 MB; raw data belongs in the cache, not in git.
+6. **Shared cache**: raw downloads go to the study's cache folder, never into the package or the repo. Large files: the pre-commit hook (`tools/check_large_files.py`) refuses a file over 10 MB once and never commits one over 50 MB; raw data belongs in the cache, not in git.
 7. API keys: `pycensus.api_keys.resolve_api_key` (argument -> env var -> `api_keys.json`, gitignored). If a source needs a key you do not have, leave the module honestly blocked (section 7) and document how to get one.
 8. Never `git commit` / `git push` for the user.
 
@@ -37,7 +37,7 @@ tools/census_coverage.py            report which global columns a result table f
 Run the monitor on the results of the city you work on and read the columns marked `missing` / `empty` / `partial`:
 
 ```bash
-python tools/census_coverage.py ../TransitLOSStudies/city_science_network/<city>/results/downloads/h3_res7.parquet
+python tools/census_coverage.py <results folder>/h3_res7.parquet
 python tools/generate_column_docs.py        # after any schema change
 ```
 
@@ -163,11 +163,10 @@ Every other source in pyCensus is keyless, including `clients/eurostat`.
 
 ## API keys (the one standard place)
 
-Every key of every package of the project lives in **one file outside every repository**: `~/.config/ptlos/api_keys.json`,
-a JSON object `{"<key name>": "<key>"}` (permissions 600). Both pyCensus (`pycensus.api_keys.resolve_api_key`) and pyGTFSHandler
-(`pyGTFSHandler.downloaders.utils.config.get_api_key`) read it. Order: a key passed as an argument, then the source's
+Every key lives in **one file outside every repository**: `~/.config/ptlos/api_keys.json`,
+a JSON object `{"<key name>": "<key>"}` (permissions 600). pyCensus reads it with `pycensus.api_keys.resolve_api_key`. Order: a key passed as an argument, then the source's
 environment variable, then the file (`API_KEYS_FILE=<path>` points to another file). The key names are listed in
-`api_keys.example.json` at the root of each package. Never put a key in a repository, a notebook, a log or a message to anyone
+`api_keys.example.json` at the root of the package. Never put a key in a repository, a notebook, a log or a message to anyone
 but the user.
 
 **When a source needs a key you do not have, stop and tell the user**, in one short message:

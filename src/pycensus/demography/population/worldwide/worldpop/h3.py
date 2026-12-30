@@ -25,11 +25,8 @@ CRS, and clipping-to-AOI):
 
 This replaces the previous naive centroid-based approach for WorldPop
 specifically (nearest-H3-cell-to-pixel-center, with no area splitting --
-see ``pycensus.raster_to_h3``'s ``resample_grid_to_h3``, and
-``UrbanAccessAnalyzer.h3_ops.from_raster_centroid``, both of which remain
-in place as the general-purpose/other-source-shaped resamplers but are no
-longer the right tool for WorldPop given this exact, mass-conserving
-alternative now exists).
+see ``pycensus.raster_to_h3``'s ``resample_grid_to_h3``, the general-purpose
+resampler, less exact than this one for WorldPop).
 """
 
 from __future__ import annotations

@@ -6,7 +6,7 @@ This page describes modules that existed before the survey of the European count
 
 | Topic | Source | Address (page / file or API) | Publisher | Finest unit | Year | Format | Status | Module |
 |---|---|---|---|---|---|---|---|---|
-| GTFS | National access point, the only source used for Spain | https://nap.transportes.gob.es ; API `https://nap.transportes.gob.es/api` | Ministry of Transport | stop | current | GTFS | implemented, needs the key `NAP_API_KEY` | `pyGTFSHandler.downloaders.spain` |
+| GTFS | National access point, the only source used for Spain | https://nap.transportes.gob.es ; API `https://nap.transportes.gob.es/api` | Ministry of Transport | stop | current | GTFS | implemented, needs the key `NAP_API_KEY` | - |
 | Population, units | Municipal register, population by section | `https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/29005` | INE | census section | yearly | JSON | implemented | `demography/population/regions/spain/ine` |
 | Households, education, employment, birthplace | Census 2021 | `https://www.ine.es/Censo2021/api` | INE | census section | 2021 | API | implemented | `demography/households`, `society/education`, `society/ethnocultural`, `economy/employment` : `regions/spain/censo2021` |
 | Income, inequality | Household income atlas (ADRH) | `https://www.ine.es/jaxiT3/files/t/es/csv_bd/{id}.csv` | INE | census section | yearly | CSV | implemented | `economy/income/regions/spain/adrh` |

@@ -330,27 +330,11 @@ def _census_profile_zip_path(province: str, data_dir: Optional[str] = None) -> P
     if zip_path.exists() and zip_path.stat().st_size > 0:
         return zip_path
 
-    # This is a large (~757MB), static, expensive-to-fetch reference
-    # dataset shared by every city in the same province -- callers outside
-    # pyCensus (e.g. CS_transitLOS's `_join_census`) always pass their own
-    # per-city `cache_dir`, which differs from `constants.DEFAULT_DATA_DIR`
-    # (pyCensus's own persistent data directory, where this file was
-    # originally downloaded and verified). Without this fallback,
-    # every city re-attempts a fresh 757MB download on every run instead
-    # of reusing the one real copy already on disk -- and a transient
-    # download failure (e.g. StatCan's GetFile.cfm briefly returning 404,
-    #) then silently degrades every DA-level
-    # field (education/income/commute/foreign-born) to real NaN instead of
-    # reusing data that's already there.
+    # Large (~757MB) file shared by every area of a province: with a caller's
+    # own `data_dir`, reuse a copy in the default data folder instead of
+    # downloading it again.
     if data_dir is not None:
-        # `constants.DEFAULT_DATA_DIR` ("data/canada") is a CWD-relative
-        # path -- resolving it directly here would only find the real
-        # cached copy when the process happens to be running from inside
-        # the pyCensus repo root, which isn't true for CS_transitLOS's
-        # pipeline (it runs from its own directory). Resolve relative to
-        # this file's real on-disk location instead (same pattern as
-        # `pycensus.api_keys._KEYS_FILE`), so this fallback works
-        # regardless of the caller's working directory.
+        # Resolved from this file's location, not the working directory.
         pycensus_root = Path(__file__).resolve().parents[5]
         default_zip_path = pycensus_root / "data/canada" / "raw" / "census_profile" / zip_path.name
         if default_zip_path.exists() and default_zip_path.stat().st_size > 0:

@@ -4,6 +4,7 @@ headline: "Census data in one schema"
 lead: "Census data of many countries, by topic, with shared column names."
 start: getting-started/installation/
 examples: examples/cambridge_map/
+map: examples/cambridge_result.html
 art: "Population density of Cambridge census block groups"
 steps:
   - title: Pick a source
