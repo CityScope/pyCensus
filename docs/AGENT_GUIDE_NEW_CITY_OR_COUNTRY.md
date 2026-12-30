@@ -92,7 +92,7 @@ Concept hints for the columns that are usually missing:
 * **commute columns** (`carCommuters`, `publicTransportCommuters`, `walkCommuters`, `bikeCommuters`, `commuteTimeMean`, `commuteDistanceMean`, `motorizedCommuters`): journey-to-work tables; Germany Pendler (BA), US ACS B08, Canada census commuting, travel surveys by zone (accepted at zone level).
 * **income** (`medianHouseholdIncome`, `meanHouseholdIncome`, `incomePerCapitaMean`, `giniIndex`, `lowIncomeHouseholds`, `povertyPopulation`): tax-based small-area income (Germany, Nordics), census income brackets, household surveys (CASEN, ENIGH at municipality only: flag it).
 * **housing** (`rent_per_m2_mean`, `price_per_m2_mean`, `rent_per_home_mean`, `price_per_home_mean`, `home_size_m2_mean`, `dwellings`, tenure): census, cadastre / land registry price data (Taiwan MOI real price, Spain/Euskadi, Germany Zensus rent), open real-estate datasets.
-* **employment** (`laborForce`, `employedResidents`, `workplaceJobs`, `populationAndJobs`): census employment tables for residents; LODES (US), BA employment by municipality (Germany), business registers for jobs by workplace.
+* **employment** (`laborForce`, `employedResidents`, `workplaces`, `populationAndWorkplaces`): census employment tables for residents; LODES (US), BA employment by municipality (Germany), business registers for workplaces.
 * **education, migration, religion, ethnicity**: census tables; religion and ethnicity are often absent by law (France, Germany partly) -> mark unavailable.
 * **elections**: see section 4.
 * **indices** (`socialStatusIndex`, `socialDynamicsIndex`, `deprivationIndex`): only where an official index exists (Berlin MSS, Index of Multiple Deprivation, Chile IVS). Do not invent a composite.

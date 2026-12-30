@@ -21,7 +21,7 @@ or use it standalone.
 
 Currently implemented:
     - United States (:mod:`pycensus.USA`): ACS 5-year estimates, 2020
-      Decennial Census DHC, and LODES RAC/WAC job counts.
+      Decennial Census DHC, and LODES RAC/WAC workplace counts.
     - Mexico (:mod:`pycensus.mexico`): INEGI Census 2020 disaggregated data
       including population, gender, ethnicity, religion, income, employment,
       housing, car ownership, and commuting mode.

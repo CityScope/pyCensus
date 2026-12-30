@@ -18,7 +18,7 @@ Technical aspects:
     task's original hypothesis of an origin-destination flow matrix: despite the
     project's name ("VerBindungen" = "connections"), THIS specific published
     resource is a plain per-grid-cell static count of workers whose reported
-    workplace falls in that cell -- i.e. a "jobs" / workplace-population layer,
+    workplace falls in that cell -- i.e. a "workplaces" / workplace-population layer,
     analogous in spirit to USA LODES WAC (see
     :mod:`pycensus.clients.us_census.lodes`), not an O-D commute-flow table. No
     origin/residence-cell column is present in this file.
@@ -39,12 +39,12 @@ Technical aspects:
     4032-4667 km only, i.e. roughly the southern/central half of Germany
     (Bavaria/Baden-Wuerttemberg/Hesse and neighbors). Real spot-check
     an AOI over Munich (11.3-11.8E, 48.0-48.3N) returns 631 real
-    cells summing to 972,896 jobsTotal -- a plausible order of magnitude for
+    cells summing to 972,896 workplaces -- a plausible order of magnitude for
     Munich's real workforce. An AOI over Hamburg (9.7-10.3E, 53.4-53.75N,
     northing ~3382 km) returns ZERO cells -- Hamburg is genuinely OUTSIDE
     this dataset's covered extent, not a bug. Callers targeting northern
     German cities (Hamburg, Bremen, Berlin, Kiel, etc.) will get an empty
-    GeoDataFrame from this source and must fall back to another jobs source.
+    GeoDataFrame from this source and must fall back to another workplaces source.
 
     Grid cell ID format ``1kmN<northing>E<easting>`` encodes the SW corner of
     a real 1km x 1km cell in EPSG:3035 (ETRS89-LAEA Europe), in kilometers --
@@ -123,7 +123,7 @@ def download_grid(data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
     (``<data_dir>/raw/verbindungen/Statische-Arbeitsbevoelkerung-1x1km-Raster.csv``).
 
     Returns:
-        GeoDataFrame with ``GEOID`` (real ``ao_1km`` cell ID), ``jobsTotal``
+        GeoDataFrame with ``GEOID`` (real ``ao_1km`` cell ID), ``workplaces``
         (real ``gesamtpendler`` "total commuters"/workplace-population
         count), ``geometry`` (EPSG:4326).
 
@@ -137,8 +137,8 @@ def download_grid(data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
 
     csv_path = _download_csv(raw_dir)
     df = pd.read_csv(csv_path)
-    df = df.rename(columns={"ao_1km": "GEOID", "gesamtpendler": "jobsTotal"})
-    df["jobsTotal"] = df["jobsTotal"].astype(int)
+    df = df.rename(columns={"ao_1km": "GEOID", "gesamtpendler": "workplaces"})
+    df["workplaces"] = df["workplaces"].astype(int)
 
     geometry = []
     for grid_id in df["GEOID"]:
@@ -146,7 +146,7 @@ def download_grid(data_dir: Optional[str] = None) -> gpd.GeoDataFrame:
         geometry.append(box(x0, y0, x0 + CELL_SIZE_M, y0 + CELL_SIZE_M))
 
     gdf = gpd.GeoDataFrame(
-        df[["GEOID", "jobsTotal"]],
+        df[["GEOID", "workplaces"]],
         geometry=geometry,
         crs=GRID_CRS,
     ).to_crs(4326)
@@ -168,7 +168,7 @@ def load(
             :data:`DEFAULT_DATA_DIR`.
 
     Returns:
-        GeoDataFrame with ``GEOID``, ``jobsTotal``, ``geometry`` (EPSG:4326).
+        GeoDataFrame with ``GEOID``, ``workplaces``, ``geometry`` (EPSG:4326).
     """
     gdf = download_grid(data_dir)
     if aoi is not None:

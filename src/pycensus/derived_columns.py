@@ -5,7 +5,7 @@ first, then any `<source>_<name>` twin (non-WorldPop sources before WorldPop):
   * under18_share, over65_share, foreign_born_share (over the nativity universe where the census has it), male_share, female_share = count / population;
   * university_share, education_basic_or_less_share            = count / sum of the education-level counts present (fallback population);
   * population_density                                          = population / km2 (geometry area, else H3 cell area);
-  * jobs, pop_jobs_total, jobs_density, pop_jobs_density        = first jobs source (LODES WAC, BA, StatCan, SII ...) [+ population] (/ km2);
+  * workplaces, pop_workplaces_total, workplaces_density, pop_workplaces_density        = first workplaces source (LODES WAC, BA, StatCan, SII ...) [+ population] (/ km2);
   * cars_per_household_ratio, zero_vehicle_households_share, transit_commute_share  (mobility; only where the census has car ownership / commute mode).
 """
 from __future__ import annotations
@@ -16,7 +16,7 @@ from typing import Sequence, List, Optional
 import numpy as np
 import pandas as pd
 
-JOBS_SOURCES = ("jobs_total", "workplaceJobs", "lodes_wac_jobsTotal", "ba_jobsTotal", "statcan_jobsTotal", "sii_jobsTotal", "inegi_jobsTotal", "jobsTotal")
+WORKPLACES_SOURCES = ("workplaces_total", "workplaces", "lodes_wac_workplaces", "ba_workplaces", "statcan_workplaces", "sii_workplaces", "inegi_workplaces")
 #: 1.0 = shares in 0-1 (global schema); the US study sets 100 because its H3 tables (`census_h3`) hold every share as a percentage.
 SHARE_SCALE = 1.0
 PUBLISHED_SHARES = ("under18_share", "over65_share", "poverty_share")
@@ -97,20 +97,20 @@ def _add_demography_shares(df: pd.DataFrame, cols: pd.Index, pop: np.ndarray) ->
                 _put(df, name, _share(_num(df, c), tot))
 
 
-def _add_densities_and_jobs(df: pd.DataFrame, cols: pd.Index, pop: np.ndarray) -> None:
-    """Population, jobs and combined totals and densities."""
+def _add_densities_and_workplaces(df: pd.DataFrame, cols: pd.Index, pop: np.ndarray) -> None:
+    """Population, workplaces and combined totals and densities."""
     area = area_km2(df)
     if area is not None and "population_density" not in df.columns and "pop_density" not in df.columns:
         _put(df, "population_density", pop / np.where(area > 0, area, np.nan))
-    jobs_c = next((c for c in JOBS_SOURCES if c in cols), None) or next((c for s in JOBS_SOURCES for c in cols if isinstance(c, str) and c.endswith("_" + s)), None)
-    if jobs_c is not None:
-        jobs = _num(df, jobs_c)
-        _put(df, "jobs", jobs)
-        _put(df, "pop_jobs_total", np.nansum(np.column_stack([pop, jobs]), axis=1))
+    workplaces_c = next((c for c in WORKPLACES_SOURCES if c in cols), None) or next((c for s in WORKPLACES_SOURCES for c in cols if isinstance(c, str) and c.endswith("_" + s)), None)
+    if workplaces_c is not None:
+        workplaces = _num(df, workplaces_c)
+        _put(df, "workplaces", workplaces)
+        _put(df, "pop_workplaces_total", np.nansum(np.column_stack([pop, workplaces]), axis=1))
         if area is not None:
             a = np.where(area > 0, area, np.nan)
-            _put(df, "jobs_density", jobs / a)
-            _put(df, "pop_jobs_density", np.nansum(np.column_stack([pop, jobs]), axis=1) / a)
+            _put(df, "workplaces_density", workplaces / a)
+            _put(df, "pop_workplaces_density", np.nansum(np.column_stack([pop, workplaces]), axis=1) / a)
 
 
 def _add_mobility(df: pd.DataFrame, cols: pd.Index, pop: np.ndarray) -> None:
@@ -258,7 +258,7 @@ def add_derived_columns(df: pd.DataFrame, country: Optional[str] = None, region:
         if c and c != name:
             df[name] = df[c]
     _add_demography_shares(df, cols, pop)
-    _add_densities_and_jobs(df, cols, pop)
+    _add_densities_and_workplaces(df, cols, pop)
     _add_mobility(df, cols, pop)
     _add_households_and_religion(df, cols, pop)
     _add_labor_rates(df, cols)
@@ -417,11 +417,9 @@ def add_gap_columns(df: pd.DataFrame) -> pd.DataFrame:
     # adults = residents - under 18 (wherever the census gives the under-18 count)
     if "adultPopulation" not in df.columns and "population" in df.columns and "under18Population" in df.columns:
         df["adultPopulation"] = np.clip(_num(df, "population") - _num(df, "under18Population"), 0.0, None)
-    # workplace jobs / population + jobs from the jobs column of the source (LODES, BA, StatCan, ...)
-    if "workplaceJobs" not in df.columns and "jobs" in df.columns:
-        df["workplaceJobs"] = df["jobs"]
-    if "populationAndJobs" not in df.columns and "pop_jobs_total" in df.columns:
-        df["populationAndJobs"] = df["pop_jobs_total"]
+    # population + workplaces
+    if "populationAndWorkplaces" not in df.columns and "pop_workplaces_total" in df.columns:
+        df["populationAndWorkplaces"] = df["pop_workplaces_total"]
     # mean commute time from the bins (Toronto: StatCan commuting duration), bin mid-points
     if "commuteTimeMean" not in df.columns and all(have(c) for c, _ in _COMMUTE_BINS):
         w = np.column_stack([_num(df, c) for c, _ in _COMMUTE_BINS]); m = np.array([v for _, v in _COMMUTE_BINS])

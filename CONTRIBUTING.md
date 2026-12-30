@@ -39,7 +39,7 @@ Domains: `geometry`, `demography`, `society`, `economy`, `transport`, `land`.
 | `tests/` | pytest |
 | `tools/` | schema builders, audits, large-file check |
 | `docs/` | site; `gen_api.py` writes the API pages; `countries/` is one status page per country |
-| `examples/` | executed notebooks |
+| `examples/` | notebooks; git keeps them without outputs |
 
 ## 3. Set up and test
 
@@ -156,7 +156,15 @@ Markdown in `docs/`, built with Material for MkDocs.
 | `docs/guide/` | how to do one thing per page, with code that runs |
 | `docs/theory/` | formulas, meaning of each symbol, assumptions, defaults, references (`references.md`) |
 | API reference | written by `docs/gen_api.py` from the docstrings; never by hand |
-| `examples/*.ipynb` | Colab badge, install cell, **Area**, **Parameters**, one short text per step with its table or plot, map, download; runs by default in Cambridge, Massachusetts; saved executed |
+| `examples/*.ipynb` | Colab badge, install cell, **Area**, **Parameters**, one short text per step with its table or plot, map, download; runs by default in Cambridge, Massachusetts; run it before the upload of its outputs |
+
+Git keeps the notebooks without outputs; the outputs and result pages are in the release `docs-outputs`, which the docs are built from.
+
+```bash
+uv tool install nbstripout && nbstripout --install   # once per clone: outputs stay on your disk, not in git
+python3 tools/docs_outputs.py fetch                  # outputs of the release, to build the docs
+python3 tools/docs_outputs.py upload                 # after running a notebook (needs `gh auth login`), before the push
+```
 
 A new page goes in `nav` of `mkdocs.yml`.
 

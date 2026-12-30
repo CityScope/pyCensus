@@ -18,25 +18,25 @@ Technical aspects:
 
     "Número de Trabajadores Dependientes Informados" is the real count of
     dependent (payroll) workers *reported by employers whose tax domicile
-    is in that comuna* -- i.e. jobs located in the comuna, not workers
+    is in that comuna* -- i.e. workplaces located in the comuna, not workers
     living there (SII's own comunal-statistics methodology attributes each
     worker to the employer's registered comuna). This is the Chile
-    equivalent of USA's LODES WAC ``jobsTotal`` (see
-    ``pycensus.economy.employment.regions.usa.lodes_wac``) -- a real jobs-by-workplace
+    equivalent of USA's LODES WAC ``workplaces`` (see
+    ``pycensus.economy.employment.regions.usa.lodes_wac``) -- a real workplaces
     count, not an employed-residents count.
 
 : the file's ``Año Comercial`` column tops out
     at 2015. Reading comuna Concepcion (Región VIII del Bío-Bío) for 2015
-    gives 154,065 dependent jobs and comuna Santiago (Región Metropolitana)
+    gives 154,065 dependent workplaces and comuna Santiago (Región Metropolitana)
     gives 1,141,309 -- both plausible given each comuna's real role as a
-    regional/national commercial and institutional job center (each
+    regional/national commercial and institutional workplace center (each
     figure exceeds the comuna's own resident population, consistent with
-    a jobs-by-workplace count in a comuna that draws in commuters). This
+    a workplaces count in a comuna that draws in commuters). This
     is a real, government-published number, not independently
     cross-checked against a second published total in this session --
     documented here as a plausibility check, not an exact-match
     verification. Given the 2015 vintage, wired data carries a
-    ``sii_cl_jobsTotalYear`` companion column so downstream consumers can
+    ``sii_cl_workplacesYear`` companion column so downstream consumers can
     see how stale the figure is relative to other Chile sources (Casen
     2022, DPA/Censo 2017).
 
@@ -93,7 +93,7 @@ def fetch_table(data_dir: Optional[str] = None) -> pd.DataFrame:
 
     Returns:
         DataFrame with real columns ``ano_comercial``, ``id_region``,
-        ``id_comuna`` (free-text names), ``jobsTotal`` (real "Número de
+        ``id_comuna`` (free-text names), ``workplaces`` (real "Número de
         Trabajadores Dependientes Informados").
 
     Args:
@@ -106,11 +106,11 @@ def fetch_table(data_dir: Optional[str] = None) -> pd.DataFrame:
             "Año Comercial": "ano_comercial",
             "ID_Region": "id_region",
             "ID_Comuna": "id_comuna",
-            "Número de Trabajadores Dependientes Informados": "jobsTotal",
+            "Número de Trabajadores Dependientes Informados": "workplaces",
         }
     )
     raw = raw.dropna(subset=["ano_comercial", "id_region", "id_comuna"])
-    return raw[["ano_comercial", "id_region", "id_comuna", "jobsTotal"]]
+    return raw[["ano_comercial", "id_region", "id_comuna", "workplaces"]]
 
 
 __all__ = ["URL", "fetch_table"]

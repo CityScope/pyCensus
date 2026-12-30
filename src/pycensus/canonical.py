@@ -79,7 +79,7 @@ def canonical_rename_map(schema: "ColumnSchema") -> Dict[str, str]:
     }
 
 
-def apply_canonical_names(gdf: "gpd.GeoDataFrame", schema: "ColumnSchema") -> "gpd.GeoDataFrame":
+def apply_canonical_names(gdf: "gpd.GeoDataFrame", schema: "ColumnSchema", keep: tuple[str, ...] = ()) -> "gpd.GeoDataFrame":
     """Rename a loader's output columns to bare global-schema names in place-ish.
 
     Every column of ``gdf`` whose logical name (prefix stripped) is an
@@ -90,12 +90,13 @@ def apply_canonical_names(gdf: "gpd.GeoDataFrame", schema: "ColumnSchema") -> "g
     Args:
         gdf: A source ``load()``'s output GeoDataFrame, with prefixed columns.
         schema: The source's :class:`~pycensus.schema.ColumnSchema`.
+        keep: Logical names that stay prefixed.
 
     Returns:
         The GeoDataFrame with canonical columns renamed (the same object
         when nothing needed renaming).
     """
-    mapping = {k: v for k, v in canonical_rename_map(schema).items() if k in gdf.columns}
+    mapping = {k: v for k, v in canonical_rename_map(schema).items() if k in gdf.columns and v not in keep}
     # Never clobber an existing bare column (would silently lose data).
     mapping = {k: v for k, v in mapping.items() if v not in gdf.columns}
     if not mapping:

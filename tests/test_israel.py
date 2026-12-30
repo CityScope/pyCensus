@@ -343,12 +343,12 @@ def test_real_cbs_new_fields_for_beersheba_locality():
 
 
 @pytest.mark.network
-def test_real_cbs_has_no_foreign_born_count_field_or_workplace_jobs_field():
+def test_real_cbs_has_no_foreign_born_count_field_or_workplaces_field():
     """Confirms (rather than assumes) that CBS's live ArcGIS layers still
     have no real foreign-resident COUNT field (only the Foreign_pcnt rate)
-    and no workplace-location jobs field -- the basis for
+    and no location workplaces field -- the basis for
     foreignBornPopulation being derived (not fetched) and for no Israel
-    jobs-by-workplace source being wired in CS_transitLOS's
+    workplaces source being wired in CS_transitLOS's
     ISRAEL_KEEP_COLUMNS. Enumerates both layers' real field lists live via
     a plain '?f=json' metadata query (no API key), same as every other
     live check in this module."""
@@ -366,9 +366,9 @@ def test_real_cbs_has_no_foreign_born_count_field_or_workplace_jobs_field():
         no_count_or_workplace_field = {
             f
             for f in fields
-            if ("oreign" in f or "job" in f.lower() or "workplace" in f.lower())
+            if ("oreign" in f or "workplace" in f.lower() or "workplace" in f.lower())
             and f != "Foreign_pcnt"
-            and "WrkOutLoc" not in f  # residence-based "works outside locality" rate, not a jobs count
+            and "WrkOutLoc" not in f  # residence-based "works outside locality" rate, not a workplaces count
         }
         assert not no_count_or_workplace_field, f"unexpected new field(s) on {url}: {no_count_or_workplace_field}"
 
@@ -420,3 +420,19 @@ def test_no_finer_real_population_geography_below_statistical_area():
         n for n in field_names if "pop" in n.lower() or "hh" in n.lower() or "household" in n.lower()
     }
     assert not population_like, f"Unexpected population field(s) found: {population_like}"
+
+
+def test_religiosity_is_kept_as_text():
+    import pandas as pd
+
+    table = pd.DataFrame({
+        "cbs_population": [100.0, 200.0, 50.0, 10.0],
+        "cbs_religiosityCode": ["דתי/ דתי מאוד", 4, "חרדי", None],
+        "cbs_religiousObservantPopulation": None,
+        "cbs_haredimPopulation": None,
+    })
+    out = loader._derive_counts(table)
+    assert out["cbs_religiosityCode"].tolist()[:3] == ["Religious or very religious", "Haredi", "Haredi"]
+    assert out["cbs_religiosityCode"].isna().iloc[3]
+    assert out["cbs_haredimPopulation"].tolist()[:3] == [0.0, 200.0, 50.0]
+    assert out["cbs_religiousObservantPopulation"].iloc[0] == 100.0

@@ -639,15 +639,15 @@
   },
   {
    "category": "employment",
-   "feature_name": "jobsTotal",
-   "original_name": "StatCan 98-10-0459 jobs by workplace CSD (usual place of work)",
+   "feature_name": "workplaces",
+   "original_name": "StatCan 98-10-0459 workplaces CSD (usual place of work)",
    "country": "canada",
    "source": "statcan",
    "codes": [
-    "StatCan 98-10-0459 jobs by workplace CSD (usual place of work)"
+    "StatCan 98-10-0459 workplaces CSD (usual place of work)"
    ],
-   "info": "Jobs located in the area, by usual place of work. Workers who work from home or without a fixed workplace are not counted.",
-   "definition": "Jobs located in the area, by usual place of work. Workers who work from home or without a fixed workplace are not counted.",
+   "info": "Workplaces located in the area, by usual place of work. Workers who work from home or without a fixed workplace are not counted.",
+   "definition": "Workplaces located in the area, by usual place of work. Workers who work from home or without a fixed workplace are not counted.",
    "type": "count",
    "unit": "",
    "resampling_up": "sum",

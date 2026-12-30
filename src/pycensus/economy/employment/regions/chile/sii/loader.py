@@ -1,4 +1,4 @@
-"""Loader for Chile's SII comunal jobs-by-workplace statistics, returning a common-schema GeoDataFrame.
+"""Loader for Chile's SII comunal workplaces statistics, returning a common-schema GeoDataFrame.
 
 Technical aspects:
     Mirrors :mod:`pycensus.economy.poverty.regions.chile.casen.loader`'s shape (real
@@ -20,7 +20,7 @@ Technical aspects:
 
 : region "08" (Bio-Bio) -- all 33 real SII
     comuna rows matched a real DPA GEOID (100% match rate, no silent
-    drops); comuna Concepcion (GEOID 08101) resolved to 154,065 jobsTotal.
+    drops); comuna Concepcion (GEOID 08101) resolved to 154,065 workplaces.
 
     Only ``"comuna"`` is implemented -- this is the only level SII's
     comunal workbook publishes.
@@ -85,9 +85,9 @@ def _fetch_missing(
     region: str,
     data_dir: Optional[str],
 ) -> pd.DataFrame:
-    """Fetch (via the cached national xlsx table) jobsTotal, filtered to ``region``, keyed by real DPA GEOID."""
+    """Fetch (via the cached national xlsx table) workplaces, filtered to ``region``, keyed by real DPA GEOID."""
     if level != "comuna":
-        raise ValueError(f"SII comunal jobs data is only published at comuna level -- got level={level!r}.")
+        raise ValueError(f"SII comunal workplaces data is only published at comuna level -- got level={level!r}.")
 
     table = api.fetch_table(data_dir)
     table = table[table["id_region"].map(_sii_region_code) == region]
@@ -99,8 +99,8 @@ def _fetch_missing(
     table["GEOID"] = table["id_comuna"].map(lambda n: crosswalk.get(_normalize(n)))
     table = table.dropna(subset=["GEOID"])
 
-    result = table.groupby("GEOID", as_index=True)["jobsTotal"].sum().to_frame()
-    result = result.rename(columns={"jobsTotal": SCHEMA.column_label("jobsTotal")})
+    result = table.groupby("GEOID", as_index=True)["workplaces"].sum().to_frame()
+    result = result.rename(columns={"workplaces": SCHEMA.column_label("workplaces")})
     return result.reset_index()
 
 
@@ -113,7 +113,7 @@ def load(
     cache: bool = True,
     data_dir: Optional[str] = None,
 ) -> gpd.GeoDataFrame:
-    """Load Chile SII comunal jobs-by-workplace data as a common-schema GeoDataFrame.
+    """Load Chile SII comunal workplaces data as a common-schema GeoDataFrame.
 
     Args:
         aoi: Area of interest. Used to auto-detect ``regions`` if not
@@ -130,14 +130,14 @@ def load(
         data_dir: Base directory for the raw .xlsx/.geojson cache.
 
     Returns:
-        GeoDataFrame with ``GEOID``, geometry, and ``sii_cl_jobsTotal``.
+        GeoDataFrame with ``GEOID``, geometry, and ``sii_cl_workplaces``.
 
     Raises:
         ValueError: If neither ``regions`` nor ``aoi`` is given.
     """
     level = _resolve_level(level, "chile")
     if level != "comuna":
-        raise NotImplementedError(f"SII comunal jobs data is only published at comuna level -- got level={level!r}.")
+        raise NotImplementedError(f"SII comunal workplaces data is only published at comuna level -- got level={level!r}.")
 
     if regions is None:
         if aoi is None:
@@ -172,15 +172,14 @@ def load(
                 geometry=gpd.GeoSeries([], crs=4326),
                 crs=4326,
             ),
-            SCHEMA,
-        )
+            SCHEMA, keep=("workplaces",))
 
     result = gpd.GeoDataFrame(pd.concat(region_frames, ignore_index=True), geometry="geometry", crs=4326)
 
     if aoi is not None:
         result = result[result.intersects(aoi.to_crs(4326).union_all())].reset_index(drop=True)
 
-    return apply_canonical_names(result, SCHEMA)
+    return apply_canonical_names(result, SCHEMA, keep=("workplaces",))
 
 
 __all__ = ["load"]

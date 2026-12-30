@@ -366,11 +366,11 @@
     "hh_MidatDatiyut"
    ],
    "info": "CBS's own per-area 'degree of religiosity' classification",
-   "definition": "CBS's own per-area 'degree of religiosity' classification code among the Jewish population (live-verified 2026-08-25 against both the locality and statistical-area layers, same field name and code scheme on both: 1=secular (חילוני), 2=traditional (מסורתי), 3=religious/very religious (דתי/דתי מאוד), 4=Haredi/ultra-Orthodox (חרדי), 6=other (אחר). A single categorical code per area (real variation confirmed for Beersheba's statistical areas: 51 secular / 15 traditional / 1 religious / 16 unclassified out of 83), not a population breakdown -- used internally by pycensus.clients.cbs.cbs.loader.load() to derive the 5 real per-category population columns below, then dropped before returning (a raw 1-6 category code is meaningless to sum/average). Not itself exposed as a column.",
-   "type": "category",
+   "definition": "CBS 'degree of religiosity' of the area's Jewish population: Secular, Traditional, Religious or very religious, Haredi or Other (source: Hebrew label or code 1, 2, 3, 4, 6).",
+   "type": "string",
    "unit": "",
-   "resampling_up": "sum",
-   "resampling_down": "divide_area_weighted",
+   "resampling_up": "mode",
+   "resampling_down": "mode",
    "subtopic": "religion",
    "measurement": "estimate",
    "data_type": "survey",
@@ -384,16 +384,11 @@
    "dtype": "str",
    "kind": "categorical",
    "categories": {
-    "חילוני": "Secular",
-    "מסורתי": "Traditional",
-    "דתי/ דתי מאוד": "Religious or very religious",
-    "חרדי": "Haredi",
-    "אחר": "Other",
-    "1": "Secular",
-    "2": "Traditional",
-    "3": "Religious or very religious",
-    "4": "Haredi",
-    "6": "Other"
+    "Secular": "Secular",
+    "Traditional": "Traditional",
+    "Religious or very religious": "Religious or very religious",
+    "Haredi": "Haredi",
+    "Other": "Other"
    }
   },
   {

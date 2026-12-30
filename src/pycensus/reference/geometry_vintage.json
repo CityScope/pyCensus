@@ -221,7 +221,7 @@
    "method": "geometry moved from LAU 2021 (11,001) to 2024; population field of the same vintage",
    "status": "verified"
   },
-  "ba_jobs": {
+  "ba_workplaces": {
    "native": "AGS of the 2025 reporting period",
    "latest": "LAU 2024",
    "method": "germany.geography.fold_to_latest_municipalities: municipalities merged after the polygons' year hand their counts to their Kreis's polygons pro rata to population (Kreis totals kept)",
@@ -230,7 +230,7 @@
   "ba_pendler": {
    "native": "AGS of the 2025 reporting period",
    "latest": "LAU 2024",
-   "method": "same as ba_jobs",
+   "method": "same as ba_workplaces",
    "status": "verified"
   },
   "hamburg_elections": {
@@ -549,7 +549,7 @@
    "method": "none needed",
    "status": "verified"
   },
-  "ine_pt_jobs": {
+  "ine_pt_workplaces": {
    "native": "2025 municipalities (CAOP 2025), INE codes of NUTS 2024",
    "latest": "2025",
    "method": "none needed",

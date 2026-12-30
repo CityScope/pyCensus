@@ -10,9 +10,9 @@ Technical aspects:
     during development (2026-08-23): downloading
     ``https://www.sii.cl/estadisticas/region/PUB_Reg_Com.xlsx`` and
     parsing it end-to-end, filtered to real comuna GEOIDs via the live DPA
-    FeatureServer's NOM_COMUNA field, gave jobsTotal=154065 for comuna
+    FeatureServer's NOM_COMUNA field, gave workplaces=154065 for comuna
     Concepcion (08101, all 33 real Region VIII comunas matched with no
-    drops) and jobsTotal=1141309 for comuna Santiago (13101, 47 of Region
+    drops) and workplaces=1141309 for comuna Santiago (13101, 47 of Region
     Metropolitana's 52 real comunas matched). See
     :mod:`pycensus.economy.employment.regions.chile.sii.api` and
     :mod:`pycensus.economy.employment.regions.chile.sii.loader` module docstrings for the
@@ -86,25 +86,25 @@ class TestSchema:
     def test_schema_has_prefix(self):
         assert SCHEMA.prefix == "sii_cl"
 
-    def test_schema_has_jobs_total(self):
-        assert "jobsTotal" in SCHEMA.columns
+    def test_schema_has_workplaces_total(self):
+        assert "workplaces" in SCHEMA.columns
 
     def test_column_codes_match_real_workbook_header(self):
         """Regression guard: this code was confirmed against the live .xlsx header, not guessed."""
-        assert SCHEMA.columns["jobsTotal"].codes == ["Número de Trabajadores Dependientes Informados"]
+        assert SCHEMA.columns["workplaces"].codes == ["Número de Trabajadores Dependientes Informados"]
 
     def test_schema_prefixed_column(self):
-        assert SCHEMA.prefixed("jobsTotal") == "sii_cl_jobsTotal"
+        assert SCHEMA.prefixed("workplaces") == "sii_cl_workplaces"
 
 
 class TestApi:
     def test_fetch_table_parses_real_shape(self, monkeypatch, tmp_path):
         monkeypatch.setattr(api, "_fetch_xlsx", lambda data_dir=None: _write_fake_xlsx(tmp_path))
         df = api.fetch_table(data_dir=str(tmp_path))
-        assert set(df.columns) == {"ano_comercial", "id_region", "id_comuna", "jobsTotal"}
+        assert set(df.columns) == {"ano_comercial", "id_region", "id_comuna", "workplaces"}
         assert len(df) == 4
         concep_2015 = df[(df["id_comuna"] == "CONCEPCION") & (df["ano_comercial"] == 2015)]
-        assert concep_2015["jobsTotal"].iloc[0] == 154065
+        assert concep_2015["workplaces"].iloc[0] == 154065
 
 
 class TestLoader:
@@ -126,17 +126,17 @@ class TestLoader:
 
     def test_load_uses_latest_year_only(self, tmp_path):
         gdf = loader.load(regions=["08"], level="comuna", cache_dir=str(tmp_path / "cache"))
-        assert "sii_cl_jobsTotal" in gdf.columns
+        assert "sii_cl_workplaces" in gdf.columns
         row = gdf[gdf["GEOID"] == "08101"].iloc[0]
         # 2015 (latest), not 2014's 150000
-        assert row["sii_cl_jobsTotal"] == 154065
+        assert row["sii_cl_workplaces"] == 154065
 
     def test_load_drops_unmatched_comuna_names(self, tmp_path):
         """Real behavior: an SII comuna name that can't be matched to a real
         DPA GEOID is dropped, not silently mismatched to the wrong comuna."""
         gdf = loader.load(regions=["13"], level="comuna", cache_dir=str(tmp_path / "cache2"))
         assert list(gdf["GEOID"]) == ["13101"]
-        assert gdf.iloc[0]["sii_cl_jobsTotal"] == 1141309
+        assert gdf.iloc[0]["sii_cl_workplaces"] == 1141309
 
     def test_load_non_comuna_level_raises(self, tmp_path):
         with pytest.raises(NotImplementedError):
@@ -151,14 +151,14 @@ class TestLoader:
 def test_real_sii_matches_verified_comuna_figures(tmp_path):
     """Hits the live SII PUB_Reg_Com.xlsx bulk download and the live DPA
     FeatureServer -- no API key required. Verified 2026-08-23: comuna
-    Concepcion (08101) jobsTotal=154065 (all 33 Region VIII comunas
+    Concepcion (08101) workplaces=154065 (all 33 Region VIII comunas
     matched, commercial year 2015 -- the latest year in this SII series),
-    comuna Santiago (13101) jobsTotal=1141309 (47 of 52 Region
+    comuna Santiago (13101) workplaces=1141309 (47 of 52 Region
     Metropolitana comunas matched -- 5 unmatched abbreviated/hyphenated
     SII names are dropped, not mismatched)."""
     from pycensus.economy.employment.regions.chile import sii
 
     gdf = sii.load(regions=["08"], cache_dir=str(tmp_path / "cache"), data_dir=str(tmp_path / "data"))
     row = gdf[gdf["GEOID"] == "08101"].iloc[0]
-    assert row["sii_cl_jobsTotal"] == 154065
+    assert row["sii_cl_workplaces"] == 154065
     assert len(gdf) == 33

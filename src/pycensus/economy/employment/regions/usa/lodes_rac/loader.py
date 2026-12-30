@@ -1,4 +1,4 @@
-"""Loader for LODES RAC (Residence Area Characteristics) job counts.
+"""Loader for LODES RAC (Residence Area Characteristics) workplace counts.
 
 Technical aspects:
     Reads as much as possible from pyCensus' parquet cache
@@ -79,7 +79,7 @@ def load_rac(
     cache_dir: Optional[str] = None,
     cache: bool = True,
 ) -> gpd.GeoDataFrame:
-    """Load LODES Residence Area Characteristics (jobs held by residents) data.
+    """Load LODES Residence Area Characteristics (workplaces held by residents) data.
 
     Args:
         aoi: Area of interest. Used to auto-detect ``states`` if not given,
@@ -131,7 +131,7 @@ def load_rac(
     if aoi is not None:
         result = result[result.intersects(aoi.to_crs(4326).union_all())].reset_index(drop=True)
 
-    final = apply_canonical_names(result, SCHEMA)
+    final = apply_canonical_names(result, SCHEMA, keep=("workplaces",))
     # Metadata only (the country's level schema) -- never a
     # column, so it can't be silently overwritten/resampled downstream
     # like a real data column could.

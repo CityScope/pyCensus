@@ -15,10 +15,10 @@ ECON = PKG / "economy"
 
 # downloader dir -> (default measurement, {regex: subtopic}, {regex: measurement override})
 META = {
-    "employment/regions/usa/lodes_wac": ("count", {r"Income": "jobs_by_earnings", r"Age": "jobs_by_age", r".": "jobs"}, {}),
-    "employment/regions/usa/lodes_rac": ("count", {r"Income": "jobs_by_earnings", r"Age": "jobs_by_age", r".": "jobs"}, {}),
-    "employment/regions/germany/ba": ("count", {r".": "jobs"}, {}),
-    "employment/regions/chile/sii": ("count", {r".": "jobs"}, {}),
+    "employment/regions/usa/lodes_wac": ("count", {r"Income": "workplaces_by_earnings", r"Age": "workplaces_by_age", r".": "workplaces"}, {}),
+    "employment/regions/usa/lodes_rac": ("count", {r"Income": "workplaces_by_earnings", r"Age": "workplaces_by_age", r".": "workplaces"}, {}),
+    "employment/regions/germany/ba": ("count", {r".": "workplaces"}, {}),
+    "employment/regions/chile/sii": ("count", {r".": "workplaces"}, {}),
     "poverty/regions/chile/casen": ("model", {r".": "poverty"}, {}),
     "income/regions/spain/adrh": (
         "derived",
@@ -62,13 +62,13 @@ def tag_downloaders() -> None:
 # common name -> (definition, type, unit, {path of the downloader below economy/<topic>/regions/: column})
 COMMON = {
     "employment": {
-        "workplace_jobs_total": ("Jobs located in the area (by workplace).", "count", "jobs",
-                                 {"usa/lodes_wac": "jobsTotal", "germany/ba": "jobsTotal", "chile/sii": "jobsTotal"}),
-        "resident_jobs_total": ("Jobs held by the area's residents (by residence).", "count", "jobs", {"usa/lodes_rac": "jobsTotal"}),
-        "workplace_jobs_low_earnings": ("Jobs by workplace with the lowest earnings band of the source.", "count", "jobs", {"usa/lodes_wac": "jobsIncomeLow"}),
-        "workplace_jobs_high_earnings": ("Jobs by workplace with the highest earnings band of the source.", "count", "jobs", {"usa/lodes_wac": "jobsIncomeHigh"}),
-        "resident_jobs_low_earnings": ("Jobs of residents with the lowest earnings band of the source.", "count", "jobs", {"usa/lodes_rac": "jobsIncomeLow"}),
-        "resident_jobs_high_earnings": ("Jobs of residents with the highest earnings band of the source.", "count", "jobs", {"usa/lodes_rac": "jobsIncomeHigh"}),
+        "workplaces_total": ("Workplaces located in the area (by workplace).", "count", "workplaces",
+                                 {"usa/lodes_wac": "workplaces", "germany/ba": "workplaces", "chile/sii": "workplaces"}),
+        "resident_workers_total": ("Workplaces held by the area's residents (by residence).", "count", "workplaces", {"usa/lodes_rac": "workplaces"}),
+        "workplaces_low_earnings": ("Workplaces with the lowest earnings band of the source.", "count", "workplaces", {"usa/lodes_wac": "workplacesIncomeLow"}),
+        "workplaces_high_earnings": ("Workplaces with the highest earnings band of the source.", "count", "workplaces", {"usa/lodes_wac": "workplacesIncomeHigh"}),
+        "resident_workers_low_earnings": ("Workplaces of residents with the lowest earnings band of the source.", "count", "workplaces", {"usa/lodes_rac": "workplacesIncomeLow"}),
+        "resident_workers_high_earnings": ("Workplaces of residents with the highest earnings band of the source.", "count", "workplaces", {"usa/lodes_rac": "workplacesIncomeHigh"}),
     },
     "poverty": {
         "income_poverty_rate": ("Share of the population below the official income poverty line.", "percentage", "%", {"chile/casen": "povertyRate"}),

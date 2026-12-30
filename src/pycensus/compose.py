@@ -93,12 +93,12 @@ class SourceLayer:
         """Quality of the column (``COUNT`` > ``SURVEY`` > ``ACCURATE_MODEL`` > ``MODEL``), from the schema."""
         return column_quality(self.schema, self.column)
 
-    def labels_of(self, cache_dir: Optional[str] = None, rules: Optional[ResolutionRules] = None) -> np.ndarray:
+    def labels_of(self, rules: Optional[ResolutionRules] = None) -> np.ndarray:
         """The label of every native polygon (cached on the layer)."""
         if self.labels is None:
             from pygeofeatures import urbanization
 
-            self.labels = urbanization.polygon_resolution(self.polygons, cache_dir, rules=rules)
+            self.labels = urbanization.polygon_resolution(self.polygons, rules=rules)      # the settlement grid is in the cache of pygeofeatures
         return np.asarray(self.labels, np.int8)
 
 
@@ -141,14 +141,13 @@ def _cell_ids(cells) -> np.ndarray:
     return np.asarray(h3ronpy.cells_parse([str(c) for c in a])).astype(np.uint64)
 
 
-def common_column(name: str, layers: Sequence[SourceLayer], cells: Any, cache_dir: Optional[str] = None, rules: Optional[ResolutionRules] = None) -> pd.DataFrame:
+def common_column(name: str, layers: Sequence[SourceLayer], cells: Any, rules: Optional[ResolutionRules] = None) -> pd.DataFrame:
     """The source-free column ``name`` on H3 cells.
 
     Args:
         name: Name of the common column.
         layers: The sources (``SourceLayer``).
         cells: H3 cells (uint64 ids or hex strings), the layer being built.
-        cache_dir: Cache folder of the settlement grid.
         rules: ``geohierarchy.resolution.ResolutionRules`` for the labels (``None`` = defaults).
 
     Returns:
@@ -160,18 +159,17 @@ def common_column(name: str, layers: Sequence[SourceLayer], cells: Any, cache_di
         at = polygon_at_cells(ly.polygons, ids)
         v = polygon_values_at_cells(ly.polygons, ids, [ly.column], at)[ly.column].to_numpy(float)
         vals.append(v)
-        ress.append(cell_resolution(ly.polygons, ids, ly.labels_of(cache_dir, rules), at))
+        ress.append(cell_resolution(ly.polygons, ids, ly.labels_of(rules), at))
     return _pack(name, layers, vals, ress)
 
 
-def common_column_polygons(name: str, layers: Sequence[SourceLayer], targets: gpd.GeoDataFrame, cache_dir: Optional[str] = None, rules: Optional[ResolutionRules] = None) -> pd.DataFrame:
+def common_column_polygons(name: str, layers: Sequence[SourceLayer], targets: gpd.GeoDataFrame, rules: Optional[ResolutionRules] = None) -> pd.DataFrame:
     """The source-free column ``name`` on a polygon layer (municipalities, districts ...): each polygon takes the value of the source polygon that holds its representative point.
 
     Args:
         name: Name of the common column.
         layers: The sources.
         targets: GeoDataFrame of the polygons being built.
-        cache_dir: Cache folder of the settlement grid.
         rules: Resolution rules (``None`` = defaults).
 
     Returns:
@@ -184,7 +182,7 @@ def common_column_polygons(name: str, layers: Sequence[SourceLayer], targets: gp
         j = gpd.sjoin(pts, p, how="left", predicate="within")
         j = j[~j.index.duplicated()]
         vals.append(pd.to_numeric(j[ly.column], errors="coerce").to_numpy(float))
-        lab = ly.labels_of(cache_dir, rules)
+        lab = ly.labels_of(rules)
         ix = j["index_right"].to_numpy()
         ress.append(np.where(np.isfinite(ix), lab[np.nan_to_num(ix).astype(int)], -1).astype(np.int8))
     return _pack(name, layers, vals, ress)

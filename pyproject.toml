@@ -3,7 +3,7 @@ name = "pycensus"
 version = "1.1.0"
 description = "Common-schema loaders for national census sources, ready to drop into a geohierarchy.GeoHierarchy."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11.5"
 license = "EUPL-1.2"
 authors = [
     { name = "Miguel Ureña Pliego" }

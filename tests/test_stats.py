@@ -34,7 +34,7 @@ def test_outcome_wide_recovers_sign():
 def test_density_buffers_and_moran():
     rng = np.random.default_rng(1); n = 4000; lon = rng.uniform(-100, -99.8, n); lat = rng.uniform(40, 40.2, n)
     D = stats.density.buffer_densities(lon, lat, np.ones(n), np.ones(n), lon[:50], lat[:50], radii_km=(1, 2))
-    assert {"pop_1", "jobs_2", "popjobs_1"} <= set(D) and (D["popjobs_1"] > 0).all()
+    assert {"pop_1", "workplaces_2", "popworkplaces_1"} <= set(D) and (D["popworkplaces_1"] > 0).all()
     x = rng.uniform(0, 1e4, 3000); y = rng.uniform(0, 1e4, 3000); smooth = np.sin(x / 1500) + rng.normal(0, 0.2, 3000)
     assert stats.spatial.residual_moran(x, y, smooth)["I"] > 0.3
     assert abs(stats.spatial.residual_moran(x, y, rng.normal(size=3000))["I"]) < 0.1

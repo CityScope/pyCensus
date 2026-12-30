@@ -1,4 +1,4 @@
-"""LODES RAC (Residence Area Characteristics): job counts by residence block.
+"""LODES RAC (Residence Area Characteristics): workplace counts by residence block.
 
 Importing this module registers the ``gdf.lodes_rac`` GeoDataFrame accessor
 (see :mod:`pycensus.accessors`). Use :func:`load_rac` to fetch data.

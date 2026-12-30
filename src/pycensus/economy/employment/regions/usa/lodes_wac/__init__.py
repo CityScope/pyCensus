@@ -1,4 +1,4 @@
-"""LODES WAC (Workplace Area Characteristics): job counts by workplace block.
+"""LODES WAC (Workplace Area Characteristics): workplace counts by workplace block.
 
 Importing this module registers the ``gdf.lodes_wac`` GeoDataFrame accessor
 (see :mod:`pycensus.accessors`). Use :func:`load_wac` to fetch data.

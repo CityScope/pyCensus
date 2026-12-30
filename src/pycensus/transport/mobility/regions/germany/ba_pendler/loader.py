@@ -22,8 +22,8 @@ Technical aspects:
 
     Real column layout:
         col C  -- Wohnort (residentWorkers)
-        col K  -- Arbeitsort (pendlerJobsAtWorkplace; matches ``..ba``'s
-                  AMK ``jobsTotal`` exactly for Hamburg, same Stichtag)
+        col K  -- Arbeitsort (pendlerWorkplaces; matches ``..ba``'s
+                  AMK ``workplaces`` exactly for Hamburg, same Stichtag)
         col L  -- Wohnort gleich Arbeitsort (sameGemeindeWorkers)
         col M  -- Einpendler (einpendler)
         col N  -- Auspendler (auspendler)
@@ -130,7 +130,7 @@ def _parse_gemeindedaten(content: bytes) -> List[dict]:
         values = {}
         for key, idx in (
             ("residentWorkers", _COL_WOHNORT),
-            ("pendlerJobsAtWorkplace", _COL_ARBEITSORT),
+            ("pendlerWorkplaces", _COL_ARBEITSORT),
             ("sameGemeindeWorkers", _COL_SAME_GEMEINDE),
             ("einpendler", _COL_EINPENDLER),
             ("auspendler", _COL_AUSPENDLER),
@@ -241,7 +241,7 @@ def load(
 
     Returns:
         GeoDataFrame with ``GEOID``, geometry, and the real
-        ``ba_pendler_*`` columns (pendlerJobsAtWorkplace, residentWorkers,
+        ``ba_pendler_*`` columns (pendlerWorkplaces, residentWorkers,
         sameGemeindeWorkers, einpendler, auspendler).
     """
     level = _resolve_level(level, "germany")

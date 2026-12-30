@@ -8,7 +8,7 @@ import pandas as pd
 
 SCHEMA = Path(__file__).resolve().parents[1] / "census" / "global_schema.json"
 LOG_NAME = re.compile(r"(income|Income|rent|Rent|homeValue|earnings|Earnings|density)")
-_COUNT_NAME = re.compile(r"(population|households|units|workers|commuters|jobs|industry|dwellings|education|vacant|snap|veteran|disab|insur|citizen|nativ|english)", re.I)
+_COUNT_NAME = re.compile(r"(population|households|units|workers|commuters|workplaces|industry|dwellings|education|vacant|snap|veteran|disab|insur|citizen|nativ|english)", re.I)
 
 
 def _schema() -> dict:

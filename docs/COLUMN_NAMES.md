@@ -119,7 +119,7 @@ worldwide and continental sources are listed in the rule of every country that h
 
 ## 6. Derived columns (buffers, densities, shares) keep the source of their input
 
-A derived column is computed from one population (or jobs, area ...) column, so it inherits that column's source. The **operation goes in the name after the common
+A derived column is computed from one population (or workplaces, area ...) column, so it inherits that column's source. The **operation goes in the name after the common
 name**, the **source stays in front only when it is not the default** for the comparison level:
 
 | Column | Computed from | Name (older name, still written) |
@@ -128,7 +128,7 @@ name**, the **source stays in front only when it is not the default** for the co
 | The same | WorldPop population | `worldpop_population_per_km2_buffer_3km` (`worldpop_population_per_km2_buffer_3km`) |
 | The same | Global Building Atlas population estimate | `gba_population_per_km2_buffer_3km` (`gba_population_per_km2_buffer_3km`) |
 | People per km2 within 500 m, 1, 2, 4, 5 km | the same three populations | `<population>_per_km2_buffer_500m`, `_1km`, `_2km`, `_4km`, `_5km` |
-| Another count, e.g. jobs, within 2 km | that column | `jobs_per_km2_buffer_2km` |
+| Another count, e.g. workplaces, within 2 km | that column | `workplaces_per_km2_buffer_2km` |
 | Share of transit trips | one survey | `<survey>_transit_share` (plain `transit_share` only when that survey is the country's default) |
 
 **The three population buffers exist by default for every place** (the census one wherever there is a census, WorldPop and the GBA estimate wherever those exist). Other count columns get buffers on request with the same pattern (`transitlos.access.neighbourhood.buffer_column(column, radius_m)`).
@@ -147,10 +147,10 @@ compares**: the default `pop_density_{3,4,5}km`, or the `worldpop_` variant for 
 
 Every column is moved between geometries (census units, buildings, H3 cells, coarser units) with **one procedure**, decided by two things stored on the column in its schema:
 
-* **`count`**: `true` if the column is a count of things that add up (population, households, jobs, votes, buildings), `false` for everything else (median income, a mean, an index,
+* **`count`**: `true` if the column is a count of things that add up (population, households, workplaces, votes, buildings), `false` for everything else (median income, a mean, an index,
   a rate or share that a source provides). Median income is not a count; population is.
 * **`resampling_weight`**: the column the resampling is weighted by. Two weights work for any column and are the defaults, chosen **by the topic of the column**:
-  * **`built_area`** (built floor area, m2): for what lives in buildings: people, households, jobs, votes, income, education, health, vehicles, trips of residents, housing. Default of every
+  * **`built_area`** (built floor area, m2): for what lives in buildings: people, households, workplaces, votes, income, education, health, vehicles, trips of residents, housing. Default of every
     topic below except the ones in the next line.
   * **`area`** (the area of the geometry, km2): for columns that make no sense to assign to buildings: terrain, geology, hydrography, land cover, and geometry-only layers. It also works **everywhere
     and always** (it needs no cadaster and no GBA), so it is the **fallback** wherever built area is missing for the study area or a unit.

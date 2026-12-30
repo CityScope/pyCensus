@@ -109,5 +109,5 @@ def add_global_names(df: pd.DataFrame) -> pd.DataFrame:
     from pycensus.derived_columns import add_derived_columns
     from pycensus.year_built import add_year_built_shares
 
-    add_derived_columns(df)   # under18/over65/university/basic-education/foreign-born shares, density, jobs, mobility
+    add_derived_columns(df)   # under18/over65/university/basic-education/foreign-born shares, density, workplaces, mobility
     return add_year_built_shares(df)   # dwellings_built_before_1945_share ... from the source's own construction-period bands

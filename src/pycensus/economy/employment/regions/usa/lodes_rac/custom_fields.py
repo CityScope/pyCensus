@@ -2,7 +2,7 @@
 
 This module defines derived fields that are computed from LODES (LEHD Origin-Destination
 Employment Statistics) data using custom mathematical operations. LODES provides
-job counts and worker residence/workplace data.
+workplace counts and worker residence/workplace data.
 
 Note: LODES data is derived from state unemployment insurance records and federal
 administrative data, providing detailed workplace and residence employment data.
@@ -15,95 +15,95 @@ from typing import Optional
 import pandas as pd
 
 
-def compute_job_density(
-    jobs_total: pd.Series,
+def compute_workplace_density(
+    workplaces_total: pd.Series,
     area: pd.Series,
 ) -> pd.Series:
-    """Compute job density (jobs per square mile/km).
+    """Compute workplace density (workplaces per square mile/km).
     
     Args:
-        jobs_total: Total number of jobs
+        workplaces_total: Total number of workplaces
         area: Area in square miles or square kilometers
         
     Returns:
-        Job density (jobs per unit area)
+        Workplace density (workplaces per unit area)
     """
-    return jobs_total / area
+    return workplaces_total / area
 
 
-def compute_job_concentration_ratio(
-    jobs_total: pd.Series,
+def compute_workplace_concentration_ratio(
+    workplaces_total: pd.Series,
     population16plus: pd.Series,
 ) -> pd.Series:
-    """Compute jobs-to-working-age-population ratio.
+    """Compute workplaces-to-working-age-population ratio.
     
-    This ratio indicates the balance between jobs and potential workers.
-    A ratio > 1 means more jobs than working-age residents (in-commuting).
-    A ratio < 1 means more residents than jobs (out-commuting).
+    This ratio indicates the balance between workplaces and potential workers.
+    A ratio > 1 means more workplaces than working-age residents (in-commuting).
+    A ratio < 1 means more residents than workplaces (out-commuting).
     
     Args:
-        jobs_total: Total number of jobs
+        workplaces_total: Total number of workplaces
         population16plus: Population aged 16 and over
         
     Returns:
-        Jobs-to-working-age-population ratio
+        Workplaces-to-working-age-population ratio
     """
-    return jobs_total / population16plus
+    return workplaces_total / population16plus
 
 
 def compute_income_segment_share(
-    jobs_income_segment: pd.Series,
-    jobs_total: pd.Series,
+    workplaces_income_segment: pd.Series,
+    workplaces_total: pd.Series,
 ) -> pd.Series:
-    """Compute the share of jobs in a specific income segment.
+    """Compute the share of workplaces in a specific income segment.
     
     Args:
-        jobs_income_segment: Number of jobs in a specific income segment
+        workplaces_income_segment: Number of workplaces in a specific income segment
                              (low, mid, or high)
-        jobs_total: Total number of jobs
+        workplaces_total: Total number of workplaces
         
     Returns:
-        Share of jobs in the segment (0-1)
+        Share of workplaces in the segment (0-1)
     """
-    return jobs_income_segment / jobs_total
+    return workplaces_income_segment / workplaces_total
 
 
 def compute_age_segment_share(
-    jobs_age_segment: pd.Series,
-    jobs_total: pd.Series,
+    workplaces_age_segment: pd.Series,
+    workplaces_total: pd.Series,
 ) -> pd.Series:
-    """Compute the share of jobs held by a specific age segment.
+    """Compute the share of workplaces held by a specific age segment.
     
     Args:
-        jobs_age_segment: Number of jobs held by a specific age segment
+        workplaces_age_segment: Number of workplaces held by a specific age segment
                           (young, prime, or older)
-        jobs_total: Total number of jobs
+        workplaces_total: Total number of workplaces
         
     Returns:
-        Share of jobs in the age segment (0-1)
+        Share of workplaces in the age segment (0-1)
     """
-    return jobs_age_segment / jobs_total
+    return workplaces_age_segment / workplaces_total
 
 
-def compute_mean_job_income(
-    jobs_income_low: Optional[pd.Series] = None,
-    jobs_income_mid: Optional[pd.Series] = None,
-    jobs_income_high: Optional[pd.Series] = None,
-    jobs_total: Optional[pd.Series] = None,
+def compute_mean_workplace_income(
+    workplaces_income_low: Optional[pd.Series] = None,
+    workplaces_income_mid: Optional[pd.Series] = None,
+    workplaces_income_high: Optional[pd.Series] = None,
+    workplaces_total: Optional[pd.Series] = None,
 ) -> pd.Series:
-    """Estimate mean job income from income segment counts.
+    """Estimate mean workplace income from income segment counts.
     
     This is an approximation since we don't have actual income values for each
     segment. We use representative values for each segment.
     
     Args:
-        jobs_income_low: Number of jobs in low income segment (CE01)
-        jobs_income_mid: Number of jobs in mid income segment (CE02)
-        jobs_income_high: Number of jobs in high income segment (CE03)
-        jobs_total: Total number of jobs (for validation)
+        workplaces_income_low: Number of workplaces in low income segment (CE01)
+        workplaces_income_mid: Number of workplaces in mid income segment (CE02)
+        workplaces_income_high: Number of workplaces in high income segment (CE03)
+        workplaces_total: Total number of workplaces (for validation)
         
     Returns:
-        Approximate mean job income
+        Approximate mean workplace income
         
     Note:
         This uses approximate income thresholds:
@@ -118,37 +118,37 @@ def compute_mean_job_income(
     income_high = 60000  # $60k/year
     
     total_income = 0.0
-    total_jobs = 0
+    total_workplaces = 0
     
-    if jobs_income_low is not None:
-        total_income += jobs_income_low * income_low
-        total_jobs += jobs_income_low
+    if workplaces_income_low is not None:
+        total_income += workplaces_income_low * income_low
+        total_workplaces += workplaces_income_low
     
-    if jobs_income_mid is not None:
-        total_income += jobs_income_mid * income_mid
-        total_jobs += jobs_income_mid
+    if workplaces_income_mid is not None:
+        total_income += workplaces_income_mid * income_mid
+        total_workplaces += workplaces_income_mid
     
-    if jobs_income_high is not None:
-        total_income += jobs_income_high * income_high
-        total_jobs += jobs_income_high
+    if workplaces_income_high is not None:
+        total_income += workplaces_income_high * income_high
+        total_workplaces += workplaces_income_high
     
-    if total_jobs == 0:
-        raise ValueError("No job data available to compute mean job income")
+    if total_workplaces == 0:
+        raise ValueError("No workplace data available to compute mean workplace income")
     
-    return total_income / total_jobs
+    return total_income / total_workplaces
 
 
 def compute_worker_age_ratio(
-    jobs_age_young: pd.Series,
-    jobs_age_prime: pd.Series,
-    jobs_age_older: pd.Series,
+    workplaces_age_young: pd.Series,
+    workplaces_age_prime: pd.Series,
+    workplaces_age_older: pd.Series,
 ) -> dict:
-    """Compute ratios of jobs across different age groups.
+    """Compute ratios of workplaces across different age groups.
     
     Args:
-        jobs_age_young: Number of jobs held by young workers (CA01)
-        jobs_age_prime: Number of jobs held by prime-age workers (CA02)
-        jobs_age_older: Number of jobs held by older workers (CA03)
+        workplaces_age_young: Number of workplaces held by young workers (CA01)
+        workplaces_age_prime: Number of workplaces held by prime-age workers (CA02)
+        workplaces_age_older: Number of workplaces held by older workers (CA03)
         
     Returns:
         Dictionary with ratios:
@@ -157,7 +157,7 @@ def compute_worker_age_ratio(
         - young_to_older: Ratio of young to older workers
     """
     return {
-        'young_to_prime': jobs_age_young / jobs_age_prime,
-        'older_to_prime': jobs_age_older / jobs_age_prime,
-        'young_to_older': jobs_age_young / jobs_age_older,
+        'young_to_prime': workplaces_age_young / workplaces_age_prime,
+        'older_to_prime': workplaces_age_older / workplaces_age_prime,
+        'young_to_older': workplaces_age_young / workplaces_age_older,
     }

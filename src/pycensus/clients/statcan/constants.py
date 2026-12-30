@@ -188,11 +188,11 @@ GEOGRAPHIC_ATTRIBUTE_FILE_CSV_NAME = "2021_92-151_X.csv"
 
 # PID 98-10-0459 = "Commuting flow from geography of residence to geography
 # of work by gender: Census subdivisions" -- 2021 Census, 25% sample data.
-# Genuine workplace-geocoded jobs data (Canada's closest analog to the
+# Genuine geocoded workplaces data (Canada's closest analog to the
 # USA's LODES WAC): the "Place of work" dimension is a full CSD-by-CSD
 # commuting-flow matrix (5,161 residence CSDs x 5,161 workplace CSDs x
 # gender), so summing over every residence CSD for a fixed workplace CSD
-# gives that CSD's total count of "usual place of work" jobs located there
+# gives that CSD's total count of "usual place of work" workplaces located there
 # by downloading the real 2.2GB Full Table CSV
 # (98100459.csv) and cross-checking against StatCan's own WDS
 # getCubeMetadata for this cube (both "Place of residence" and "Place of
@@ -211,14 +211,14 @@ GEOGRAPHIC_ATTRIBUTE_FILE_CSV_NAME = "2021_92-151_X.csv"
 # and internally consistent, though this "usual place of work" measure
 # EXCLUDES workers who report working from home or having no fixed
 # workplace address (a large share in the pandemic-affected 2021 Census),
-# so it materially UNDER-counts true total jobs-by-workplace compared to a
-# LODES-style complete jobs census -- documented, not silently treated as
-# equivalent. See statcan/workplace_jobs_csduid_by_member_id.json for the
+# so it materially UNDER-counts true total workplaces compared to a
+# LODES-style complete workplaces census -- documented, not silently treated as
+# equivalent. See statcan/workplaces_csduid_by_member_id.json for the
 # bundled, static Place-of-work-memberId -> CSDUID lookup (built once from
 # the live WDS metadata response so no WDS call is needed at request time,
 # matching this module's keyless/Full-Table-Download-only style).
-WORKPLACE_JOBS_PID = "98100459"
-WORKPLACE_JOBS_MEMBER_ID_TO_CSDUID_FILE = "workplace_jobs_csduid_by_member_id.json"
+WORKPLACES_PID = "98100459"
+WORKPLACES_MEMBER_ID_TO_CSDUID_FILE = "workplaces_csduid_by_member_id.json"
 
 DEFAULT_DATA_DIR = str(get_data_dir("canada"))  # env/temp default, resolved at import
 
@@ -265,7 +265,7 @@ __all__ = [
     "CENSUS_PROFILE_GEONO_BY_PROVINCE",
     "CENSUS_PROFILE_URL_TEMPLATE",
     "CENSUS_PROFILE_CSV_NAME_TEMPLATE",
-    "WORKPLACE_JOBS_PID",
-    "WORKPLACE_JOBS_MEMBER_ID_TO_CSDUID_FILE",
+    "WORKPLACES_PID",
+    "WORKPLACES_MEMBER_ID_TO_CSDUID_FILE",
     "DEFAULT_DATA_DIR",
 ]

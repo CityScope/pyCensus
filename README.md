@@ -88,7 +88,7 @@ stats.models.heldout_r2(X, y, w, metro)                            # ridge / gra
 blocks = stats.blocks.collinearity_blocks(X)                       # variables that move together
 stats.blocks.block_importance(X, y, w, metro, blocks)              # R2 lost when a whole block is removed
 stats.outcomewide.effects(Y, score, w, metro, controls)            # every variable as an outcome of the score, group-clustered bootstrap
-D = stats.density.buffer_densities(lon, lat, pop, jobs, ulon, ulat)  # people / jobs / both per km2 within 0.5-10 km
+D = stats.density.buffer_densities(lon, lat, pop, workplaces, ulon, ulat)  # people / workplaces / both per km2 within 0.5-10 km
 stats.density.scan_radii(D, score, w, metro)                       # which radius works best as a control
 cs = stats.chain.evaluate_control_sets(blocks, y, w, metro, targets, "density", base)   # every subset of control blocks once
 cs.orders(); cs.shapley(); cs.table()                              # all orders (relative influence vs density), order-free share of the fit

@@ -10,7 +10,7 @@ Method (areal interpolation with an ancillary layer):
     without any ancillary weight is split by area alone;
   * each old unit's counts are split over its pieces in proportion to the piece weights (shares add up to 1 inside the old unit: every count is conserved, also where the
     new geometry does not cover the old unit completely: ``report['covered_share']`` says how much of the old total reached a new unit);
-  * counts of a new unit = sum of its pieces; means / medians / shares of a new unit = average of the old values weighted by the piece's share of ``mean_weight`` (people, jobs ...).
+  * counts of a new unit = sum of its pieces; means / medians / shares of a new unit = average of the old values weighted by the piece's share of ``mean_weight`` (people, workplaces ...).
 Identical units (same id, same geometry) are not split: they keep their values.
 """
 from __future__ import annotations

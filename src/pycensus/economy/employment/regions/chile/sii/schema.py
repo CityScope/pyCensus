@@ -1,4 +1,4 @@
-"""Common-schema column definitions for Chile's SII comunal jobs-by-workplace statistics.
+"""Common-schema column definitions for Chile's SII comunal workplaces statistics.
 
 Loads schema from schema.json rather than hand-written SCHEMA.add() calls --
 mirrors pycensus.economy.poverty.regions.chile.casen.schema's shape exactly.

@@ -55,13 +55,17 @@
   },
   "giniIndexTotalIncome": {
    "info": "Gini index of total household income",
-   "definition": "Gini index of total household income. Gini index on adjusted household total income | Inequality measures for the population in private households - 100% data.",
+   "definition": "Gini index of total household income. Gini index on adjusted household total income | Inequality measures for the population in private households - 100% data. Scale 0-1.",
    "type": "mean",
    "unit": "",
    "global": null,
    "scope": "country",
    "dtype": "float",
-   "kind": "numeric"
+   "kind": "numeric",
+   "range": [
+    0,
+    1
+   ]
   },
   "governmentTransfersIncomeShare": {
    "info": "Government transfers in total income",

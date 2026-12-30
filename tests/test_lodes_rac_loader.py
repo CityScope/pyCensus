@@ -48,9 +48,9 @@ def test_load_rac_returns_all_schema_columns_prefixed(tmp_path):
     assert expected.issubset(set(gdf.columns))
 
 
-def test_load_rac_jobs_total_values_come_through(tmp_path):
+def test_load_rac_workplaces_total_values_come_through(tmp_path):
     gdf = loader.load_rac(states=["MA"], level="block", year=2021, cache_dir=str(tmp_path))
-    assert gdf["lodes_rac_jobsTotal"].tolist() == [10.0, 20.0]
+    assert gdf["lodes_rac_workplaces"].tolist() == [10.0, 20.0]
 
 
 def test_load_raises_without_states_or_aoi(tmp_path):

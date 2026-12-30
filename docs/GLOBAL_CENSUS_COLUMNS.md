@@ -144,13 +144,13 @@ Every city-science city ends up with the same column names for the same concept 
 | `laborForce` | Number of residents who are economically active and form the labor force, including employed and unemployed people according to the applicable census definition. | count | workingAgePopulation | count, by `built_area` | **canada**: toronto, toronto (laborForce); **chile**: ine_manzana, ine_manzana (manzana_laborForce); **euskadi**: eustat_municipal, eustat_municipal (municipal_laborForce); **mexico**: inegi, inegi (laborForce); **spain**: censo2021, censo2021 (laborForce); **usa**: acs1, acs1 (laborForce), acs3, acs3 (laborForce), acs5, acs5 (laborForce), combined |
 | `employedResidents` | Number of employed people who reside in the geographic area, regardless of where they work. | count | laborForce | count, by `built_area` | **canada**: toronto, toronto (employedResidents); **chile**: ine_manzana, ine_manzana (manzana_employedResidents); **eu**: census_grid; **euskadi**: eustat_municipal, eustat_municipal (municipal_employedResidents); **mexico**: inegi, inegi (employedResidents); **usa**: acs5, acs5 (employedPopulation16plus), acs5 (employedResidents), combined |
 | `unemployedResidents` | Number of unemployed residents who are part of the labor force and actively available for or seeking work according to the applicable census definition. | count | laborForce | count, by `built_area` | **canada**: toronto, toronto (unemployedResidents); **chile**: ine_manzana, ine_manzana (manzana_unemployedResidents); **euskadi**: eustat_municipal, eustat_municipal (municipal_unemployedResidents); **mexico**: inegi, inegi (unemployedResidents); **usa**: acs1, acs1 (unemployedResidents), acs3, acs3 (unemployedResidents), acs5, acs5 (unemployedResidents) |
-| `workplaceJobs` | Number of jobs physically located in the geographic area, regardless of where the workers reside. | count |  | count, by `built_area` | *nobody yet* |
+| `workplaces` | Persons who work in the area, wherever they live (one workplace = one person working there). | count |  | count, by `built_area` | *nobody yet* |
 | `selfEmployedResidents` | Employed residents working on their own account. | count | employedResidents | count, by `built_area` | **chile**: ine_manzana, ine_manzana (manzana_selfEmployedResidents) |
 | `femaleEmployedResidents` | Employed residents who are women. | count | employedResidents | count, by `built_area` | **usa**: acs5 (derived) |
 | `unemploymentRate` | Unemployed persons as a share of the labour force (0-1). | mean / share (0-1, shown as %) |  | mean, by `laborForce` | **canada**: toronto, toronto (unemploymentRate); **eu**: eurostat |
 | `employmentRate20to64` | Employed persons aged 20-64 as a share of all residents aged 20-64 (0-1). | mean / share (0-1, shown as %) |  | mean, by `population` | **eu**: eurostat |
 | `employmentRate` | Employment rate (2021 Census, City of Toronto neighbourhood profile). | rate / % |  | mean, by `labour_universe` | **canada**: toronto, toronto (employmentRate); **israel**: cbs, cbs (employmentRate) |
-| `workplace_jobs_total` | Jobs located in the area (by workplace). | count / jobs |  |  | *nobody yet* |
+| `workplaces_total` | Persons who work in the area, wherever they live (one workplace = one person working there). | count / workplaces |  |  | *nobody yet* |
 | `census_grid_employedResidents` | Number of employed people who reside in the geographic area, regardless of where they work. | count | laborForce | count, by `population` | **eu**: census_grid (grid_employedResidents) |
 | `eurostat_unemploymentRate` | Unemployed persons as a share of the labour force (0-1). | mean / share (0-1, shown as %) |  | mean, by `population` | **eu**: eurostat (unemploymentRate) |
 | `eurostat_employmentRate20to64` | Employed persons aged 20-64 as a share of all residents aged 20-64 (0-1). | mean / share (0-1, shown as %) |  | mean, by `population` | **eu**: eurostat (employmentRate20to64) |
@@ -220,7 +220,7 @@ Every city-science city ends up with the same column names for the same concept 
 
 | Column | Definition | Type / unit | Denominator | Resampling | Supplied by |
 |---|---|---|---|---|---|
-| `populationAndJobs` | Total population plus workplace jobs (population + workplaceJobs). | count |  |  | **usa**: combined |
+| `populationAndWorkplaces` | Total population plus workplaces (population + workplaces). | count |  |  | **usa**: combined |
 
 ## elections
 
@@ -367,7 +367,7 @@ Every city-science city ends up with the same column names for the same concept 
 | `laborForce` |  | x | x |  | x |  |  | x | x |  | x |
 | `employedResidents` |  | x | x | x | x |  |  | x |  |  | x |
 | `unemployedResidents` |  | x | x |  | x |  |  | x |  |  | x |
-| `workplaceJobs` |  |  |  |  |  |  |  |  |  |  |  |
+| `workplaces` |  |  |  |  |  |  |  |  |  |  |  |
 | `carCommuters` |  | x | x |  |  |  |  |  |  |  | x |
 | `publicTransportCommuters` |  | x | x |  |  |  |  |  |  |  | x |
 | `walkCommuters` |  | x | x |  |  |  |  |  |  |  | x |
@@ -384,7 +384,7 @@ Every city-science city ends up with the same column names for the same concept 
 | `ethnoculturalMinority` |  | x | x |  |  |  |  | x |  | x | x |
 | `religiousPopulation` |  | x | x |  |  |  |  | x |  |  |  |
 | `minorityReligionPopulation` |  | x |  |  |  |  |  |  |  |  |  |
-| `populationAndJobs` |  |  |  |  |  |  |  |  |  |  | x |
+| `populationAndWorkplaces` |  |  |  |  |  |  |  |  |  |  | x |
 | `elec_national_left_share` |  |  |  |  |  |  |  |  |  |  |  |
 | `elec_national_right_share` |  |  |  |  |  |  |  |  |  |  |  |
 | `elec_national_other_share` |  |  |  |  |  |  |  |  |  |  |  |
@@ -502,7 +502,7 @@ Every city-science city ends up with the same column names for the same concept 
 | `population18to24` |  |  | x |  |  |  |  | x |  |  |  |
 | `population60plus` |  |  | x |  |  |  |  | x |  |  |  |
 | `employmentRate` |  | x |  |  |  |  | x |  |  |  |  |
-| `workplace_jobs_total` |  |  |  |  |  |  |  |  |  |  |  |
+| `workplaces_total` |  |  |  |  |  |  |  |  |  |  |  |
 | `car_trip_share` |  |  |  |  |  |  |  |  |  |  |  |
 | `employerShuttleCommuters` |  |  |  |  |  |  |  |  |  |  |  |
 | `otherModeCommuters` |  |  |  |  |  |  |  |  |  |  |  |
@@ -606,7 +606,7 @@ Every city-science city ends up with the same column names for the same concept 
 - `pregnancies`
 - `educationUniversePopulation`
 - `workingAgePopulation`
-- `workplaceJobs`
+- `workplaces`
 - `elec_national_left_share`
 - `elec_national_right_share`
 - `elec_national_other_share`
@@ -672,7 +672,7 @@ Every city-science city ends up with the same column names for the same concept 
 - `streetLength_per_km2_radius_3km`
 - `nNodes_per_km2_radius_3km`
 - `streetBetweenness10km`
-- `workplace_jobs_total`
+- `workplaces_total`
 - `car_trip_share`
 - `employerShuttleCommuters`
 - `otherModeCommuters`

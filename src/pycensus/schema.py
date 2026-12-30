@@ -38,7 +38,7 @@ class ColumnDef:
     this independently. Concretely:
 
     - ``"sum"`` (:attr:`is_count`): an additive count or total (e.g.
-      population, jobs, households). Its value can be validly summed
+      population, workplaces, households). Its value can be validly summed
       across rows, and resampling it across geohierarchy levels should
       reproduce that total exactly (:attr:`~geohierarchy.aggregation.AggregationStrategy.preserve_total`).
     - ``"mean"`` (:attr:`is_average`): an intensive/relative quantity with

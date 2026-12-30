@@ -1,12 +1,12 @@
 {
  "level": "group",
  "columns": {
-  "workplace_jobs_total": {
-   "info": "Jobs located in the area",
-   "definition": "Jobs located in the area (by workplace).",
+  "workplaces_total": {
+   "info": "Workplaces located in the area",
+   "definition": "Workplaces located in the area (by workplace).",
    "type": "count",
-   "unit": "jobs",
-   "global": "workplace_jobs_total",
+   "unit": "workplaces",
+   "global": "workplaces_total",
    "scope": "global",
    "dtype": "int",
    "kind": "count",

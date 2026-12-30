@@ -1,4 +1,4 @@
-"""Tests for pycensus.economy.employment.regions.germany.ba: BA (Bundesagentur fuer Arbeit) jobs-by-workplace.
+"""Tests for pycensus.economy.employment.regions.germany.ba: BA (Bundesagentur fuer Arbeit) workplaces.
 
 Technical aspects:
     Real network calls (the BA AMK zip download, GISCO LAU/NUTS geometry)
@@ -8,11 +8,11 @@ Technical aspects:
     ``germany/schema/ba_schema.json`` module docstrings for the exact
     verified numbers this test's fixtures are modeled on:
         - Hamburg (single-Gemeinde Kreis/city-state, AGS 02000000), 2025
-          workplace jobs: 1,084,974 (a real, monotonically-growing
+          workplaces: 1,084,974 (a real, monotonically-growing
           2021-2025 series).
         - Landkreis Merzig-Wadern (Kreis AGS 10042, Saarland), whose real
           ZIP contains 7 separate real per-Gemeinde workbooks (Beckingen
-          AGS 10042111 = 1,883 jobs, ...), confirming AMK's real
+          AGS 10042111 = 1,883 workplaces, ...), confirming AMK's real
           granularity is Gemeinde, not Kreis.
         - District-level totals were confirmed live to be an exact sum of
           their real Gemeinde rows (Saarland's 6 real district totals sum
@@ -34,12 +34,12 @@ from pycensus.economy.employment.regions.germany.ba import loader
 from pycensus.economy.employment.regions.germany.ba.schema import SCHEMA
 
 
-def _make_amk_workbook_bytes(ags8: str, name: str, jobs_by_year: dict) -> bytes:
+def _make_amk_workbook_bytes(ags8: str, name: str, workplaces_by_year: dict) -> bytes:
     """Build a synthetic .xlsx matching the real AMK 'Daten' sheet shape."""
     wb = openpyxl.Workbook()
     ws = wb.active
     ws.title = "Daten"
-    years = sorted(jobs_by_year)
+    years = sorted(workplaces_by_year)
     ws.append([None] * 6 + ["Arbeitsmarkt kommunal"])
     ws.append([])
     ws.append(["Sozialversicherungspflichtig und geringfügig Beschäftigte und Arbeitslose\nnach ausgewählten Merkmalen"])
@@ -49,7 +49,7 @@ def _make_amk_workbook_bytes(ags8: str, name: str, jobs_by_year: dict) -> bytes:
     ws.append(["Merkmale", None, *years])
     ws.append([None, None, *range(1, len(years) + 1)])
     ws.append(["Sozialversicherungspflichtig Beschäftigte\nam Arbeitsort (Stichtag 30.06.)"])
-    ws.append(["Insgesamt", None, *[jobs_by_year[y] for y in years]])
+    ws.append(["Insgesamt", None, *[workplaces_by_year[y] for y in years]])
     ws.append(["dar.", "Männer", *[0 for _ in years]])
     buf = io.BytesIO()
     wb.save(buf)
@@ -76,13 +76,13 @@ class TestParseAmkWorkbook:
         assert parsed["ags8"] == "02000000"
         assert parsed["name"] == "Hamburg, Freie und Hansestadt"
         assert parsed["year"] == 2025
-        assert parsed["jobsTotal"] == 1_084_974
+        assert parsed["workplaces"] == 1_084_974
 
     def test_parses_real_shape_gemeinde(self):
         content = _make_amk_workbook_bytes("10042111", "Beckingen", {2024: 1_912, 2025: 1_883})
         parsed = loader._parse_amk_workbook(content)
         assert parsed["ags8"] == "10042111"
-        assert parsed["jobsTotal"] == 1_883
+        assert parsed["workplaces"] == 1_883
 
     def test_raises_on_missing_workplace_row(self):
         wb = openpyxl.Workbook()
@@ -139,7 +139,7 @@ class TestFetchMissing:
         )
         monkeypatch.setattr(
             loader,
-            "_fetch_all_municipality_jobs",
+            "_fetch_all_municipality_workplaces",
             lambda ags5_list, period, data_dir: [
                 ("10042111", "Beckingen", 1_883),
                 ("10042112", "Losheim am See", 4_409),
@@ -147,7 +147,7 @@ class TestFetchMissing:
         )
         result = loader._fetch_missing([], "gemeinde", "SL", "latest", None, str(tmp_path))
         assert list(result["GEOID"]) == ["10042111", "10042112"]
-        assert list(result[SCHEMA.column_label("jobsTotal")]) == [1_883, 4_409]
+        assert list(result[SCHEMA.column_label("workplaces")]) == [1_883, 4_409]
 
     def test_district_level_aggregates_municipalities(self, monkeypatch, tmp_path):
         monkeypatch.setattr(
@@ -157,7 +157,7 @@ class TestFetchMissing:
         )
         monkeypatch.setattr(
             loader,
-            "_fetch_all_municipality_jobs",
+            "_fetch_all_municipality_workplaces",
             lambda ags5_list, period, data_dir: [
                 ("10042111", "Beckingen", 1_000),
                 ("10042112", "Losheim am See", 2_000),
@@ -180,7 +180,7 @@ class TestFetchMissing:
         monkeypatch.setattr(geography, "load_boundaries", _fake_load_boundaries)
         result = loader._fetch_missing([], "kreis", "SL", "latest", None, str(tmp_path))
         assert list(result["GEOID"]) == ["DEC02"]
-        assert result[SCHEMA.column_label("jobsTotal")].iloc[0] == 3_000
+        assert result[SCHEMA.column_label("workplaces")].iloc[0] == 3_000
 
     def test_unimplemented_level_raises(self, tmp_path):
         with pytest.raises(NotImplementedError):
@@ -188,15 +188,15 @@ class TestFetchMissing:
 
     def test_no_rows_raises(self, monkeypatch, tmp_path):
         monkeypatch.setattr(loader, "kreis_ags_in_state", lambda state, data_dir=None: ["99999"])
-        monkeypatch.setattr(loader, "_fetch_all_municipality_jobs", lambda *a, **kw: [])
+        monkeypatch.setattr(loader, "_fetch_all_municipality_workplaces", lambda *a, **kw: [])
         with pytest.raises(ValueError):
             loader._fetch_missing([], "gemeinde", "SL", "latest", None, str(tmp_path))
 
 
 class TestSchema:
-    def test_jobs_total_is_a_real_registered_field(self):
-        assert "jobsTotal" in SCHEMA.columns
-        assert SCHEMA.column_label("jobsTotal") == "ba_jobsTotal"
+    def test_workplaces_total_is_a_real_registered_field(self):
+        assert "workplaces" in SCHEMA.columns
+        assert SCHEMA.column_label("workplaces") == "ba_workplaces"
 
 
 class TestKreisAgsInState:
@@ -212,14 +212,14 @@ class TestKreisAgsInState:
 
 
 @pytest.mark.network
-def test_real_hamburg_workplace_jobs_matches_live_verified_series():
+def test_real_hamburg_workplaces_matches_live_verified_series():
     """Hits the live BA AMK download. Verified 2026-08-23: Hamburg (single-
-    Gemeinde Kreis, AGS 02000000) 2025 workplace jobs = 1,084,974, part of a
+    Gemeinde Kreis, AGS 02000000) 2025 workplaces = 1,084,974, part of a
     real, monotonically-growing 2021-2025 series -- see module docstring."""
     gdf = loader.load(regions=["HH"], level="gemeinde")
     row = gdf[gdf["GEOID"] == "02000000"]
     assert len(row) == 1
-    assert row["ba_jobsTotal"].iloc[0] == 1_084_974
+    assert row["ba_workplaces"].iloc[0] == 1_084_974
 
 
 @pytest.mark.network
@@ -230,4 +230,4 @@ def test_real_district_totals_equal_sum_of_real_municipality_totals():
     district-level spatial aggregation drops/double-counts nothing real."""
     muni = loader.load(regions=["SL"], level="gemeinde")
     district = loader.load(regions=["SL"], level="kreis")
-    assert muni["ba_jobsTotal"].sum() == district["ba_jobsTotal"].sum()
+    assert muni["ba_workplaces"].sum() == district["ba_workplaces"].sum()

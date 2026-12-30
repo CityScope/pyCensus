@@ -95,23 +95,23 @@
   "educationProfessionalDegree",
   "educationDoctorateDegree",
   "employedPopulation16plus",
-  "jobsManagementBusinessScienceArts",
-  "jobsService",
-  "jobsSalesOffice",
-  "jobsNaturalResourcesConstructionMaintenance",
-  "jobsProductionTransportationMaterialMoving",
+  "occupationManagementBusinessScienceArts",
+  "occupationService",
+  "occupationSalesOffice",
+  "occupationNaturalResourcesConstructionMaintenance",
+  "occupationProductionTransportationMaterialMoving",
   "employedMalePopulation16plus",
   "employedFemalePopulation16plus",
-  "jobsManagementBusinessScienceArtsMale",
-  "jobsManagementBusinessScienceArtsFemale",
-  "jobsServiceMale",
-  "jobsServiceFemale",
-  "jobsSalesOfficeMale",
-  "jobsSalesOfficeFemale",
-  "jobsNaturalResourcesConstructionMaintenanceMale",
-  "jobsNaturalResourcesConstructionMaintenanceFemale",
-  "jobsProductionTransportationMaterialMovingMale",
-  "jobsProductionTransportationMaterialMovingFemale",
+  "occupationManagementBusinessScienceArtsMale",
+  "occupationManagementBusinessScienceArtsFemale",
+  "occupationServiceMale",
+  "occupationServiceFemale",
+  "occupationSalesOfficeMale",
+  "occupationSalesOfficeFemale",
+  "occupationNaturalResourcesConstructionMaintenanceMale",
+  "occupationNaturalResourcesConstructionMaintenanceFemale",
+  "occupationProductionTransportationMaterialMovingMale",
+  "occupationProductionTransportationMaterialMovingFemale",
   "carHouseholds",
   "twoCarHouseholds",
   "cars",
@@ -341,7 +341,7 @@
   },
   {
    "category": "employment",
-   "feature_name": "jobsManagementBusinessScienceArts",
+   "feature_name": "occupationManagementBusinessScienceArts",
    "original_name": "C24010_003, C24010_039",
    "country": "usa",
    "source": "acs5",
@@ -372,7 +372,7 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsManagementBusinessScienceArts",
+   "country_column": "occupationManagementBusinessScienceArts",
    "scope": "country",
    "dtype": "int",
    "kind": "count",
@@ -383,7 +383,7 @@
   },
   {
    "category": "employment",
-   "feature_name": "jobsService",
+   "feature_name": "occupationService",
    "original_name": "C24010_019, C24010_055",
    "country": "usa",
    "source": "acs5",
@@ -414,7 +414,7 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsService",
+   "country_column": "occupationService",
    "scope": "country",
    "dtype": "int",
    "kind": "count",
@@ -425,7 +425,7 @@
   },
   {
    "category": "employment",
-   "feature_name": "jobsSalesOffice",
+   "feature_name": "occupationSalesOffice",
    "original_name": "C24010_027, C24010_063",
    "country": "usa",
    "source": "acs5",
@@ -456,7 +456,7 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsSalesOffice",
+   "country_column": "occupationSalesOffice",
    "scope": "country",
    "dtype": "int",
    "kind": "count",
@@ -467,7 +467,7 @@
   },
   {
    "category": "employment",
-   "feature_name": "jobsNaturalResourcesConstructionMaintenance",
+   "feature_name": "occupationNaturalResourcesConstructionMaintenance",
    "original_name": "C24010_030, C24010_066",
    "country": "usa",
    "source": "acs5",
@@ -498,7 +498,7 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsNaturalResourcesConstructionMaintenance",
+   "country_column": "occupationNaturalResourcesConstructionMaintenance",
    "scope": "country",
    "dtype": "int",
    "kind": "count",
@@ -509,7 +509,7 @@
   },
   {
    "category": "employment",
-   "feature_name": "jobsProductionTransportationMaterialMoving",
+   "feature_name": "occupationProductionTransportationMaterialMoving",
    "original_name": "C24010_034, C24010_070",
    "country": "usa",
    "source": "acs5",
@@ -540,7 +540,7 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsProductionTransportationMaterialMoving",
+   "country_column": "occupationProductionTransportationMaterialMoving",
    "scope": "country",
    "dtype": "int",
    "kind": "count",
@@ -633,7 +633,7 @@
   },
   {
    "category": "employment",
-   "feature_name": "jobsManagementBusinessScienceArtsMale",
+   "feature_name": "occupationManagementBusinessScienceArtsMale",
    "original_name": "C24010_003",
    "country": "usa",
    "source": "acs5",
@@ -663,7 +663,7 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsManagementBusinessScienceArtsMale",
+   "country_column": "occupationManagementBusinessScienceArtsMale",
    "scope": "country",
    "dtype": "int",
    "kind": "count",
@@ -674,7 +674,7 @@
   },
   {
    "category": "employment",
-   "feature_name": "jobsManagementBusinessScienceArtsFemale",
+   "feature_name": "occupationManagementBusinessScienceArtsFemale",
    "original_name": "C24010_039",
    "country": "usa",
    "source": "acs5",
@@ -704,7 +704,7 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsManagementBusinessScienceArtsFemale",
+   "country_column": "occupationManagementBusinessScienceArtsFemale",
    "scope": "country",
    "dtype": "int",
    "kind": "count",
@@ -715,7 +715,7 @@
   },
   {
    "category": "employment",
-   "feature_name": "jobsServiceMale",
+   "feature_name": "occupationServiceMale",
    "original_name": "C24010_019",
    "country": "usa",
    "source": "acs5",
@@ -745,7 +745,7 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsServiceMale",
+   "country_column": "occupationServiceMale",
    "scope": "country",
    "dtype": "int",
    "kind": "count",
@@ -756,7 +756,7 @@
   },
   {
    "category": "employment",
-   "feature_name": "jobsServiceFemale",
+   "feature_name": "occupationServiceFemale",
    "original_name": "C24010_055",
    "country": "usa",
    "source": "acs5",
@@ -786,7 +786,7 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsServiceFemale",
+   "country_column": "occupationServiceFemale",
    "scope": "country",
    "dtype": "int",
    "kind": "count",
@@ -797,7 +797,7 @@
   },
   {
    "category": "employment",
-   "feature_name": "jobsSalesOfficeMale",
+   "feature_name": "occupationSalesOfficeMale",
    "original_name": "C24010_027",
    "country": "usa",
    "source": "acs5",
@@ -827,7 +827,7 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsSalesOfficeMale",
+   "country_column": "occupationSalesOfficeMale",
    "scope": "country",
    "dtype": "int",
    "kind": "count",
@@ -838,7 +838,7 @@
   },
   {
    "category": "employment",
-   "feature_name": "jobsSalesOfficeFemale",
+   "feature_name": "occupationSalesOfficeFemale",
    "original_name": "C24010_063",
    "country": "usa",
    "source": "acs5",
@@ -868,7 +868,7 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsSalesOfficeFemale",
+   "country_column": "occupationSalesOfficeFemale",
    "scope": "country",
    "dtype": "int",
    "kind": "count",
@@ -879,7 +879,7 @@
   },
   {
    "category": "employment",
-   "feature_name": "jobsNaturalResourcesConstructionMaintenanceMale",
+   "feature_name": "occupationNaturalResourcesConstructionMaintenanceMale",
    "original_name": "C24010_030",
    "country": "usa",
    "source": "acs5",
@@ -909,7 +909,7 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsNaturalResourcesConstructionMaintenanceMale",
+   "country_column": "occupationNaturalResourcesConstructionMaintenanceMale",
    "scope": "country",
    "dtype": "int",
    "kind": "count",
@@ -920,7 +920,7 @@
   },
   {
    "category": "employment",
-   "feature_name": "jobsNaturalResourcesConstructionMaintenanceFemale",
+   "feature_name": "occupationNaturalResourcesConstructionMaintenanceFemale",
    "original_name": "C24010_066",
    "country": "usa",
    "source": "acs5",
@@ -950,7 +950,7 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsNaturalResourcesConstructionMaintenanceFemale",
+   "country_column": "occupationNaturalResourcesConstructionMaintenanceFemale",
    "scope": "country",
    "dtype": "int",
    "kind": "count",
@@ -961,7 +961,7 @@
   },
   {
    "category": "employment",
-   "feature_name": "jobsProductionTransportationMaterialMovingMale",
+   "feature_name": "occupationProductionTransportationMaterialMovingMale",
    "original_name": "C24010_034",
    "country": "usa",
    "source": "acs5",
@@ -991,7 +991,7 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsProductionTransportationMaterialMovingMale",
+   "country_column": "occupationProductionTransportationMaterialMovingMale",
    "scope": "country",
    "dtype": "int",
    "kind": "count",
@@ -1002,7 +1002,7 @@
   },
   {
    "category": "employment",
-   "feature_name": "jobsProductionTransportationMaterialMovingFemale",
+   "feature_name": "occupationProductionTransportationMaterialMovingFemale",
    "original_name": "C24010_070",
    "country": "usa",
    "source": "acs5",
@@ -1032,7 +1032,7 @@
     "state",
     "nation"
    ],
-   "country_column": "jobsProductionTransportationMaterialMovingFemale",
+   "country_column": "occupationProductionTransportationMaterialMovingFemale",
    "scope": "country",
    "dtype": "int",
    "kind": "count",

@@ -239,9 +239,9 @@
     null
    ]
   },
-  "jobsAgeOlder": {
-   "info": "Number of jobs held by workers aged 55 or older",
-   "definition": "Number of jobs held by workers aged 55 or older.",
+  "workplacesAgeOlder": {
+   "info": "Number of workplaces held by workers aged 55 or older",
+   "definition": "Number of workplaces held by workers aged 55 or older.",
    "type": "count",
    "unit": "",
    "global": null,
@@ -253,9 +253,9 @@
     null
    ]
   },
-  "jobsAgePrime": {
-   "info": "Number of jobs held by workers aged 30 to 54",
-   "definition": "Number of jobs held by workers aged 30 to 54.",
+  "workplacesAgePrime": {
+   "info": "Number of workplaces held by workers aged 30 to 54",
+   "definition": "Number of workplaces held by workers aged 30 to 54.",
    "type": "count",
    "unit": "",
    "global": null,
@@ -267,9 +267,9 @@
     null
    ]
   },
-  "jobsAgeYoung": {
-   "info": "Number of jobs held by workers aged 29 or younger",
-   "definition": "Number of jobs held by workers aged 29 or younger.",
+  "workplacesAgeYoung": {
+   "info": "Number of workplaces held by workers aged 29 or younger",
+   "definition": "Number of workplaces held by workers aged 29 or younger.",
    "type": "count",
    "unit": "",
    "global": null,
@@ -281,9 +281,9 @@
     null
    ]
   },
-  "jobsIncomeMid": {
-   "info": "Number of jobs with earnings $1,251/month to $3,333/month",
-   "definition": "Number of jobs with earnings $1,251/month to $3,333/month.",
+  "workplacesIncomeMid": {
+   "info": "Number of workplaces with earnings $1,251/month to $3,333/month",
+   "definition": "Number of workplaces with earnings $1,251/month to $3,333/month.",
    "type": "count",
    "unit": "",
    "global": null,
@@ -295,7 +295,7 @@
     null
    ]
   },
-  "jobsManagementBusinessScienceArts": {
+  "occupationManagementBusinessScienceArts": {
    "info": "Employed residents 16+ in management, business, science",
    "definition": "Employed residents 16+ in management, business, science, and arts occupations.",
    "type": "count",
@@ -309,7 +309,7 @@
     null
    ]
   },
-  "jobsManagementBusinessScienceArtsFemale": {
+  "occupationManagementBusinessScienceArtsFemale": {
    "info": "Employed female residents 16+ in management, business",
    "definition": "Employed female residents 16+ in management, business, science, and arts occupations.",
    "type": "count",
@@ -323,7 +323,7 @@
     null
    ]
   },
-  "jobsManagementBusinessScienceArtsMale": {
+  "occupationManagementBusinessScienceArtsMale": {
    "info": "Employed male residents 16+ in management, business",
    "definition": "Employed male residents 16+ in management, business, science, and arts occupations.",
    "type": "count",
@@ -337,7 +337,7 @@
     null
    ]
   },
-  "jobsNaturalResourcesConstructionMaintenance": {
+  "occupationNaturalResourcesConstructionMaintenance": {
    "info": "Employed residents 16+ in natural resources, construction",
    "definition": "Employed residents 16+ in natural resources, construction, and maintenance occupations.",
    "type": "count",
@@ -351,7 +351,7 @@
     null
    ]
   },
-  "jobsNaturalResourcesConstructionMaintenanceFemale": {
+  "occupationNaturalResourcesConstructionMaintenanceFemale": {
    "info": "Employed female residents 16+ in natural resources",
    "definition": "Employed female residents 16+ in natural resources, construction, and maintenance occupations.",
    "type": "count",
@@ -365,7 +365,7 @@
     null
    ]
   },
-  "jobsNaturalResourcesConstructionMaintenanceMale": {
+  "occupationNaturalResourcesConstructionMaintenanceMale": {
    "info": "Employed male residents 16+ in natural resources",
    "definition": "Employed male residents 16+ in natural resources, construction, and maintenance occupations.",
    "type": "count",
@@ -379,7 +379,7 @@
     null
    ]
   },
-  "jobsProductionTransportationMaterialMoving": {
+  "occupationProductionTransportationMaterialMoving": {
    "info": "Employed residents 16+ in production, transportation, and",
    "definition": "Employed residents 16+ in production, transportation, and material moving occupations.",
    "type": "count",
@@ -393,7 +393,7 @@
     null
    ]
   },
-  "jobsProductionTransportationMaterialMovingFemale": {
+  "occupationProductionTransportationMaterialMovingFemale": {
    "info": "Employed female residents 16+ in production",
    "definition": "Employed female residents 16+ in production, transportation, and material moving occupations.",
    "type": "count",
@@ -407,7 +407,7 @@
     null
    ]
   },
-  "jobsProductionTransportationMaterialMovingMale": {
+  "occupationProductionTransportationMaterialMovingMale": {
    "info": "Employed male residents 16+ in production, transportation",
    "definition": "Employed male residents 16+ in production, transportation, and material moving occupations.",
    "type": "count",
@@ -421,7 +421,7 @@
     null
    ]
   },
-  "jobsSalesOffice": {
+  "occupationSalesOffice": {
    "info": "Employed residents 16+ in sales and office occupations",
    "definition": "Employed residents 16+ in sales and office occupations.",
    "type": "count",
@@ -435,7 +435,7 @@
     null
    ]
   },
-  "jobsSalesOfficeFemale": {
+  "occupationSalesOfficeFemale": {
    "info": "Employed female residents 16+ in sales and office",
    "definition": "Employed female residents 16+ in sales and office occupations.",
    "type": "count",
@@ -449,7 +449,7 @@
     null
    ]
   },
-  "jobsSalesOfficeMale": {
+  "occupationSalesOfficeMale": {
    "info": "Employed male residents 16+ in sales and office occupations",
    "definition": "Employed male residents 16+ in sales and office occupations.",
    "type": "count",
@@ -463,7 +463,7 @@
     null
    ]
   },
-  "jobsService": {
+  "occupationService": {
    "info": "Employed residents 16+ in service occupations",
    "definition": "Employed residents 16+ in service occupations.",
    "type": "count",
@@ -477,7 +477,7 @@
     null
    ]
   },
-  "jobsServiceFemale": {
+  "occupationServiceFemale": {
    "info": "Employed female residents 16+ in service occupations",
    "definition": "Employed female residents 16+ in service occupations.",
    "type": "count",
@@ -491,7 +491,7 @@
     null
    ]
   },
-  "jobsServiceMale": {
+  "occupationServiceMale": {
    "info": "Employed male residents 16+ in service occupations",
    "definition": "Employed male residents 16+ in service occupations.",
    "type": "count",
@@ -519,11 +519,11 @@
     null
    ]
   },
-  "resident_jobs_high_earnings": {
-   "info": "Jobs of residents with the highest earnings band of the",
-   "definition": "Jobs of residents with the highest earnings band of the source.",
+  "resident_workers_high_earnings": {
+   "info": "Workplaces of residents with the highest earnings band of the",
+   "definition": "Workplaces of residents with the highest earnings band of the source.",
    "type": "count",
-   "unit": "jobs",
+   "unit": "workplaces",
    "global": null,
    "scope": "country",
    "dtype": "int",
@@ -533,11 +533,11 @@
     null
    ]
   },
-  "resident_jobs_low_earnings": {
-   "info": "Jobs of residents with the lowest earnings band of the",
-   "definition": "Jobs of residents with the lowest earnings band of the source.",
+  "resident_workers_low_earnings": {
+   "info": "Workplaces of residents with the lowest earnings band of the",
+   "definition": "Workplaces of residents with the lowest earnings band of the source.",
    "type": "count",
-   "unit": "jobs",
+   "unit": "workplaces",
    "global": null,
    "scope": "country",
    "dtype": "int",
@@ -547,11 +547,11 @@
     null
    ]
   },
-  "resident_jobs_total": {
-   "info": "Jobs held by the area's residents",
-   "definition": "Jobs held by the area's residents (by residence).",
+  "resident_workers_total": {
+   "info": "Workplaces held by the area's residents",
+   "definition": "Workplaces held by the area's residents (by residence).",
    "type": "count",
-   "unit": "jobs",
+   "unit": "workplaces",
    "global": null,
    "scope": "country",
    "dtype": "int",
@@ -589,11 +589,11 @@
     null
    ]
   },
-  "workplace_jobs_high_earnings": {
-   "info": "Jobs by workplace with the highest earnings band of the",
-   "definition": "Jobs by workplace with the highest earnings band of the source.",
+  "workplaces_high_earnings": {
+   "info": "Workplaces with the highest earnings band of the",
+   "definition": "Workplaces with the highest earnings band of the source.",
    "type": "count",
-   "unit": "jobs",
+   "unit": "workplaces",
    "global": null,
    "scope": "country",
    "dtype": "int",
@@ -603,11 +603,11 @@
     null
    ]
   },
-  "workplace_jobs_low_earnings": {
-   "info": "Jobs by workplace with the lowest earnings band of the",
-   "definition": "Jobs by workplace with the lowest earnings band of the source.",
+  "workplaces_low_earnings": {
+   "info": "Workplaces with the lowest earnings band of the",
+   "definition": "Workplaces with the lowest earnings band of the source.",
    "type": "count",
-   "unit": "jobs",
+   "unit": "workplaces",
    "global": null,
    "scope": "country",
    "dtype": "int",
@@ -617,12 +617,12 @@
     null
    ]
   },
-  "workplace_jobs_total": {
-   "info": "Jobs located in the area",
-   "definition": "Jobs located in the area (by workplace).",
+  "workplaces_total": {
+   "info": "Workplaces located in the area",
+   "definition": "Workplaces located in the area (by workplace).",
    "type": "count",
-   "unit": "jobs",
-   "global": "workplace_jobs_total",
+   "unit": "workplaces",
+   "global": "workplaces_total",
    "scope": "global",
    "dtype": "int",
    "kind": "count",

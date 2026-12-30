@@ -170,7 +170,7 @@ def _sources(cache_dir, muni_polys):
 
 
 def layers(cache_dir: Optional[str] = None, municipalities: Optional[gpd.GeoDataFrame] = None, measure: str = "transit_motorized", label_resolution: bool = True) -> list:
-    """One ``SourceLayer`` per source (the ones whose data can be loaded and that have the measure; a failing source is left out with a warning).
+    """One ``SourceLayer`` per source (the ones whose data can be loaded and that have the measure; a failing source is left out with a warning, a missing settlement grid is an error).
 
     Args:
         cache_dir: Cache folder; ``None`` = the pycensus cache.
@@ -188,6 +188,10 @@ def layers(cache_dir: Optional[str] = None, municipalities: Optional[gpd.GeoData
     col = MEASURES[measure]
     out = []
     muni = municipalities
+    if label_resolution:   # before the sources: without the grid every one of them would be left out
+        from pygeofeatures.urbanization import download
+
+        download()
 
     def muni_polys():
         nonlocal muni
@@ -212,7 +216,7 @@ def layers(cache_dir: Optional[str] = None, municipalities: Optional[gpd.GeoData
             if label_resolution:   # the pycensus standard label of every polygon (0 very low, 1 low, 2 medium, 3 high: ``geohierarchy.resolution``), kept per polygon
                 from geohierarchy.resolution import NAMES
 
-                lab = lay.labels_of(cache_dir)
+                lab = lay.labels_of()
                 lay.polygons = lay.polygons.assign(resolution=lab, resolution_name=[NAMES[int(x)] for x in lab])
             out.append(lay)
         except Exception as exc:  # noqa: BLE001 - a source that cannot be loaded must not stop the others

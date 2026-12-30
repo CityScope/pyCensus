@@ -4,7 +4,7 @@ Technical aspects:
     ``geography`` has real, keyless GISCO NUTS boundaries (nation/state/
     district). ``destatis`` (GENESIS-Online population) needs a real
     registered account (key ``destatis_genesis``). The Bundesagentur fuer Arbeit
-    sources (``ba`` jobs by workplace, ``ba_pendler`` commuters) live in the
+    sources (``ba`` workplaces, ``ba_pendler`` commuters) live in the
     topic folders ``economy/employment`` and ``transport/mobility``.
 """
 

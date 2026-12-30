@@ -11,7 +11,8 @@ def test_table_shares_are_consistent():
 
 def test_zones_have_polygons_in_valencia():
     z = pmus2013.zones()
-    assert len(z) == len(pmus2013.table())
+    t = pmus2013.table()
+    assert len(z) == ((t["car"] >= pmus2013.READABLE) & (t["transit"] >= pmus2013.READABLE)).sum() < len(t)
     assert z.geometry.is_valid.all()
     x0, y0, x1, y1 = z.total_bounds
     assert -0.5 < x0 < x1 < -0.2 and 39.3 < y0 < y1 < 39.6

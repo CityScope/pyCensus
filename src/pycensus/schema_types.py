@@ -19,13 +19,14 @@ ROOT = naming.ROOT
 FIELDS = ("scope", "dtype", "kind", "range", "categories")
 
 CATEGORIES = {
+    "landuse": {"water": "Water", "industrial": "Industrial", "public": "Public services", "park": "Park", "residential": "Residential", "commercial": "Commercial",
+                "farmland": "Farmland", "forest": "Forest", "sea": "Sea", "protected": "Protected area", "other": "Other land"},
     "religionCode": {"1": "Jewish", "2": "Muslim", "3": "Christian", "5": "Druze", "6": "Other"},
-    "religiosityCode": {"חילוני": "Secular", "מסורתי": "Traditional", "דתי/ דתי מאוד": "Religious or very religious",
-                        "חרדי": "Haredi", "אחר": "Other",
-                        "1": "Secular", "2": "Traditional", "3": "Religious or very religious", "4": "Haredi", "6": "Other"},
+    "religiosityCode": {k: k for k in ("Secular", "Traditional", "Religious or very religious", "Haredi", "Other")},
 }
 # (name regex, source or None) -> kind, dtype, range
 EXCEPTIONS = [
+    (r"^giniIndexTotalIncome$", None, "numeric", "float", [0, 1]),
     (r"^socialStatusIndex$", None, "numeric", "int", [1, 4]),
     (r"^socialDynamicsIndex$", None, "numeric", "int", [-1, 1]),
     (r"^deprivationIndex$", "coneval", "numeric", "int", [1, 5]),
@@ -38,7 +39,7 @@ EXCEPTIONS = [
 ]
 UNIT_SHARE = ("share (0-1)", "0-1", "fraction", "share 0-1", "share (0-1, shown as %)")
 # shares without a unit whose 0-1 scale is fixed by the loader code
-SHARE_01 = (r"(left|right|other)(_block)?_share$|_party_.*_share$|turnout(_rate)?$|^(forest|park|water|sea|protected|unbuildable)_share$|"
+SHARE_01 = (r"(left|right|other)(_block)?_share$|_party_.*_share$|turnout(_rate)?$|^(forest|park|water|sea|protected|unbuildable|industrial|public|residential|commercial|farmland)_share$|"
             r"^(owner|renter)_share$|^rent_burdened_share$|^dwellings_built_.*_share$|^(share_transit|transit_share)$|"
             r"^(long_distance_(km|trip)_share|trip_share_.*|share_(air|rail)|transit)$")
 # the unit "share" (0-1 by the loader tests)

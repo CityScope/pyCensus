@@ -272,15 +272,15 @@ def _fake_census_profile_da_totals(province, characteristic_names, data_dir=None
     return pd.DataFrame(data)
 
 
-def _fake_workplace_jobs_totals(data_dir=None):
-    # Small synthetic table matching fetch_workplace_jobs_totals's real
-    # output shape (GEOID=CSDUID, one jobs-count column) -- values chosen
+def _fake_workplaces_totals(data_dir=None):
+    # Small synthetic table matching fetch_workplaces_totals's real
+    # output shape (GEOID=CSDUID, one workplaces-count column) -- values chosen
     # distinct from _fake_municipality_totals's population figures so a
     # test can't pass by accident from column confusion.
     return pd.DataFrame(
         {
             "GEOID": ["3520005", "3506008"],
-            api._WORKPLACE_JOBS_COLUMN: [753185, 272920],
+            api._WORKPLACES_COLUMN: [753185, 272920],
         }
     )
 
@@ -322,8 +322,8 @@ class TestLoader:
         monkeypatch.setattr(loader_mod.api, "fetch_block_totals", _fake_block_totals)
         monkeypatch.setattr(api_mod, "fetch_census_profile_da_totals", _fake_census_profile_da_totals)
         monkeypatch.setattr(loader_mod.api, "fetch_census_profile_da_totals", _fake_census_profile_da_totals)
-        monkeypatch.setattr(api_mod, "fetch_workplace_jobs_totals", _fake_workplace_jobs_totals)
-        monkeypatch.setattr(loader_mod.api, "fetch_workplace_jobs_totals", _fake_workplace_jobs_totals)
+        monkeypatch.setattr(api_mod, "fetch_workplaces_totals", _fake_workplaces_totals)
+        monkeypatch.setattr(loader_mod.api, "fetch_workplaces_totals", _fake_workplaces_totals)
         monkeypatch.setattr(
             geography,
             "load_boundaries",
@@ -371,13 +371,13 @@ class TestLoader:
         assert "foreignBornPopulation" in gdf.columns
         assert sorted(gdf["foreignBornPopulation"].tolist()) == [55, 160]
 
-    def test_load_dissemination_area_level_never_requests_workplace_jobs_sentinel(
+    def test_load_dissemination_area_level_never_requests_workplaces_sentinel(
         self, monkeypatch, tmp_path
     ):
         """Regression test for a real silent-zero-degradation bug.
 
-        ``statcan_jobsTotal``'s code is the census-subdivision-level
-        workplace-jobs sentinel (PID 98-10-0459) -- it is not a real
+        ``statcan_workplaces``'s code is the census-subdivision-level
+        workplaces sentinel (PID 98-10-0459) -- it is not a real
         98-401-X2021006 CHARACTERISTIC_NAME and has no
         dissemination-area-level equivalent at all. Before the fix,
         ``_fetch_missing``'s dissemination-area branch built
@@ -433,32 +433,32 @@ class TestLoader:
             loader_mod.api, "fetch_census_profile_da_totals", strict_fake_census_profile_da_totals
         )
 
-        # Must not raise -- the workplace-jobs sentinel must never reach
+        # Must not raise -- the workplaces sentinel must never reach
         # fetch_census_profile_da_totals for a dissemination-area fetch.
         gdf = loader.load(provinces=["35"], level="dissemination-area", cache_dir=str(tmp_path))
 
-        assert api._WORKPLACE_JOBS_COLUMN not in seen_names
+        assert api._WORKPLACES_COLUMN not in seen_names
         # Real DA-level fields still come back correctly (not degraded by
         # the sentinel's presence).
         assert sorted(gdf["foreignBornPopulation"].tolist()) == [55, 160]
-        assert "statcan_jobsTotal" in gdf.columns
-        assert gdf["statcan_jobsTotal"].isna().all()  # genuinely inapplicable at this level
+        assert "statcan_workplaces" in gdf.columns
+        assert gdf["statcan_workplaces"].isna().all()  # genuinely inapplicable at this level
 
-    def test_load_municipality_level_has_workplace_jobs(self, tmp_path):
-        # jobsTotal comes from a second real source (PID 98-10-0459, via
-        # fetch_workplace_jobs_totals -- see statcan/loader.py's
+    def test_load_municipality_level_has_workplaces(self, tmp_path):
+        # workplaces comes from a second real source (PID 98-10-0459, via
+        # fetch_workplaces_totals -- see statcan/loader.py's
         # _fetch_missing) merged onto the Census Profile municipality
         # totals, distinct from the residence-based population figures.
         # _fake_boundary_gdf only has a real fake boundary for CSDUID
         # 3520005 at the "municipality" level, so only that CSD survives
         # the boundary/attribute join even though _fake_municipality_totals/
-        # _fake_workplace_jobs_totals both return two CSDs' worth of rows.
+        # _fake_workplaces_totals both return two CSDs' worth of rows.
         gdf = loader.load(provinces=["35"], level="municipality", cache_dir=str(tmp_path))
-        assert "statcan_jobsTotal" in gdf.columns
-        by_geoid = dict(zip(gdf["GEOID"], gdf["statcan_jobsTotal"]))
+        assert "statcan_workplaces" in gdf.columns
+        by_geoid = dict(zip(gdf["GEOID"], gdf["statcan_workplaces"]))
         assert by_geoid["3520005"] == 753185
         # Not conflated with population -- Toronto's real 2021 population
-        # (2,794,356) is not equal to its real workplace-jobs count.
+        # (2,794,356) is not equal to its real workplaces count.
         assert by_geoid["3520005"] != dict(zip(gdf["GEOID"], gdf["population"]))["3520005"]
 
     def test_load_province_level_returns_schema_columns(self, tmp_path):
@@ -661,20 +661,20 @@ def test_real_census_profile_immigrants_matches_national_headline_figure():
 
 
 @pytest.mark.network
-def test_real_workplace_jobs_toronto_matches_prior_spot_check():
+def test_real_workplaces_toronto_matches_prior_spot_check():
     """Hits the live StatCan Full Table Download for PID 98-10-0459
     ('Commuting flow from geography of residence to geography of work by
     gender: Census subdivisions') -- a real ~2.2GB national commuting-flow
     file. Verified 2026-08-23: summing every residence-CSD's flow into
     workplace CSDUID 3520005 (Toronto) gives 753,185, matching the value
     already spot-checked directly against the raw downloaded CSV in the
-    same session (see pycensus.clients.statcan.constants.WORKPLACE_JOBS_PID's
+    same session (see pycensus.clients.statcan.constants.WORKPLACES_PID's
     docstring for the full verification, including the national-total
     cross-check against table 98-10-0456)."""
     from pycensus.clients.statcan import api
 
-    df = api.fetch_workplace_jobs_totals().set_index("GEOID")
-    assert df.loc["3520005", api._WORKPLACE_JOBS_COLUMN] == 753185
+    df = api.fetch_workplaces_totals().set_index("GEOID")
+    assert df.loc["3520005", api._WORKPLACES_COLUMN] == 753185
 
 
 class TestAccessor:

@@ -15,7 +15,7 @@ RULES: list[tuple[str, str, str]] = [
     ("transport/mobility", "commute_mode", r"commut|means of transport|mode of transport|transport to work|travel time|public transport|transit|walk(ed|ing)? to work|bicycl|bike|work from home|work at home|worked at home|drive alone|carpool|motorcycle"),
     ("economy/income", "income", r"income|earnings|wage|salary|renta\b|ingreso"),
     ("land/housing", "rent_and_value", r"\brent|home ?value|house ?price|housing cost|mortgage"),
-    ("economy/employment", "employment", r"employ|labou?r|workers?\b|\bjobs?\b|occupation|industry|unemploy|participation|inactive"),
+    ("economy/employment", "employment", r"employ|labou?r|workers?\b|\bjobs?\b|\bworkplaces?\b|occupation|industry|unemploy|participation|inactive"),
     ("demography/migration", "residential_mobility", r"moved|mobility status|migrat|residence 1 year|lived in the same|one year ago|inmigra|emigra|arrivals|departures|movers"),
     ("society/ethnocultural", "nativity", r"foreign|immigrant|born|birthplace|nativity|nationality|citizen|naturali|non.?national"),
     ("society/ethnocultural", "language", r"language|\bspeak|mother tongue|idioma|lengua|english"),

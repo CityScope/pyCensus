@@ -5,7 +5,7 @@ source (how that source fills the vocabulary). Building schemas: [pygeofeatures]
 
 | Data | Global schema | Source schemas |
 |---|---|---|
-| Census (people, households, jobs, ...) | `src/pycensus/census/global_schema.json` | `<domain>/<topic>/{worldwide,regions/<country>}/[<part>/]<source>/schema.json`, `clients/<family>/schema/<source>_schema.json` |
+| Census (people, households, workplaces, ...) | `src/pycensus/census/global_schema.json` | `<domain>/<topic>/{worldwide,regions/<country>}/[<part>/]<source>/schema.json`, `clients/<family>/schema/<source>_schema.json` |
 
 General reference data that is not a schema lives in `src/pycensus/reference/`.
 

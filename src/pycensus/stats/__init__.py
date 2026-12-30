@@ -9,7 +9,7 @@ Functions (all take a DataFrame with one row per unit -- block group, tract, H3 
   blocks.collinearity_blocks  groups of variables with |Spearman| above a threshold (hierarchical clustering)
   blocks.block_importance     held-out R2 lost when a whole block is dropped (leave-one-block-out)
   outcomewide.effects         every variable as an outcome of the exposure, with chosen controls and a group-clustered bootstrap
-  density.buffer_densities    people / jobs / people + jobs per km2 within a radius of every unit, from point data; density.scan_radii picks the radius
+  density.buffer_densities    people / workplaces / people + workplaces per km2 within a radius of every unit, from point data; density.scan_radii picks the radius
   spatial.residual_moran      spatial autocorrelation of the residuals of a model (is a geographic term needed)
   design                      spline_basis, standardise, group_demean
   metrics                     weighted_r2_score, deviance_skill, calibration (shares)

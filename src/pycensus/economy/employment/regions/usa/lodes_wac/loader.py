@@ -1,4 +1,4 @@
-"""Loader for LODES WAC (Workplace Area Characteristics) job counts.
+"""Loader for LODES WAC (Workplace Area Characteristics) workplace counts.
 
 Technical aspects:
     Reads as much as possible from pyCensus' parquet cache
@@ -98,7 +98,7 @@ def load_wac(
     cache_dir: Optional[str] = None,
     cache: bool = True,
 ) -> gpd.GeoDataFrame:
-    """Load LODES Workplace Area Characteristics (jobs located in the block) data.
+    """Load LODES Workplace Area Characteristics (workplaces located in the block) data.
 
     Args:
         aoi: Area of interest. Used to auto-detect ``states`` if not given,
@@ -150,7 +150,7 @@ def load_wac(
     if aoi is not None:
         result = result[result.intersects(aoi.to_crs(4326).union_all())].reset_index(drop=True)
 
-    final = apply_canonical_names(result, SCHEMA)
+    final = apply_canonical_names(result, SCHEMA, keep=("workplaces",))
     # Metadata only (the country's level schema) -- never a
     # column, so it can't be silently overwritten/resampled downstream
     # like a real data column could.

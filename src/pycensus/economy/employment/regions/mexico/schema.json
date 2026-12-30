@@ -169,12 +169,12 @@
     null
    ]
   },
-  "jobs": {
+  "workplaces": {
    "info": "Persons working in the establishments",
    "definition": "Persons working in the establishments. Economic Census 2019 (reference year 2018), establishments it covers, municipality of the establishment.",
    "type": "count",
    "unit": "",
-   "global": "workplaceJobs",
+   "global": "workplaces",
    "scope": "global",
    "dtype": "int",
    "kind": "count",

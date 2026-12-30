@@ -133,8 +133,22 @@ def _localities_for(aoi: Optional[gpd.GeoDataFrame], localities: Optional[Union[
     return geography.localities_in_aoi(aoi)
 
 
+#: CBS ``hh_MidatDatiyut``: a Hebrew label in the locality layer, a number code in others
+RELIGIOSITY = {"1": "Secular", "2": "Traditional", "3": "Religious or very religious", "4": "Haredi", "6": "Other",
+               "חילוני": "Secular", "מסורתי": "Traditional", "דתי/דתימאוד": "Religious or very religious", "חרדי": "Haredi", "אחר": "Other"}
+
+
+def _religiosity(value: object) -> Optional[str]:
+    """Category of a religiosity code or label (spaces ignored); None when unknown."""
+    if pd.isna(value):
+        return None
+    if isinstance(value, float):
+        value = int(value)
+    return RELIGIOSITY.get("".join(str(value).split()))
+
+
 def _derive_counts(result: gpd.GeoDataFrame) -> gpd.GeoDataFrame:
-    """Turn CBS rates, sex ratio and class codes into population counts (class code columns dropped)."""
+    """Turn CBS rates, sex ratio and class codes into population counts (the religion code is dropped, religiosity kept as text)."""
     # CBS has no foreign-born count: derived as Foreign_pcnt of the "population" field.
     if "cbs_foreignBornPopulation" in result.columns:
         rate = pd.to_numeric(result.get("cbs_foreignResidentRate"), errors="coerce")
@@ -175,25 +189,20 @@ def _derive_counts(result: gpd.GeoDataFrame) -> gpd.GeoDataFrame:
                 result[col] = pop.where(code == religion_code, 0.0).where(code.notna(), np.nan)
         result = result.drop(columns=["cbs_religionCode"])
 
-    # Religious-observance ("degree of religiosity") population columns --
-    # same shape as the religion columns above, from CBS's per-area
-    # secular/traditional/religious/Haredi classification code
-    # ("religiosityCode"/`hh_MidatDatiyut`: real
-    # variation across Beersheba's statistical areas -- 51 secular / 15
-    # traditional / 1 religious / 16 unclassified of 83).
+    # Religious-observance population columns, same shape as the religion ones above. The class itself is kept as text.
     if "cbs_religiosityCode" in result.columns:
-        code = pd.to_numeric(result["cbs_religiosityCode"], errors="coerce")
+        kind = result["cbs_religiosityCode"].map(_religiosity)
+        result["cbs_religiosityCode"] = kind
         pop = pd.to_numeric(result.get("cbs_population"), errors="coerce")
-        for col, religiosity_code in (
-            ("cbs_secularPopulation", 1),
-            ("cbs_traditionalReligiosityPopulation", 2),
-            ("cbs_religiousObservantPopulation", 3),
-            ("cbs_haredimPopulation", 4),
-            ("cbs_otherReligiosityPopulation", 6),
+        for col, label in (
+            ("cbs_secularPopulation", "Secular"),
+            ("cbs_traditionalReligiosityPopulation", "Traditional"),
+            ("cbs_religiousObservantPopulation", "Religious or very religious"),
+            ("cbs_haredimPopulation", "Haredi"),
+            ("cbs_otherReligiosityPopulation", "Other"),
         ):
             if col in result.columns:
-                result[col] = pop.where(code == religiosity_code, 0.0).where(code.notna(), np.nan)
-        result = result.drop(columns=["cbs_religiosityCode"])
+                result[col] = pop.where(kind == label, 0.0).where(kind.notna(), np.nan)
     return result
 
 

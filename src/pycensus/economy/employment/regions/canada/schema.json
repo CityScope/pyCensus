@@ -435,7 +435,7 @@
     null
    ]
   },
-  "jobsAtHome": {
+  "workplacesAtHome": {
    "info": "Workers who work at home here",
    "definition": "Workers who work at home here. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
    "type": "count",
@@ -449,7 +449,7 @@
     null
    ]
   },
-  "jobsBachelorOrHigher": {
+  "workplacesBachelorOrHigher": {
    "info": "Workers here with a bachelor's degree or higher",
    "definition": "Workers here with a bachelor's degree or higher. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
    "type": "count",
@@ -463,7 +463,7 @@
     null
    ]
   },
-  "jobsFemale": {
+  "workplacesFemale": {
    "info": "Women whose workplace is here",
    "definition": "Women whose workplace is here. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
    "type": "count",
@@ -477,7 +477,7 @@
     null
    ]
   },
-  "jobsNoCertificate": {
+  "workplacesNoCertificate": {
    "info": "Workers here without a certificate or diploma",
    "definition": "Workers here without a certificate or diploma. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
    "type": "count",
@@ -491,9 +491,9 @@
     null
    ]
   },
-  "jobsTotal": {
-   "info": "Jobs located in the area, by usual place of work. Workers who work from home or without a fixed workplace are not counted.",
-   "definition": "Jobs located in the area, by usual place of work. Workers who work from home or without a fixed workplace are not counted.",
+  "workplaces": {
+   "info": "Workplaces located in the area, by usual place of work. Workers who work from home or without a fixed workplace are not counted.",
+   "definition": "Workplaces located in the area, by usual place of work. Workers who work from home or without a fixed workplace are not counted.",
    "type": "count",
    "unit": "",
    "global": null,
@@ -505,7 +505,7 @@
     null
    ]
   },
-  "jobsUsualPlace": {
+  "workplacesUsualPlace": {
    "info": "Workers with a usual workplace here",
    "definition": "Workers with a usual workplace here. Census of 11 May 2021, during the pandemic. 25% sample data. Workers without a fixed workplace are not in the table.",
    "type": "count",

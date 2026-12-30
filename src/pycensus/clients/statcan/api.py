@@ -475,16 +475,16 @@ def fetch_census_profile_da_totals(
     return wide
 
 
-_WORKPLACE_JOBS_COLUMN = "StatCan 98-10-0459 jobs by workplace CSD (usual place of work)"
+_WORKPLACES_COLUMN = "StatCan 98-10-0459 workplaces CSD (usual place of work)"
 
 
 @lru_cache(maxsize=1)
-def _workplace_jobs_member_id_to_csduid() -> "dict[str, str]":
+def _workplaces_member_id_to_csduid() -> "dict[str, str]":
     """Load the bundled, static Place-of-work-memberId -> CSDUID lookup.
 
     Built once from a live call to StatCan's WDS
     ``getCubeMetadata`` for PID 98-10-0459 -- see
-    :data:`pycensus.clients.statcan.constants.WORKPLACE_JOBS_PID`'s
+    :data:`pycensus.clients.statcan.constants.WORKPLACES_PID`'s
     docstring for how the "Place of work" dimension's member ids were
     confirmed to share the same id space/ordering as "Place of
     residence" (which does carry a real ``classificationCode`` ==
@@ -492,18 +492,18 @@ def _workplace_jobs_member_id_to_csduid() -> "dict[str, str]":
     this source stays keyless/Full-Table-Download-only like the rest of
     this module.
     """
-    path = Path(__file__).parent / "statcan" / constants.WORKPLACE_JOBS_MEMBER_ID_TO_CSDUID_FILE
+    path = Path(__file__).parent / "statcan" / constants.WORKPLACES_MEMBER_ID_TO_CSDUID_FILE
     with open(path) as f:
         return json.load(f)
 
 
-def fetch_workplace_jobs_totals(data_dir: Optional[str] = None) -> pd.DataFrame:
-    """Fetch every census-subdivision total for real workplace-located jobs, from PID 98-10-0459.
+def fetch_workplaces_totals(data_dir: Optional[str] = None) -> pd.DataFrame:
+    """Fetch every census-subdivision total for real located workplaces, from PID 98-10-0459.
 
     Unlike :func:`fetch_municipality_totals` (residence-based Census
-    Profile data), this counts jobs by WHERE THE JOB IS, not where the
+    Profile data), this counts workplaces by WHERE THE WORKPLACE IS, not where the
     worker lives -- Canada's real analog to the USA's LODES WAC (see
-    :data:`pycensus.clients.statcan.constants.WORKPLACE_JOBS_PID`'s
+    :data:`pycensus.clients.statcan.constants.WORKPLACES_PID`'s
     docstring for the live verification: real 2.2GB download, Toronto
     CSDUID 3520005 = 753,185, cross-checked against the cube's own
     national total). This streams the Full Table CSV in chunks (it is
@@ -517,14 +517,14 @@ def fetch_workplace_jobs_totals(data_dir: Optional[str] = None) -> pd.DataFrame:
 
     Returns:
         DataFrame with a ``GEOID`` column (7-digit CSDUID) and one column
-        (:data:`_WORKPLACE_JOBS_COLUMN`) of real, workplace-geocoded job
-        counts -- an UNDER-count of true total jobs, since it excludes
+        (:data:`_WORKPLACES_COLUMN`) of real, workplace-geocoded workplace
+        counts -- an UNDER-count of true total workplaces, since it excludes
         workers who worked from home or had no fixed workplace address
         (a large share in the pandemic-affected 2021 Census); never
         fabricated up to a "true" total.
     """
-    csv_path = download_full_table_csv(constants.WORKPLACE_JOBS_PID, data_dir)
-    member_to_csduid = _workplace_jobs_member_id_to_csduid()
+    csv_path = download_full_table_csv(constants.WORKPLACES_PID, data_dir)
+    member_to_csduid = _workplaces_member_id_to_csduid()
 
     sums: "dict[str, float]" = {}
     reader = pd.read_csv(
@@ -545,7 +545,7 @@ def fetch_workplace_jobs_totals(data_dir: Optional[str] = None) -> pd.DataFrame:
                 continue
             sums[csduid] = sums.get(csduid, 0.0) + float(total)
 
-    return pd.DataFrame({"GEOID": list(sums.keys()), _WORKPLACE_JOBS_COLUMN: list(sums.values())})
+    return pd.DataFrame({"GEOID": list(sums.keys()), _WORKPLACES_COLUMN: list(sums.values())})
 
 
 __all__ = [
@@ -556,5 +556,5 @@ __all__ = [
     "fetch_dissemination_area_totals",
     "fetch_block_totals",
     "fetch_census_profile_da_totals",
-    "fetch_workplace_jobs_totals",
+    "fetch_workplaces_totals",
 ]

@@ -3085,10 +3085,10 @@
    ]
   },
   {
-   "feature_name": "jobsTotal",
+   "feature_name": "workplaces",
    "original_name": "C000",
-   "info": "Total number of jobs",
-   "definition": "Total number of jobs.",
+   "info": "Total number of workplaces",
+   "definition": "Total number of workplaces.",
    "country": "usa",
    "source": "lodes_wac",
    "codes": [
@@ -3111,10 +3111,10 @@
    ]
   },
   {
-   "feature_name": "jobsIncomeLow",
+   "feature_name": "workplacesIncomeLow",
    "original_name": "CE01",
-   "info": "Number of jobs with earnings $1,250/month or less",
-   "definition": "Number of jobs with earnings $1,250/month or less.",
+   "info": "Number of workplaces with earnings $1,250/month or less",
+   "definition": "Number of workplaces with earnings $1,250/month or less.",
    "country": "usa",
    "source": "lodes_wac",
    "codes": [
@@ -3123,7 +3123,7 @@
    "type": "count",
    "resampling_up": "relative",
    "resampling_down": "relative",
-   "relative_to": "jobsTotal",
+   "relative_to": "workplaces",
    "count": true,
    "resampling_weight": "built_area",
    "native_levels": [
@@ -3138,10 +3138,10 @@
    ]
   },
   {
-   "feature_name": "jobsIncomeMid",
+   "feature_name": "workplacesIncomeMid",
    "original_name": "CE02",
-   "info": "Number of jobs with earnings $1,251/month to $3,333/month",
-   "definition": "Number of jobs with earnings $1,251/month to $3,333/month.",
+   "info": "Number of workplaces with earnings $1,251/month to $3,333/month",
+   "definition": "Number of workplaces with earnings $1,251/month to $3,333/month.",
    "country": "usa",
    "source": "lodes_wac",
    "codes": [
@@ -3150,7 +3150,7 @@
    "type": "count",
    "resampling_up": "relative",
    "resampling_down": "relative",
-   "relative_to": "jobsTotal",
+   "relative_to": "workplaces",
    "count": true,
    "resampling_weight": "built_area",
    "native_levels": [
@@ -3165,10 +3165,10 @@
    ]
   },
   {
-   "feature_name": "jobsIncomeHigh",
+   "feature_name": "workplacesIncomeHigh",
    "original_name": "CE03",
-   "info": "Number of jobs with earnings greater than $3,333/month",
-   "definition": "Number of jobs with earnings greater than $3,333/month.",
+   "info": "Number of workplaces with earnings greater than $3,333/month",
+   "definition": "Number of workplaces with earnings greater than $3,333/month.",
    "country": "usa",
    "source": "lodes_wac",
    "codes": [
@@ -3177,7 +3177,7 @@
    "type": "count",
    "resampling_up": "relative",
    "resampling_down": "relative",
-   "relative_to": "jobsTotal",
+   "relative_to": "workplaces",
    "count": true,
    "resampling_weight": "built_area",
    "native_levels": [
@@ -3192,10 +3192,10 @@
    ]
   },
   {
-   "feature_name": "jobsAgeYoung",
+   "feature_name": "workplacesAgeYoung",
    "original_name": "CA01",
-   "info": "Number of jobs held by workers aged 29 or younger",
-   "definition": "Number of jobs held by workers aged 29 or younger.",
+   "info": "Number of workplaces held by workers aged 29 or younger",
+   "definition": "Number of workplaces held by workers aged 29 or younger.",
    "country": "usa",
    "source": "lodes_wac",
    "codes": [
@@ -3204,7 +3204,7 @@
    "type": "count",
    "resampling_up": "relative",
    "resampling_down": "relative",
-   "relative_to": "jobsTotal",
+   "relative_to": "workplaces",
    "count": true,
    "resampling_weight": "built_area",
    "native_levels": [
@@ -3219,10 +3219,10 @@
    ]
   },
   {
-   "feature_name": "jobsAgePrime",
+   "feature_name": "workplacesAgePrime",
    "original_name": "CA02",
-   "info": "Number of jobs held by workers aged 30 to 54",
-   "definition": "Number of jobs held by workers aged 30 to 54.",
+   "info": "Number of workplaces held by workers aged 30 to 54",
+   "definition": "Number of workplaces held by workers aged 30 to 54.",
    "country": "usa",
    "source": "lodes_wac",
    "codes": [
@@ -3231,7 +3231,7 @@
    "type": "count",
    "resampling_up": "relative",
    "resampling_down": "relative",
-   "relative_to": "jobsTotal",
+   "relative_to": "workplaces",
    "count": true,
    "resampling_weight": "built_area",
    "native_levels": [
@@ -3246,10 +3246,10 @@
    ]
   },
   {
-   "feature_name": "jobsAgeOlder",
+   "feature_name": "workplacesAgeOlder",
    "original_name": "CA03",
-   "info": "Number of jobs held by workers aged 55 or older",
-   "definition": "Number of jobs held by workers aged 55 or older.",
+   "info": "Number of workplaces held by workers aged 55 or older",
+   "definition": "Number of workplaces held by workers aged 55 or older.",
    "country": "usa",
    "source": "lodes_wac",
    "codes": [
@@ -3258,7 +3258,7 @@
    "type": "count",
    "resampling_up": "relative",
    "resampling_down": "relative",
-   "relative_to": "jobsTotal",
+   "relative_to": "workplaces",
    "count": true,
    "resampling_weight": "built_area",
    "native_levels": [
@@ -3273,13 +3273,13 @@
    ]
   },
   {
-   "feature_name": "populationAndJobs",
-   "original_name": "computed from population, workplaceJobs",
+   "feature_name": "populationAndWorkplaces",
+   "original_name": "computed from population, workplaces",
    "country": "usa",
    "source": "computed",
    "codes": [],
-   "info": "Total population plus workplace jobs",
-   "definition": "Total population plus workplace jobs (population + workplaceJobs).",
+   "info": "Total population plus workplaces",
+   "definition": "Total population plus workplaces (population + workplaces).",
    "type": "count",
    "unit": "",
    "resampling_up": "sum",
@@ -3287,7 +3287,7 @@
    "resampling_weight": "population",
    "computed_from": [
     "population",
-    "workplaceJobs"
+    "workplaces"
    ],
    "count": true,
    "native_levels": [
@@ -3316,7 +3316,7 @@
   "laborForce": "usa_acs5_laborForce",
   "employedResidents": "usa_acs5_employedResidents",
   "unemployedResidents": "usa_acs5_unemployed",
-  "workplaceJobs": "usa_lodes_wac_jobsTotal",
+  "workplaces": "usa_lodes_wac_workplaces",
   "carCommuters": "usa_acs5_workersCar",
   "publicTransportCommuters": "usa_acs5_workersTransit",
   "walkCommuters": "usa_acs5_workersWalk",
@@ -3335,6 +3335,6 @@
   "educationSecondaryPopulation": "usa_acs5_educationHighSchool",
   "educationUniversityPopulation": "usa_acs5_educationBachelorsPlus",
   "educationOtherTertiaryPopulation": "usa_acs5_educationSomeCollege",
-  "populationAndJobs": "usa_computed_populationAndJobs"
+  "populationAndWorkplaces": "usa_computed_populationAndWorkplaces"
  }
 }

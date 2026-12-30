@@ -25,6 +25,7 @@ if TYPE_CHECKING:
     import geopandas as gpd
 
 HERE = Path(__file__).resolve().parent
+READABLE = 0.03     # a smaller slice of a pie cannot be measured
 
 
 def table() -> pd.DataFrame:
@@ -35,9 +36,11 @@ def table() -> pd.DataFrame:
 
 
 def zones(cache_dir: Optional[str] = None) -> gpd.GeoDataFrame:
-    """The transport zones as polygons (EPSG:4326) with ``share_transit``, ``walk`` and ``car`` (``cache_dir`` is unused: the polygons are committed)."""
+    """The transport zones as polygons (EPSG:4326) with ``share_transit``, ``walk`` and ``car``, without those whose car or transit slice is under :data:`READABLE`: their ratio of transit to
+    motorized trips would be 0 or 1 by the reading error (``cache_dir`` is unused: the polygons are committed)."""
     import geopandas as gpd
 
     g = gpd.read_file(HERE / "data" / "zones.geojson")
-    out = g.merge(table()[["zone", "share_transit", "walk", "car"]], on="zone")
+    t = table()
+    out = g.merge(t.loc[t[["car", "transit"]].min(axis=1) >= READABLE, ["zone", "share_transit", "walk", "car"]], on="zone")
     return out.set_crs(4326, allow_override=True)

@@ -1,4 +1,4 @@
-"""Loader for BA (Bundesagentur fuer Arbeit) jobs-by-workplace data.
+"""Loader for BA (Bundesagentur fuer Arbeit) workplaces data.
 
 Technical aspects:
     Germany's real, independent LODES-WAC equivalent: the Bundesagentur
@@ -43,7 +43,7 @@ Technical aspects:
 
     Not yet wired: "am Wohnort" (residence, the LODES-RAC equivalent) and
     "Arbeitslose" (unemployment) rows, both present in the same real
-    downloaded workbook -- left out because only workplace jobs are needed
+    downloaded workbook -- left out because only workplaces are needed
     for this project's transit-access study; add a second schema
     feature + a second row-lookup in :func:`_parse_amk_workbook` if either
     is wanted later.
@@ -151,7 +151,7 @@ def _fetch_amk_zip_entries(ags5: str, period: str, data_dir: Optional[str] = Non
 
 
 def _parse_amk_workbook(content: bytes) -> dict:
-    """Parse one real AMK Gemeinde workbook's 'Daten' sheet into ``{ags8, name, year, jobsTotal}``.
+    """Parse one real AMK Gemeinde workbook's 'Daten' sheet into ``{ags8, name, year, workplaces}``.
 
     See module docstring for the exact real row/column shape this expects
 .
@@ -164,7 +164,7 @@ def _parse_amk_workbook(content: bytes) -> dict:
     ags8 = None
     name = None
     years: Optional[List[int]] = None
-    jobs_by_year: Optional[dict] = None
+    workplaces_by_year: Optional[dict] = None
     in_workplace_section = False
 
     for row in ws.iter_rows(values_only=True):
@@ -187,22 +187,22 @@ def _parse_amk_workbook(content: bytes) -> dict:
 
         if in_workplace_section and col0 == _TOTAL_ROW_LABEL and years:
             values = list(row[2 : 2 + len(years)])
-            jobs_by_year = {y: v for y, v in zip(years, values) if isinstance(v, (int, float))}
+            workplaces_by_year = {y: v for y, v in zip(years, values) if isinstance(v, (int, float))}
             in_workplace_section = False
 
     if ags8 is None or name is None:
         raise ValueError("Could not find the AGS/name title row in the real AMK workbook")
-    if not jobs_by_year:
+    if not workplaces_by_year:
         raise ValueError(f"Could not find a real 'Sozialversicherungspflichtig Beschaeftigte am Arbeitsort / Insgesamt' row for AGS {ags8}")
 
-    latest_year = max(jobs_by_year)
-    return {"ags8": ags8, "name": name, "year": latest_year, "jobsTotal": int(jobs_by_year[latest_year])}
+    latest_year = max(workplaces_by_year)
+    return {"ags8": ags8, "name": name, "year": latest_year, "workplaces": int(workplaces_by_year[latest_year])}
 
 
-def _fetch_all_municipality_jobs(ags5_list: List[str], period: str, data_dir: Optional[str]) -> List[Tuple[str, str, int]]:
+def _fetch_all_municipality_workplaces(ags5_list: List[str], period: str, data_dir: Optional[str]) -> List[Tuple[str, str, int]]:
     """Download+parse every real Gemeinde AMK workbook for the given Kreis AGS codes.
 
-    Returns ``[(ags8, name, jobsTotal), ...]``, one row per real Gemeinde
+    Returns ``[(ags8, name, workplaces), ...]``, one row per real Gemeinde
     workbook found (skipping any Kreis AGS that 404s -- a real absence, not
     an error, since AMK's Kreis-code coverage is verified as real but not
     independently guaranteed complete for every possible AGS).
@@ -228,12 +228,12 @@ def _fetch_all_municipality_jobs(ags5_list: List[str], period: str, data_dir: Op
             except ValueError as exc:
                 print(f"[pycensus.germany.ba] skipping unparseable real Gemeinde workbook '{xlsx_name}' in Kreis {ags5}: {exc}")
                 continue
-            rows.append((parsed["ags8"], parsed["name"], parsed["jobsTotal"]))
+            rows.append((parsed["ags8"], parsed["name"], parsed["workplaces"]))
     return rows
 
 
 def _fetch_missing(missing_prefixed, level, region, year, cache_dir, data_dir=None):
-    """Fetch real BA workplace-jobs totals for every Gemeinde in ``region`` (a state).
+    """Fetch real BA workplaces totals for every Gemeinde in ``region`` (a state).
 
     Raises:
         NotImplementedError: If ``level`` isn't one of :data:`IMPLEMENTED_LEVELS`.
@@ -241,7 +241,7 @@ def _fetch_missing(missing_prefixed, level, region, year, cache_dir, data_dir=No
     """
     if level not in IMPLEMENTED_LEVELS:
         raise NotImplementedError(
-            f"BA jobs-by-workplace is only implemented at {IMPLEMENTED_LEVELS} (got '{level}') -- "
+            f"BA workplaces is only implemented at {IMPLEMENTED_LEVELS} (got '{level}') -- "
             "see germany/ba/loader.py's module docstring for the live granularity check."
         )
 
@@ -249,25 +249,25 @@ def _fetch_missing(missing_prefixed, level, region, year, cache_dir, data_dir=No
     ags5_list = kreis_ags_in_state(state_code, data_dir=data_dir)
     period = LATEST_AMK_PERIOD if year in (None, "latest") else str(year)
 
-    rows = _fetch_all_municipality_jobs(ags5_list, period, data_dir)
+    rows = _fetch_all_municipality_workplaces(ags5_list, period, data_dir)
     if not rows:
         raise ValueError(f"BA AMK returned no real, parseable Gemeinde rows for state {state_code} (period {period})")
 
-    label = SCHEMA.column_label("jobsTotal")
+    label = SCHEMA.column_label("workplaces")
 
     if level == "gemeinde":
         geoids = [ags8 for ags8, _, _ in rows]
-        jobs = [j for _, _, j in rows]
+        workplaces = [j for _, _, j in rows]
         from pycensus.clients.destatis import geography as _geo   # AMK 2025 codes -> latest polygons
-        return _geo.fold_to_latest_municipalities(pd.DataFrame({"GEOID": geoids, label: jobs}), data_dir)
+        return _geo.fold_to_latest_municipalities(pd.DataFrame({"GEOID": geoids, label: workplaces}), data_dir)
 
     # level == "kreis": real spatial aggregation, not a second fetch --
     # assign each real Gemeinde's representative point to its containing
     # real GISCO NUTS3 district polygon, then sum (see module docstring for
     # why this needs no name-matching crosswalk, unlike ..destatis).
-    jobs_df = pd.DataFrame(rows, columns=["GEOID", "_name", label])
+    workplaces_df = pd.DataFrame(rows, columns=["GEOID", "_name", label])
     muni_gdf = geography.load_boundaries("gemeinde", state_code, data_dir=data_dir)
-    muni_gdf = muni_gdf.merge(jobs_df[["GEOID", label]], on="GEOID", how="inner")
+    muni_gdf = muni_gdf.merge(workplaces_df[["GEOID", label]], on="GEOID", how="inner")
     if muni_gdf.empty:
         raise ValueError(
             f"None of BA AMK's {len(rows)} real Gemeinde AGS codes for state {state_code} matched a real "
@@ -298,7 +298,7 @@ def load(
     cache: bool = True,
     data_dir: Optional[str] = None,
 ) -> gpd.GeoDataFrame:
-    """Load real BA (Bundesagentur fuer Arbeit) jobs-by-workplace data.
+    """Load real BA (Bundesagentur fuer Arbeit) workplaces data.
 
     Args:
         aoi: Area of interest. Used to auto-detect ``regions`` (German
@@ -318,12 +318,12 @@ def load(
             module's ``raw/`` cache).
 
     Returns:
-        GeoDataFrame with ``GEOID``, geometry, and ``ba_jobsTotal``.
+        GeoDataFrame with ``GEOID``, geometry, and ``ba_workplaces``.
     """
     level = _resolve_level(level, "germany")
     if level not in IMPLEMENTED_LEVELS:
         raise NotImplementedError(
-            f"No real BA jobs-by-workplace source is wired up for Germany level '{level}'. "
+            f"No real BA workplaces source is wired up for Germany level '{level}'. "
             f"Implemented levels: {IMPLEMENTED_LEVELS}."
         )
 
@@ -352,13 +352,12 @@ def load(
     if not region_frames:
         return apply_canonical_names(
             gpd.GeoDataFrame(pd.DataFrame({"GEOID": [], **{c: [] for c in columns}}), geometry="geometry", crs=4326),
-            SCHEMA,
-        )
+            SCHEMA, keep=("workplaces",))
 
     result = gpd.GeoDataFrame(pd.concat(region_frames, ignore_index=True), geometry="geometry", crs=4326)
     if aoi is not None:
         result = result[result.intersects(aoi.to_crs(4326).union_all())].reset_index(drop=True)
-    return apply_canonical_names(result, SCHEMA)
+    return apply_canonical_names(result, SCHEMA, keep=("workplaces",))
 
 
 __all__ = ["load", "IMPLEMENTED_LEVELS", "LATEST_AMK_PERIOD", "kreis_ags_in_state"]

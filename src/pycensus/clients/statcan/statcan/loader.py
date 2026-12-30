@@ -77,9 +77,9 @@ def _fetch_missing(
     raw = fetch_totals(province, data_dir)
     missing_defs = [SCHEMA.columns[SCHEMA.strip_prefix(c)] for c in missing_prefixed]
 
-    # Census-subdivision real workplace-located jobs (distinct from
+    # Census-subdivision real located workplaces (distinct from
     # residence-based Census Profile data -- see
-    # pycensus.clients.statcan.api.fetch_workplace_jobs_totals's
+    # pycensus.clients.statcan.api.fetch_workplaces_totals's
     # docstring) come from a second real source (PID 98-10-0459), merged
     # in for whichever requested columns aren't already covered by `raw`,
     # same pattern as the dissemination-area Census Profile merge below.
@@ -87,9 +87,9 @@ def _fetch_missing(
         needed_workplace_names = [
             code for col in missing_defs if not any(c in raw.columns for c in col.codes) for code in col.codes
         ]
-        if any(name == api._WORKPLACE_JOBS_COLUMN for name in needed_workplace_names):
-            jobs = api.fetch_workplace_jobs_totals(data_dir)
-            raw = raw.merge(jobs, on="GEOID", how="left")
+        if any(name == api._WORKPLACES_COLUMN for name in needed_workplace_names):
+            workplaces = api.fetch_workplaces_totals(data_dir)
+            raw = raw.merge(workplaces, on="GEOID", how="left")
 
     # Dissemination-area household size / income / education / tenure /
     # commute-mode fields come from a second real source (catalogue
@@ -103,22 +103,22 @@ def _fetch_missing(
             for col in missing_defs
             if not any(c in raw.columns for c in col.codes)
             for code in col.codes
-            # `statcan_jobsTotal`'s code is the census-subdivision
-            # workplace-jobs sentinel (PID 98-10-0459, see the
+            # `statcan_workplaces`'s code is the census-subdivision
+            # workplaces sentinel (PID 98-10-0459, see the
             # `level == "municipality"` branch above) -- it is not a real
             # 98-401-X2021006 CHARACTERISTIC_NAME and never will be, since
-            # that source has no dissemination-area-level workplace jobs
+            # that source has no dissemination-area-level workplaces
             # figure at all. Asking `fetch_census_profile_da_totals` to
             # match it would always fail for this one name while every
             # other requested name succeeds -- previously that silently
-            # dropped just the jobsTotal column (correct, since it's
+            # dropped just the workplaces column (correct, since it's
             # genuinely inapplicable at this level), but it defeats the
             # "did any real characteristic name silently fail to match"
             # validation in fetch_census_profile_da_totals by always
             # tripping it, for a name that was never supposed to be asked
             # for here in the first place. Exclude it so that validation
             # can mean something for the real DA-level fields.
-            if code != api._WORKPLACE_JOBS_COLUMN
+            if code != api._WORKPLACES_COLUMN
         ]
         if needed_profile_names:
             try:
@@ -230,15 +230,14 @@ def load(
                 geometry=gpd.GeoSeries([], crs=4326),
                 crs=4326,
             ),
-            SCHEMA,
-        )
+            SCHEMA, keep=("workplaces",))
 
     result = gpd.GeoDataFrame(pd.concat(province_frames, ignore_index=True), geometry="geometry", crs=4326)
 
     if aoi is not None:
         result = result[result.intersects(aoi.to_crs(4326).union_all())].reset_index(drop=True)
 
-    return apply_canonical_names(result, SCHEMA)
+    return apply_canonical_names(result, SCHEMA, keep=("workplaces",))
 
 
 __all__ = ["load"]

@@ -57,9 +57,9 @@
     100
    ]
   },
-  "pendlerJobsAtWorkplace": {
+  "pendlerWorkplaces": {
    "info": "Total number of employees subject to social-insurance",
-   "definition": "Total number of employees subject to social-insurance contributions (sozialversicherungspflichtig Beschaeftigte) whose workplace (Arbeitsort) is in this Gemeinde, Stichtag 30.06, from BA's 'Gemeindedaten aus der Beschaeftigungsstatistik' report -- a real, independent BA product from ../ba's AMK 'jobsTotal', though verified to match it numerically for the same Stichtag (see schema note).",
+   "definition": "Total number of employees subject to social-insurance contributions (sozialversicherungspflichtig Beschaeftigte) whose workplace (Arbeitsort) is in this Gemeinde, Stichtag 30.06, from BA's 'Gemeindedaten aus der Beschaeftigungsstatistik' report -- a real, independent BA product from ../ba's AMK 'workplaces', though verified to match it numerically for the same Stichtag (see schema note).",
    "type": "count",
    "unit": "",
    "global": null,

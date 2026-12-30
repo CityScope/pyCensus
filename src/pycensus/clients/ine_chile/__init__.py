@@ -17,7 +17,7 @@ Sources:
       :mod:`pycensus.economy.poverty.regions.chile.casen.api` module docstring):
       https://observatorio.ministeriodesarrollosocial.gob.cl/storage/docs/
       pobreza-comunal/2022/
-    - SII comunal jobs-by-workplace statistics (Servicio de Impuestos
+    - SII comunal workplaces statistics (Servicio de Impuestos
       Internos, real bulk .xlsx download -- see
       :mod:`pycensus.economy.employment.regions.chile.sii.api` module docstring):
       https://www.sii.cl/estadisticas/region/PUB_Reg_Com.xlsx

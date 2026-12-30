@@ -1,4 +1,4 @@
-"""Common-schema column definitions for BA (Bundesagentur fuer Arbeit) jobs-by-workplace.
+"""Common-schema column definitions for BA (Bundesagentur fuer Arbeit) workplaces.
 
 Loads schema from ``schema.json`` of this package -- see that file for the
 live-verification note (Hamburg 2021-2025 workplace-employment series).

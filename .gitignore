@@ -156,3 +156,7 @@ site/
 
 # hand-made data over 1 MB: kept outside the repository
 /additional_data/
+
+# Outputs of the example notebooks: release docs-outputs (tools/docs_outputs.py)
+*_result.html
+docs/figures/*.html
