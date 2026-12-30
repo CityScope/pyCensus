@@ -5000,7 +5000,7 @@ wheels = [
 [[package]]
 name = "pygeofeatures"
 version = "0.1.0"
-source = { git = "https://github.com/CityScope/pyGeoFeatures.git#e668116ed12d0e5d2f9176c3505e81bd31a64905" }
+source = { git = "https://github.com/CityScope/pyGeoFeatures.git#878a0af6929352c784349a7ef22298524ae1f74a" }
 dependencies = [
     { name = "duckdb" },
     { name = "geohierarchy" },
