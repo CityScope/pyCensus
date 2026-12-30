@@ -1934,7 +1934,7 @@ http = [
 [[package]]
 name = "geohierarchy"
 version = "1.0.0"
-source = { git = "https://github.com/CityScope/geohierarchy.git#afb8f797dc3b14e269070219f116dd7a0499dec6" }
+source = { git = "https://github.com/CityScope/geohierarchy.git#355755ad5d044edc3778d9930ea05f3ba15ebdaa" }
 dependencies = [
     { name = "fiona" },
     { name = "geopandas" },
@@ -5000,7 +5000,7 @@ wheels = [
 [[package]]
 name = "pygeofeatures"
 version = "0.1.0"
-source = { git = "https://github.com/CityScope/pyGeoFeatures.git#a48e768a54509277ae66822bfa33b2e6412218f5" }
+source = { git = "https://github.com/CityScope/pyGeoFeatures.git#e668116ed12d0e5d2f9176c3505e81bd31a64905" }
 dependencies = [
     { name = "duckdb" },
     { name = "geohierarchy" },
