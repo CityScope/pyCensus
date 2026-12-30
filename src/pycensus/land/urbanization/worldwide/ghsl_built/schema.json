@@ -1,0 +1,16 @@
+{
+ "source": "ghsl_built",
+ "country": "worldwide",
+ "full_name": "GHS-BUILT-S R2023A (European Commission, JRC)",
+ "url": "https://human-settlement.emergency.copernicus.eu/",
+ "license": "CC BY 4.0",
+ "columns": {
+  "built_surface": {
+   "definition": "raster: built surface of each 100 m cell",
+   "unit": "m2",
+   "measurement": "model",
+   "data_type": "model",
+   "subtopic": "settlement"
+  }
+ }
+}

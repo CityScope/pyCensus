@@ -61,12 +61,15 @@ def tract_table(state_fips: str, year: int = YEAR, cache_dir: Optional[str] = No
     import requests
 
     from pycensus.api_keys import resolve_api_key
+    from pycensus.clients.us_census.api import MISSING_KEY
 
     key = resolve_api_key("us_census", "US_CENSUS_API_KEY")
     cols = [c for m in MODES.values() for c in m]
     r = requests.get(f"https://api.census.gov/data/{year}/acs/acs5", params={"get": ",".join(cols), "for": "tract:*", "in": f"state:{state_fips}", "key": key},
                      timeout=180)
     r.raise_for_status()
+    if "missing_key" in r.url:
+        raise ValueError(MISSING_KEY)
     rows = r.json()
     df = pd.DataFrame(rows[1:], columns=rows[0])
     out = pd.DataFrame({"GEOID": df["state"] + df["county"] + df["tract"]})

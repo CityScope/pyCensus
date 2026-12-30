@@ -5,13 +5,14 @@ of the layer being built, one source, chosen in this order (``geohierarchy.resol
 
 1. only the **submunicipal** sources (``SourceLayer.submunicipal``: polygons below the municipality) if any has a value there; otherwise all of them,
 2. the **most accurate**: real (a count) over survey over accurate model over model (the ``data_type`` of the column in the source's ``schema.json``),
-3. the **best resolution** (every native polygon has a label: ``geohierarchy.resolution``, from ``pygeofeatures.urbanization``).
+3. the **best resolution** (every native polygon has a label: ``geohierarchy.resolution``, from ``pycensus.land.urbanization``).
 
     from pycensus.compose import SourceLayer, common_column
     layers = [SourceLayer("ine", ine_municipalities, "transit_share", ine_schema), SourceLayer("edm2018", madrid_zones, "share_transit", edm_schema, submunicipal=True)]
     out = common_column("transit_share", layers, h3_cells)                  # cells
     out = common_column_polygons("transit_share", layers, municipalities)   # a polygon layer
     out[["transit_share", "transit_share_source", "transit_share_resolution"]]
+    label_polygons(ine_sections, "ine")                                     # source and resolution of every row of one dataset
 
 The columns of the sources keep their own prefixed names in the tables; this module only builds the common one and records, per row, the source and the
 resolution of the value that was used so that a study can keep, for instance, the rows whose data is of high resolution.
@@ -96,10 +97,33 @@ class SourceLayer:
     def labels_of(self, rules: Optional[ResolutionRules] = None) -> np.ndarray:
         """The label of every native polygon (cached on the layer)."""
         if self.labels is None:
-            from pygeofeatures import urbanization
+            from pycensus.land import urbanization
 
-            self.labels = urbanization.polygon_resolution(self.polygons, rules=rules)      # the settlement grid is in the cache of pygeofeatures
+            self.labels = urbanization.polygon_resolution(self.polygons, rules=rules)      # the settlement grid is in the cache of pycensus
         return np.asarray(self.labels, np.int8)
+
+
+def label_polygons(polygons: gpd.GeoDataFrame, source: str, labels: Optional[np.ndarray] = None, rules: Optional[ResolutionRules] = None) -> gpd.GeoDataFrame:
+    """The source and the resolution of every row of a dataset, because one dataset can mix polygons of different detail.
+
+    Args:
+        polygons: Native polygons (any CRS).
+        source: Name of the source.
+        labels: Resolution label of each polygon (``None``: computed from the 1 km settlement grid, downloaded once).
+        rules: Resolution rules (``None`` = defaults).
+
+    Returns:
+        A copy with ``source``, ``resolution`` (0 very low, 1 low, 2 medium, 3 high, -1 unknown) and ``resolution_name`` (null when unknown).
+        A ``source`` column already there is kept.
+    """
+    if labels is None:
+        from pycensus.land import urbanization
+
+        labels = urbanization.polygon_resolution(polygons, rules=rules)
+    labels = np.asarray(labels, np.int8)
+    names = np.array([rs.NAMES[int(x)] if x >= 0 else None for x in labels], dtype=object)
+    out = polygons.assign(resolution=labels, resolution_name=pd.Series(names, index=polygons.index, dtype=object))
+    return out if "source" in out else out.assign(source=source)
 
 
 SUBMUNICIPAL_RUNGS = ("district", "section", "block")   # global rungs below the municipality

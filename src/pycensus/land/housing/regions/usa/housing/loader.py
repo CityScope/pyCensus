@@ -84,9 +84,12 @@ def _census_json(url: str, params: dict, data_dir, name: str) -> pd.DataFrame:
     path = _raw(data_dir) / name
     if not path.exists():
         from pycensus.api_keys import resolve_api_key
+        from pycensus.clients.us_census.api import MISSING_KEY
 
         r = requests.get(url, params={**params, "key": resolve_api_key("us_census", "US_CENSUS_API_KEY")}, timeout=300)
         r.raise_for_status()
+        if "missing_key" in r.url:   # a web page, not to be cached
+            raise ValueError(MISSING_KEY)
         path.write_text(r.text)
     rows = json.loads(path.read_text(encoding="utf-8"))
     return pd.DataFrame(rows[1:], columns=rows[0])

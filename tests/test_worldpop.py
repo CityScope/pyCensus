@@ -42,6 +42,16 @@ class TestGlobalSchemaFeatures:
         assert names == set(loader.GLOBAL_SCHEMA_FEATURES)
 
 
+class TestRowFiles:
+    def test_files_win_and_data_file_replaces_them(self):
+        assert loader._row_files({"files": ["https://a/x.tif"], "data_file": "GIS/y.tif"}) == ["https://a/x.tif"]
+        assert loader._row_files({"files": [], "data_file": "GIS/y.tif"}) == ["https://data.worldpop.org/GIS/y.tif"]
+
+    def test_row_without_files_raises(self):
+        with pytest.raises(ValueError, match="lists no file"):
+            loader._row_files({"title": "Population"})
+
+
 class TestDownloadAndUnzip:
     def test_plain_tif_passthrough(self, tmp_path, monkeypatch):
         def fake_download_to(url, dest_path, overwrite, chunk_size=1048576):

@@ -12,15 +12,15 @@ Nothing to install: each notebook installs the package and downloads its data on
 
 | Notebook | |
 |---|---|
-| Cambridge: census layers and statistics | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CityScope/pyCensus/blob/main/examples/cambridge_census.ipynb) |
-| Census of other countries | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CityScope/pyCensus/blob/main/examples/other_countries.ipynb) |
-| Statistics of census tables | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CityScope/pyCensus/blob/main/examples/statistics.ipynb) |
+| Cambridge: census layers and statistics | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CityScope/pyCensus/blob/main/examples/cambridge_census/cambridge_census.ipynb) |
+| Census of other countries | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CityScope/pyCensus/blob/main/examples/other_countries/other_countries.ipynb) |
+| Statistics of census tables | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CityScope/pyCensus/blob/main/examples/statistics/statistics.ipynb) |
 
 Documentation and API reference: https://cityscope.github.io/pyCensus/
 
 ---
 
-Buildings, land use, protected areas, terrain, streets and tracks: [pygeofeatures](https://cityscope.github.io/pyGeoFeatures/).
+Settlement layers of GHSL and WSF are in `pycensus.land.urbanization`. Buildings, land use, protected areas, terrain, streets and tracks: [pygeofeatures](https://cityscope.github.io/pyGeoFeatures/).
 
 Common-schema census loaders for the [geohierarchy](../geohierarchy) package.
 
@@ -77,7 +77,7 @@ pip install -e .
 Optional statistics (which census variables go with an outcome such as a transit score, with correlated variables taken into account):
 
 ```bash
-pip install -e ".[stats]"      # adds scipy, scikit-learn, pyproj  (examples/statistics.ipynb runs every call in seconds)
+pip install -e ".[stats]"      # adds scipy, scikit-learn, pyproj  (examples/statistics/statistics.ipynb runs every call in seconds)
 ```
 
 ```python

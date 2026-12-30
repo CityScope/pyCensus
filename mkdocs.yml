@@ -144,6 +144,7 @@ nav:
       - Topics, sources and columns: FIGURES.md
       - Column names and duplicates: COLUMN_NAMES.md
       - Geometry levels: GEOMETRY_LEVELS.md
+      - Settlement layers: urbanization.md
       - Global census columns: GLOBAL_CENSUS_COLUMNS.md
       - Transport and mobility sources: TRANSPORT_SOURCES.md
       - New city or country (AI agents): AGENT_GUIDE_NEW_CITY_OR_COUNTRY.md

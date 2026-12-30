@@ -43,7 +43,7 @@ python tools/generate_column_docs.py        # after any schema change
 
 ## 1b. Resolution of the native polygons
 
-The resolution belongs to each native polygon, not to a source (`geohierarchy.resolution`, data from `pygeofeatures.urbanization`): the 1 km cells of the
+The resolution belongs to each native polygon, not to a source (`geohierarchy.resolution`, data from `pycensus.land.urbanization`): the 1 km cells of the
 degree-of-urbanisation grid whose centre lies in the polygon count 1 (rural), 2 (suburban), 3 (urban cluster) or 4 (urban centre) rural-equivalent cells.
 
 * **high**: at most 4 rural-equivalent cells, or at most 2 cells of any type.

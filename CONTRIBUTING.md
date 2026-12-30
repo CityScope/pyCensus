@@ -4,9 +4,28 @@
 
 | Belongs here | Belongs elsewhere |
 |---|---|
-| Census, elections, economy, mobility surveys, costs, housing | Areas, H3, resampling: `geohierarchy`; OSM, buildings, land use, protected areas, terrain, streets, tracks: `pygeofeatures` |
+| Census, elections, economy, mobility surveys, costs, housing, population grids, settlement layers (GHSL, WSF) | Areas, H3, resampling: `geohierarchy`; OSM, buildings, land use, protected areas, terrain, Vs30, streets, tracks: `pygeofeatures` |
 | Geometry levels of each country, column schemas | Maps, GTFS, routing, scores |
 | Statistics of census tables (`pycensus.stats`) | Code of one study |
+
+### Statistics or located data
+
+This package holds statistical and aggregated data. Geographic data with a clear location belongs in `pygeofeatures`.
+
+| Question | Statistics, here | Located data, `pygeofeatures` |
+|---|---|---|
+| What is one row or pixel? | a total, mean, share or estimate of many people or things | one thing or one place |
+| What is its geometry? | a zone or cell chosen to count in | its own shape or position |
+| Would another zoning change the value? | yes | no |
+
+| Example | Where |
+|---|---|
+| households per tract, income per municipality, votes per district | here |
+| WorldPop and other population grids | here. A model spreads census counts over cells, so a cell is an estimate of people and not a measurement at that place |
+| GHSL (degree of urbanisation, built surface, building height) and WSF settlement year | here. A cell summarises the settlement inside it |
+| mean elevation or number of schools per census zone | here, computed from a layer of `pygeofeatures` |
+| building, road, school, fault | `pygeofeatures` |
+| elevation model, even with 30 m pixels, and Vs30 | `pygeofeatures` |
 
 - An independent package on top of `geohierarchy` and `pygeofeatures`; its code and docs name no other package of ours.
 - Search the dependencies before writing a function: shared code goes in the lowest package that needs it.
@@ -35,7 +54,7 @@ Domains: `geometry`, `demography`, `society`, `economy`, `transport`, `land`.
 | `tests/` | pytest |
 | `tools/` | schema builders, audits, large-file check |
 | `docs/` | site; `gen_api.py` writes the API pages; `countries/` is one status page per country |
-| `examples/` | notebooks; git keeps them without outputs |
+| `examples/` | one folder per example, with its notebook, script and `data/`. Downloads and results go to `data/`, which git ignores. A private example has its own `.gitignore` with `*` |
 
 ## 3. Set up and test
 
@@ -152,7 +171,7 @@ Markdown in `docs/`, built with Material for MkDocs.
 | `docs/guide/` | how to do one thing per page, with code that runs |
 | `docs/theory/` | formulas, meaning of each symbol, assumptions, defaults, references (`references.md`) |
 | API reference | written by `docs/gen_api.py` from the docstrings; never by hand |
-| `examples/*.ipynb` | Colab badge, install cell, **Area**, **Parameters**, one short text per step with its table or plot, map, download; runs by default in Cambridge, Massachusetts; run it before the upload of its outputs |
+| `examples/<name>/<name>.ipynb` | Colab badge, install cell, **Area**, **Parameters**, one short text per step with its table or plot, map, download; runs by default in Cambridge, Massachusetts; run it before the upload of its outputs |
 
 Git keeps the notebooks without outputs; the outputs and result pages are in the release `docs-outputs`, which the docs are built from.
 

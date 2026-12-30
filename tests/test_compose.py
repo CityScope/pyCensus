@@ -45,3 +45,11 @@ def test_submunicipal_is_read_from_the_native_level_of_the_schema():
     assert compose.column_submunicipal(sections, "a") and not compose.column_submunicipal(sections, "s_m")
     assert not compose.column_submunicipal(sections, "unknown")
     assert SourceLayer("s", gpd.GeoDataFrame({"a": [1]}, geometry=[box(0, 0, 1, 1)], crs=4326), "a", sections).is_submunicipal
+
+
+def test_every_row_of_a_dataset_says_its_source_and_resolution():
+    mixed = gpd.GeoDataFrame({"v": [1, 2, 3]}, geometry=[box(0, 0, 1, 1), box(1, 0, 9, 9), box(20, 0, 21, 1)], crs=4326)
+    out = compose.label_polygons(mixed, "census", labels=[rs.HIGH, rs.MEDIUM, -1])
+    assert out["source"].tolist() == ["census"] * 3 and out["resolution"].tolist() == [rs.HIGH, rs.MEDIUM, -1]
+    assert out["resolution_name"].tolist() == ["high", "medium", None] and "source" not in mixed
+    assert compose.label_polygons(mixed.assign(source="own"), "census", labels=[0, 0, 0])["source"].tolist() == ["own"] * 3

@@ -1,0 +1,16 @@
+{
+ "source": "wsf_evolution",
+ "country": "worldwide",
+ "full_name": "World Settlement Footprint Evolution (DLR)",
+ "url": "https://download.geoservice.dlr.de/WSF_EVO/",
+ "license": "CC BY 4.0",
+ "columns": {
+  "settlement_year": {
+   "definition": "raster: first year a 30 m pixel is settlement, 1985 to 2015, 0 for none",
+   "unit": "year",
+   "measurement": "model",
+   "data_type": "model",
+   "subtopic": "settlement"
+  }
+ }
+}

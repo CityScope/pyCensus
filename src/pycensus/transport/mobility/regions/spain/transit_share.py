@@ -19,7 +19,7 @@ import geopandas as gpd
 import numpy as np
 import pandas as pd
 
-from pycensus.compose import SourceLayer
+from pycensus.compose import SourceLayer, label_polygons
 
 HERE = Path(__file__).resolve().parent
 
@@ -175,7 +175,7 @@ def layers(cache_dir: Optional[str] = None, municipalities: Optional[gpd.GeoData
     Args:
         cache_dir: Cache folder; ``None`` = the pycensus cache.
         municipalities: GeoDataFrame with ``key`` (``norm(name)``) and the municipal polygons; ``None`` = the INE municipal boundaries.
-        label_resolution: Add the standard resolution label of each polygon (``resolution`` 0-3 and ``resolution_name``; needs the 1 km settlement grid).
+        label_resolution: Add the source and the standard resolution label of each polygon (``source``, ``resolution`` 0-3 and ``resolution_name``; needs the 1 km settlement grid).
         measure: ``transit`` (public transport over all trips, column ``share_transit``), ``motorized`` (``share_motorized``: every motorized mode that is not transit), ``active``
             (``share_active``: walking and cycling), ``walk`` (``share_walk``, a detail of active) or ``transit_motorized`` (``share_transit_motorized`` = transit / (transit + motorized),
             active modes left out: the transit share of every fit and map, the default). Each source keeps its own
@@ -189,7 +189,7 @@ def layers(cache_dir: Optional[str] = None, municipalities: Optional[gpd.GeoData
     out = []
     muni = municipalities
     if label_resolution:   # before the sources: without the grid every one of them would be left out
-        from pygeofeatures.urbanization import download
+        from pycensus.land.urbanization import download
 
         download()
 
@@ -214,10 +214,7 @@ def layers(cache_dir: Optional[str] = None, municipalities: Optional[gpd.GeoData
                 date = _ptma_years()
             lay = SourceLayer(name, g[[col, "geometry"]], col, _schema_for(HERE / schema, measure), attrs={"polygon_type": kind, "survey_date": date})
             if label_resolution:   # the pycensus standard label of every polygon (0 very low, 1 low, 2 medium, 3 high: ``geohierarchy.resolution``), kept per polygon
-                from geohierarchy.resolution import NAMES
-
-                lab = lay.labels_of()
-                lay.polygons = lay.polygons.assign(resolution=lab, resolution_name=[NAMES[int(x)] for x in lab])
+                lay.polygons = label_polygons(lay.polygons, name, lay.labels_of())
             out.append(lay)
         except Exception as exc:  # noqa: BLE001 - a source that cannot be loaded must not stop the others
             warnings.warn(f"transit share source {name!r} left out: {exc}")

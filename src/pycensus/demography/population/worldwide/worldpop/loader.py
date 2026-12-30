@@ -72,7 +72,7 @@ import threading
 import warnings
 import zipfile
 from datetime import date, datetime
-from typing import Callable, Dict, List, Optional, Tuple, Union
+from typing import Any, Callable, Dict, List, Optional, Tuple, Union
 
 import geopandas as gpd
 import numpy as np
@@ -340,6 +340,17 @@ def _download_and_unzip(url: str, folder: str, overwrite: bool, prefer_substring
     )
 
 
+DATA_HOST = "https://data.worldpop.org/"
+
+
+def _row_files(row: Dict[str, Any]) -> List[str]:
+    """Addresses of the files of a hub row: ``files``, else the path of ``data_file`` (the hub leaves ``files`` out at times)."""
+    files = row.get("files") or ([DATA_HOST + row["data_file"].lstrip("/")] if row.get("data_file") else [])
+    if not files:
+        raise ValueError(f"the WorldPop hub lists no file for {row.get('title') or row.get('id')}")
+    return list(files)
+
+
 def _population_url(dataset: str, iso3: str, year: int, resolution: Optional[str], subset: Optional[str]) -> str:
     """Hub API URL of the dataset/subset that serves this year."""
     url = None
@@ -430,7 +441,7 @@ def download_worldpop_population(
     if row is None:
         raise ValueError(f"No WorldPop population dataset available for {iso3} in {year}.")
 
-    file_url = row["files"][0]
+    file_url = _row_files(row)[0]
     os.makedirs(folder, exist_ok=True)
     full_path = _download_and_unzip(file_url, folder, overwrite, prefer_substring="_T_")
     clipped_path = os.path.join(folder, "clipped_" + os.path.basename(full_path))
@@ -450,7 +461,7 @@ def _fetch_age_structure_listing(iso3: str, year: int, resolution: str) -> Dict[
             f"No WorldPop age_structures dataset available for {iso3} in {year} "
             f"(resolution={resolution!r})."
         )
-    return {os.path.basename(u): u for u in row["files"]}
+    return {os.path.basename(u): u for u in _row_files(row)}
 
 
 def _weighted_sum_rasters(
@@ -716,10 +727,10 @@ def _births_or_pregnancies(feature: str, iso3: str, year: int, folder: str, raw_
     if feature == "births":
         row = _fetch_single_country_dataset_row("births", "bic", iso3)
         births_dir = os.path.join(folder, "raw_births", iso3)
-        return _download_and_extract_7z(row["files"][0], births_dir, overwrite, prefer_substring="_births_")
+        return _download_and_extract_7z(_row_files(row)[0], births_dir, overwrite, prefer_substring="_births_")
     row = _fetch_single_country_dataset_row("pregnancies", "individual_countries", iso3)
     preg_dir = os.path.join(raw_folder, "raw_pregnancies", iso3)
-    return _download_and_extract_7z(row["files"][0], preg_dir, overwrite, prefer_substring="_pregs_")
+    return _download_and_extract_7z(_row_files(row)[0], preg_dir, overwrite, prefer_substring="_pregs_")
 
 
 def _urban_population(
@@ -731,9 +742,9 @@ def _urban_population(
     if os.path.exists(cached_out) and not overwrite:   # derived earlier: reuse (also when the WorldPop hub is unreachable)
         return cached_out
     dug_row = _fetch_single_country_dataset_row("dug", "dug_g2_v1", iso3, year=year)
-    l1_url = next((f for f in dug_row["files"] if "_GRID_L1_" in f), None)
+    l1_url = next((f for f in _row_files(dug_row) if "_GRID_L1_" in f), None)
     if l1_url is None:
-        raise ValueError(f"WorldPop 'dug' row for {iso3}/{year} has no '_GRID_L1_' file: {dug_row['files']}")
+        raise ValueError(f"WorldPop 'dug' row for {iso3}/{year} has no '_GRID_L1_' file: {_row_files(dug_row)}")
     dug_dir = os.path.join(raw_folder, "raw_dug", iso3, str(year))
     dug_l1_full = _download_to(l1_url, os.path.join(dug_dir, os.path.basename(l1_url)), overwrite)
     dug_clipped_dir = os.path.join(folder, "clipped_dug", iso3, str(year))

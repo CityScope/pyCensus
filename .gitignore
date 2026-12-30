@@ -33,23 +33,8 @@ dist/
 .env
 *credentials*.json
 
-# # Ignore everything in examples/
-# examples/**
-
-# # BUT include files directly inside examples/ (no subfolders)
-# !examples/*
-# examples/*/
-
-# # Exclude files that start with "local" (both .py and .ipynb or any extension)
-# examples/local*
-
 **/api_keys.json
 !src/pycensus/api_keys.py
-
-examples/*
-!examples/cambridge*
-!examples/other_countries.ipynb
-!examples/statistics.ipynb
 
 api_keys.json
 
@@ -159,3 +144,6 @@ site/
 # Outputs of the example notebooks: release docs-outputs (tools/docs_outputs.py)
 *_result.html
 docs/figures/*.html
+
+# Examples: one folder each. Downloads and results stay in its data/.
+examples/*/data/*

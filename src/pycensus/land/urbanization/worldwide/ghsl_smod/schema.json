@@ -1,0 +1,23 @@
+{
+ "source": "ghsl_smod",
+ "country": "worldwide",
+ "full_name": "GHS-SMOD R2023A, degree of urbanisation, 1 km (European Commission, JRC)",
+ "url": "https://human-settlement.emergency.copernicus.eu/",
+ "license": "open data",
+ "columns": {
+  "smod": {
+   "definition": "GHSL settlement code of the 1 km cell",
+   "unit": "",
+   "measurement": "model",
+   "data_type": "model",
+   "subtopic": "settlement"
+  },
+  "cls": {
+   "definition": "class 1 rural, 2 suburban, 3 urban cluster, 4 urban centre",
+   "unit": "",
+   "measurement": "model",
+   "data_type": "model",
+   "subtopic": "settlement"
+  }
+ }
+}

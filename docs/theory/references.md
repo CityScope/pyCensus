@@ -15,6 +15,8 @@ DOIs checked against Crossref.
 - <span id="ridge"></span>Hoerl, A. E., Kennard, R. W. (1970). Ridge regression. Technometrics 12. [doi:10.1080/00401706.1970.10488634](https://doi.org/10.1080/00401706.1970.10488634)
 - <span id="pca"></span>Jolliffe, I. T., Cadima, J. (2016). Principal component analysis: a review. Phil. Trans. R. Soc. A 374. [doi:10.1098/rsta.2015.0202](https://doi.org/10.1098/rsta.2015.0202)
 - <span id="leyk"></span>Leyk, S. et al. (2019). The spatial allocation of population: a review. Earth Syst. Sci. Data 11. [doi:10.5194/essd-11-1385-2019](https://doi.org/10.5194/essd-11-1385-2019)
+- <span id="wsf"></span>Marconcini, M. et al. (2021). Understanding current trends in global urbanisation, the World Settlement Footprint suite. GI_Forum 9(1), 33-38.
+- <span id="ghsl"></span>Pesaresi, M. et al. (2024). Advances on the Global Human Settlement Layer by joint assessment of Earth Observation and population survey data. International Journal of Digital Earth 17(1).
 - <span id="worldpop"></span>Lloyd, C. T., Sorichetta, A., Tatem, A. J. (2017). High resolution global gridded data for use in population studies. Sci. Data 4. [doi:10.1038/sdata.2017.1](https://doi.org/10.1038/sdata.2017.1)
 - <span id="shap"></span>Lundberg, S. M. et al. (2020). From local explanations to global understanding with explainable AI for trees. Nat. Mach. Intell. 2. [doi:10.1038/s42256-019-0138-9](https://doi.org/10.1038/s42256-019-0138-9)
 - <span id="moran"></span>Moran, P. A. P. (1950). Notes on continuous stochastic phenomena. Biometrika 37. [doi:10.1093/biomet/37.1-2.17](https://doi.org/10.1093/biomet/37.1-2.17)
@@ -24,3 +26,4 @@ DOIs checked against Crossref.
 - <span id="gba"></span>Zhu, X. X. et al. (2025). GlobalBuildingAtlas. Earth Syst. Sci. Data 17. [doi:10.5194/essd-17-6647-2025](https://doi.org/10.5194/essd-17-6647-2025)
 
 - [WorldPop](https://www.worldpop.org/)
+- [GHSL: Global Human Settlement Layer](https://human-settlement.emergency.copernicus.eu/)

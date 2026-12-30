@@ -1,6 +1,6 @@
 # Cambridge, MA
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CityScope/pyCensus/blob/main/examples/cambridge_census.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CityScope/pyCensus/blob/main/examples/cambridge_census/cambridge_census.ipynb)
 
 Census layers, levels and statistics. [Notebook with code and plots](cambridge_census.ipynb).
 

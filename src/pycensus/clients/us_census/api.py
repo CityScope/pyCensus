@@ -32,6 +32,12 @@ from pycensus.clients.us_census import constants, utils
 _SENTINEL_THRESHOLD = -111_111_111
 """Values at or below this are ACS suppression sentinels, not real estimates."""
 
+#: Message when the Census API refuses a request without a key.
+MISSING_KEY = (
+    "The US Census API needs a key. Get a free one at https://api.census.gov/data/key_signup.html "
+    "and set the environment variable US_CENSUS_API_KEY."
+)
+
 
 def fetch_variables(
     dataset: str,
@@ -52,13 +58,15 @@ def fetch_variables(
         state: State name, abbreviation, or FIPS code.
         variables: Raw Census variable codes to request (max 50 per call,
             the Census API's own limit).
-        api_key: Census API key. Requests work without one at low volume,
-            but are rate-limited more aggressively.
+        api_key: Census API key. The API refuses requests without one.
         counties: 3-digit county FIPS codes to request instead of every county of the state (levels below county).
 
     Returns:
         Polars DataFrame with a ``GEOID`` column plus one column per
         successfully returned variable code.
+
+    Raises:
+        ValueError: The API refused the request because there is no key.
     """
     hierarchy = constants.GEO_HIERARCHIES.get(level, ["state", "county", "tract"])
     fips = utils.state_fips(state)
@@ -72,13 +80,18 @@ def fetch_variables(
     rows = []
     for batch_start in range(0, len(variables), 50):
         batch = variables[batch_start : batch_start + 50]
-        rows_batch = get_census(
-            dataset=dataset,
-            year=year,
-            variables=batch,
-            params={"for": f"{hierarchy[-1]}:*", "in": list(geo_filter.values()), "key": api_key},
-            return_geoid=True,
-        )
+        try:
+            rows_batch = get_census(
+                dataset=dataset,
+                year=year,
+                variables=batch,
+                params={"for": f"{hierarchy[-1]}:*", "in": list(geo_filter.values()), "key": api_key},
+                return_geoid=True,
+            )
+        except ValueError as exc:   # without a key the API answers with a web page instead of JSON
+            if api_key:
+                raise
+            raise ValueError(MISSING_KEY) from exc
         rows.append(pl.DataFrame(rows_batch))
 
     df = rows[0]

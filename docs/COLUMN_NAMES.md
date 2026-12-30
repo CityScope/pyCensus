@@ -65,6 +65,8 @@ Next to the common column the pipeline writes `<column>_source` (which source) a
 label), so a study can keep only the rows whose value is of high resolution (the level-of-service fits use only those). `pycensus.compose.common_column` (cells) and
 `common_column_polygons` (a polygon layer) build it; the choice itself is `geohierarchy.resolution.coalesce`.
 
+One dataset can also mix polygons of different detail. `pycensus.compose.label_polygons(table, source)` adds `source`, `resolution` and `resolution_name` to each of its rows.
+
 Worked example, transit share in Spain:
 
 * A layer of Spain: `transit_share` is the Madrid EDM2018 survey in the zones it covers, the Barcelona survey in its districts and the INE municipal figure everywhere else (nothing submunicipal exists there),
