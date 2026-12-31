@@ -3102,7 +3102,7 @@
    "native_levels": [
     "block"
    ],
-   "scope": "country",
+   "scope": "global",
    "dtype": "int",
    "kind": "count",
    "range": [

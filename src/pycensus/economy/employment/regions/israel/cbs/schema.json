@@ -84,6 +84,7 @@
    "data_type": "survey",
    "count": false,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "employmentRate",
@@ -115,6 +116,7 @@
    "data_type": "survey",
    "count": false,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "selfEmployedRate",
@@ -146,6 +148,7 @@
    "data_type": "survey",
    "count": false,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "workOutsideLocalityRate",
@@ -177,6 +180,7 @@
    "data_type": "survey",
    "count": false,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "laborForceParticipationRate",
@@ -208,6 +212,7 @@
    "data_type": "survey",
    "count": false,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "workHoursMeanWeekly",

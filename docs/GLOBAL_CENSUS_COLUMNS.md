@@ -6,7 +6,7 @@ Every city-science city ends up with the same column names for the same concept 
 
 **Types**: `count` (summable), `mean`/`rate`/`index` (intensive). **Resampling** (`COLUMN_NAMES.md` section 7): a `count` is divided among finer units by the weight and added up in coarser ones; a `mean` is averaged with the weight; `recomputed` = worked out again from its resampled counts, never resampled itself. **Denominator** = the column the share is relative to (`.relative`).
 
-254 global columns, 11 countries with schemas: andorra, canada, chile, eu, euskadi, germany, israel, mexico, spain, taiwan, usa.
+260 global columns, 11 countries with schemas: andorra, canada, chile, eu, euskadi, germany, israel, mexico, spain, taiwan, usa.
 
 ## population
 
@@ -144,12 +144,12 @@ Every city-science city ends up with the same column names for the same concept 
 | `laborForce` | Number of residents who are economically active and form the labor force, including employed and unemployed people according to the applicable census definition. | count | workingAgePopulation | count, by `built_area` | **canada**: toronto, toronto (laborForce); **chile**: ine_manzana, ine_manzana (manzana_laborForce); **euskadi**: eustat_municipal, eustat_municipal (municipal_laborForce); **mexico**: inegi, inegi (laborForce); **spain**: censo2021, censo2021 (laborForce); **usa**: acs1, acs1 (laborForce), acs3, acs3 (laborForce), acs5, acs5 (laborForce), combined |
 | `employedResidents` | Number of employed people who reside in the geographic area, regardless of where they work. | count | laborForce | count, by `built_area` | **canada**: toronto, toronto (employedResidents); **chile**: ine_manzana, ine_manzana (manzana_employedResidents); **eu**: census_grid; **euskadi**: eustat_municipal, eustat_municipal (municipal_employedResidents); **mexico**: inegi, inegi (employedResidents); **usa**: acs5, acs5 (employedPopulation16plus), acs5 (employedResidents), combined |
 | `unemployedResidents` | Number of unemployed residents who are part of the labor force and actively available for or seeking work according to the applicable census definition. | count | laborForce | count, by `built_area` | **canada**: toronto, toronto (unemployedResidents); **chile**: ine_manzana, ine_manzana (manzana_unemployedResidents); **euskadi**: eustat_municipal, eustat_municipal (municipal_unemployedResidents); **mexico**: inegi, inegi (unemployedResidents); **usa**: acs1, acs1 (unemployedResidents), acs3, acs3 (unemployedResidents), acs5, acs5 (unemployedResidents) |
-| `workplaces` | Persons who work in the area, wherever they live (one workplace = one person working there). | count |  | count, by `built_area` | *nobody yet* |
+| `workplaces` | Persons who work in the area, wherever they live (one workplace = one person working there). | count |  | count, by `built_area` | **canada**: statcan; **usa**: combined |
 | `selfEmployedResidents` | Employed residents working on their own account. | count | employedResidents | count, by `built_area` | **chile**: ine_manzana, ine_manzana (manzana_selfEmployedResidents) |
 | `femaleEmployedResidents` | Employed residents who are women. | count | employedResidents | count, by `built_area` | **usa**: acs5 (derived) |
-| `unemploymentRate` | Unemployed persons as a share of the labour force (0-1). | mean / share (0-1, shown as %) |  | mean, by `laborForce` | **canada**: toronto, toronto (unemploymentRate); **eu**: eurostat |
+| `unemploymentRate` | Unemployed persons as a share of the labour force (0-1). | mean / share (0-1, shown as %) |  | mean, by `population` | **canada**: toronto, toronto (unemploymentRate); **eu**: eurostat |
 | `employmentRate20to64` | Employed persons aged 20-64 as a share of all residents aged 20-64 (0-1). | mean / share (0-1, shown as %) |  | mean, by `population` | **eu**: eurostat |
-| `employmentRate` | Employment rate (2021 Census, City of Toronto neighbourhood profile). | rate / % |  | mean, by `labour_universe` | **canada**: toronto, toronto (employmentRate); **israel**: cbs, cbs (employmentRate) |
+| `employmentRate` | Employment rate (2021 Census, City of Toronto neighbourhood profile). | rate / % |  | mean, by `population` | **canada**: toronto, toronto (employmentRate); **israel**: cbs, cbs (employmentRate) |
 | `workplaces_total` | Persons who work in the area, wherever they live (one workplace = one person working there). | count / workplaces |  |  | *nobody yet* |
 | `census_grid_employedResidents` | Number of employed people who reside in the geographic area, regardless of where they work. | count | laborForce | count, by `population` | **eu**: census_grid (grid_employedResidents) |
 | `eurostat_unemploymentRate` | Unemployed persons as a share of the labour force (0-1). | mean / share (0-1, shown as %) |  | mean, by `population` | **eu**: eurostat (unemploymentRate) |
@@ -238,23 +238,23 @@ Every city-science city ends up with the same column names for the same concept 
 | `elec_state_total_votes` | Total votes cast in the latest state / regional / autonomous-community election available for the area. | count / votes |  |  | *nobody yet* |
 | `elec_municipal_left_share` | Share (0-1) of valid votes won by left / centre-left parties in the latest municipal / local council election available for the area. Local columns carry the election year (elec_municipal_<year>_left_share); the global name always holds the latest year. | mean / share |  |  | *nobody yet* |
 | `elec_municipal_right_share` | Share (0-1) of valid votes won by right / centre-right parties in the latest municipal / local council election available for the area. | mean / share |  |  | *nobody yet* |
-| `elec_municipal_other_share` | Share (0-1) of valid votes won by all other parties in the latest municipal / local council election available for the area. | mean / share |  |  | *nobody yet* |
-| `elec_municipal_turnout_rate` | Voter turnout of the latest municipal election available for the area: ballots cast divided by eligible / registered voters (electors), a 0-1 fraction shown as %. Local columns carry the election year (elec_municipal_<year>_turnout_rate); the global name holds the latest year. Empty where the source publishes no elector counts (e.g. Ontario provincial elections). Resampled as a mean weighted by population (a proxy for electors). | mean / share (0-1, shown as %) |  |  | *nobody yet* |
-| `elec_municipal_total_votes` | Total votes cast in the latest municipal / local council election available for the area. | count / votes |  |  | *nobody yet* |
+| `elec_municipal_other_share` | Share (0-1) of valid votes won by all other parties in the latest municipal / local council election available for the area. | mean / share |  | recomputed | *nobody yet* |
+| `elec_municipal_turnout_rate` | Voter turnout of the latest municipal election available for the area: ballots cast divided by eligible / registered voters (electors), a 0-1 fraction shown as %. Local columns carry the election year (elec_municipal_<year>_turnout_rate); the global name holds the latest year. Empty where the source publishes no elector counts (e.g. Ontario provincial elections). Resampled as a mean weighted by population (a proxy for electors). | mean / share (0-1, shown as %) |  | recomputed | *nobody yet* |
+| `elec_municipal_total_votes` | Total votes cast in the latest municipal / local council election available for the area. | count / votes |  | count, by `built_area` | *nobody yet* |
 
 ## housing
 
 | Column | Definition | Type / unit | Denominator | Resampling | Supplied by |
 |---|---|---|---|---|---|
-| `home_size_m2_mean` | Average useful floor area of a home (dwelling) in square metres. | mean / m2 |  | recomputed | **germany**: destatis (homeSizeM2Mean) |
+| `home_size_m2_mean` | Average useful floor area of a home (dwelling) in square metres. | mean / m2 |  | mean, by `dwellings` | **germany**: destatis (homeSizeM2Mean) |
 | `rent_per_m2_mean` | Average (or median where only that is published) rent per square metre of floor area, per month, in local currency. | mean / currency/m2/month |  |  | **germany**: destatis (rentPerM2Mean) |
 | `price_per_m2_mean` | Average (or median) buying / appraised price per square metre of floor area, in local currency. | mean / currency/m2 |  |  | *nobody yet* |
-| `rent_per_home_mean` | Average (or median) monthly rent of a home, in local currency. | mean / currency/month |  |  | **usa**: acs1 (rentMedianGross), acs5 (rentMedianGross) |
+| `rent_per_home_mean` | Average (or median) monthly rent of a home, in local currency. | mean / currency/month |  | mean, by `built_area` | **usa**: acs1 (rentMedianGross), acs5 (rentMedianGross) |
 | `price_per_home_mean` | Average (or median) buying price / value of a home, in local currency. | mean / currency |  | mean, by `dwellings` | **usa**: acs5 (homeValueMedian) |
-| `dwellings_built_before_1945_share` | Share (0-1) of dwellings built before 1945. Aggregated from each source's own construction-period bands by `pycensus.year_built` (uniform distribution of the dwellings over the years of each band, bin edges 1945 / 1970 / 2000, bins [..1944], [1945..1969], [1970..1999], [2000..]; a band straddling an edge is split pro rata to its years, e.g. US ACS 1940-49 is split 50/50 at 1945, Germany 1919-48 26/30 before 1945, Spain 1961-70 9/10 before 1970; open-ended oldest bands are assumed to start in 1900). Dwellings of unknown year are excluded from the denominator. Native level and band source per country: US ACS5 B25034 (tract/block group, dwellings); Spain Census 2021 year-built groups (district-native, dwellings; Catastro buildings as fallback, section-native, buildings); Germany Zensus 2022 100 m grid 'Gebaeude nach Baujahr' (buildings, bands 1919/1948/1978/1990/2000/2010/2019); Canada StatCan 2021 period of construction (dissemination area / Toronto neighbourhood, occupied private dwellings, bands <=1960/1961-80/-90/-2000/..). Not available: Mexico, Chile, Israel, Taiwan, Andorra, Euskadi (mean age only). | mean / share |  |  | *nobody yet* |
-| `dwellings_built_1945_1970_share` | Share (0-1) of dwellings built from 1945 to 1969. Aggregated from each source's own construction-period bands by `pycensus.year_built` (uniform distribution of the dwellings over the years of each band, bin edges 1945 / 1970 / 2000, bins [..1944], [1945..1969], [1970..1999], [2000..]; a band straddling an edge is split pro rata to its years, e.g. US ACS 1940-49 is split 50/50 at 1945, Germany 1919-48 26/30 before 1945, Spain 1961-70 9/10 before 1970; open-ended oldest bands are assumed to start in 1900). Dwellings of unknown year are excluded from the denominator. Native level and band source per country: US ACS5 B25034 (tract/block group, dwellings); Spain Census 2021 year-built groups (district-native, dwellings; Catastro buildings as fallback, section-native, buildings); Germany Zensus 2022 100 m grid 'Gebaeude nach Baujahr' (buildings, bands 1919/1948/1978/1990/2000/2010/2019); Canada StatCan 2021 period of construction (dissemination area / Toronto neighbourhood, occupied private dwellings, bands <=1960/1961-80/-90/-2000/..). Not available: Mexico, Chile, Israel, Taiwan, Andorra, Euskadi (mean age only). | mean / share |  |  | *nobody yet* |
-| `dwellings_built_1970_2000_share` | Share (0-1) of dwellings built from 1970 to 1999. Aggregated from each source's own construction-period bands by `pycensus.year_built` (uniform distribution of the dwellings over the years of each band, bin edges 1945 / 1970 / 2000, bins [..1944], [1945..1969], [1970..1999], [2000..]; a band straddling an edge is split pro rata to its years, e.g. US ACS 1940-49 is split 50/50 at 1945, Germany 1919-48 26/30 before 1945, Spain 1961-70 9/10 before 1970; open-ended oldest bands are assumed to start in 1900). Dwellings of unknown year are excluded from the denominator. Native level and band source per country: US ACS5 B25034 (tract/block group, dwellings); Spain Census 2021 year-built groups (district-native, dwellings; Catastro buildings as fallback, section-native, buildings); Germany Zensus 2022 100 m grid 'Gebaeude nach Baujahr' (buildings, bands 1919/1948/1978/1990/2000/2010/2019); Canada StatCan 2021 period of construction (dissemination area / Toronto neighbourhood, occupied private dwellings, bands <=1960/1961-80/-90/-2000/..). Not available: Mexico, Chile, Israel, Taiwan, Andorra, Euskadi (mean age only). | mean / share |  |  | *nobody yet* |
-| `dwellings_built_after_2000_share` | Share (0-1) of dwellings built in 2000 or later. Aggregated from each source's own construction-period bands by `pycensus.year_built` (uniform distribution of the dwellings over the years of each band, bin edges 1945 / 1970 / 2000, bins [..1944], [1945..1969], [1970..1999], [2000..]; a band straddling an edge is split pro rata to its years, e.g. US ACS 1940-49 is split 50/50 at 1945, Germany 1919-48 26/30 before 1945, Spain 1961-70 9/10 before 1970; open-ended oldest bands are assumed to start in 1900). Dwellings of unknown year are excluded from the denominator. Native level and band source per country: US ACS5 B25034 (tract/block group, dwellings); Spain Census 2021 year-built groups (district-native, dwellings; Catastro buildings as fallback, section-native, buildings); Germany Zensus 2022 100 m grid 'Gebaeude nach Baujahr' (buildings, bands 1919/1948/1978/1990/2000/2010/2019); Canada StatCan 2021 period of construction (dissemination area / Toronto neighbourhood, occupied private dwellings, bands <=1960/1961-80/-90/-2000/..). Not available: Mexico, Chile, Israel, Taiwan, Andorra, Euskadi (mean age only). | mean / share |  |  | *nobody yet* |
+| `dwellings_built_before_1945_share` | Share of dwellings built before 1945. | mean / share |  |  | *nobody yet* |
+| `dwellings_built_1945_1970_share` | Share of dwellings built from 1945 to 1969. | mean / share |  |  | *nobody yet* |
+| `dwellings_built_1970_2000_share` | Share of dwellings built from 1970 to 1999. | mean / share |  |  | *nobody yet* |
+| `dwellings_built_after_2000_share` | Share of dwellings built in 2000 or later. | mean / share |  |  | *nobody yet* |
 | `ownerHouseholds` | Households that own their dwelling. | count | households | count, by `built_area` | **canada**: statcan, statcan (ownerHouseholds); **chile**: ine_manzana, ine_manzana (manzana_ownerHouseholds); **usa**: acs5 (derived) |
 | `renterHouseholds` | Households that rent their dwelling. | count | households | count, by `built_area` | **canada**: statcan, statcan (renterHouseholds); **chile**: ine_manzana, ine_manzana (manzana_renterHouseholds); **usa**: acs5 (derived) |
 | `dwellings` | Number of dwellings (occupied or not). | count | households | count, by `built_area` | **canada**: statcan, statcan (dwellings); **chile**: ine_manzana, ine_manzana (manzana_dwellings); **mexico**: inegi, inegi (dwellings); **usa**: acs5 (derived), dhc (derived) |
@@ -270,7 +270,7 @@ Every city-science city ends up with the same column names for the same concept 
 | Column | Definition | Type / unit | Denominator | Resampling | Supplied by |
 |---|---|---|---|---|---|
 | `buildingCount` | Number of buildings (cadaster where available, else GlobalBuildingAtlas). Building stock: never rescaled. | count |  | count, by `population` | **andorra**: estadisticaad, estadisticaad (buildingCount) |
-| `residentialBuildingCount` | Number of buildings with dwellings (census building count). | count |  |  | **germany**: destatis (buildings_built_universe) |
+| `residentialBuildingCount` | Number of buildings with dwellings (census building count). | count |  | count, by `built_area` | **germany**: destatis (buildings_built_universe) |
 | `buildingUnits` | Number of building units (dwellings + premises) where the cadaster counts them. | count |  |  | *nobody yet* |
 | `buildingFootprintArea` | Total ground footprint area of the buildings (m2). Never rescaled. | count / m2 |  | count, by `built_area` | *nobody yet* |
 | `builtFloorArea` | Total gross floor area above ground (m2): official floor area, else footprint x floors, else footprint x height / 3. Never rescaled. | count / m2 |  | count, by `built_area` | *nobody yet* |
@@ -318,12 +318,18 @@ Every city-science city ends up with the same column names for the same concept 
 | `sea_share` | Share of the unit's area covered by the sea. | share |  |  | *nobody yet* |
 | `protected_share` | Share of the unit's area inside protected areas (national parks, nature reserves). | share |  |  | *nobody yet* |
 | `forest_share` | Share of the unit's area covered by forest and woodland. | share |  |  | *nobody yet* |
+| `industrial_share` | Industry, quarries, landfills, ports, railway land, airports, military land, power and water works. | share |  |  | *nobody yet* |
+| `public_share` | Schools, universities, hospitals, public services, worship, cemeteries, museums and sports centres. | share |  |  | *nobody yet* |
+| `residential_share` | Land mapped as residential. | share |  |  | *nobody yet* |
+| `commercial_share` | Land mapped as commercial or retail. | share |  |  | *nobody yet* |
+| `farmland_share` | Fields, meadows, orchards, vineyards, allotments, nurseries and farmyards. | share |  |  | *nobody yet* |
+| `landuse` | The land use that covers the largest share of the unit; other where none is mapped. | string |  |  | *nobody yet* |
 
 ## households
 
 | Column | Definition | Type / unit | Denominator | Resampling | Supplied by |
 |---|---|---|---|---|---|
-| `householdSizeMean` | Average number of persons per private household, 2021 Census (100% data). Dissemination-area only, Ontario only, from catalogue 98-401-X2021006 (Census Profile comprehensive bulk CSV, real per-province download GEONO=006_Ontario, verified live 2026-08-23). Live-verified against 4 real Toronto DAs: DA 35204609 (downtown core) = 1.9, DA 35203712 (Scarborough) = 3, DA 35204196 (North York) = 2.1, DA 35201868 (Etobicoke) = 3.4. | mean / persons/household |  | mean, by `households` | **canada**: statcan, statcan (householdSizeMean); **euskadi**: eustat_municipal, eustat_municipal (municipal_householdSizeMean); **israel**: cbs, cbs (householdSizeMean), cbs (kwb_householdSizeMean); **usa**: acs1, acs1 (householdSizeMean), acs3, acs3 (householdSizeMean), acs5, acs5 (householdSizeMean), combined |
+| `householdSizeMean` | Average number of persons per private household. | mean / persons/household |  | mean, by `households` | **canada**: statcan, statcan (householdSizeMean); **euskadi**: eustat_municipal, eustat_municipal (municipal_householdSizeMean); **israel**: cbs, cbs (householdSizeMean), cbs (kwb_householdSizeMean); **usa**: acs1, acs1 (householdSizeMean), acs3, acs3 (householdSizeMean), acs5, acs5 (householdSizeMean), combined |
 | `households2Persons` | Two-person households. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.) | count |  | count, by `built_area` | **euskadi**: eustat_municipal, eustat_municipal (municipal_households2Persons); **germany**: destatis, destatis (households2Persons) |
 | `households6PlusPersons` | Households with six or more persons. (Zensus 2022 100 m grid; small cells are suppressed/perturbed by Destatis.) | count |  | count, by `built_area` | **euskadi**: eustat_municipal, eustat_municipal (municipal_households6PlusPersons); **germany**: destatis, destatis (households6PlusPersons) |
 | `householdPopulation` | Residents who live in a household. | count | population | count, by `built_area` | *nobody yet* |
@@ -367,7 +373,7 @@ Every city-science city ends up with the same column names for the same concept 
 | `laborForce` |  | x | x |  | x |  |  | x | x |  | x |
 | `employedResidents` |  | x | x | x | x |  |  | x |  |  | x |
 | `unemployedResidents` |  | x | x |  | x |  |  | x |  |  | x |
-| `workplaces` |  |  |  |  |  |  |  |  |  |  |  |
+| `workplaces` |  | x |  |  |  |  |  |  |  |  | x |
 | `carCommuters` |  | x | x |  |  |  |  |  |  |  | x |
 | `publicTransportCommuters` |  | x | x |  |  |  |  |  |  |  | x |
 | `walkCommuters` |  | x | x |  |  |  |  |  |  |  | x |
@@ -556,6 +562,12 @@ Every city-science city ends up with the same column names for the same concept 
 | `sea_share` |  |  |  |  |  |  |  |  |  |  |  |
 | `protected_share` |  |  |  |  |  |  |  |  |  |  |  |
 | `forest_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `industrial_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `public_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `residential_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `commercial_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `farmland_share` |  |  |  |  |  |  |  |  |  |  |  |
+| `landuse` |  |  |  |  |  |  |  |  |  |  |  |
 | `age0To4Years` |  | x |  |  |  |  |  |  |  |  |  |
 | `age5To9Years` |  | x |  |  |  |  |  |  |  |  |  |
 | `age10To14Years` |  | x |  |  |  |  |  |  |  |  |  |
@@ -606,7 +618,6 @@ Every city-science city ends up with the same column names for the same concept 
 - `pregnancies`
 - `educationUniversePopulation`
 - `workingAgePopulation`
-- `workplaces`
 - `elec_national_left_share`
 - `elec_national_right_share`
 - `elec_national_other_share`
@@ -700,6 +711,12 @@ Every city-science city ends up with the same column names for the same concept 
 - `sea_share`
 - `protected_share`
 - `forest_share`
+- `industrial_share`
+- `public_share`
+- `residential_share`
+- `commercial_share`
+- `farmland_share`
+- `landuse`
 - `age75YearsAndOver`
 - `age80YearsAndOver`
 - `householdPopulation`

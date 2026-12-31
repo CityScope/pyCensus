@@ -86,7 +86,7 @@ Each entry of `features`:
 | `category` | recommended | as in the global schema |
 | `relative_to`, `resampling_weight` | for shares / means | as in the global schema |
 | `country`, `source` | recommended | repeated from the top level |
-| `native_levels` | yes | the levels (geometry layers) at which the source publishes this column, finest first (`["block", "blockgroup", "tract", "county", "state"]` for US population): the resolution label of a value is computed on the polygons of the finest of them that holds the place (`geohierarchy.resolution`) |
+| `native_levels` | yes | (their [class](theory/resolution.md) says how fine they are) the levels (geometry layers) at which the source publishes this column, finest first (`["block", "blockgroup", "tract", "county", "state"]` for US population): the resolution label of a value is computed on the polygons of the finest of them that holds the place (`geohierarchy.resolution`) |
 | `info` | yes | at most 60 characters on what the column measures (`tools/add_info.py`) |
 | `partitions` | optional | ids of the partitions the feature belongs to: groups that together cover the people once, so that nobody is in two of them (`"us_race_hispanic_origin"`: the non-Hispanic races plus the Hispanic group). Only the groups of one partition may be added together (`pycensus.minority`) |
 | `country_column` | for the schema tree | the name of this column in the schema of the group above (the part, or the country); see the schema tree below |

@@ -11,6 +11,8 @@ $$r=\frac{\sum w(x-\bar x)(y-\bar y)}{\sqrt{\sum w(x-\bar x)^2\sum w(y-\bar y)^2
 - `decomposition.gelbach` ([Gelbach 2016](references.md#gelbach)), `attribution.double_ml_slopes` ([Chernozhukov et al. 2018](references.md#dml)), `shap_blocks` ([Lundberg et al. 2020](references.md#shap)), `factors.weighted_pca` ([Jolliffe & Cadima 2016](references.md#pca)).
 - `chain.evaluate_control_sets`: all control subsets, Shapley share. `outcomewide.effects`: one exposure, many outcomes, group bootstrap.
 
+- `controlled.correlation`: gain and influence of many variables beyond a control. Name the columns of [low resolution](resolution.md) in `coarse`: they are corrected; with several cities or countries give `places`.
+
 Association, not causation.
 
 **Example.** Across Cambridge tracts, if $y=2z+5c$ and $z=c+\varepsilon$ (equal variances), the raw slope on $z$ is 4.5; controlling $c$ gives 2.

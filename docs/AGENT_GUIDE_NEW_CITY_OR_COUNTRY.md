@@ -29,7 +29,6 @@ src/pycensus/
   reference/year_built_bands.json     construction-year bands -> dwellings_built_* shares
   derived_columns.py                add_derived_columns + add_gap_columns: global columns computed from local ones (copy / sum / rate x base / commute bins / area)
   elections_common.py, electoral.py shared election machinery (units -> WorldPop pixels -> H3 -> census geometry)
-  resolution.py                     resolution class of a dataset (low / normal / high) and the rules of use
 tools/generate_column_docs.py       regenerate GLOBAL_CENSUS_COLUMNS.md
 tools/census_coverage.py            report which global columns a result table fills (the gap monitor)
 ```
@@ -43,14 +42,10 @@ python tools/generate_column_docs.py        # after any schema change
 
 ## 1b. Resolution of the native polygons
 
-The resolution belongs to each native polygon, not to a source (`geohierarchy.resolution`, data from `pycensus.land.urbanization`): the 1 km cells of the
-degree-of-urbanisation grid whose centre lies in the polygon count 1 (rural), 2 (suburban), 3 (urban cluster) or 4 (urban centre) rural-equivalent cells.
-
-* **high**: at most 4 rural-equivalent cells, or at most 2 cells of any type.
-* **medium**: at most 16. **low**: at most 64. **very low**: more. No polygon is better than its area allows (high at most 5 km2, medium 20 km2, low 100 km2).
+Every native polygon is **high**, **medium**, **low** or **very low**: [definition and use](theory/resolution.md).
 
 Loaders and pipelines add the label only when asked (`resolution=True`), and then write it per cell and column group. Transit fits use `high` only;
-census-variable statistics need `high` too, except in municipalities under 10,000 inhabitants. List the native levels of each column in the source's schema.
+correlations use `high` and `medium`. List the native levels of each column in the source's schema.
 
 In an EU country, start from `clients/eurostat` (keyless, all member states): the Census 2021 1 km grid is `high`, so it
 already satisfies the census tab for population, sex, broad age, employment, place of birth and recent moves; look

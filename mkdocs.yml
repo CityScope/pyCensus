@@ -152,6 +152,7 @@ nav:
   - How it works:
       - theory/index.md
       - Census geography: theory/census-geography.md
+      - Resolution classes: theory/resolution.md
       - Counts, shares, universes: theory/counts-shares.md
       - Rates and densities: theory/rates-densities.md
       - Harmonisation: theory/harmonisation.md

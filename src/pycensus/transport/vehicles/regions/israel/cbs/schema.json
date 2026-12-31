@@ -84,6 +84,7 @@
    "data_type": "survey",
    "count": false,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "householdsNoVehicleRate",
@@ -115,6 +116,7 @@
    "data_type": "survey",
    "count": false,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "households2plusVehicleRate",

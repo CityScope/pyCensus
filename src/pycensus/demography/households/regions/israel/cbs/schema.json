@@ -85,6 +85,7 @@
    "count": true,
    "resampling_weight": "built_area",
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "households",
@@ -116,6 +117,7 @@
    "data_type": "real",
    "count": false,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "householdSizeMean",
@@ -147,6 +149,7 @@
    "data_type": "real",
    "count": false,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "householdsOwnerRate",
@@ -178,6 +181,7 @@
    "data_type": "real",
    "count": false,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "householdsWithYoungChildrenRate",
@@ -209,6 +213,7 @@
    "data_type": "real",
    "count": false,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "householdsWithYoungAdultsRate",
@@ -240,6 +245,7 @@
    "data_type": "real",
    "count": false,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "householdsWithParkingRate",

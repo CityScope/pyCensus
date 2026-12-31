@@ -116,6 +116,7 @@
    "data_type": "survey",
    "count": false,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "childrenBornMean",
@@ -211,6 +212,7 @@
    "data_type": "survey",
    "count": true,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "partitions": [
@@ -244,6 +246,7 @@
    "data_type": "survey",
    "count": true,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "partitions": [
@@ -277,6 +280,7 @@
    "data_type": "survey",
    "count": true,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "partitions": [
@@ -310,6 +314,7 @@
    "data_type": "survey",
    "count": true,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "partitions": [
@@ -343,6 +348,7 @@
    "data_type": "survey",
    "count": true,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "partitions": [
@@ -377,6 +383,7 @@
    "count": false,
    "resampling_weight": "built_area",
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "religiosityCode",
@@ -410,6 +417,7 @@
    "data_type": "survey",
    "count": true,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "partitions": [
@@ -443,6 +451,7 @@
    "data_type": "survey",
    "count": true,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "partitions": [
@@ -476,6 +485,7 @@
    "data_type": "survey",
    "count": true,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "partitions": [
@@ -509,6 +519,7 @@
    "data_type": "survey",
    "count": true,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "partitions": [
@@ -542,6 +553,7 @@
    "data_type": "survey",
    "count": true,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "partitions": [

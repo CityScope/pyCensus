@@ -29,7 +29,7 @@
    ],
    "country_column": "resident_workers_total",
    "unit": "",
-   "scope": "country",
+   "scope": "global",
    "dtype": "int",
    "kind": "count",
    "range": [

@@ -9,8 +9,8 @@ authors = [
     { name = "Miguel Ureña Pliego" }
 ]
 dependencies = [
-    "geohierarchy @ git+https://github.com/CityScope/geohierarchy@more-sources-and-layers",
-    "pygeofeatures @ git+https://github.com/CityScope/pyGeoFeatures@more-sources-and-layers",
+    "geohierarchy @ git+https://github.com/CityScope/geohierarchy.git",
+    "pygeofeatures @ git+https://github.com/CityScope/pyGeoFeatures.git",
     "polars>=1.0.0",
     "geopandas>=0.14.0",
     "pandas>=2.3.3",
@@ -22,6 +22,7 @@ dependencies = [
     "tqdm>=4.0.0",
     "pdfplumber>=0.11.0",
     "openpyxl>=3.1.0",
+    "xlrd>=2.0.1",
     "py7zr>=0.20.0",
     "numpy>=1.26.0",
     "shapely>=2.0.0",
@@ -64,7 +65,7 @@ stats = ["scipy>=1.11", "scikit-learn>=1.4", "pyproj>=3.6"]
 # Gradient-boosting attribution (pycensus.stats.attribution): SHAP per block and double machine learning.
 stats-boosting = ["pycensus[stats]", "lightgbm>=4.0", "shap>=0.45"]
 # Village outlines of Taiwan, read from OpenStreetMap extracts (.osm.pbf).
-osm = ["pygeofeatures[osm] @ git+https://github.com/CityScope/pyGeoFeatures@more-sources-and-layers"]
+osm = ["pygeofeatures[osm] @ git+https://github.com/CityScope/pyGeoFeatures.git"]
 
 [tool.hatch.metadata]
 allow-direct-references = true   # the sibling packages are git dependencies (github.com/CityScope)

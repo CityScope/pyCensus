@@ -58,7 +58,8 @@ for anywhere else.
 ## Documentation
 
 * `docs/GLOBAL_CENSUS_COLUMNS.md` -- every global column (definition, type, unit, resampling, which country sources supply it, which none does). Generated: `python tools/generate_column_docs.py`.
-* `docs/AGENT_GUIDE_NEW_CITY_OR_COUNTRY.md` -- how to add a new census or other source, what to search online, what to do when a source needs an API key, the resolution classes (for AI agents and people).
+* `docs/AGENT_GUIDE_NEW_CITY_OR_COUNTRY.md` -- how to add a new census or other source, what to search online, what to do when a source needs an API key (for AI agents and people).
+* `docs/theory/resolution.md` -- the resolution classes: high, medium, low, very low.
 * Site: `mkdocs serve` (API reference from the docstrings).
 * `tools/census_coverage.py` -- which global columns a result table fills (the census-gap monitor).
 

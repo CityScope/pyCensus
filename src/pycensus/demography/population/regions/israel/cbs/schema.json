@@ -85,6 +85,7 @@
    "count": true,
    "resampling_weight": "built_area",
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "population",
@@ -148,6 +149,7 @@
    "data_type": "real",
    "count": false,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "sexRatio",
@@ -179,6 +181,7 @@
    "data_type": "real",
    "count": false,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "ageMedian",
@@ -210,6 +213,7 @@
    "data_type": "real",
    "count": false,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "populationShare019",
@@ -241,6 +245,7 @@
    "data_type": "real",
    "count": false,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "populationShare2064",
@@ -272,6 +277,7 @@
    "data_type": "real",
    "count": false,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "populationShare65plus",
@@ -303,6 +309,7 @@
    "data_type": "real",
    "count": false,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "dependencyRatio",
@@ -334,6 +341,7 @@
    "data_type": "real",
    "count": false,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "ageMedianMale",
@@ -365,6 +373,7 @@
    "data_type": "real",
    "count": false,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "ageMedianFemale",
@@ -396,6 +405,7 @@
    "data_type": "real",
    "count": true,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "over65Population",
@@ -427,6 +437,7 @@
    "data_type": "real",
    "count": true,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "malePopulation",
@@ -458,6 +469,7 @@
    "data_type": "real",
    "count": true,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "femalePopulation",

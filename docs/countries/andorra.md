@@ -13,17 +13,17 @@ The modules existed before this survey. Their verification dates are those writt
 | Number of buildings | `Edificis 2019` | sig.govern.ad ArcGIS service | same | not recorded in the code | parish (count of the outlines) | 2019 | ArcGIS service | implemented and verified (23 August 2026) | `land/housing/regions/andorra/estadisticaad` |
 | Elections | General Council 2 April 2023; parish councils 17 December 2023 | https://www.eleccions.ad/documentacio/anteriors/EG_2023.pdf ; https://www.eleccions.ad/resultats | Government of Andorra | not recorded in the code | parish | 2023 | PDF read by hand, web page | implemented and verified (25 October 2026) | `society/elections/regions/andorra/eleccions_ad` |
 | Transit share | Citizen survey of the National Mobility Strategy 2050: share of people who used each mode the day before (several modes per person, 403 interviews) | https://govern.ad/documents/d/guest/memoria_enm | Government of Andorra | not recorded in the code | parish | July 2021 | PDF | implemented; no check date in the code | `transport/mobility/regions/andorra/enm_mobility` |
-| GTFS | no Andorran downloader | | | | | | | not implemented | |
+| GTFS | National bus lines, day and night (325 stops, 16 routes, checked 31 December 2026) | <https://hoermalmeister.github.io/andorra_gtfs/andorra_gtfs.zip> | volunteer, not the government | CC BY-NC-SA 4.0 | stop | 27 December 2026 to 25 June 2027 | GTFS | implemented and verified | `pyGTFSHandler.downloaders.andorra` |
 | Housing prices | no loader; the outlines of `Edificis 2019` are only counted | | | | | | | not implemented | |
 
 ## Gaps
 - Nothing below the parish has polygons: the 44 localities are points.
 - Age, sex, income, education, households and dwellings have no loader.
-- GTFS, building heights, housing prices and protected areas were not searched for this page.
+- No official GTFS. Building heights, housing prices and protected areas were not searched for this page.
 
 ## Needs a human
 1. Departament d'Estadística: ask for age, households and income by parish or locality as a table.
-2. Government of Andorra: ask whether the national bus lines are published as GTFS.
+2. Government of Andorra: ask for an official GTFS of the national bus lines.
 
 ## Sign-ups
 - None is used.

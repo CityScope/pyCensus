@@ -84,6 +84,7 @@
    "data_type": "survey",
    "count": false,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "employeesMedianAnnualWage",
@@ -115,6 +116,7 @@
    "data_type": "survey",
    "count": false,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "selfEmployedMedianAnnualWage",
@@ -146,6 +148,7 @@
    "data_type": "survey",
    "count": false,
    "native_levels": [
+    "statistical_area",
     "locality"
    ],
    "country_column": "topWageDecileEmployeesRate",

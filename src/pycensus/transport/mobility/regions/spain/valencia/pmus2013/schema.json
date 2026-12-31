@@ -1,7 +1,7 @@
 {
  "country": "spain",
  "source": "valencia_pmus2013",
- "full_name": "Valencia PMUS 2013: modal split of the residents of each of 183 transport zones (2013 household mobility survey, values digitized from the plan's pie-chart map)",
+ "full_name": "Valencia PMUS 2013: modal split of the trips of 174 transport zones (values digitized from the plan's pie-chart map)",
  "url": "https://www.valencia.es/",
  "levels": [
   "transport_zone"
@@ -12,7 +12,7 @@
    "feature_name": "share_transit",
    "original_name": "public transport slice of the pie chart",
    "info": "Share of trips by public transport",
-   "definition": "Share of the daily trips of the residents of a barrio made by public transport, measured from the angle of the public-transport slice of the plan's pie charts (accuracy a few percentage points).",
+   "definition": "Share of the daily trips of a transport zone made by public transport, those of people from outside the city too, measured from the angle of the public-transport slice of the plan's pie charts.",
    "type": "share",
    "unit": "",
    "resampling_up": "weighted_mean",
@@ -25,7 +25,7 @@
    "data_type": "survey",
    "count": false,
    "country_column": "transit_share",
-   "universe_note": "trips of the residents of the transport zone; zone polygons cut from the plan's pie-chart map and placed on OpenStreetMap roads",
+   "universe_note": "all trips of the transport zone; zone polygons cut from the plan's pie-chart map and placed on OpenStreetMap roads",
    "scope": "region",
    "dtype": "float",
    "kind": "share",

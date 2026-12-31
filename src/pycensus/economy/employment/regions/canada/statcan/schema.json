@@ -64,7 +64,7 @@
     "province"
    ],
    "country_column": "workplaces",
-   "scope": "country",
+   "scope": "global",
    "dtype": "int",
    "kind": "count",
    "range": [

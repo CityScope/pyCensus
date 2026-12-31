@@ -191,6 +191,22 @@ def _zcta_tract(state: str, data_dir) -> pd.DataFrame:
     return pd.DataFrame({"src": d["GEOID_ZCTA5_20"], "dst": d["GEOID_TRACT_20"], "w": pd.to_numeric(d["AREALAND_PART"])}).query("w > 0")
 
 
+def zip_polygons(bbox: Optional[tuple] = None, data_dir=None) -> "gpd.GeoDataFrame":
+    """Polygons of the ZIP code areas (ZCTA 2020, 1:500,000).
+
+    Args:
+        bbox: ``(west, south, east, north)`` in degrees; None = the whole country.
+        data_dir: Folder of the raw downloads.
+
+    Returns:
+        ``zip`` and ``geometry``.
+    """
+    import geopandas as gpd
+
+    p = _download("https://www2.census.gov/geo/tiger/GENZ2020/shp/cb_2020_us_zcta520_500k.zip", data_dir)
+    return gpd.read_file(p, bbox=bbox)[["ZCTA5CE20", "geometry"]].rename(columns={"ZCTA5CE20": "zip"}).to_crs(4326)
+
+
 # ------------------------------------------------------------------------------------------------------------------ FHFA
 def _fhfa_tract(state: str, data_dir) -> pd.DataFrame:
     p = _download(FHFA + "hpi_at_tract.csv", data_dir)

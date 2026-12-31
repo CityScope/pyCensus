@@ -22,7 +22,7 @@ SCOPES = ("worldwide", "regions")
 CLIENT_FOLDER = {
     "usa": "us_census", "spain": "ine", "euskadi": "eustat", "andorra": "estadisticaad", "canada": "statcan", "chile": "ine_chile", "eu": "eurostat",
     "germany": "destatis", "israel": "cbs", "mexico": "inegi", "taiwan": "moi",
-    "albania": "instat_albania", "armenia": "armstat", "austria": "statistik_austria", "azerbaijan": "azstat", "belgium": "statbel", "croatia": "dzs",
+    "albania": "instat_albania", "armenia": "armstat", "austria": "statistik_austria", "azerbaijan": "azstat", "belgium": "statbel", "bosnia_and_herzegovina": "bhas_bih", "bulgaria": "nsi_bg", "croatia": "dzs",
     "cyprus": "cystat", "czechia": "csu", "france": "insee", "georgia": "geostat", "greece": "elstat", "hungary": "ksh",
     "italy": "agid", "kosovo": "ask_kosovo", "liechtenstein": "llv", "luxembourg": "statec", "moldova": "nbs_md", "monaco": "imsee",
     "montenegro": "monstat", "netherlands": "cbs_nl", "north_macedonia": "makstat", "poland": "gugik", "portugal": "ine_portugal", "romania": "insse",

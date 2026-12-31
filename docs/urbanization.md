@@ -31,6 +31,16 @@ GHS-SMOD, 1 km. The global file (36 MB) is downloaded once.
 | 1 rural | 13, 12, 11 |
 | 0 no land | 10 (water), no data |
 
+## Labels of a dataset
+
+```python
+from pycensus import compose
+
+labelled = compose.label_polygons(polygons, "my_source")   # polygons: a GeoDataFrame of native zones
+```
+
+It adds `source`, `resolution` (0 very low to 3 high, -1 unknown) and `resolution_name` to every row. `labels` gives your own labels, and then nothing is downloaded.
+
 ## Rasters
 
 Each function returns the path of a GeoTIFF with the pixels that touch the box of the area.

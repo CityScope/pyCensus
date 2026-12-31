@@ -8,7 +8,7 @@ $r$: centred residuals; 0 = no structure. Local forms ([Anselin 1995](references
 
 **Ecological fallacy**: area relations need not hold for people ([Robinson 1950](references.md#robinson)).
 
-**Modifiable areal unit problem**: results depend on the units ([Fotheringham & Wong 1991](references.md#maup)). Check two levels.
+**Modifiable areal unit problem**: results depend on the units ([Fotheringham & Wong 1991](references.md#maup)). Coarse units overstate influence: [resolution classes](resolution.md).
 
 **Multiple tests**: many variables give chance hits. False discovery rate ([Benjamini & Hochberg 1995](references.md#bh)): accept the smallest $p$ up to the largest $i$ with $p_{(i)}\le qi/m$. Not implemented.
 

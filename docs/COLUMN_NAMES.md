@@ -59,7 +59,7 @@ for the resolution of the layer**, by this rule (`geohierarchy.resolution.coales
 
 1. **only the submunicipal sources** (polygons below the municipality) compete if any of them has a value there; if none has, all sources compete;
 2. **the most accurate wins**: `real` (a count) over `survey` over `accurate_model` over `model`, from the `data_type` of each source's schema (see the tier rule below);
-3. **the best resolution** among equals (every native polygon has a label, `geohierarchy.resolution`).
+3. **the best resolution** among equals ([classes](theory/resolution.md) of the native polygons).
 
 Next to the common column the pipeline writes `<column>_source` (which source) and `<column>_resolution` (the
 label), so a study can keep only the rows whose value is of high resolution (the level-of-service fits use only those). `pycensus.compose.common_column` (cells) and
@@ -140,8 +140,7 @@ columns; below it every source is shown prefixed; between two places a source bo
 unit is people per km2. **A study that classifies cells by buffer density (the five urban classes) must use one source for every place it
 compares**: the default `pop_density_{3,4,5}km`, or the `worldpop_` variant for all places when the places come from countries with different census definitions.
 
-**Which population feeds the default `pop_density_*`:** the **best census population source available for the place**: the one with the highest *resolution class* (`high`, then `normal`, then `low`; see
-[AGENT_GUIDE_NEW_CITY_OR_COUNTRY.md](AGENT_GUIDE_NEW_CITY_OR_COUNTRY.md), section 1b) and, within a class, the finest unit (blocks or manzanas before sections before municipalities), resampled to the map's cells
+**Which population feeds the default `pop_density_*`:** the **best census population source available for the place**: the one with the highest *resolution class* ([classes](theory/resolution.md)) and, within a class, the finest unit (blocks or manzanas before sections before municipalities), resampled to the map's cells
 (blocks to cells by built area; the rest resampled normally) and rescaled to the census total with one saved factor. Only when a place has no census population at all does WorldPop
 (or GBA) take the plain name; the census-based and the WorldPop-based columns are then both present, the second one prefixed.
 

@@ -1,13 +1,15 @@
-"""Valencia, Plan de Movilidad Urbana Sostenible 2013 (section 2.2.3): modal split of the residents by transport zone, shown only as pie charts on a map.
+"""Valencia, Plan de Movilidad Urbana Sostenible 2013 (section 2.2.3): modal split of the trips by transport zone, shown only as pie charts on a map.
 
-The plan prints no table: each of its transport zones has a pie chart (walk, bicycle, private vehicle, public transport) with a circle area proportional to the zone's trips. Everything
-here was **digitized** from the plan's PDFs and is approximate:
+The plan prints no table: each of its transport zones has a pie chart (bicycle, private vehicle, public transport, walk) whose area is proportional to the zone's trips. Everything here
+was **digitized** from the map of section 2.2.3 (page 66 of the PDF) and is approximate:
 
-* the zone polygons are the zones of the plan's own pie-chart map (page 54 of the PMUS document): the dark zone lines of that map were cut into one polygon per pie (watershed from each pie, the
-  lines as barriers) and the map was placed on the ground by correlating its street lines with OpenStreetMap roads (a single sharp match, 5.6 m per pixel); the size of each pie follows the built
-  area of its polygon (correlation 0.54), which confirms the match. ``data/zones.geojson`` holds the polygons (the zone number is the pie's, not the plan's numbering);
-* the coloured slice areas of each pie were measured (accuracy a few percentage points; the pies weighted by their size give the plan's city totals: 45 % of trips on foot or by bicycle, plan 44.9 %);
-  ``trips_weight`` is the pie's area (proportional to the zone's trips), zones (pies cut by the map frame or smaller than 5 px are left out). The survey was zoned by the 87 barrios, so the shares of the finer zones carry the survey's own noise.
+* ``data/zones.geojson``: one polygon per zone, cut along the dark zone lines of the map and placed on the ground by its street lines (OpenStreetMap roads, 5.6 m per pixel). The zone numbers are
+  ours, not the plan's.
+* ``data/zone_mode_share.csv``: each pie is fitted as a circle and its slices as angles, clockwise from 12 o'clock (the three cuts that explain most pixels; 90 % or more of the pixels of every pie
+  agree, 99 % in most). Two pies in one polygon are joined by their trips (``n_pies``); zones without a readable pie are left out. ``trips_weight`` = thousands of trips by the legend.
+
+The pies count every trip of a zone, those of people from outside the city too: together 2.7 million trips, 46 % by private vehicle and 17.5 % by public transport. The residents of the whole city make
+1.9 million, 31.9 % and 23.2 %. Shares of transit are therefore lower here than in a survey of residents.
 
     from pycensus.transport.mobility.regions.spain.valencia import pmus2013
     pmus2013.table()    # zone, n_pies, walk, bicycle, car, transit, share_transit

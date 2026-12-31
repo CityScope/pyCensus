@@ -74,7 +74,7 @@ def add_local(study: Any, rows: list, columns: dict, where: tuple, seed: int, an
     for row in rows:
         values, read = columns[row["name"]]
         at = read & some
-        X = np.column_stack([study.log[at] - study.log[at].mean(), design.standardise(values[some[read]], study.w[at])])
+        X = np.column_stack([study.log[at] - study.log[at].mean(), design.standardise(study.within(values, read)[some[read]], study.w[at])])
         data = (X, study.y[at], study.w[at], where[0][at], where[1][at], study.groups[at])
         try:
             model, row["local_gain"] = _fit(data, own, anchors)
